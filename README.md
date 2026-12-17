@@ -25,7 +25,9 @@ Illustrations :
   tirées au hasard à chaque pose. Images issues de
   [TooManyTokens - DnD](https://github.com/IsThisMyRealName/too-many-tokens-dnd) de
   Jonathan Held, sous licence MIT (voir `LICENSE-TooManyTokens`). Aucun module tiers requis.
-- **Portraits** : système **dnd5e** (à installer, inutile de l'activer dans le monde).
+- **Portraits et tokens fixes** : système **dnd5e**, à installer (inutile de l'activer dans le monde).
+  Il fournit les 725 portraits et les tokens des créatures sans variantes (environ 210). Ces images
+  (Forgotten Adventures) ne sont pas redistribuables, elles restent donc dans dnd5e.
 
 ## Règles de conversion D&D → HolySheet
 
