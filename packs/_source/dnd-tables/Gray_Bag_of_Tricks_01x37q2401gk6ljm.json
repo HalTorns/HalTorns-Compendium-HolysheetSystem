@@ -37,7 +37,7 @@
         1
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/weasel.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "wHuva8KyJqk0ks9t",
       "flags": {
         "holysheetDndCompendiums": {
@@ -72,7 +72,7 @@
         2
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/journal-art/rats.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "z4mqTXpfNseZDTT6",
       "flags": {
         "holysheetDndCompendiums": {
@@ -107,7 +107,7 @@
         3
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/badger-small.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "y0mm0I94cSaTbkk6",
       "flags": {
         "holysheetDndCompendiums": {
@@ -142,7 +142,7 @@
         4
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/boar.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "v65tOkYcYXbUplIe",
       "flags": {
         "holysheetDndCompendiums": {
@@ -177,7 +177,7 @@
         5
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/panther.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "HRPWtZTeg5oK5ImY",
       "flags": {
         "holysheetDndCompendiums": {
@@ -212,7 +212,7 @@
         6
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/giant-badger.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "3Qtoly9mgrhZ8UW4",
       "flags": {
         "holysheetDndCompendiums": {
@@ -247,7 +247,7 @@
         7
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/dire-wolf.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "LumSf2zPMkOkfFLE",
       "flags": {
         "holysheetDndCompendiums": {
@@ -282,7 +282,7 @@
         8
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/elk.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "GaLvOBWWFIj4RQIO",
       "flags": {
         "holysheetDndCompendiums": {

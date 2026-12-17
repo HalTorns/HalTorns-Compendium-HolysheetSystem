@@ -9,6 +9,7 @@ import json, re, os, sys, math, random, string, unicodedata, urllib.parse, colle
 DUMP, OUT = sys.argv[1], sys.argv[2]
 MODULE_ID = "haltorns-compendium-holysheetsystem"
 MYSTERY = "icons/svg/mystery-man.svg"
+PAID_PREFIXES = ("modules/dnd-players-handbook", "modules/dnd-dungeon-masters-guide", "modules/dnd-monster-manual")
 random.seed(42)
 
 def load(name):
@@ -50,9 +51,10 @@ def clean_tree(o):
     return o
 
 def fix_paid_images(o):
-    """Le module payant dnd-players-handbook n'est pas redistribuable : image générique."""
+    """Les modules officiels payants (dnd-players-handbook, dnd-dungeon-masters-guide…)
+    ne sont pas installés partout : leurs images sont remplacées par une image générique."""
     if isinstance(o, dict):
-        return {k: (MYSTERY if isinstance(v, str) and v.startswith("modules/dnd-players-handbook") else fix_paid_images(v)) for k, v in o.items()}
+        return {k: (MYSTERY if isinstance(v, str) and v.startswith(PAID_PREFIXES) else fix_paid_images(v)) for k, v in o.items()}
     if isinstance(o, list):
         return [fix_paid_images(v) for v in o]
     return o

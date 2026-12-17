@@ -1,7 +1,7 @@
 {
   "name": "Tan Bag of Tricks",
   "_id": "00eqasy900qz6e73",
-  "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/bag-of-tricks.webp",
+  "img": "icons/svg/mystery-man.svg",
   "folder": null,
   "sort": 0,
   "ownership": {
@@ -37,7 +37,7 @@
         1
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/jackal.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "1nEUEa3WUmsNMDFC",
       "flags": {
         "holysheetDndCompendiums": {
@@ -72,7 +72,7 @@
         2
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/ape.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "B2uTmg4glLwbt7OE",
       "flags": {
         "holysheetDndCompendiums": {
@@ -107,7 +107,7 @@
         3
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/baboon.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "kDI3PFkVjvrFOI7G",
       "flags": {
         "holysheetDndCompendiums": {
@@ -142,7 +142,7 @@
         4
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/axe-beak.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "dGC8E7S2XXliLPjy",
       "flags": {
         "holysheetDndCompendiums": {
@@ -177,7 +177,7 @@
         5
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/black-bear.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "SEhoRaQ3DYPJpgis",
       "flags": {
         "holysheetDndCompendiums": {
@@ -212,7 +212,7 @@
         6
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/giant-weasel.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "aQ0vAp1BNIGLUZa0",
       "flags": {
         "holysheetDndCompendiums": {
@@ -247,7 +247,7 @@
         7
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/hyena.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "GlIp7jcoqnfbWWqc",
       "flags": {
         "holysheetDndCompendiums": {
@@ -282,7 +282,7 @@
         8
       ],
       "drawn": false,
-      "img": "modules/dnd-monster-manual/assets/portraits/tiger-small.webp",
+      "img": "icons/svg/mystery-man.svg",
       "_id": "dQ9za3nwnBnEltRF",
       "flags": {
         "holysheetDndCompendiums": {

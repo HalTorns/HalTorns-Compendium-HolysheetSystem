@@ -106,7 +106,7 @@
       "effects": 1,
       "subject": {
         "scale": 1,
-        "texture": "modules/dnd-dungeon-masters-guide/assets/subjects/carpet-of-flying.webp"
+        "texture": "icons/svg/mystery-man.svg"
       }
     },
     "flags": {},

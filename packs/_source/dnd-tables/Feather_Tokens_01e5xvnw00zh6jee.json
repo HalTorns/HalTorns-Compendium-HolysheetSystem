@@ -38,7 +38,7 @@
       ],
       "drawn": false,
       "_id": "6ts9sOOmi8asXRRY",
-      "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/quaals-feather-token-anchor.webp",
+      "img": "icons/svg/mystery-man.svg",
       "flags": {
         "holysheetDndCompendiums": {
           "sourceSystem": "dnd5e",
@@ -72,7 +72,7 @@
       ],
       "drawn": false,
       "_id": "woWPcAMvykC0hSse",
-      "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/quaals-feather-token-bird.webp",
+      "img": "icons/svg/mystery-man.svg",
       "flags": {
         "holysheetDndCompendiums": {
           "sourceSystem": "dnd5e",
@@ -106,7 +106,7 @@
       ],
       "drawn": false,
       "_id": "uN2o6j8HCqjDSxin",
-      "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/quaals-feather-token-fan.webp",
+      "img": "icons/svg/mystery-man.svg",
       "flags": {
         "holysheetDndCompendiums": {
           "sourceSystem": "dnd5e",
@@ -140,7 +140,7 @@
       ],
       "drawn": false,
       "_id": "07qegfRyfFxCLRcu",
-      "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/quaals-feather-token-swan-boat.webp",
+      "img": "icons/svg/mystery-man.svg",
       "flags": {
         "holysheetDndCompendiums": {
           "sourceSystem": "dnd5e",
@@ -174,7 +174,7 @@
       ],
       "drawn": false,
       "_id": "PfCCS7GgUYI9rf5G",
-      "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/quaals-feather-token-tree.webp",
+      "img": "icons/svg/mystery-man.svg",
       "flags": {
         "holysheetDndCompendiums": {
           "sourceSystem": "dnd5e",
@@ -208,7 +208,7 @@
       ],
       "drawn": false,
       "_id": "PdtTtSFdX9kIcD1O",
-      "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/quaals-feather-token-whip.webp",
+      "img": "icons/svg/mystery-man.svg",
       "flags": {
         "holysheetDndCompendiums": {
           "sourceSystem": "dnd5e",
