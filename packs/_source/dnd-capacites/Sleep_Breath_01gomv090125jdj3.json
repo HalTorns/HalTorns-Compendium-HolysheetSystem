@@ -1,0 +1,44 @@
+{
+  "name": "Sleep Breath",
+  "type": "equipment",
+  "_id": "01gomv090125jdj3",
+  "img": "icons/magic/perception/third-eye-blue-red.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "43BnuqkQgg5l1Nfh",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\">\n<p>**Sleep Breath.** The monster exhales sleep gas in a 60-foot cone. Each creature in that area must succeed on a  <strong>DC 18 Constitution</strong> saving throw or fall unconscious for 10 minutes. This effect ends for a creature if the creature takes damage or someone uses an action to wake it.</p>\n</section>\n<p>The monster exhales sleep gas in a 90-foot cone. Each creature in that area must make a <strong>Constitution</strong> saving throw.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>43BnuqkQgg5l1Nfh</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>sleep-breath</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01gomv090125jdj3"
+}

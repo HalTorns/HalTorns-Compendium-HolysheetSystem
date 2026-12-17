@@ -1,0 +1,44 @@
+{
+  "name": "Immutable Form",
+  "type": "equipment",
+  "_id": "014wkjc801aqs6he",
+  "img": "icons/magic/unholy/orb-beam-pink.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "MFuiImIvLzYA3osc",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>the monster is immune to any spell or effect that would alter its form.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>MFuiImIvLzYA3osc</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>immutable-form</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!014wkjc801aqs6he"
+}

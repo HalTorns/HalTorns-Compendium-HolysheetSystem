@@ -1,0 +1,44 @@
+{
+  "name": "Frost's Chill",
+  "type": "equipment",
+  "_id": "005o680q01ldacv0",
+  "img": "icons/magic/water/heart-ice-freeze.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "origins24",
+      "sourceLabel": "Character Origins",
+      "sourceId": "phbsptFrostsChil",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>When you hit a target with an attack roll and deal damage to it, you can also deal 1d6 Cold damage to that target and reduce its Speed by 10 feet until the start of your next turn.</p><section id=\"secret-jxuUuY0r33aiP0zL\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which can be used for tracking and reduces their Speed by 10.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Chill: cold</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Character Origins</td></tr><tr><th>ID source</th><td>phbsptFrostsChil</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>frosts-chill</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!005o680q01ldacv0"
+}

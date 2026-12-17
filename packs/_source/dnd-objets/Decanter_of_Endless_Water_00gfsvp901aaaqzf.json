@@ -1,0 +1,46 @@
+{
+  "name": "Decanter of Endless Water",
+  "type": "equipment",
+  "_id": "00gfsvp901aaaqzf",
+  "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 38300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgDecanterOfEnd",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<div><p><em>Wondrous Item, Uncommon</em></p></div><p>This stoppered flask sloshes when shaken, as if it contains water. The decanter weighs 2 pounds.</p><p>You can take a Magic action to remove the stopper and issue one of three command words, whereupon an amount of fresh water or salt water (your choice) pours out of the flask. The water stops pouring out at the start of your next turn. Choose from the following command words:</p><div class=\"def-block\"><p><strong>Splash.</strong> The decanter produces 1 gallon of water.</p><p><strong>Fountain.</strong> The decanter produces 5 gallons of water.</p><p><strong>Geyser.</strong> The decanter produces 30 gallons of water that gushes forth in a Line 30 feet long and 1 foot wide. If you're holding the decanter, you can aim the geyser in one direction (no action required). One creature of your choice in the Line must succeed on a DC 13 Strength saving throw or take 1d4 Bludgeoning damage and have the &amp;Reference[Prone] condition. Instead of a creature, you can target one object in the Line that isn't being worn or carried and that weighs no more than 200 pounds. The object is knocked over by the geyser.</p></div>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Degats</th><td>Geyser: bludgeoning</td></tr><tr><th>Rareté</th><td>uncommon</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "400 gp",
+    "prices": {
+      "gp": 400
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgDecanterOfEnd</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>decanter-of-endless-water</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00gfsvp901aaaqzf"
+}

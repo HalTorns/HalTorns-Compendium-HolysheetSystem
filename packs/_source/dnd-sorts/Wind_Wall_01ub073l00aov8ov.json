@@ -1,0 +1,44 @@
+{
+  "name": "Wind Wall",
+  "type": "equipment",
+  "_id": "01ub073l00aov8ov",
+  "img": "icons/magic/air/fog-gas-smoke-swirling-white.webp",
+  "folder": "oCLrZ3aWZkSBvrjn",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "spells",
+      "sourceLabel": "Spells (SRD)",
+      "sourceId": "ew6GA8dJy2spQmFW",
+      "sourceType": "spell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sort DnD",
+    "description": "<p>A wall of strong wind rises from the ground at a point you choose within range. You can make the wall up to 50 feet long, 15 feet high, and 1 foot thick. You can shape the wall in any way you choose so long as it makes one continuous path along the ground. The wall lasts for the Duration.</p>\n        <p>When the wall appears, each creature within its area must make a Strength saving throw. A creature takes 3d8 bludgeoning damage on a failed save, or half as much damage on a successful one.</p>\n        <p>The strong wind keeps fog, smoke, and other gases at bay. Small or smaller flying creatures or objects can't pass through the wall. Loose, lightweight materials brought into the wall fly upward. Arrows, bolts, and other ordinary projectiles launched at targets behind the wall are deflected upward and automatically miss. (Boulders hurled by Giants or siege engines, and similar projectiles, are unaffected.) Creatures in gaseous form can't pass through it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Degats</th><td>Activite: bludgeoning</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Spells (SRD)</td></tr><tr><th>ID source</th><td>ew6GA8dJy2spQmFW</td></tr><tr><th>Type source</th><td>spell</td></tr><tr><th>Identifiant DnD</th><td>wind-wall</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01ub073l00aov8ov"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Improved Cunning Strike",
+  "type": "equipment",
+  "_id": "00i8slsd00qlr41r",
+  "img": "icons/skills/melee/blade-tip-smoke-green.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classes24",
+      "sourceLabel": "Character Classes",
+      "sourceId": "phbrgeImprovedCu",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>You can use up to two Cunning Strike effects when you deal Sneak Attack damage, paying the die cost for each effect.</p><section class=\"secret\" id=\"secret-8yelsP7k8fXkEA5W\"><p><strong>Foundry Note</strong></p><p>After using Cunning Strike effects use the Cunning Sneak Attack activity. It will prompt you to select how many dice you expended on effects and deduct them from your Sneak Attack roll automatically.</p><p>You can control the damage type in the damage roll dialog box.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Character Classes</td></tr><tr><th>ID source</th><td>phbrgeImprovedCu</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>improved-cunning-strike</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00i8slsd00qlr41r"
+}

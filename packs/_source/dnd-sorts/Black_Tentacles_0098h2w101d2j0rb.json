@@ -1,0 +1,44 @@
+{
+  "name": "Black Tentacles",
+  "type": "equipment",
+  "_id": "0098h2w101d2j0rb",
+  "img": "icons/magic/nature/vines-thorned-curled-glow-teal-purple.webp",
+  "folder": "oCLrZ3aWZkSBvrjn",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "spells",
+      "sourceLabel": "Spells (SRD)",
+      "sourceId": "DGONTFbk5eORs5qv",
+      "sourceType": "spell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sort DnD",
+    "description": "<p>Squirming, ebony tentacles fill a 20-foot square on ground that you can see within range. For the Duration, these tentacles turn the ground in the area into difficult terrain.</p><p>When a creature enters the affected area for the first time on a turn or starts its turn there, the creature must succeed on a Dexterity saving throw or take 3d6 bludgeoning damage and be &amp;Reference[Restrained] by the tentacles until the spell ends. A creature that starts its turn in the area and is already Restrained by the tentacles takes 3d6 bludgeoning damage.</p><p>A creature Restrained by the tentacles can use its action to make a Strength or Dexterity check (its choice) against your spell save DC. On a success, it frees itself.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>90 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Degats</th><td>Activite: bludgeoning</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Spells (SRD)</td></tr><tr><th>ID source</th><td>DGONTFbk5eORs5qv</td></tr><tr><th>Type source</th><td>spell</td></tr><tr><th>Identifiant DnD</th><td>black-tentacles</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!0098h2w101d2j0rb"
+}

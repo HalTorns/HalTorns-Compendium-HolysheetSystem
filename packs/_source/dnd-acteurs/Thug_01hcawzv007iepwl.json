@@ -1,0 +1,205 @@
+{
+  "name": "Thug",
+  "type": "npc",
+  "_id": "01hcawzv007iepwl",
+  "img": "systems/dnd5e/tokens/humanoid/Thug.webp",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "Cy3A0rsNMPLZozam",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Thug",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Thug/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0.5</td></tr><tr><th>PV</th><td>32</td></tr><tr><th>Mouvement</th><td>walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 15, Dexterite: 11, Constitution: 14, Intelligence: 10, Sagesse: 10, Charisme: 11</td></tr><tr><th>Competences</th><td>Intimidation: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Heavy Crossbow</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 100 ft Poids 18 lb Proprietes amm, hvy, two</li><li><strong>Leather Armor</strong> (equipment): The breastplate and shoulder protectors of this armor are made of leather that has been stiffened by being boiled in oil. The rest of the armor is made of softer and more flexible materials. Donnees DnD converties Type DnD equipment Poids 10 lb</li><li><strong>Mace</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 4 lb</li><li><strong>Multiattack</strong> (feat): The thug makes two melee attacks. Donnees DnD converties Type DnD feat</li><li><strong>Pack Tactics</strong> (feat): The thug has advantage on an attack roll against a creature if at least one of the thug&#39;s allies is within 5 ft. of the creature and the ally isn&#39;t incapacitated. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 11,
+        "max": 11
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 45,
+      "dexterite": 33,
+      "endurance": 42,
+      "intelligence": 30,
+      "charisme": 33
+    },
+    "commonSkillValues": {
+      "courir-sauter": 40,
+      "discretion": 30,
+      "intimider": 40,
+      "mentir-convaincre": 30,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 30,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 30,
+      "combat-rapproche": 50,
+      "combat-distance": 40
+    },
+    "specialSkills": [
+      {
+        "id": "00boflxb01253vax",
+        "name": "Heavy Crossbow",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>100 ft</td></tr><tr><th>Poids</th><td>18 lb</td></tr><tr><th>Proprietes</th><td>amm, hvy, two</td></tr></table>",
+        "value": 40
+      },
+      {
+        "id": "01l6cal401rjhsce",
+        "name": "Mace",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>4 lb</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "010vj54401ljeb2q",
+        "name": "Multiattack",
+        "description": "<p>The thug makes two melee attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ywav7w0057h972",
+        "name": "Pack Tactics",
+        "description": "<p>The thug has advantage on an attack roll against a creature if at least one of the thug's allies is within 5 ft. of the creature and the ally isn't incapacitated.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01hcawzv007iepwl"
+}

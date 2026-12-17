@@ -1,0 +1,46 @@
+{
+  "name": "Blowgun Needle",
+  "type": "equipment",
+  "_id": "01gnripw01oe5gey",
+  "img": "icons/skills/ranged/dart-thrown-poison-green.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "gBQ8xqTA5f8wP5iu",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p>This ammunition is designed to be fired through a blowgun using the force of the wielders lungs. These needles are frequently tipped with deadly or crippling venoms.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Poids</th><td>0.02 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "2 cp",
+    "prices": {
+      "cp": 2
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>gBQ8xqTA5f8wP5iu</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>blowgun-needle</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01gnripw01oe5gey"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Guiding Light",
+  "type": "equipment",
+  "_id": "019w5v2p00k57ycj",
+  "img": "icons/magic/light/projectile-flare-blue.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmGuidingLight00",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The monster uses Spellcasting to cast <em>Guiding Bolt</em> (level 2 version).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmGuidingLight00</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>guiding-light</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!019w5v2p00k57ycj"
+}

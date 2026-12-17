@@ -1,0 +1,44 @@
+{
+  "name": "Bound",
+  "type": "equipment",
+  "_id": "01e7bndg01n2a58a",
+  "img": "icons/creatures/magical/humanoid-silhouette-glowing-pink.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 2500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmBound000000000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>The monster is magically bound to an amulet. While the monster and its amulet are on the same plane of existence, the amulet's wearer can telepathically call the monster to travel to it, and the monster knows the distance and direction to the amulet. If the monster is within 60 feet of the amulet's wearer, half of any damage the wearer takes (round up) is transferred to the monster.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmBound000000000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>bound</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01e7bndg01n2a58a"
+}

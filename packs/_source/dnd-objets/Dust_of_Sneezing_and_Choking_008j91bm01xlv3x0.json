@@ -1,0 +1,46 @@
+{
+  "name": "Dust of Sneezing and Choking",
+  "type": "equipment",
+  "_id": "008j91bm01xlv3x0",
+  "img": "icons/magic/water/bubbles-air-water-light.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgDustOfSneezin",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p><em>Wondrous Item, Uncommon</em></p><p>Found in a small container, this powder resembles Dust of Disappearance, and <em>Identify</em> reveals it to be such. There is enough of it for one use.</p><p>As a Utilize action, you can throw the dust into the air, forcing yourself and every creature in a 30-foot Emanation originating from you to make a DC 15 Constitution saving throw. Constructs, Elementals, Oozes, Plants, and Undead succeed on the save automatically.</p><p>On a failed save, a creature begins sneezing uncontrollably; it has the Incapacitated condition and is suffocating. The creature repeats the save at the end of each of its turns, ending the effect on itself on a success. The effect also ends on any creature targeted by a <em>Lesser Restoration</em> spell.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Rareté</th><td>uncommon</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "200 gp",
+    "prices": {
+      "gp": 200
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgDustOfSneezin</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>dust-of-sneezing-and-choking</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!008j91bm01xlv3x0"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Silent Image",
+  "type": "equipment",
+  "_id": "00bq2rcq01srudf4",
+  "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
+  "folder": "UpkDyr7OSJoRu1XX",
+  "sort": 500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "spells24",
+      "sourceLabel": "Spells",
+      "sourceId": "phbsplSilentImag",
+      "sourceType": "spell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sort DnD",
+    "description": "<p>You create the image of an object, a creature, or some other visible phenomenon that is no larger than a 15-foot Cube. The image appears at a spot within range and lasts for the duration. The image is purely visual; it isn't accompanied by sound, smell, or other sensory effects.</p><p>As a Magic action, you can cause the image to move to any spot within range. As the image changes location, you can alter its appearance so that its movements appear natural for the image. For example, if you create an image of a creature and move it, you can alter the image so that it appears to be walking.</p><p>Physical interaction with the image reveals it to be an illusion, since things can pass through it. A creature that takes a Study action to examine the image can determine that it is an illusion with a successful  check against your spell save DC. If a creature discerns the illusion for what it is, the creature can see through the image.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Spells</td></tr><tr><th>ID source</th><td>phbsplSilentImag</td></tr><tr><th>Type source</th><td>spell</td></tr><tr><th>Identifiant DnD</th><td>silent-image</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00bq2rcq01srudf4"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Wand of Enemy Detection",
+  "type": "equipment",
+  "_id": "01s8518500y1t3bn",
+  "img": "icons/weapons/wands/wand-simple-eye.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "5Rxo4K9cgpwgW9vZ",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>Wand (requires attunement)</em></p><p>This wand has 7 charges. While holding it, you can use an action and expend 1 charge to speak its command word. For the next minute, you know the direction of the nearest creature hostile to you within 60 feet, but not its distance from you. The wand can sense the presence of hostile creatures that are ethereal, invisible, disguised, or hidden, as well as those in plain sight. The effect ends if you stop holding the wand.</p><p>The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll a d20. On a 1, the wand crumbles into ashes and is destroyed.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>rare</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>foc, mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "4000 gp",
+    "prices": {
+      "gp": 4000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>5Rxo4K9cgpwgW9vZ</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>wand-of-enemy-detection</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01s8518500y1t3bn"
+}

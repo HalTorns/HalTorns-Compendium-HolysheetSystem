@@ -1,0 +1,44 @@
+{
+  "name": "Darkness Aura",
+  "type": "equipment",
+  "_id": "01hnbd4c01xor67i",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "jhAU6pb5GvbjwTX7",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\">\n<p>A 15-foot radius of magical darkness extends out from the monster, moves with it, and spreads around corners. The darkness lasts as long as the monster maintains concentration, up to 10 minutes (as if concentrating on a spell).</p><p>Darkvision can't penetrate this darkness, and no natural light can illuminate it. If any of the darkness overlaps with an area of light created by a spell of 2nd level or lower, the spell creating the light is dispelled.</p>\n</section>\n<p>A 15-foot radius of magical darkness extends out from the monster, moves with it, and spreads around corners. Darkvision can't penetrate this darkness, and no natural light can illuminate it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>jhAU6pb5GvbjwTX7</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>darkness-aura</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01hnbd4c01xor67i"
+}

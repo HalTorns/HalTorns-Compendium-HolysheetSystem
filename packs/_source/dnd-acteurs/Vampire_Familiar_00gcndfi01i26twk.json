@@ -1,0 +1,202 @@
+{
+  "name": "Vampire Familiar",
+  "type": "npc",
+  "_id": "00gcndfi01i26twk",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmVampireFamilia",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Vampire Familiar",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Actors",
+    "description": "<h1>Vampires</h1><p></p><h2>Vampire Familiar</h2><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>3</td></tr><tr><th>CA</th><td>15</td></tr><tr><th>PV</th><td>65</td></tr><tr><th>Caracteristiques</th><td>Force: 17, Dexterite: 16, Constitution: 15, Intelligence: 10, Sagesse: 10, Charisme: 14</td></tr><tr><th>Competences</th><td>Perception: 2, Persuasion: 1, Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Deathless Agility</strong> (feat): The monster takes the &amp;amp;Reference[Dash] or &amp;amp;Reference[Disengage] action. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The monster makes two  attacks. Donnees DnD converties Type DnD feat</li><li><strong>Umbral Dagger</strong> (weapon):   If the target is reduced to 0 Hit Points by this attack, the target becomes Stable but has the &amp;amp;Reference[Poisoned apply=false] condition for 1 hour. While it has the Poisoned condition, the target has the &amp;amp;Reference[Paralyzed apply=false] condition. Donnees DnD converties Type DnD weapon Portee 20 </li><li><strong>Vampiric Connection</strong> (feat): While the monster and its vampire master are on the same plane of existence, the vampire can communicate with the monster telepathically, and the vampire can perceive through the monster&#39;s senses. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "<h1>Vampires</h1><p></p><h2>Vampire Familiar</h2><p></p>",
+    "level": 3,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 22,
+        "max": 22
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 51,
+      "dexterite": 48,
+      "endurance": 45,
+      "intelligence": 30,
+      "charisme": 42
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 65,
+      "intimider": 40,
+      "mentir-convaincre": 50,
+      "perception": 50,
+      "psychologie": 30,
+      "reflexes": 45,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 30,
+      "combat-rapproche": 55,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "00ckybjf00p4mw4x",
+        "name": "Deathless Agility",
+        "description": "<p class=\"feature\">The monster takes the &amp;Reference[Dash] or &amp;Reference[Disengage] action.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two  attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0100jxbb01p7hcjh",
+        "name": "Umbral Dagger",
+        "description": "<p class=\"feature\">  If the target is reduced to 0 Hit Points by this attack, the target becomes Stable but has the &amp;Reference[Poisoned apply=false] condition for 1 hour. While it has the Poisoned condition, the target has the &amp;Reference[Paralyzed apply=false] condition.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Degats</th><td>: necrotic</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt, thr, gear</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "00x6i8xv013chlkl",
+        "name": "Vampiric Connection",
+        "description": "<p class=\"feature\">While the monster and its vampire master are on the same plane of existence, the vampire can communicate with the monster telepathically, and the vampire can perceive through the monster's senses.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00gcndfi01i26twk"
+}

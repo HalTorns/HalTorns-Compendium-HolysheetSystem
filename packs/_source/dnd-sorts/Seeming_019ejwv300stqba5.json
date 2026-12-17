@@ -1,0 +1,44 @@
+{
+  "name": "Seeming",
+  "type": "equipment",
+  "_id": "019ejwv300stqba5",
+  "img": "icons/equipment/head/mask-wooden-feathered-blue.webp",
+  "folder": "UpkDyr7OSJoRu1XX",
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "spells24",
+      "sourceLabel": "Spells",
+      "sourceId": "phbsplSeeming000",
+      "sourceType": "spell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sort DnD",
+    "description": "<p>You give an illusory appearance to each creature of your choice that you can see within range. An unwilling target can make a Charisma saving throw, and if it succeeds, it is unaffected by this spell.</p><p>You can give the same appearance or different ones to the targets. The spell can change the appearance of the targets' bodies and equipment. You can make each creature seem 1 foot shorter or taller and appear heavier or lighter. A target's new appearance must have the same basic arrangement of limbs as the target, but the extent of the illusion is otherwise up to you. The spell lasts for the duration.</p><p>The changes wrought by this spell fail to hold up to physical inspection. For example, if you use this spell to add a hat to a creature's outfit, objects pass through the hat.</p><p>A creature that takes the Study action to examine a target can make an  check against your spell save DC. If it succeeds, it becomes aware that the target is disguised.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>5</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>8 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Spells</td></tr><tr><th>ID source</th><td>phbsplSeeming000</td></tr><tr><th>Type source</th><td>spell</td></tr><tr><th>Identifiant DnD</th><td>seeming</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!019ejwv300stqba5"
+}

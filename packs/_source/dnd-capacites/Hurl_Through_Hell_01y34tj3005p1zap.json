@@ -1,0 +1,44 @@
+{
+  "name": "Hurl Through Hell",
+  "type": "equipment",
+  "_id": "01y34tj3005p1zap",
+  "img": "icons/creatures/abilities/mouth-teeth-fire-orange.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classfeatures",
+      "sourceLabel": "Class & Subclass Features (SRD)",
+      "sourceId": "aCUmlnHlUPHS0rdu",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>Starting at 14th level, when you hit a creature with an attack, you can use this feature to instantly transport the target through the lower planes. The creature disappears and hurtles through a nightmare landscape.</p><p>At the end of your next turn, the target returns to the space it previously occupied, or the nearest unoccupied space. If the target is not a fiend, it takes 10d10 psychic damage as it reels from its horrific experience.</p><p>Once you use this feature, you can't use it again until you finish a long rest.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Activite: psychic</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Class &amp; Subclass Features (SRD)</td></tr><tr><th>ID source</th><td>aCUmlnHlUPHS0rdu</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>hurl-through-hell</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01y34tj3005p1zap"
+}

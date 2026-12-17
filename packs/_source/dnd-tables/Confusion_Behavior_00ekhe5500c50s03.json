@@ -1,0 +1,208 @@
+{
+  "name": "Confusion Behavior",
+  "_id": "00ekhe5500c50s03",
+  "img": "icons/magic/symbols/question-stone-yellow.webp",
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "phbsplConfusionB",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "<p>Behavior for the Turn</p>",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "wOokSBLpTsUWBccD",
+      "img": "icons/skills/movement/figure-running-gray.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "wOokSBLpTsUWBccD",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The target doesn’t take an action, and it uses all its movement to move. Roll 1d4 for the direction: 1, north; 2, east; 3, south; or 4, west.",
+      "name": "",
+      "_key": "!tables.results!00ekhe5500c50s03.wOokSBLpTsUWBccD"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/tools/navigation/compass-brass-blue-red.webp",
+      "_id": "8oHL5jQ0fXbXGpuf",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "8oHL5jQ0fXbXGpuf",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Cardinal Directions",
+      "documentUuid": "Compendium.dnd5e.tables24.RollTable.phbgenCardinalDi",
+      "description": "",
+      "_key": "!tables.results!00ekhe5500c50s03.8oHL5jQ0fXbXGpuf"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        6
+      ],
+      "drawn": false,
+      "_id": "VTOEaomsUWS6eaCb",
+      "img": "icons/magic/control/sleep-bubble-purple.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "VTOEaomsUWS6eaCb",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The target doesn’t move or take actions.",
+      "name": "",
+      "_key": "!tables.results!00ekhe5500c50s03.VTOEaomsUWS6eaCb"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "_id": "usPRYhAMow3voSIj",
+      "img": "icons/skills/melee/unarmed-punch-fist-yellow-red.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "usPRYhAMow3voSIj",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The target doesn’t move, and it takes the Attack action to make one melee attack against a random creature within reach. If none are within reach, the target takes no action.",
+      "name": "",
+      "_key": "!tables.results!00ekhe5500c50s03.usPRYhAMow3voSIj"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        9,
+        10
+      ],
+      "drawn": false,
+      "_id": "Vk9ifvOs3jxCZhvd",
+      "img": "icons/skills/social/thumbsup-approval-like.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "Vk9ifvOs3jxCZhvd",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The target chooses its behavior.",
+      "name": "",
+      "_key": "!tables.results!00ekhe5500c50s03.Vk9ifvOs3jxCZhvd"
+    }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!00ekhe5500c50s03"
+}

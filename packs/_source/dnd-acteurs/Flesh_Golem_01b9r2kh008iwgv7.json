@@ -1,0 +1,229 @@
+{
+  "name": "Flesh Golem",
+  "type": "npc",
+  "_id": "01b9r2kh008iwgv7",
+  "img": "systems/dnd5e/tokens/construct/FleshGolem.webp",
+  "folder": "01gaaemq0117aztc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "Hm4o2FgPZsdbXjLq",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Flesh Golem",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Flesh Golem/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 60,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "construct",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>5</td></tr><tr><th>CA</th><td>9</td></tr><tr><th>PV</th><td>93</td></tr><tr><th>Mouvement</th><td>walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 19, Dexterite: 9, Constitution: 18, Intelligence: 6, Sagesse: 10, Charisme: 5</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Aversion of Fire</strong> (feat): If the golem takes fire damage, it has disadvantage on attack rolls and ability checks until the end of its next turn. Donnees DnD converties Type DnD feat</li><li><strong>Berserk</strong> (feat): Whenever the golem starts its turn with 40 hit points or fewer, roll a d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see. If no creature is near enough to move to and attack, the golem attacks an object, with preference for an object smaller than itself. Once the golem goes berser</li><li><strong>Immutable Form</strong> (feat): The golem is immune to any spell or effect that would alter its form. Donnees DnD converties Type DnD feat</li><li><strong>Lightning Absorption</strong> (feat): Whenever the golem is subjected to lightning damage, it takes no damage and instead regains a number of hit points equal to the lightning damage dealt. Donnees DnD converties Type DnD feat</li><li><strong>Magic Resistance</strong> (feat): The golem has advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat</li><li><strong>Magic Weapons</strong> (feat): The golem&#39;s weapon attacks are magical. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The golem makes two slam attacks. Donnees DnD converties Type DnD feat</li><li><strong>Slam</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes mgc</li></ul>",
+    "history": "",
+    "level": 5,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 31,
+        "max": 31
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 57,
+      "dexterite": 27,
+      "endurance": 54,
+      "intelligence": 30,
+      "charisme": 15
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 25,
+      "intimider": 15,
+      "mentir-convaincre": 15,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 25,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 20,
+      "combat-rapproche": 65,
+      "combat-distance": 40
+    },
+    "specialSkills": [
+      {
+        "id": "01kxm03j00bxxvyx",
+        "name": "Aversion of Fire",
+        "description": "<p>If the golem takes fire damage, it has disadvantage on attack rolls and ability checks until the end of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "007p4kq001v6196y",
+        "name": "Berserk",
+        "description": "<p>Whenever the golem starts its turn with 40 hit points or fewer, roll a d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see.</p><p>If no creature is near enough to move to and attack, the golem attacks an object, with preference for an object smaller than itself. Once the golem goes berserk, it continues to do so until it is destroyed or regains all its hit points. The golem's creator, if within 60 feet of the berserk golem, can try to calm it by speaking firmly and persuasively. The golem must be able to hear its creator, who must take an action to make a  check. If the check succeeds, the golem ceases being berserk. If it takes damage while still at 40 hit points or fewer, the golem might go berserk again.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "014i81000145pmby",
+        "name": "Immutable Form",
+        "description": "<p>The golem is immune to any spell or effect that would alter its form.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00fmyygg01o523hi",
+        "name": "Lightning Absorption",
+        "description": "<p>Whenever the golem is subjected to lightning damage, it takes no damage and instead regains a number of hit points equal to the lightning damage dealt.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0191nhqp00qwyp97",
+        "name": "Magic Resistance",
+        "description": "<p>The golem has advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "007wp8cd011u8vyv",
+        "name": "Magic Weapons",
+        "description": "<p>The golem's weapon attacks are magical.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00tcbu6g001c5i22",
+        "name": "Multiattack",
+        "description": "<p>The golem makes two slam attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00n1020x00y4o90r",
+        "name": "Slam",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+        "value": 65
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Constructs",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01b9r2kh008iwgv7"
+}

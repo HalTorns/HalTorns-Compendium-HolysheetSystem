@@ -1,0 +1,44 @@
+{
+  "name": "Weakening Breath",
+  "type": "equipment",
+  "_id": "01m5o12101hgwxf3",
+  "img": "icons/magic/fire/beam-strike-whip-red.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 24200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmWeakeningBreat",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\"><em>Strength Saving Throw:</em> DC , each creature that isn't currently affected by this breath in a -foot Cone.</p><p class=\"feature\"><em>Failure:</em> The target has Disadvantage on Strength-based D20 Tests and subtracts 3 (1d6) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After  minute, it succeeds automatically.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmWeakeningBreat</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>weakening-breath</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01m5o12101hgwxf3"
+}

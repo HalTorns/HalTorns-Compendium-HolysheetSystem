@@ -1,0 +1,177 @@
+{
+  "name": "Keelboat",
+  "type": "npc",
+  "_id": "00vlzeq200py22cs",
+  "img": "icons/environment/settlement/ship.webp",
+  "folder": "00lkkatu01c1ankk",
+  "sort": 150000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "phbmobKeelboat00",
+      "sourceType": "vehicle"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Keelboat",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/environment/settlement/ship.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "water",
+    "origin": "Actors",
+    "description": "<p><strong>Speed:</strong> 1 mph</p><p><strong>Crew:</strong> 1</p><p><strong>Passengers:</strong> —</p><p><strong>Cargo (Tons):</strong> 1/2</p><p><strong>AC:</strong> 15</p><p><strong>HP:</strong> 100</p><p><strong>Damage Threshold:</strong> 10</p><p><strong>Cost:</strong> 3,000 GP</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>vehicle</td></tr><tr><th>CA</th><td>15</td></tr><tr><th>PV</th><td>100</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 10, Constitution: 10, Intelligence: 0, Sagesse: 0, Charisme: 0</td></tr></table>",
+    "history": "<p><strong>Speed:</strong> 1 mph</p><p><strong>Crew:</strong> 1</p><p><strong>Passengers:</strong> —</p><p><strong>Cargo (Tons):</strong> 1/2</p><p><strong>AC:</strong> 15</p><p><strong>HP:</strong> 100</p><p><strong>Damage Threshold:</strong> 10</p><p><strong>Cost:</strong> 3,000 GP</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 33,
+        "max": 33
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 30,
+      "endurance": 30,
+      "intelligence": 30,
+      "charisme": 30
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 30,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 30,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 30,
+      "combat-rapproche": 40,
+      "combat-distance": 40
+    },
+    "specialSkills": [],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "vehicle",
+      "dnd5eActorFamily": "Vehicules",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00vlzeq200py22cs"
+}

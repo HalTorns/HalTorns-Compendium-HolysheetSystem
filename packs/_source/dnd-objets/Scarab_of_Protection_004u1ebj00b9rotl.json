@@ -1,0 +1,46 @@
+{
+  "name": "Scarab of Protection",
+  "type": "equipment",
+  "_id": "004u1ebj00b9rotl",
+  "img": "icons/environment/creatures/bug-larva-orange.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 10700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "xjRSY2ECcc9viSz3",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p><em>Wondrous item, (requires attunement)</em></p>\n<p>If you hold this beetle-shaped medallion in your hand for 1 round, an inscription appears on its surface revealing its magical nature. It provides two benefits while it is on your person:</p>\n<ul>\n<li>You have advantage on saving throws against spells.</li>\n<li>The scarab has 12 charges. If you fail a saving throw against a necromancy spell or a harmful effect originating from an undead creature, you can use your reaction to expend 1 charge and turn the failed save into a successful one. The scarab crumbles into powder and is destroyed when its last charge is expended.</li>\n</ul>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Rareté</th><td>legendary</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "200000 gp",
+    "prices": {
+      "gp": 200000
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>xjRSY2ECcc9viSz3</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>scarab-of-protection</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!004u1ebj00b9rotl"
+}

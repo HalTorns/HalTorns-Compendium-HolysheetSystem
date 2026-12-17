@@ -1,0 +1,44 @@
+{
+  "name": "Vampire Weakness",
+  "type": "equipment",
+  "_id": "004mzuco01v3h0d6",
+  "img": "icons/sundries/survival/stake-rough-heavy-brown.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 13800000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmVampireWeaknes",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The monster has these weaknesses:</p><p class=\"feature-trait\"><strong>Forbiddance.</strong> The monster can't enter a residence without an invitation from an occupant.</p><p class=\"feature-trait\"><strong>Running Water.</strong> The monster takes 20 Acid damage if it ends its turn in running water.</p><p class=\"feature-trait\"><strong>Stake to the Heart.</strong> The monster is destroyed if a weapon that deals Piercing damage is driven into the monster's heart while the monster has the Incapacitated condition.</p><p class=\"feature-trait\"><strong>Sunlight.</strong> The monster takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Damage: Running Water: acid; Damage: Sunlight: radiant</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmVampireWeaknes</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>vampire-weakness</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!004mzuco01v3h0d6"
+}

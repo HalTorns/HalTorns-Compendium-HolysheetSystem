@@ -1,0 +1,193 @@
+{
+  "name": "Ogre Zombie",
+  "type": "npc",
+  "_id": "00tgqwaa013bge84",
+  "img": "systems/dnd5e/tokens/undead/OgreZombie.webp",
+  "folder": "01n1mmg101bzrk1n",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmOgreZombie0000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Ogre Zombie",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Ogre Zombie/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "undead",
+    "origin": "Actors",
+    "description": "<h1>Zombies</h1><p></p><h2>Ogre Zombie</h2><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>2</td></tr><tr><th>PV</th><td>85</td></tr><tr><th>Caracteristiques</th><td>Force: 19, Dexterite: 6, Constitution: 18, Intelligence: 3, Sagesse: 6, Charisme: 5</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Slam</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Undead Fortitude</strong> (feat): If damage reduces the monster to 0 Hit Points, it makes a Constitution saving throw (DC 5 plus the damage taken) unless the damage is Radiant or from a Critical Hit. On a successful save, the monster drops to 1 Hit Point instead. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "<h1>Zombies</h1><p></p><h2>Ogre Zombie</h2><p></p>",
+    "level": 2,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 28,
+        "max": 28
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 57,
+      "dexterite": 18,
+      "endurance": 54,
+      "intelligence": 18,
+      "charisme": 15
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 20,
+      "intimider": 15,
+      "mentir-convaincre": 15,
+      "perception": 20,
+      "psychologie": 20,
+      "reflexes": 20,
+      "soigner": 20,
+      "survie": 20,
+      "artisanat": 10,
+      "combat-rapproche": 60,
+      "combat-distance": 30
+    },
+    "specialSkills": [
+      {
+        "id": "01e7o59f00kkkyld",
+        "name": "Slam",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "008gl78200btwg6k",
+        "name": "Undead Fortitude",
+        "description": "<p class=\"feature\">If damage reduces the monster to 0 Hit Points, it makes a Constitution saving throw (DC 5 plus the damage taken) unless the damage is Radiant or from a Critical Hit. On a successful save, the monster drops to 1 Hit Point instead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Morts-vivants",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00tgqwaa013bge84"
+}

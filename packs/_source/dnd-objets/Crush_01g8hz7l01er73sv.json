@@ -1,0 +1,46 @@
+{
+  "name": "Crush",
+  "type": "equipment",
+  "_id": "01g8hz7l01er73sv",
+  "img": "icons/magic/unholy/strike-body-life-soul-purple.webp",
+  "folder": "jOkYRBMeyyMDHqJ3",
+  "sort": 6400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmCrush000000000",
+      "sourceType": "weapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Arme DnD",
+    "description": "<p class=\"feature\"> , and the monster attaches to the target. If the target is a Medium or smaller creature and the monster had Advantage on the attack roll, it covers the target, which has the &amp;Reference[Blinded apply=false] condition and is &amp;Reference[suffocating apply=false]{suffocating} while the monster is attached in this way.</p><p class=\"feature\">While attached to a target, the monster can attack only the target but has Advantage on its attack rolls. Its Speed becomes 0, it can't benefit from any bonus to its Speed, and it moves with the target.</p><p class=\"feature\">A creature can take an action to try to detach the monster from itself, doing so with a successful  On its turn, the monster can detach itself by using 5 feet of movement.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "0 gp",
+    "prices": {
+      "gp": 0
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmCrush000000000</td></tr><tr><th>Type source</th><td>weapon</td></tr><tr><th>Identifiant DnD</th><td>crush</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01g8hz7l01er73sv"
+}

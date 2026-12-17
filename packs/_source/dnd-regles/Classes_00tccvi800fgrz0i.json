@@ -1,0 +1,82 @@
+{
+  "name": "Classes",
+  "_id": "00tccvi800fgrz0i",
+  "img": null,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "content24",
+      "sourceLabel": "Rules",
+      "sourceId": "phbCharacterClas",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Overview",
+      "type": "text",
+      "_id": "jlSMyO89AI0ZtQjd",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Find details on each of the classes in their respective journals:</p><p><strong>Barbarian</strong></p><p><strong>Bard</strong></p><p><strong>Cleric</strong></p><p><strong>Druid</strong></p><p><strong>Fighter</strong></p><p><strong>Monk</strong></p><p><strong>Paladin</strong></p><p><strong>Ranger</strong></p><p><strong>Rogue</strong></p><p><strong>Sorcerer</strong></p><p><strong>Warlock</strong></p><p><strong>Wizard</strong></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "jlSMyO89AI0ZtQjd",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!00tccvi800fgrz0i.jlSMyO89AI0ZtQjd"
+    }
+  ],
+  "_key": "!journal!00tccvi800fgrz0i"
+}

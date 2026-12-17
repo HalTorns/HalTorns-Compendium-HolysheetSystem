@@ -1,0 +1,44 @@
+{
+  "name": "Ethereal Jaunt",
+  "type": "equipment",
+  "_id": "001c8et5010y5e5j",
+  "img": "icons/magic/lightning/orb-ball-purple.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "3iLXiqhhOgXOMMg7",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>As a bonus action, the monster can magically shift from the Material Plane to the Ethereal Plane, or vice versa.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>3iLXiqhhOgXOMMg7</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>ethereal-jaunt</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!001c8et5010y5e5j"
+}

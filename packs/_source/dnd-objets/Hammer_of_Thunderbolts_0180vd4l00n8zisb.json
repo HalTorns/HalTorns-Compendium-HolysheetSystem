@@ -1,0 +1,46 @@
+{
+  "name": "Hammer of Thunderbolts",
+  "type": "equipment",
+  "_id": "0180vd4l00n8zisb",
+  "img": "icons/weapons/hammers/hammer-double-glowing-yellow.webp",
+  "folder": "9Wvgfygw2wMqZcUD",
+  "sort": 8300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgHammerOfThund",
+      "sourceType": "weapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Arme DnD",
+    "description": "<p><em>Weapon (Maul or Warhammer), Legendary (Requires Attunement)</em></p><p>You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon.</p><p>The weapon has 5 charges. You can expend 1 charge and make a ranged attack with the weapon, hurling it as if it had the Thrown property with a normal range of 20 feet and a long range of 60 feet. If the attack hits, the weapon unleashes a thunderclap audible out to 300 feet. The target and every creature within 30 feet of it other than you must succeed on a DC 17 Constitution saving throw or have the Stunned condition until the end of your next turn. Immediately after hitting or missing, the weapon flies back to your hand. The weapon regains 1d4 + 1 expended charges daily at dawn.</p><p><strong>Giant's Bane.</strong> While you are attuned to the weapon and wearing either a <em>Belt of Giant Strength</em> or <em>Gauntlets of Ogre Power</em> to which you are also attuned, you gain the following benefits:</p><details><summary><strong>Giants' Bane.</strong></summary><p>When you roll a 20 on the d20 for an attack roll made with this weapon against a Giant, the creature must succeed on a DC 17 Constitution saving throw or die.</p></details><details><summary><strong>Might of Giants.</strong></summary><p>The Strength score bestowed by your <em>Belt of Giant Strength</em> or <em>Gauntlets of Ogre Power</em> increases by 4, to a maximum of 30.</p></details><p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null</td></tr><tr><th>Degats</th><td>Giants&#39; Bane (On Crit): </td></tr><tr><th>Rareté</th><td>legendary</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "200000 gp",
+    "prices": {
+      "gp": 200000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgHammerOfThund</td></tr><tr><th>Type source</th><td>weapon</td></tr><tr><th>Identifiant DnD</th><td>hammer-of-thunderbolts</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!0180vd4l00n8zisb"
+}

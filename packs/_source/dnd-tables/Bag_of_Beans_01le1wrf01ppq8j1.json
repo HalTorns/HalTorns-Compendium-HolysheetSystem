@@ -1,0 +1,445 @@
+{
+  "name": "Bag of Beans",
+  "_id": "01le1wrf01ppq8j1",
+  "img": "icons/containers/bags/coinpouch-simple-leather-tan.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "4ryVFV5LPHPzRKxl",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "WxO0rXJgtL1EUztI",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "WxO0rXJgtL1EUztI",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "5d4 toadstools sprout. If a creature eats a toadstool, roll any die. On an odd roll, the eater must succeed on a  saving throw or take  damage and become &amp;Reference[poisoned] for 1 hour. On an even roll, the eater gains 5d6 temporary hit points for 1 hour.",
+      "name": "",
+      "_key": "!tables.results!01le1wrf01ppq8j1.WxO0rXJgtL1EUztI"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        10
+      ],
+      "drawn": false,
+      "_id": "AUkjfy7wjNDebT9g",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "AUkjfy7wjNDebT9g",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A geyser erupts and spouts water, beer, berry juice, tea, vinegar, wine, or oil (GM's choice) 30 feet into the air for 1d12 rounds.",
+      "name": "",
+      "_key": "!tables.results!01le1wrf01ppq8j1.AUkjfy7wjNDebT9g"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        11,
+        20
+      ],
+      "drawn": false,
+      "_id": "ulVFkJMQbMqcaslJ",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "ulVFkJMQbMqcaslJ",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A treant sprouts. There's a 50 percent chance that the treant is chaotic evil and attacks.",
+      "name": "",
+      "_key": "!tables.results!01le1wrf01ppq8j1.ulVFkJMQbMqcaslJ"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        21,
+        30
+      ],
+      "drawn": false,
+      "_id": "Gd5V8Ap4jog7RVXX",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "Gd5V8Ap4jog7RVXX",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "An animate, immobile stone statue in your likeness rises. It makes verbal threats against you. If you leave it and others come near, it describes you as the most heinous of villains and directs the newcomers to find and attack you. If you are on the same plane of existence as the statue, it knows where you are. The statue becomes inanimate after 24 hours.",
+      "name": "",
+      "_key": "!tables.results!01le1wrf01ppq8j1.Gd5V8Ap4jog7RVXX"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        31,
+        40
+      ],
+      "drawn": false,
+      "_id": "Kb6ZIQr9vuIMfRQa",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "Kb6ZIQr9vuIMfRQa",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A campfire with blue flames springs forth and burns for 24 hours (or until it is extinguished).",
+      "name": "",
+      "_key": "!tables.results!01le1wrf01ppq8j1.Kb6ZIQr9vuIMfRQa"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        41,
+        50
+      ],
+      "drawn": false,
+      "_id": "JliA0WDkwhkTvnxi",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "JliA0WDkwhkTvnxi",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "1d6 + 6 shriekers sprout",
+      "name": "",
+      "_key": "!tables.results!01le1wrf01ppq8j1.JliA0WDkwhkTvnxi"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        51,
+        60
+      ],
+      "drawn": false,
+      "_id": "S8mzowDnWRsdmUm0",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "S8mzowDnWRsdmUm0",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "1d4 + 8 bright pink toads crawl forth. Whenever a toad is touched, it transforms into a Large or smaller monster of the GM's choice. The monster remains for 1 minute, then disappears in a puff of bright pink smoke.",
+      "name": "",
+      "_key": "!tables.results!01le1wrf01ppq8j1.S8mzowDnWRsdmUm0"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        61,
+        70
+      ],
+      "drawn": false,
+      "_id": "mWba8ippwHIfxjao",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "mWba8ippwHIfxjao",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A hungry bulette burrows up and attacks.",
+      "name": "",
+      "_key": "!tables.results!01le1wrf01ppq8j1.mWba8ippwHIfxjao"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        71,
+        80
+      ],
+      "drawn": false,
+      "_id": "LL0cIeIbBuECib4C",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "LL0cIeIbBuECib4C",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A fruit tree grows. It has 1d10 + 20 fruits, 1d8 of which act as randomly determined magic potions, while one acts as an ingested poison of the GM's choice. The tree vanishes after 1 hour. Picked fruit remains, retaining any magic for 30 days.",
+      "name": "",
+      "_key": "!tables.results!01le1wrf01ppq8j1.LL0cIeIbBuECib4C"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        81,
+        90
+      ],
+      "drawn": false,
+      "_id": "CLTt0XGLK44edKCO",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "CLTt0XGLK44edKCO",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A nest of 1d4 + 3 eggs springs up. Any creature that eats an egg must make a  saving throw. On a successful save, a creature permanently increases its lowest ability score by 1, randomly choosing among equally low scores. On a failed save, the creature takes  damage from an internal magical explosion.",
+      "name": "",
+      "_key": "!tables.results!01le1wrf01ppq8j1.CLTt0XGLK44edKCO"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        91,
+        99
+      ],
+      "drawn": false,
+      "_id": "4S8s41o3hy28ICiZ",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "4S8s41o3hy28ICiZ",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A pyramid with a 60-foot-square base bursts upward. Inside is a sarcophagus containing a mummy lord. The pyramid is treated as the mummy lord's lair, and its sarcophagus contains treasure of the GM's choice.",
+      "name": "",
+      "_key": "!tables.results!01le1wrf01ppq8j1.4S8s41o3hy28ICiZ"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "_id": "Y4bb5HGNxrMHyZVv",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "Y4bb5HGNxrMHyZVv",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A giant beanstalk sprouts, growing to a height of the GM's choice. The top leads where the GM chooses, such as to a great view, a cloud giant's castle, or a different plane of existence.",
+      "name": "",
+      "_key": "!tables.results!01le1wrf01ppq8j1.Y4bb5HGNxrMHyZVv"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01le1wrf01ppq8j1"
+}

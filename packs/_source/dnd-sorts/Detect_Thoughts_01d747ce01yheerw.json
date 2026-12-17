@@ -1,0 +1,44 @@
+{
+  "name": "Detect Thoughts",
+  "type": "equipment",
+  "_id": "01d747ce01yheerw",
+  "img": "icons/magic/light/explosion-star-teal-purple.webp",
+  "folder": "oCLrZ3aWZkSBvrjn",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "spells",
+      "sourceLabel": "Spells (SRD)",
+      "sourceId": "ppWAAEul0QHtm4er",
+      "sourceType": "spell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sort DnD",
+    "description": "<p>For the duration, you can read the thoughts of certain creatures. When you cast the spell and as your action on each turn until the spell ends, you can focus your mind on any one creature that you can see within 30 feet of you. If the creature you choose has an Intelligence of 3 or lower or doesn't speak any language, the creature is unaffected.</p><p>You initially learn the surface thoughts of the creature—what is most on its mind in that moment. As an action, you can either shift your attention to another creature's thoughts or attempt to probe deeper into the same creature's mind. If you probe deeper, the target must make a Wisdom saving throw. If it fails, you gain insight into its reasoning (if any), its emotional state, and something that looms large in its mind (such as something it worries over, loves, or hates). If it succeeds, the spell ends. Either way, the target knows that you are probing into its mind, and unless you shift your attention to another creature's thoughts, the creature can use its action on its turn to make an Intelligence check contested by your Intelligence check; if it succeeds, the spell ends.</p><p>Questions verbally directed at the target creature naturally shape the course of its thoughts, so this spell is particularly effective as part of an interrogation.</p><p>You can also use this spell to detect the presence of thinking creatures you can't see. When you cast the spell or as your action during the duration, you can search for thoughts within 30 feet of you. The spell can penetrate barriers, but 2 feet of rock, 2 inches of any metal other than lead, or a thin sheet of lead blocks you. You can't detect a creature with an Intelligence of 3 or lower or one that doesn't speak any language.</p><p>Once you detect the presence of a creature in this way, you can read its thoughts for the rest of the duration as described above, even if you can't see it, but it must still be within range.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Spells (SRD)</td></tr><tr><th>ID source</th><td>ppWAAEul0QHtm4er</td></tr><tr><th>Type source</th><td>spell</td></tr><tr><th>Identifiant DnD</th><td>detect-thoughts</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01d747ce01yheerw"
+}

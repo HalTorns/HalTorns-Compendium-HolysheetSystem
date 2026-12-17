@@ -1,0 +1,6 @@
+node_modules/
+dist/
+tmp/
+# Les packs compilés (LevelDB) sont générés depuis packs/_source
+packs/*/
+!packs/_source/

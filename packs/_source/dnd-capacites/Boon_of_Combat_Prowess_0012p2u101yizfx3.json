@@ -1,0 +1,44 @@
+{
+  "name": "Boon of Combat Prowess",
+  "type": "equipment",
+  "_id": "0012p2u101yizfx3",
+  "img": "icons/skills/ranged/target-bullseye-arrow-glowing.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "feats24",
+      "sourceLabel": "Feats",
+      "sourceId": "phbBoonofCombatP",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>You gain the following benefits.</p><p><strong>Ability Score Increase.</strong> Increase one ability score of your choice by 1, to a maximum of 30.</p><p><strong>Peerless Aim.</strong> When you miss with an attack roll, you can hit instead. Once you use this benefit, you can't use it again until the start of your next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Feats</td></tr><tr><th>ID source</th><td>phbBoonofCombatP</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>boon-of-combat-prowess</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!0012p2u101yizfx3"
+}

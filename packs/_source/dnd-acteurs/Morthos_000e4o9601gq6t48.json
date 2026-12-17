@@ -1,0 +1,286 @@
+{
+  "name": "Morthos",
+  "type": "character",
+  "_id": "000e4o9601gq6t48",
+  "img": "systems/dnd5e/tokens/heroes/SorcererTiefling.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "MorthosLv0100000",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Morthos",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/tokens/heroes/SorcererTiefling.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 60,
+      "angle": 360,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0,
+      "brightness": 0,
+      "saturation": -1,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "jyERrKQhMdboctcH",
+    "origin": "54kCbZAOM89Nbgt0",
+    "description": "<p>Morthos' investigation into her complex draconic-infernal ancestry led her to an academic life, but it soon became apparent that the fools in charge were keeping many secrets from her.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>8</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 14, Constitution: 14, Intelligence: 12, Sagesse: 8, Charisme: 17</td></tr><tr><th>Competences</th><td>Arcanes: 1, Tromperie: 1, Histoire: 1, Religion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Book (demons)</strong> (loot): A Book contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic. Donnees DnD converties Type DnD loot Poids 5 lb</li><li><strong>Burning Hands</strong> (spell): A thin sheet of flames shoots forth from you. Each creature in a 15-foot Cone makes a Dexterity saving throw, taking 3d6 Fire damage on a failed save or half as much damage on a successful one. Flammable objects in the Cone that aren&#39;t being worn or carried start burning. Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level </li><li><strong>Caltrops</strong> (consumable): As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its Speed reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrop</li><li><strong>Crowbar</strong> (loot): Using a Crowbar gives you Advantage on Strength checks where the Crowbar&#39;s leverage can be applied. Donnees DnD converties Type DnD loot Poids 5 lb</li><li><strong>Crystal</strong> (equipment): An Arcane Focus is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Dæmonologist</strong> (background): Ability Scores: Charisma, Constitution, Intelligence Feat: Magic Initiate (Wizard) Skill Proficiencies: Arcana, History Tool Proficiency: Alchemist&#39;s Supplies Equipment: Choose A or B: (A) phbagRobe0000000, phbagInkPen00000, Backpack, Caltrops, Crowbar, 2 flasks of Oil, 10 days of Cleric, Druid, or Thaumaturgy cantrip. When you cast it with this trait, the spell uses the same spellcasting ability you use for your Fiendish legacy trait. Foundry Note When you&#39;re granted this spell it will allow you to choose your spellcasting ability. Donnees DnD converties Type DnD feat</li><li><strong>Parchment</strong> (loot): One sheet of Parchment can hold about 250 handwritten words. Donnees DnD converties Type DnD loot Poids 0 lb</li><li><strong>Prestidigitation</strong> (spell): You create a magical effect within range. Choose the effect from the options below. If you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time. Sensory Effect. You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor. Fire Play.</li><li><strong>Rations</strong> (consumable): Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See &amp;amp;Reference[Malnutrition] in the rules glossary for the risks of not eating. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Robe</strong> (equipment): A Robe has vocational or ceremonial significance. Some events and locations admit only people wearing a Robe bearing certain colors or symbols. Donnees DnD converties Type DnD equipment Poids 4 lb</li><li><strong>Rope</strong> (consumable): As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check. You can bind an unwilling creature with the Rope only if the creature has the &amp;amp;Reference[Grappled], &amp;amp;Reference[Incapacitated], or &amp;amp;Reference[Restrained] condition.</li><li><strong>Shocking Grasp</strong> (spell): Lightning springs from you to a creature that you try to touch. Make a melee spell attack against the target. On a hit, the target takes 1d8 Lightning damage, and it can&#39;t make Opportunity Attacks until the start of its next turn. Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8). Donnees DnD converties Type D</li><li><strong>Sorcerer</strong> (class): Core Sorcerer Traits Primary Ability Charisma Hit Point Die D6 per Sorcerer level Saving Throw Proficiencies Constitution and Charisma Skill Proficiencies Choose 2: Arcana, Deception, Insight, Intimidation, Persuasion, or Religion Weapon Proficiencies Simple weapons Armor Training None Starting Equipment Choose A or B: (A) rules on spellcasting. The information below details how you use those rules with Sorcerer spells, which appear in the  Whether you deal Radian</li><li><strong>Water (Pint)</strong> (consumable): If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration. Donnees DnD converties Type DnD consumable Poids 1 lb</li><li><strong>Waterskin</strong> (container): A Waterskin holds up to 4 pints. If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD container Poids 1 lb</li></ul>",
+    "history": "<p>Morthos' investigation into her complex draconic-infernal ancestry led her to an academic life, but it soon became apparent that the fools in charge were keeping many secrets from her.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 42,
+      "endurance": 42,
+      "intelligence": 36,
+      "charisme": 51
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 40,
+      "intimider": 45,
+      "mentir-convaincre": 55,
+      "perception": 25,
+      "psychologie": 25,
+      "reflexes": 40,
+      "soigner": 25,
+      "survie": 25,
+      "artisanat": 35,
+      "combat-rapproche": 50,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "017qdkhr00izj0ul",
+        "name": "Burning Hands",
+        "description": "<p>A thin sheet of flames shoots forth from you. Each creature in a 15-foot Cone makes a Dexterity saving throw, taking 3d6 Fire damage on a failed save or half as much damage on a successful one.</p><p>Flammable objects in the Cone that aren't being worn or carried start burning.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The damage increases by 1d6 for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00fbly7700rg9cy9",
+        "name": "Dagger",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt, thr</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "00ce1vl701p2j34t",
+        "name": "Detect Magic",
+        "description": "<p>For the duration, you sense the presence of magical effects within 30 feet of yourself. If you sense such effects, you can take the Magic action to see a faint aura around any visible creature or object in the area that bears the magic, and if an effect was created by a spell, you learn the spell's school of magic.</p><p>The spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00hoq5aq001ku150",
+        "name": "Fiendish Legacy, Infernal",
+        "description": "<p>You are the recipient of a legacy that grants you supernatural abilities.</p><p>When you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the legacy).</p><h3 data-anchor=\"infernal\">Infernal</h3><p>The infernal legacy connects tieflings not only to Gehenna but also the Nine Hells and the raging battlefields of Acheron. Horns, spines, tails, golden eyes, and a faint odor of sulfur or smoke are common physical features of such tieflings, most of whom trace their ancestry to devils.</p><table><caption>Infernal Legacy Traits</caption><thead><tr><td>Level 1</td><td>Level 3</td><td>Level 5</td></tr></thead><tbody><tr><td>You have Resistance to Fire damage. You also know the Fire Bolt cantrip.</td><td>Hellish Rebuke</td><td>Darkness</td></tr></tbody></table><section class=\"secret\" id=\"secret-UpLnecebx3jeydEG\"><p><strong>Foundry Note</strong></p><p>The Resistance and spells are granted to you automatically and you will be prompted to choose the spellcasting ability during advancement.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00j9omd201jbpp7s",
+        "name": "Fire Bolt",
+        "description": "<p>You hurl a mote of fire at a creature or an object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 Fire damage. A flammable object hit by this spell starts burning if it isn't being worn or carried.</p><p><strong>Cantrip Upgrade.</strong> The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01kw7d9s00j17hfi",
+        "name": "Innate Sorcery",
+        "description": "<p>An event in your past left an indelible mark on you, infusing you with simmering magic. As a Bonus Action, you can unleash that magic for 1 minute, during which you gain the following benefits:</p><ul><li>The spell save DC of your Sorcerer spells increases by 1.</li><li>You have Advantage on the attack rolls of Sorcerer spells you cast.</li></ul><p>You can use this feature twice, and you regain all expended uses of it when you finish a Long Rest.</p><section id=\"secret-nB2j1T08cVjrcuAj\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which will increase your spell save DC. The Advantage on attack rolls is not automated.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00n9lzbm00r8wh90",
+        "name": "Light",
+        "description": "<p>You touch one Large or smaller object that isn't being worn or carried by someone else. Until the spell ends, the object sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. The light can be colored as you like.</p><p>Covering the object with something opaque blocks the light. The spell ends if you cast it again.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "008u08wt01wekh47",
+        "name": "Mage Armor",
+        "description": "<p>You touch a willing creature who isn't wearing armor. Until the spell ends, the target's base AC becomes 13 plus its Dexterity modifier. The spell ends early if the target dons armor.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>8 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01m6ambb00x3t01x",
+        "name": "Mage Hand",
+        "description": "<p>A spectral, floating hand appears at a point you choose within range. The hand lasts for the duration. The hand vanishes if it is ever more than 30 feet away from you or if you cast this spell again.</p><p>When you cast the spell, you can use the hand to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or pour the contents out of a vial.</p><p>As a Magic action on your later turns, you can control the hand thus again. As part of that action, you can move the hand up to 30 feet.</p><p>The hand can't attack, activate magic items, or carry more than 10 pounds.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00mzp8sn01mosvjh",
+        "name": "Magic Initiate",
+        "description": "<p>You gain the following benefits.</p><p><strong>Two Cantrips.</strong> You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat).</p><p><strong>Level 1 Spell.</strong> Choose a level 1 spell from the same list you selected for this feat's cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have.</p><p><strong>Spell Change.</strong> Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list.</p><p><strong>Repeatable.</strong> You can take this feat more than once, but you must choose a different spell list each time.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01e4hjce01nt3m6o",
+        "name": "Otherworldly Presence",
+        "description": "<p>You know the Thaumaturgy cantrip. When you cast it with this trait, the spell uses the same spellcasting ability you use for your Fiendish legacy trait.</p><section id=\"secret-i3PjM9HLuO2Xcae7\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>When you're granted this spell it will allow you to choose your spellcasting ability.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01qgqok700hdwqgd",
+        "name": "Prestidigitation",
+        "description": "<p>You create a magical effect within range. Choose the effect from the options below. If you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time.</p><p><strong>Sensory Effect.</strong> You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor.</p><p><strong>Fire Play.</strong> You instantaneously light or snuff out a candle, a torch, or a small campfire.</p><p><strong>Clean or Soil.</strong> You instantaneously clean or soil an object no larger than 1 cubic foot.</p><p><strong>Minor Sensation.</strong> You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour.</p><p><strong>Magic Mark.</strong> You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.</p><p><strong>Minor Creation.</strong> You create a nonmagical trinket or an illusory image that can fit in your hand. It lasts until the end of your next turn. A trinket can deal no damage and has no monetary worth.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>10 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "018flr06010oynqg",
+        "name": "Shocking Grasp",
+        "description": "<p>Lightning springs from you to a creature that you try to touch. Make a melee spell attack against the target. On a hit, the target takes 1d8 Lightning damage, and it can't make Opportunity Attacks until the start of its next turn.</p><p><strong>Cantrip Upgrade.</strong> The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: lightning</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "018t6c5f01yv0cwl",
+        "name": "Sorcerous Burst",
+        "description": "<p>You cast sorcerous energy at one creature or object within range. Make a ranged attack roll against the target. On a hit, the target takes 1d8 damage of a type you choose: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder.</p><p>If you roll an 8 on a d8 for this spell, you can roll another d8, and add it to the damage. When you cast this spell, the maximum number of these d8s you can add to the spell's damage equals your spellcasting ability modifier.</p><p><strong>Cantrip Upgrade. </strong>The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: acid/cold/fire/lightning/poison/psychic/thunder</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ijp1vq016jpa3s",
+        "name": "Spear",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>thr, ver</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01c8b3db00d6df19",
+        "name": "Spellcasting",
+        "description": "<p>Drawing from your innate magic, you can cast spells. See the rules on spellcasting. The information below details how you use those rules with Sorcerer spells, which appear in the Sorcerer spell list later in the class's description.</p><p><strong>Cantrips.</strong> You know four Sorcerer cantrips of your choice. Light, Prestidigitation, Shocking Grasp, and Sorcerous Burst are recommended. Whenever you gain a Sorcerer level, you can replace one of your cantrips from this feature with another Sorcerer cantrip of your choice.</p><p>When you reach Sorcerer levels 4 and 10, you learn another Sorcerer cantrip of your choice, as shown in the Cantrips column of the Sorcerer Features table.</p><p><strong>Spell Slots.</strong> The Sorcerer Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.</p><p><strong>Prepared Spells of Level 1+.</strong> You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Sorcerer spells. <em>Burning Hands</em> and <em>Detect Magic</em> are recommended.</p><p>The number of spells on your list increases as you gain Sorcerer levels, as shown in the Prepared Spells column of the Sorcerer Features table. Whenever that number increases, choose additional Sorcerer spells until the number of spells on your list matches the number in the Sorcerer Features table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 3 Sorcerer, your list of prepared spells can include six Sorcerer spells of level 1 or 2 in any combination.</p><p>If another Sorcerer feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Sorcerer spells for you.</p><p><strong>Changing Your Prepared Spells.</strong> Whenever you gain a Sorcerer level, you can replace one spell on your list with another Sorcerer spell for which you have spell slots.</p><p><strong>Spellcasting Ability.</strong> Charisma is your spellcasting ability for your Sorcerer spells.</p><p><strong>Spellcasting Focus.</strong> You can use an Arcane Focus as a Spellcasting Focus for your Sorcerer spells.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "019if8k001whac1u",
+        "name": "Thaumaturgy",
+        "description": "<p>You manifest a minor wonder within range. You create one of the effects below within range. If you cast this spell multiple times, you can have up to three of its 1-minute effects active at a time.</p><p><strong>Altered Eyes.</strong> You alter the appearance of your eyes for 1 minute.</p><p><strong>Booming Voice.</strong> Your voice booms up to three times as loud as normal for 1 minute. For the duration, you have Advantage on  checks.</p><p><strong>Fire Play.</strong> You cause flames to flicker, brighten, dim, or change color for 1 minute.</p><p><strong>Invisible Hand.</strong> You instantaneously cause an unlocked door or window to fly open or slam shut.</p><p><strong>Phantom Sound.</strong> You create an instantaneous sound that originates from a point of your choice within range, such as a rumble of thunder, the cry of a raven, or ominous whispers.</p><p><strong>Tremors.</strong> You cause harmless tremors in the ground for 1 minute.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01bij6sc00n129zu",
+        "name": "True Strike",
+        "description": "<p>Guided by a flash of magical insight, you make one attack with the weapon used in the spell's casting. The attack uses your spellcasting ability for the attack and damage rolls instead of using Strength or Dexterity. If the attack deals damage, it can be Radiant damage or the weapon's normal damage type (your choice).</p><p><strong>Cantrip Upgrade.</strong> Whether you deal Radiant damage or the weapon's normal damage type, the attack deals extra Radiant damage when you reach levels 5 (1d6), 11 (2d6), and 17 (3d6).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>somatic, material</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!000e4o9601gq6t48"
+}

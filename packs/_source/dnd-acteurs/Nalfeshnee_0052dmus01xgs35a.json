@@ -1,0 +1,214 @@
+{
+  "name": "Nalfeshnee",
+  "type": "npc",
+  "_id": "0052dmus01xgs35a",
+  "img": "systems/dnd5e/tokens/fiend/Nalfeshnee.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "rUg5JMnKNnZNBAq9",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Nalfeshnee",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/tokens/fiend/Nalfeshnee.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>13</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>184</td></tr><tr><th>Mouvement</th><td>fly 30, walk 20</td></tr><tr><th>Caracteristiques</th><td>Force: 21, Dexterite: 10, Constitution: 22, Intelligence: 19, Sagesse: 12, Charisme: 15</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Claw</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes rch</li><li><strong>Horror Nimbus</strong> (feat): The nalfeshnee magically emits scintillating, multicolored light. Each creature within 15 feet of the nalfeshnee that can see the light must succeed on a  saving throw or be &amp;amp;Reference[frightened] for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature&#39;s saving</li><li><strong>Magic Resistance</strong> (feat): The nalfeshnee has advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The nalfeshnee uses Horror Nimbus if it can. It then makes three attacks: one with its bite and two with its claws. Donnees DnD converties Type DnD feat</li><li><strong>Teleport</strong> (feat): The nalfeshnee magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 13,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 61,
+        "max": 61
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 63,
+      "dexterite": 30,
+      "endurance": 66,
+      "intelligence": 57,
+      "charisme": 45
+    },
+    "commonSkillValues": {
+      "courir-sauter": 55,
+      "discretion": 30,
+      "intimider": 40,
+      "mentir-convaincre": 40,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 30,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 50,
+      "combat-rapproche": 80,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "01t74rf90127kchr",
+        "name": "Bite",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 80
+      },
+      {
+        "id": "00cvjzw300linoj1",
+        "name": "Claw",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 80
+      },
+      {
+        "id": "01ceylwl009mlvo3",
+        "name": "Horror Nimbus",
+        "description": "<p>The nalfeshnee magically emits scintillating, multicolored light. Each creature within 15 feet of the nalfeshnee that can see the light must succeed on a  saving throw or be &amp;Reference[frightened] for 1 minute.</p><p>A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the nalfeshnee's Horror Nimbus for the next 24 hours.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0144d34w00g6fq2a",
+        "name": "Magic Resistance",
+        "description": "<p>The nalfeshnee has advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00bfmm0n01240no9",
+        "name": "Multiattack",
+        "description": "<p>The nalfeshnee uses Horror Nimbus if it can. It then makes three attacks: one with its bite and two with its claws.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01gg1jkc01r4n3i6",
+        "name": "Teleport",
+        "description": "<p>The nalfeshnee magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!0052dmus01xgs35a"
+}

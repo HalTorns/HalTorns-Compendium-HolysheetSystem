@@ -1,0 +1,229 @@
+{
+  "name": "Weretiger",
+  "type": "npc",
+  "_id": "01i442sc00nbbkxi",
+  "img": "systems/dnd5e/tokens/humanoid/Weretiger.webp",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "zIr3NaNF0mWz5Ahq",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Weretiger",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Weretiger/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 60,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>4</td></tr><tr><th>CA</th><td>12</td></tr><tr><th>PV</th><td>120</td></tr><tr><th>Mouvement</th><td>walk 40</td></tr><tr><th>Caracteristiques</th><td>Force: 17, Dexterite: 15, Constitution: 16, Intelligence: 10, Sagesse: 13, Charisme: 11</td></tr><tr><th>Competences</th><td>Perception: 2, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite (Tiger or Hybrid Form Only)</strong> (weapon):   If the target is a humanoid, it must succeed on a  saving throw or be cursed with weretiger lycanthropy. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Claw (Tiger or Hybrid Form Only)</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Keen Hearing and Smell</strong> (feat): The weretiger has advantage on Wisdom (Perception) checks that rely on hearing or smell. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Longbow (Humanoid or Hybrid Form Only)</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 150 ft Poids 2 lb Proprietes amm, hvy, two</li><li><strong>Multiattack (Humanoid or Hybrid Form Only)</strong> (feat): In humanoid form, the weretiger makes two scimitar attacks or two longbow attacks. In hybrid form, it can attack like a humanoid or make two claw attacks. Donnees DnD converties Type DnD feat</li><li><strong>Pounce (Tiger or Hybrid Form Only)</strong> (feat): If the monster moves at least 15 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a  saving throw or be knocked &amp;amp;Reference[prone]. If the target is prone, the weretiger can make one bite attack ag</li><li><strong>Scimitar (Humanoid or Hybrid Form Only)</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 3 lb Proprietes fin, lgt</li><li><strong>Shapechanger</strong> (feat): The weretiger can use its action to polymorph into a tiger-humanoid hybrid or into a tiger, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn&#39;t transformed. It reverts to its true form if it dies. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "",
+    "level": 4,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 40,
+        "max": 40
+      },
+      "armure": {
+        "value": 1
+      }
+    },
+    "aptitudeValues": {
+      "force": 51,
+      "dexterite": 45,
+      "endurance": 48,
+      "intelligence": 39,
+      "charisme": 33
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 50,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 55,
+      "psychologie": 35,
+      "reflexes": 40,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 30,
+      "combat-rapproche": 55,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "0198toei01ctfljk",
+        "name": "Bite (Tiger or Hybrid Form Only)",
+        "description": "<p> </p><p>If the target is a humanoid, it must succeed on a  saving throw or be cursed with weretiger lycanthropy.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "01dxfd2l01l2j3sb",
+        "name": "Claw (Tiger or Hybrid Form Only)",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "01s4thpz00t18jtt",
+        "name": "Keen Hearing and Smell",
+        "description": "<p>The weretiger has advantage on Wisdom (Perception) checks that rely on hearing or smell.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01nvqbpq00gc4lj0",
+        "name": "Longbow (Humanoid or Hybrid Form Only)",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>amm, hvy, two</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "00s3fix7006hpb5d",
+        "name": "Multiattack (Humanoid or Hybrid Form Only)",
+        "description": "<p>In humanoid form, the weretiger makes two scimitar attacks or two longbow attacks.</p><p>In hybrid form, it can attack like a humanoid or make two claw attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "014pcfnn00x9q4o5",
+        "name": "Pounce (Tiger or Hybrid Form Only)",
+        "description": "<p>If the monster moves at <strong>least 15 feet</strong> straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a  saving throw or be knocked &amp;Reference[prone]. If the target is prone, the weretiger can make one bite attack against it as a bonus action.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00tqgqss00r96eyq",
+        "name": "Scimitar (Humanoid or Hybrid Form Only)",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "0100nrjt00kga8ir",
+        "name": "Shapechanger",
+        "description": "<p>The weretiger can use its action to polymorph into a tiger-humanoid hybrid or into a tiger, or back into its true form, which is humanoid.</p><p>Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01i442sc00nbbkxi"
+}

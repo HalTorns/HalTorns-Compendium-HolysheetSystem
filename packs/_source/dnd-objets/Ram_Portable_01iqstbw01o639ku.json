@@ -1,0 +1,46 @@
+{
+  "name": "Ram, Portable",
+  "type": "equipment",
+  "_id": "01iqstbw01o639ku",
+  "img": "icons/weapons/maces/mace-skull-ram.webp",
+  "folder": "xkxwnQrS7RPeMOkI",
+  "sort": 5200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbagRamPortable",
+      "sourceType": "loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Butin DnD",
+    "description": "<p>You can use a Portable Ram to break down doors. When doing so, you gain a +4 bonus to the Strength check. One other character can help you use the ram, giving you Advantage on this check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>loot</td></tr><tr><th>Poids</th><td>35 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "4 gp",
+    "prices": {
+      "gp": 4
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbagRamPortable</td></tr><tr><th>Type source</th><td>loot</td></tr><tr><th>Identifiant DnD</th><td>ram-portable</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01iqstbw01o639ku"
+}

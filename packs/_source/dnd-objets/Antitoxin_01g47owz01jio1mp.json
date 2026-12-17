@@ -1,0 +1,46 @@
+{
+  "name": "Antitoxin",
+  "type": "equipment",
+  "_id": "01g47owz01jio1mp",
+  "img": "icons/consumables/potions/bottle-round-corked-pink.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "Fc6UfFNOnW80XMzi",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p>A creature that drinks this vial of liquid gains advantage on saving throws against poison for 1 hour. It confers no benefit to undead or constructs.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Poids</th><td>0.1 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "50 gp",
+    "prices": {
+      "gp": 50
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>Fc6UfFNOnW80XMzi</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>antitoxin</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01g47owz01jio1mp"
+}

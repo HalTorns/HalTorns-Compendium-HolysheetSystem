@@ -1,0 +1,44 @@
+{
+  "name": "Magic Mouth",
+  "type": "equipment",
+  "_id": "00qjjaqn00l4utld",
+  "img": "icons/magic/air/wind-vortex-swirl-purple.webp",
+  "folder": "oCLrZ3aWZkSBvrjn",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "spells",
+      "sourceLabel": "Spells (SRD)",
+      "sourceId": "7v06rdmUakoTk1LQ",
+      "sourceType": "spell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sort DnD",
+    "description": "<p>You implant a message within an object in range, a message that is uttered when a trigger condition is met. Choose an object that you can see and that isn't being worn or carried by another creature. Then speak the message, which must be 25 words or less, though it can be delivered over as long as 10 minutes. Finally, determine the circumstance that will trigger the spell to deliver your message.</p><p>When that circumstance occurs, a magical mouth appears on the object and recites the message in your voice and at the same volume you spoke. If the object you chose has a mouth or something that looks like a mouth (for example, the mouth of a statue), the magical mouth appears there so that the words appear to come from the object's mouth. When you cast this spell, you can have the spell end after it delivers its message, or it can remain and repeat its message whenever the trigger occurs.</p><p>The triggering circumstance can be as general or as detailed as you like, though it must be based on visual or audible conditions that occur within 30 feet of the object. For example, you could instruct the mouth to speak when any creature moves within 30 feet of the object or when a silver bell rings within 30 feet of it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>minute</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>disp</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, ritual</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Spells (SRD)</td></tr><tr><th>ID source</th><td>7v06rdmUakoTk1LQ</td></tr><tr><th>Type source</th><td>spell</td></tr><tr><th>Identifiant DnD</th><td>magic-mouth</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00qjjaqn00l4utld"
+}

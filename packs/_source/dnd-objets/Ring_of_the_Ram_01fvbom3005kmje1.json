@@ -1,0 +1,46 @@
+{
+  "name": "Ring of the Ram",
+  "type": "equipment",
+  "_id": "01fvbom3005kmje1",
+  "img": "icons/equipment/finger/ring-band-engraved-scrolls-silver.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "qw05Om9XWqTMoio2",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>(Requires attunement)</em></p><p>This ring has 3 charges, and it regains 1d3 expended charges daily at dawn. While wearing the ring, you can use an action to expend 1 to 3 of its charges to attack one creature you can see within 60 feet of you. The ring produces a spectral ram's head and makes its attack roll with a +7 bonus. On a hit, for each charge you spend, the target takes 2d10 force damage and is pushed 5 feet away from you.</p><p>Alternatively, you can expend 1 to 3 of the ring's charges as an action to try to break an object you can see within 60 feet of you that isn't being worn or carried. The ring makes a Strength check with a +5 bonus for each charge you spend.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Degats</th><td>: force</td></tr><tr><th>Rareté</th><td>rare</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "4000 gp",
+    "prices": {
+      "gp": 4000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>qw05Om9XWqTMoio2</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>ring-of-the-ram</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01fvbom3005kmje1"
+}

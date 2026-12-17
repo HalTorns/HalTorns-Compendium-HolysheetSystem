@@ -1,0 +1,526 @@
+{
+  "name": "Sefris",
+  "type": "character",
+  "_id": "00osz98t00t68rjn",
+  "img": "systems/dnd5e/tokens/heroes/WarlockStaff.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "SefrisLv11000000",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Sefris",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75,
+      "src": "systems/dnd5e/tokens/heroes/WarlockStaff.webp",
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "spells.pact"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 120,
+      "angle": 360,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0,
+      "brightness": 0,
+      "saturation": -1,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "QFBv4dxxy81JvoJv",
+    "origin": "7nXny2GAGk5pBk1d",
+    "description": "<p>Sefris's pickpocketing as a child grew into small burglaries and eventually complex heists, using the dark bond with his fiend to aid his exploits. He'll work for anyone who can throw some coin his way.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>91</td></tr><tr><th>Caracteristiques</th><td>Force: 13, Dexterite: 14, Constitution: 16, Intelligence: 10, Sagesse: 8, Charisme: 18</td></tr><tr><th>Competences</th><td>Arcanes: 1, Tromperie: 1, Perception: 1, Escamotage: 1, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Agonizing Blast</strong> (feat): Prerequisite: Level 2+ Warlock, a Warlock Cantrip That Deals Damage Choose one of your known Warlock cantrips that deals damage. You can add your Charisma modifier to that spell&#39;s damage rolls. Repeatable. You can gain this invocation more than once. Each time you do so, choose a different eligible cantrip. Foundry Note The change to your cantrip will have t</li><li><strong>Alert</strong> (feat): You gain the following benefits. Initiative Proficiency. When you roll Initiative, you can add your Proficiency Bonus to the roll. Initiative Swap. Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can&#39;t make this swap if you or the ally has the &amp;amp;Reference[Incapacitated] co</li><li><strong>Bane</strong> (spell): Up to three creatures of your choice that you can see within range must each make a Charisma saving throw. Whenever a target that fails this save makes an attack roll or a saving throw before the spell ends, the target must subtract 1d4 from the attack roll or save. Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot l</li><li><strong>Banishment</strong> (spell): One creature that you can see within range must succeed on a Charisma saving throw or be transported to a harmless demiplane for the duration. While there, the target has the &amp;amp;Reference[Incapacitated apply=false] condition. When the spell ends, the target reappears in the space it left or in the nearest unoccupied space if that space is occupied. If the </li><li><strong>Book</strong> (loot): A Book contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic. Donnees DnD converties Type DnD loot Poids 5 lb</li><li><strong>Book (occult lore)</strong> (loot): A Book contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic. Donnees DnD converties Type DnD loot Poids 5 lb</li><li><strong>Burning Hands</strong> (spell): A thin sheet of flames shoots forth from you. Each creature in a 15-foot Cone makes a Dexterity saving throw, taking 3d6 Fire damage on a failed save or half as much damage on a successful one. Flammable objects in the Cone that aren&#39;t being worn or carried start burning. Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level </li><li><strong>Case, Map or Scroll</strong> (container): A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Case, Map or Scroll</strong> (container): A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Chain Mail</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 55 lb Proprietes stealthDisadvantage</li><li><strong>Cloak of Protection</strong> (equipment): Wondrous Item, Uncommon (Requires Attunement) You gain a +1 bonus to Armor Class and saving throws while you wear this cloak. Donnees DnD converties Type DnD equipment Rareté uncommon Poids 2 lb Proprietes mgc</li><li><strong>Clothes, Traveler&#39;s</strong> (equipment): Traveler&#39;s Clothes are resilient garments designed for travel in various environments. Donnees DnD converties Type DnD equipment Poids 4 lb</li><li><strong>Command</strong> (spell): You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. Choose the command from these options: Approach. The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you. Drop. The target drops whatever it i</li><li><strong>Component: Black Onyx</strong> (loot): Donnees DnD converties Type DnD loot Poids 0 lb</li><li><strong>Contact Other Plane</strong> (spell): You mentally contact a demigod, the spirit of a long-dead sage, or some other knowledgeable entity from another plane. Contacting this otherworldly intelligence can break your mind. When you cast this spell, make a DC 15 Intelligence saving throw. On a successful save, you can ask the entity up to five questions. You must ask your questions before the spell </li><li><strong>Contact Patron</strong> (feat): In the past, you usually contacted your patron through intermediaries. Now you can communicate directly; you always have the Contact Other Plane spell prepared. With this feature, you can cast the spell without expending a spell slot to contact your patron, and you automatically succeed on the spell&#39;s s</li><li><strong>Create Undead</strong> (spell): You can cast this spell only at night. Choose up to three corpses of Medium or Small Humanoids within range. Each one becomes a Ghoul under your control (see the Monster Manual for its stat block). As a Bonus Action on each of your turns, you can mentally command any creature you animated with this spe</li><li><strong>Criminal</strong> (background): Ability Scores: Dexterity, Constitution, Intelligence Feat: Alert Skill Proficiencies: Sleight of Hand and Stealth Tool Proficiency: Thieves&#39; Tools Equipment: Choose A or B: (A) 2 Daggers, phbtulThievesToo</li><li><strong>Crowbar</strong> (loot): Using a Crowbar gives you Advantage on Strength checks where the Crowbar&#39;s leverage can be applied. Donnees DnD converties Type DnD loot Poids 5 lb</li><li><strong>Dagger</strong> (weapon): Donnees DnD converties Type DnD weapon Portee 20 ft Poids 1 lb Proprietes fin, lgt, thr</li><li><strong>Dancing Lights</strong> (spell): You create up to four torch-size lights within range, making them appear as torches, lanterns, or glowing orbs that hover for the duration. Alternatively, you combine the four lights into one glowing Medium form that is vaguely humanlike. Whichever form you choose, each light sheds Dim Light in a 10-foot radius. As a Bonus Action, you can move the lights up </li><li><strong>Dark One&#39;s Blessing</strong> (feat): When you reduce an enemy to 0 Hit Points, you gain Temporary Hit Points equal to your Charisma modifier plus your Warlock level (minimum of 1 Temporary Hit Point). You also gain this benefit if someone else reduces an enemy within 10 feet of you to 0 Hit Points. Donnees DnD converties Type DnD feat</li><li><strong>Dark One&#39;s Own Luck</strong> (feat): You can call on your fiendish patron to alter fate in your favor. When you make an ability check or a saving throw, you can use this feature to add 1d10 to your roll. You can do so after seeing the roll but before any of the roll&#39;s effects occur. You can use this feature a number of times equal to your Charisma modifier (minimum of once), but you can use it </li><li><strong>Darkness</strong> (spell): For the duration, magical &amp;amp;Reference[darkness] spreads from a point within range and fills a 15-foot-radius Sphere. Darkvision can&#39;t see through it, and nonmagical light can&#39;t illuminate it. Alternatively, you cast the spell on an object that isn&#39;t being worn or carried, causing the Darkness to fill a 15-foot Emanation originating from that object. Cover</li><li><strong>Devil&#39;s Sight</strong> (feat): Prerequisite: Level 2+ Warlock You can see normally in Dim Light and Darkness—both magical and nonmagical—within 120 feet of yourself. Foundry Note This feature includes an Active Effect that grants you darkvision to 120 feet. Donnees DnD converties Type DnD feat</li><li><strong>Dimension Door</strong> (spell): You teleport to a location within range. You arrive at exactly the spot desired. It can be a place you can see, one you can visualize, or one you can describe by stating distance and direction, such as &quot;200 feet straight downward&quot; or &quot;300 feet upward to the northwest at a 45-degree angle.&quot; You can also teleport one willing creature. The creature must be with</li><li><strong>Dispel Magic</strong> (spell): Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make an ability check using your spellcasting ability (DC 10 plus that spell&#39;s level). On a successful check, the spell ends. Using a Higher-Level Spell Slot. You automatically end a</li><li><strong>Eldritch Blast (Repelling)</strong> (spell): You hurl a beam of crackling energy. Make a ranged spell attack against one creature or object in range. On a hit, the target takes 1d10 Force damage. Cantrip Upgrade. The spell creates two beams at level 5, three beams at level 11, and four beams at level 17. You can direct the beams at the same target or at different ones. Make a separate attack roll for e</li><li><strong>Eldritch Invocations</strong> (feat): You have unearthed Eldritch Invocations, pieces of forbidden knowledge that imbue you with an abiding magical ability or other lessons. You gain one invocation of your choice, such as Pact of the Tome. Invocations are described in the  For the duration, objects and affected creatures shed &amp;amp;Reference[dimlight in a 10-foot radius and can&#39;t benefit from the Invisible condition. Attack rolls against an affected </li><li><strong>Fear</strong> (spell): Each creature in a 30-foot Cone must succeed on a Wisdom saving throw or drop whatever it is holding and have the &amp;amp;Reference[frightened apply=false] condition for the duration. A Frightened creature takes the &amp;amp;Reference[dash] action and moves away from you by the safest route on each of its turns unless there is nowhere to move. If the creature ends </li><li><strong>Fey Ancestry</strong> (feat): You have Advantage on saving throws you make to avoid or end the &amp;amp;Reference[Charmed] condition. Donnees DnD converties Type DnD feat</li><li><strong>Fiend Patron</strong> (subclass): Make a Deal with the Lower Planes Your pact draws on the Lower Planes, the realms of perdition. You might forge a bargain with a demon lord such as Demogorgon or Orcus; an archdevil such as Asmodeus; or a pit fiend, balor, yugoloth, or night hag that is especially mighty. That patron&#39;s aims are evil—the corruption or destruction of all things, ultimately inc</li><li><strong>Fiend Spells</strong> (feat): The magic of your patron ensures you always have certain spells ready; when you reach a Warlock level specified in the Fiend Spells table, you thereafter always have the listed spells prepared. Fiend Spells Warlock Level Spells 3 Burning Hands, Comm</li><li><strong>Fiendish Resilience</strong> (feat): Choose one damage type, other than Force, whenever you finish a Short or Long Rest. You have Resistance to that damage type until you choose a different one with this feature. Foundry Note This feature includes an Active Effect for each type of damage which will grant you the correct Resistance. Apply and disable the effects as necessary when you change type</li><li><strong>Fire Shield</strong> (spell): Wispy flames wreathe your body for the duration, shedding Bright Light in a 10-foot radius and Dim Light for an additional 10 feet. The flames provide you with a warm shield or a chill shield, as you choose. The warm shield grants you Resistance to Cold damage, and the chill shield grants you Resistance to Fire damage. In addition, whenever a creature within</li><li><strong>Fireball</strong> (spell): A bright streak flashes from you to a point you choose within range and then blossoms with a low roar into a fiery explosion. Each creature in a 20-foot-radius Sphere centered on that point makes a Dexterity saving throw, taking 8d6 Fire damage on a failed save or half as much damage on a successful one. Flammable objects in the area that aren&#39;t being worn o</li><li><strong>Fly</strong> (spell): You touch a willing creature. For the duration, the target gains a Fly Speed of 60 feet and can hover. When the spell ends, the target falls if it is still aloft unless it can stop the fall. Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 3. Donnees DnD converties Type DnD spell Niveau 3 Ecole trs Activ</li><li><strong>Geas</strong> (spell): You give a verbal command to a creature that you can see within range, ordering it to carry out some service or refrain from an action or a course of activity as you decide. The target must succeed on a Wisdom saving throw or have the &amp;amp;Reference[Charmed apply=false] condition for the duration. The target automatically succeeds if it can&#39;t understand your</li><li><strong>Gloves of Thievery</strong> (equipment): Wondrous Item, Uncommon These gloves are imperceptible while worn. While wearing them, you gain a +5 bonus to Dexterity (Sleight of Hand) checks. Foundry Note The Gloves On Active Effect automates the +5 to your Sleight of Hand checks. Donnees DnD converties Type DnD equipment Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Hex</strong> (spell): You place a curse on a creature that you can see within range. Until the spell ends, you deal an extra 1d6 Necrotic damage to the target whenever you hit it with an attack roll. Also, choose one ability when you cast the spell. The target has Disadvantage on ability checks made with the chosen ability. If the target drops to 0 Hit Points before this spell en</li><li><strong>Hex</strong> (spell): You place a curse on a creature that you can see within range. Until the spell ends, you deal an extra 1d6 Necrotic damage to the target whenever you hit it with an attack roll. Also, choose one ability when you cast the spell. The target has Disadvantage on ability checks made with the chosen ability. If the target drops to 0 Hit Points before this spell en</li><li><strong>Hideous Laughter</strong> (spell): One creature of your choice that you can see within range makes a Wisdom saving throw. On a failed save, it has the &amp;amp;Reference[prone apply=false] and &amp;amp;Reference[incapacitated apply=false] conditions for the duration. During that time, it laughs uncontrollably if it&#39;s capable of laughter, and it can&#39;t end the Prone condition on itself. At the end of e</li><li><strong>Hideous Laughter</strong> (spell): One creature of your choice that you can see within range makes a Wisdom saving throw. On a failed save, it has the &amp;amp;Reference[prone apply=false] and &amp;amp;Reference[incapacitated apply=false] conditions for the duration. During that time, it laughs uncontrollably if it&#39;s capable of laughter, and it can&#39;t end the Prone condition on itself. At the end of e</li><li><strong>Hold Monster</strong> (spell): Choose a creature that you can see within range. The target must succeed on a Wisdom saving throw or have the Paralyzed condition for the duration. At the end of each of its turns, the target repeats the save, ending the spell on itself on a success. Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 5. Do</li><li><strong>Hold Person</strong> (spell): Choose a Humanoid that you can see within range. The target must succeed on a Wisdom saving throw or have the &amp;amp;Reference[paralyzed apply=false] condition for the duration. At the end of each of its turns, the target repeats the save, ending the spell on itself on a success. Using a Higher-Level Spell Slot. You can target one additional Humanoid for each </li><li><strong>Hypnotic Pattern</strong> (spell): You create a twisting pattern of colors in a 30-foot Cube within range. The pattern appears for a moment and vanishes. Each creature in the area who can see the pattern must succeed on a Wisdom saving throw or have the &amp;amp;Reference[charmed apply=false] condition for the duration. While Charmed, the creature has the &amp;amp;Reference[incapacitated apply=false]</li><li><strong>Ink</strong> (consumable): Ink comes in a 1-ounce bottle, which provides enough ink to write about 500 pages. Donnees DnD converties Type DnD consumable Poids 0 lb</li><li><strong>Ink Pen</strong> (equipment): Using Ink, an Ink Pen is used to write or draw. Donnees DnD converties Type DnD equipment Poids 0 lb</li><li><strong>Insect Plague</strong> (spell): Swarming locusts fill a 20-foot-radius Sphere centered on a point you choose within range. The Sphere remains for the duration, and its area is &amp;amp;Reference[LightlyObscured] and &amp;amp;Reference[DifficultTerrain]. When the swarm appears, each creature in it makes a Constitution saving throw, taking 4d10 Piercing damage on a failed save or half as much damage</li><li><strong>Investment of the Chain Master</strong> (feat): Prerequisite: Level 5+ Warlock, phbinvPactChain0{Pact of the Chain Invocation When you cast Find Familiar, you infuse the summoned familiar with a measure of your eldritch power, granting the creature the following benefits. Aerial or Aquatic. The familiar gains e</li><li><strong>Invisibility</strong> (spell): A creature you touch has the &amp;amp;Reference[invisible apply=false] condition until the spell ends. The spell ends early immediately after the target makes an attack roll, deals damage, or casts a spell. Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 2. Donnees DnD converties Type DnD spell Niveau 2 Eco</li><li><strong>Keen Senses</strong> (feat): You have proficiency in the Insight, Perception, or Survival skill. Foundry Note You will be prompted for your choice after selecting this species. Donnees DnD converties Type DnD feat</li><li><strong>Lamp</strong> (equipment): A Lamp burns Oil as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Mage Hand</strong> (spell): A spectral, floating hand appears at a point you choose within range. The hand lasts for the duration. The hand vanishes if it is ever more than 30 feet away from you or if you cast this spell again. When you cast the spell, you can use the hand to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or p</li><li><strong>Magical Cunning</strong> (feat): You can perform an esoteric rite for 1 minute. At the end of it, you regain expended Pact Magic spell slots but no more than a number equal to half your maximum (round up). Once you use this feature, you can&#39;t do so again until you finish a Long Rest. Foundry Note This feature includes one free use and will restore the correct number of Pact Magic spell slot</li><li><strong>Minor Illusion</strong> (spell): You create a sound or an image of an object within range that lasts for the duration. See the descriptions below for the effects of each. The illusion ends if you cast this spell again. If a creature takes a Study action to examine the sound or image, the creature can determine that it is an illusion with a successful {Total Rays} Donnees DnD converties Type DnD spell Niveau 2 Ecole evo A</li><li><strong>Sickle</strong> (weapon): Donnees DnD converties Type DnD weapon Portee null ft Poids 2 lb Proprietes lgt</li><li><strong>Spell Scroll: Dispel Magic</strong> (consumable): 3rd Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Hex</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Hideous Laughter</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Remove Curse</strong> (consumable): 3rd Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Tongues</strong> (consumable): 3rd Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Stinking Cloud</strong> (spell): You create a 20-foot-radius Sphere of yellow, nauseating gas centered on a point within range. The cloud is &amp;amp;Reference[heavilyobscured]. The cloud lingers in the air for the duration or until a strong wind (such as the one created by Gust of Wind ) disperses it. Each creature that starts its turn in</li><li><strong>Suggestion</strong> (spell): You suggest a course of activity—described in no more than 25 words—to one creature you can see within range that can hear and understand you. The suggestion must sound achievable and not involve anything that would obviously deal damage to the target or its allies. For example, you could say, &quot;Fetch the key to the cult&#39;s treasure vault, and give the key to </li><li><strong>Thieves&#39; Tools</strong> (tool): Ability: Dexterity Utilize: Pick a lock (DC 15), or disarm a trap (DC 15) Donnees DnD converties Type DnD tool Poids 1 lb</li><li><strong>Tinderbox</strong> (equipment): A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Tongues</strong> (spell): This spell grants the creature you touch the ability to understand any spoken or signed language that it hears or sees. Moreover, when the target communicates by speaking or signing, any creature that knows at least one language can understand it if that creature can hear the speech or see the signing. Donnees DnD converties Type DnD spell Niveau 3 Ecole div</li><li><strong>Trance</strong> (feat): You don&#39;t need to sleep, and magic can&#39;t put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness. Donnees DnD converties Type DnD feat</li><li><strong>Wall of Fire</strong> (spell): You create a wall of fire on a solid surface within range. You can make the wall up to 60 feet long, 20 feet high, and 1 foot thick, or a ringed wall up to 20 feet in diameter, 20 feet high, and 1 foot thick. The wall is opaque and lasts for the duration. When the wall appears, each creature in its area makes a Dexterity saving throw, taking 5d8 Fire damage </li><li><strong>Wand</strong> (equipment): An Arcane Focus is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Warlock</strong> (class): Core Warlock Traits Primary Ability Charisma Hit Point Die D8 per Warlock level Saving Throw Proficiencies Wisdom and Charisma Skill Proficiencies Choose 2: Arcana, Deception, History, Intimidation, Investigation, Nature, or Religion Weapon Proficiencies Simple weapons Armor Training Light armor Starting Equipment Choose A or B: (A) </li></ul>",
+    "history": "<p>Sefris's pickpocketing as a child grew into small burglaries and eventually complex heists, using the dark bond with his fiend to aid his exploits. He'll work for anyone who can throw some coin his way.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 39,
+      "dexterite": 42,
+      "endurance": 48,
+      "intelligence": 30,
+      "charisme": 54
+    },
+    "commonSkillValues": {
+      "courir-sauter": 35,
+      "discretion": 50,
+      "intimider": 50,
+      "mentir-convaincre": 60,
+      "perception": 35,
+      "psychologie": 25,
+      "reflexes": 40,
+      "soigner": 25,
+      "survie": 25,
+      "artisanat": 30,
+      "combat-rapproche": 50,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "01lgv9yp00muzl43",
+        "name": "Agonizing Blast",
+        "description": "<blockquote><p>Prerequisite: Level 2+ Warlock, a Warlock Cantrip That Deals Damage</p></blockquote><p>Choose one of your known Warlock cantrips that deals damage. You can add your Charisma modifier to that spell's damage rolls.</p><p><strong>Repeatable. </strong>You can gain this invocation more than once. Each time you do so, choose a different eligible cantrip.</p><section class=\"secret\" id=\"secret-e2JfbLoZ7SLiWlcU\"><p><strong>Foundry Note</strong></p><p>The change to your cantrip will have to be made manually by adding \"@abilities.cha.mod\" to the \"Bonus\" field of your spell's damage.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "009kmrjp0058zzaf",
+        "name": "Alert",
+        "description": "<p>You gain the following benefits.</p><p><strong>Initiative Proficiency.</strong> When you roll Initiative, you can add your Proficiency Bonus to the roll.</p><p><strong>Initiative Swap.</strong> Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can't make this swap if you or the ally has the &amp;Reference[Incapacitated] condition.</p><section id=\"secret-yzfXk3D5M1jv9ixH\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature automatically includes the bonus to your Initiative.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0010z3hp00f587qb",
+        "name": "Bane",
+        "description": "<p>Up to three creatures of your choice that you can see within range must each make a Charisma saving throw. Whenever a target that fails this save makes an attack roll or a saving throw before the spell ends, the target must subtract 1d4 from the attack roll or save.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "017qi63201auglxc",
+        "name": "Banishment",
+        "description": "<p>One creature that you can see within range must succeed on a Charisma saving throw or be transported to a harmless demiplane for the duration. While there, the target has the &amp;Reference[Incapacitated apply=false] condition. When the spell ends, the target reappears in the space it left or in the nearest unoccupied space if that space is occupied.</p><p>If the target is an Aberration, a Celestial, an Elemental, a Fey, or a Fiend, the target doesn't return if the spell lasts for 1 minute. The target is instead transported to a random location on a plane (DM's choice) associated with its creature type.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 4.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00cchgx401ikhqpu",
+        "name": "Burning Hands",
+        "description": "<p>A thin sheet of flames shoots forth from you. Each creature in a 15-foot Cone makes a Dexterity saving throw, taking 3d6 Fire damage on a failed save or half as much damage on a successful one.</p><p>Flammable objects in the Cone that aren't being worn or carried start burning.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The damage increases by 1d6 for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ojwhcn0069gz4l",
+        "name": "Command",
+        "description": "<p>You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. Choose the command from these options:</p><p><strong>Approach.</strong> The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you.</p><p><strong>Drop.</strong> The target drops whatever it is holding and then ends its turn.</p><p><strong>Flee.</strong> The target spends its turn moving away from you by the fastest available means.</p><p><strong>Grovel.</strong> The target has the Prone condition and then ends its turn.</p><p><strong>Halt.</strong> On its turn, the target doesn't move and takes no action or Bonus Action.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can affect one additional creature for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01hhjyll0153ubjn",
+        "name": "Contact Other Plane",
+        "description": "<p>You mentally contact a demigod, the spirit of a long-dead sage, or some other knowledgeable entity from another plane. Contacting this otherworldly intelligence can break your mind. When you cast this spell, make a DC 15 Intelligence saving throw. On a successful save, you can ask the entity up to five questions. You must ask your questions before the spell ends. The DM answers each question with one word, such as \"yes,\" \"no,\" \"maybe,\" \"never,\" \"irrelevant,\" or \"unclear\" (if the entity doesn't know the answer to the question). If a one-word answer would be misleading, the DM might instead offer a short phrase as an answer.</p><p>On a failed save, you take 6d6 Psychic damage and have the &amp;Reference[Incapacitated] condition until you finish a Long Rest. A <em>Greater Restoration</em> spell cast on you ends this effect.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>5</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>minute</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Degats</th><td>: psychic</td></tr><tr><th>Proprietes</th><td>vocal, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ykffjp00napqu7",
+        "name": "Contact Patron",
+        "description": "<p>In the past, you usually contacted your patron through intermediaries. Now you can communicate directly; you always have the Contact Other Plane spell prepared. With this feature, you can cast the spell without expending a spell slot to contact your patron, and you automatically succeed on the spell's saving throw.</p><p>Once you cast the spell with this feature, you can't do so in this way again until you finish a Long Rest.</p><section class=\"secret\" id=\"secret-ZobRIiK6iB3SlCis\"><p><strong>Foundry Note</strong></p><p>The spell is granted to you automatically at this level with a free use.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ocqh2c01gv8re6",
+        "name": "Create Undead",
+        "description": "<p>You can cast this spell only at night. Choose up to three corpses of Medium or Small Humanoids within range. Each one becomes a <strong>Ghoul</strong> under your control (see the <em>Monster Manual</em> for its stat block).</p><p>As a Bonus Action on each of your turns, you can mentally command any creature you animated with this spell if the creature is within 120 feet of you (if you control multiple creatures, you can command any of them at the same time, issuing the same command to them). You decide what action the creature will take and where it will move on its next turn, or you can issue a general command, such as to guard a particular place. If you issue no commands, the creature takes the &amp;Reference[Dodge] action and moves only to avoid harm. Once given an order, the creature continues to follow the order until its task is complete.</p><p>The creature is under your control for 24 hours, after which it stops obeying any command you've given it. To maintain control of the creature for another 24 hours, you must cast this spell on the creature before the current 24-hour period ends. This use of the spell reasserts your control over up to three creatures you have animated with this spell rather than animating new ones.</p><p><strong>Using a Higher-Level Spell Slot.</strong>If you use a level 7 spell slot, you can animate or reassert control over four <strong>Ghouls</strong>. If you use a level 8 spell slot, you can animate or reassert control over five <strong>Ghouls</strong> or two <strong>Ghasts</strong> or <strong>Wights</strong>. If you use a level 9 spell slot, you can animate or reassert control over six <strong>Ghouls</strong>, three <strong>Ghasts</strong> or <strong>Wights</strong>, or two <strong>Mummies</strong>. See the <em>Monster Manual</em> for these stat blocks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>6</td></tr><tr><th>Ecole</th><td>nec</td></tr><tr><th>Activation</th><td>minute</td></tr><tr><th>Portee</th><td>10 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "006k11i2002j4k9k",
+        "name": "Dagger",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt, thr</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "00zgfxzx00zh5ddb",
+        "name": "Dancing Lights",
+        "description": "<p>You create up to four torch-size lights within range, making them appear as torches, lanterns, or glowing orbs that hover for the duration. Alternatively, you combine the four lights into one glowing Medium form that is vaguely humanlike. Whichever form you choose, each light sheds Dim Light in a 10-foot radius.</p><p>As a Bonus Action, you can move the lights up to 60 feet to a space within range. A light must be within 20 feet of another light created by this spell, and a light vanishes if it exceeds the spell's range.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "003udn78016o4oka",
+        "name": "Dark One's Blessing",
+        "description": "<p>When you reduce an enemy to 0 Hit Points, you gain Temporary Hit Points equal to your Charisma modifier plus your Warlock level (minimum of 1 Temporary Hit Point). You also gain this benefit if someone else reduces an enemy within 10 feet of you to 0 Hit Points.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01p6yuhv01stdlet",
+        "name": "Dark One's Own Luck",
+        "description": "<p>You can call on your fiendish patron to alter fate in your favor. When you make an ability check or a saving throw, you can use this feature to add 1d10 to your roll. You can do so after seeing the roll but before any of the roll's effects occur.</p><p>You can use this feature a number of times equal to your Charisma modifier (minimum of once), but you can use it no more than once per roll. You regain all expended uses when you finish a Long Rest.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00tn035b00a2miip",
+        "name": "Darkness",
+        "description": "<p>For the duration, magical &amp;Reference[darkness] spreads from a point within range and fills a 15-foot-radius Sphere. Darkvision can't see through it, and nonmagical light can't illuminate it.</p><p>Alternatively, you cast the spell on an object that isn't being worn or carried, causing the Darkness to fill a 15-foot Emanation originating from that object. Covering that object with something opaque, such as a bowl or helm, blocks the Darkness.</p><p>If any of this spell's area overlaps with an area of Bright Light or Dim Light created by a spell of level 2 or lower, that other spell is dispelled.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00bme4zu006p8c04",
+        "name": "Devil's Sight",
+        "description": "<blockquote><p>Prerequisite: Level 2+ Warlock</p></blockquote><p>You can see normally in Dim Light and Darkness—both magical and nonmagical—within 120 feet of yourself.</p><section class=\"secret\" id=\"secret-RVsijULbRFU2b9ZU\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect that grants you darkvision to 120 feet.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00681sst011m43m3",
+        "name": "Dimension Door",
+        "description": "<p>You teleport to a location within range. You arrive at exactly the spot desired. It can be a place you can see, one you can visualize, or one you can describe by stating distance and direction, such as \"200 feet straight downward\" or \"300 feet upward to the northwest at a 45-degree angle.\"</p><p>You can also teleport one willing creature. The creature must be within 5 feet of you when you teleport, and it teleports to a space within 5 feet of your destination space.</p><p>If you, the other creature, or both would arrive in a space occupied by a creature or completely filled by one or more objects, you and any creature traveling with you each take 4d6 Force damage, and the teleportation fails.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>500 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: force</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ru2bhy01ctezs4",
+        "name": "Dispel Magic",
+        "description": "<p>Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make an ability check using your spellcasting ability (DC 10 plus that spell's level). On a successful check, the spell ends.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You automatically end a spell on the target if the spell's level is equal to or less than the level of the spell slot you use.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "011c75ew01gxoufq",
+        "name": "Eldritch Blast (Repelling)",
+        "description": "<p>You hurl a beam of crackling energy. Make a ranged spell attack against one creature or object in range. On a hit, the target takes 1d10 Force damage.</p><p><strong>Cantrip Upgrade.</strong> The spell creates two beams at level 5, three beams at level 11, and four beams at level 17. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam.</p><p>Total Beams</p><p>phbinvRepellingB</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: force</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "012l6rxp00eka3c3",
+        "name": "Eldritch Invocations",
+        "description": "<p>You have unearthed Eldritch Invocations, pieces of forbidden knowledge that imbue you with an abiding magical ability or other lessons. You gain one invocation of your choice, such as Pact of the Tome. Invocations are described in the Eldritch Invocation Options section.</p><p><strong>Prerequisites.</strong> If an invocation has a prerequisite, you must meet it to learn that invocation. For example, if an invocation requires you to be a level 5+ Warlock, you can select the invocation once you reach Warlock level 5.</p><p><strong>Replacing and Gaining Invocations.</strong> Whenever you gain a Warlock level, you can replace one of your invocations with another one for which you qualify. You can't replace an invocation if it's a prerequisite for another invocation that you have.</p><p>When you gain certain Warlock levels, you gain more invocations of your choice, as shown in the Invocations column of the Warlock Features table.</p><p><strong>Current Max Eldritch Invocations:</strong> </p><p>You can't pick the same invocation more than once unless its description says otherwise.</p><section class=\"secret\" id=\"secret-Oe1om6AaBjTtabpK\"><p><strong>Foundry Note</strong></p><p>You will be prompted for your choices as you level up. The advancement system does not prevent you from taking any invocations so be sure that you meet the requirements before selecting one.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ehukda01wl0nzo",
+        "name": "Eldritch Mind",
+        "description": "<p>You have Advantage on Constitution saving throws that you make to maintain Concentration.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00r3hpx20069thho",
+        "name": "Elven Lineage, Drow",
+        "description": "<p>You are part of a lineage that grants you supernatural abilities.</p><p>When you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage).</p><h3>Drow Lineage Features</h3><table><thead><tr><td><p>Level 1</p></td><td><p>Level 3</p></td><td><p>Level 5</p></td></tr></thead><tbody><tr><td><p>The range of your Darkvision increases to 120 feet. You also know the Dancing Lights cantrip.</p></td><td><p>Faerie Fire</p></td><td><p>Darkness</p></td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Foundry Note</strong></p><p>You will automatically be granted the relevant features and spells when you select the species and as you level up.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00usbu2601xw61o8",
+        "name": "Faerie Fire",
+        "description": "<p>Objects in a 20-foot Cube within range are outlined in blue, green, or violet light (your choice). Each creature in the Cube is also outlined if it fails a Dexterity saving throw. For the duration, objects and affected creatures shed &amp;Reference[dimlight] in a 10-foot radius and can't benefit from the Invisible condition.</p><p>Attack rolls against an affected creature or object have Advantage if the attacker can see it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0114j51701wy6sp1",
+        "name": "Fear",
+        "description": "<p>Each creature in a 30-foot Cone must succeed on a Wisdom saving throw or drop whatever it is holding and have the &amp;Reference[frightened apply=false] condition for the duration.</p><p>A Frightened creature takes the &amp;Reference[dash] action and moves away from you by the safest route on each of its turns unless there is nowhere to move. If the creature ends its turn in a space where it doesn't have line of sight to you, the creature makes a Wisdom saving throw. On a successful save, the spell ends on that creature.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01uk6sz5005jo46r",
+        "name": "Fey Ancestry",
+        "description": "<p>You have Advantage on saving throws you make to avoid or end the &amp;Reference[Charmed] condition.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01s0ky2k0014f7t2",
+        "name": "Fiend Spells",
+        "description": "<p>The magic of your patron ensures you always have certain spells ready; when you reach a Warlock level specified in the Fiend Spells table, you thereafter always have the listed spells prepared.</p><table><caption>Fiend Spells</caption><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tbody><tr><td>3</td><td>Burning Hands, Command, Scorching Ray, Suggestion</td></tr><tr><td>5</td><td>Fireball, Stinking Cloud</td></tr><tr><td>7</td><td>Fire Shield, Wall of Fire</td></tr><tr><td>9</td><td>Geas, Insect Plague</td></tr></tbody></table><section class=\"secret\" id=\"secret-Az5JbDGwh8PLTt7g\"><p><strong>Foundry Note</strong></p><p>As you level up these spells will be granted to you automatically.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01p46rly000l1tk0",
+        "name": "Fiendish Resilience",
+        "description": "<p>Choose one damage type, other than Force, whenever you finish a Short or Long Rest. You have Resistance to that damage type until you choose a different one with this feature.</p><section class=\"secret\" id=\"secret-MG3loWptcg4gpsdG\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect for each type of damage which will grant you the correct Resistance. Apply and disable the effects as necessary when you change types.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00i5lux900bw8yob",
+        "name": "Fire Shield",
+        "description": "<p>Wispy flames wreathe your body for the duration, shedding Bright Light in a 10-foot radius and Dim Light for an additional 10 feet.</p><p>The flames provide you with a warm shield or a chill shield, as you choose. The warm shield grants you Resistance to Cold damage, and the chill shield grants you Resistance to Fire damage.</p><p>In addition, whenever a creature within 5 feet of you hits you with a melee attack roll, the shield erupts with flame. The attacker takes  damage from a warm shield or  damage from a chill shield.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00n7pm8k00r6j99q",
+        "name": "Fireball",
+        "description": "<p>A bright streak flashes from you to a point you choose within range and then blossoms with a low roar into a fiery explosion. Each creature in a 20-foot-radius Sphere centered on that point makes a Dexterity saving throw, taking 8d6 Fire damage on a failed save or half as much damage on a successful one.</p><p>Flammable objects in the area that aren't being worn or carried start burning.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The damage increases by 1d6 for each spell slot level above 3.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01m2qs9y00e157vc",
+        "name": "Fly",
+        "description": "<p>You touch a willing creature. For the duration, the target gains a Fly Speed of 60 feet and can hover. When the spell ends, the target falls if it is still aloft unless it can stop the fall.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 3.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00pfwgag002ppjj2",
+        "name": "Geas",
+        "description": "<p>You give a verbal command to a creature that you can see within range, ordering it to carry out some service or refrain from an action or a course of activity as you decide. The target must succeed on a Wisdom saving throw or have the &amp;Reference[Charmed apply=false] condition for the duration. The target automatically succeeds if it can't understand your command.</p><p>While Charmed, the creature takes  damage if it acts in a manner directly counter to your command. It takes this damage no more than once each day.</p><p>You can issue any command you choose, short of an activity that would result in certain death. Should you issue a suicidal command, the spell ends.</p><p>A <em>Remove Curse</em>, <em>Greater Restoration</em>, or <em>Wish</em> spell ends this spell.</p><p><strong>Using a Higher-Level Spell Slot.</strong> If you use a level 7 or 8 spell slot, the duration is 365 days. If you use a level 9 spell slot, the spell lasts until it is ended by one of the spells mentioned above.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>5</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>minute</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>30 day</td></tr><tr><th>Degats</th><td>: psychic</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01lz73jg01iakyq6",
+        "name": "Hex",
+        "description": "<p>You place a curse on a creature that you can see within range. Until the spell ends, you deal an extra 1d6 Necrotic damage to the target whenever you hit it with an attack roll. Also, choose one ability when you cast the spell. The target has Disadvantage on ability checks made with the chosen ability.</p><p>If the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action on a later turn to curse a new creature.</p><p><strong>Using a Higher-Level Spell Slot.</strong> Your Concentration can last longer with a spell slot of level 2 (up to 4 hours), 3–4 (up to 8 hours), or 5+ (24 hours).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>bonus</td></tr><tr><th>Portee</th><td>90 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Degats</th><td>Bonus Hex Damage: necrotic</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01cnt47i00jbcc2c",
+        "name": "Hex",
+        "description": "<p>You place a curse on a creature that you can see within range. Until the spell ends, you deal an extra 1d6 Necrotic damage to the target whenever you hit it with an attack roll. Also, choose one ability when you cast the spell. The target has Disadvantage on ability checks made with the chosen ability.</p><p>If the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action on a later turn to curse a new creature.</p><p><strong>Using a Higher-Level Spell Slot.</strong> Your Concentration can last longer with a spell slot of level 2 (up to 4 hours), 3–4 (up to 8 hours), or 5+ (24 hours).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>bonus</td></tr><tr><th>Portee</th><td>90 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Degats</th><td>Bonus Hex Damage: necrotic</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01y2or9x012f5dr7",
+        "name": "Hideous Laughter",
+        "description": "<p>One creature of your choice that you can see within range makes a Wisdom saving throw. On a failed save, it has the &amp;Reference[prone apply=false] and &amp;Reference[incapacitated apply=false] conditions for the duration. During that time, it laughs uncontrollably if it's capable of laughter, and it can't end the Prone condition on itself.</p><p>At the end of each of its turns and each time it takes damage, it makes another  saving throw. The target has Advantage on the save if the save is triggered by damage. On a successful save, the spell ends.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level about 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00wffmyr00tsps65",
+        "name": "Hideous Laughter",
+        "description": "<p>One creature of your choice that you can see within range makes a Wisdom saving throw. On a failed save, it has the &amp;Reference[prone apply=false] and &amp;Reference[incapacitated apply=false] conditions for the duration. During that time, it laughs uncontrollably if it's capable of laughter, and it can't end the Prone condition on itself.</p><p>At the end of each of its turns and each time it takes damage, it makes another  saving throw. The target has Advantage on the save if the save is triggered by damage. On a successful save, the spell ends.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level about 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "006w77tv00rz2v0t",
+        "name": "Hold Monster",
+        "description": "<p>Choose a creature that you can see within range. The target must succeed on a Wisdom saving throw or have the Paralyzed condition for the duration. At the end of each of its turns, the target repeats the save, ending the spell on itself on a success.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 5.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>5</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>90 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00nqbytq00m7fntw",
+        "name": "Hold Person",
+        "description": "<p>Choose a Humanoid that you can see within range. The target must succeed on a Wisdom saving throw or have the &amp;Reference[paralyzed apply=false] condition for the duration. At the end of each of its turns, the target repeats the save, ending the spell on itself on a success.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional Humanoid for each spell slot level above 2.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00lnpn0s000uuaee",
+        "name": "Hypnotic Pattern",
+        "description": "<p>You create a twisting pattern of colors in a 30-foot Cube within range. The pattern appears for a moment and vanishes. Each creature in the area who can see the pattern must succeed on a Wisdom saving throw or have the &amp;Reference[charmed apply=false] condition for the duration. While Charmed, the creature has the &amp;Reference[incapacitated apply=false] condition and a Speed of 0.</p><p>The spell ends for an affected creature if it takes any damage or if someone else uses an action to shake the creature out of its stupor.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00gdjwyj01pmwi81",
+        "name": "Insect Plague",
+        "description": "<p>Swarming locusts fill a 20-foot-radius Sphere centered on a point you choose within range. The Sphere remains for the duration, and its area is &amp;Reference[LightlyObscured] and &amp;Reference[DifficultTerrain].</p><p>When the swarm appears, each creature in it makes a Constitution saving throw, taking 4d10 Piercing damage on a failed save or half as much damage on a successful one. A creature also makes this save when it enters the spell's area for the first time on a turn or ends its turn there. A creature makes this save only once per turn.</p><p><strong>Using a Higher-Level Spell Slot.</strong>The damage increases by 1d10 for each spell slot level above 5.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>5</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>300 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Degats</th><td>Activite: piercing</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00k84581016oeuv3",
+        "name": "Investment of the Chain Master",
+        "description": "<blockquote><p>Prerequisite: Level 5+ Warlock, Pact of the Chain Invocation</p></blockquote><p>When you cast Find Familiar, you infuse the summoned familiar with a measure of your eldritch power, granting the creature the following benefits.</p><p><strong>Aerial or Aquatic.</strong> The familiar gains either a Fly Speed or a Swim Speed (your choice) of 40 feet.</p><p><strong>Quick Attack.</strong> As a Bonus Action, you can command the familiar to take the Attack action.</p><p><strong>Necrotic or Radiant Damage.</strong> Whenever the familiar deals Bludgeoning, Piercing, or Slashing damage, you can make it deal Necrotic or Radiant damage instead.</p><p><strong>Your Save DC.</strong> If the familiar forces a creature to make a saving throw, it uses your spell save DC.</p><p><strong>Resistance.</strong> When the familiar takes damage, you can take a Reaction to grant it Resistance against that damage.</p><section class=\"secret\" id=\"secret-D3vSCo0uEG4Kp1X6\"><p><strong>Foundry Note</strong></p><p>The <strong>Find Familiar with Flight</strong> and <strong>with Swimming</strong> activities both allow you to summon a familiar with the relevant movement bonus. Both activities consume a Pact Magic spell slot.</p><p>The <strong>Invest with Resistance</strong> activity includes an Active Effect for resisting each type of damage which can be applied to get the relevant resistance. Be sure you disable/delete the previous Active Effect in the \"Effects\" tab of your sheet when you change Resistances.</p><p>The familiar automatically uses your Save DC.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0020zt4q001em0hc",
+        "name": "Invisibility",
+        "description": "<p>A creature you touch has the &amp;Reference[invisible apply=false] condition until the spell ends. The spell ends early immediately after the target makes an attack roll, deals damage, or casts a spell.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 2.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pjjsye00ubz4ng",
+        "name": "Keen Senses",
+        "description": "<p>You have proficiency in the Insight, Perception, or Survival skill.</p><section id=\"secret-Tecxufp7EFDVqTEY\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted for your choice after selecting this species.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00funenb01vm8f4x",
+        "name": "Mage Hand",
+        "description": "<p>A spectral, floating hand appears at a point you choose within range. The hand lasts for the duration. The hand vanishes if it is ever more than 30 feet away from you or if you cast this spell again.</p><p>When you cast the spell, you can use the hand to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or pour the contents out of a vial.</p><p>As a Magic action on your later turns, you can control the hand thus again. As part of that action, you can move the hand up to 30 feet.</p><p>The hand can't attack, activate magic items, or carry more than 10 pounds.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01j2qney01c8scj4",
+        "name": "Magical Cunning",
+        "description": "<p>You can perform an esoteric rite for 1 minute. At the end of it, you regain expended Pact Magic spell slots but no more than a number equal to half your maximum (round up). Once you use this feature, you can't do so again until you finish a Long Rest.</p><section id=\"secret-uXJIaDc9mWHsrILV\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes one free use and will restore the correct number of Pact Magic spell slots.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00fzisyo00i0ecqa",
+        "name": "Minor Illusion",
+        "description": "<p>You create a sound or an image of an object within range that lasts for the duration. See the descriptions below for the effects of each. The illusion ends if you cast this spell again.</p><p>If a creature takes a Study action to examine the sound or image, the creature can determine that it is an illusion with a successful  check against your spell save DC. If a creature discerns the illusion for what it is, the illusion becomes faint to the creature.</p><p><strong>Sound.</strong> If you create a sound, its volume can range from a whisper to a scream. It can be your voice, someone else's voice, a lion's roar, a beating of drums, or any other sound you choose. The sound continues unabated throughout the duration, or you can make discrete sounds at different times before the spell ends.</p><p><strong>Image.</strong> If you create an image of an object—such as a chair, muddy footprints, or a small chest—it must be no larger than a 5-foot Cube. The image can't create sound, light, smell, or any other sensory effect. Physical interaction with the image reveals it to be an illusion, since things can pass through it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "012km9kv01hrdopp",
+        "name": "Mystic Arcanum",
+        "description": "<p>Your patron grants you a magical secret called an arcanum. Choose one level 6 Warlock spell as this arcanum.</p><p>You can cast your arcanum spell once without expending a spell slot, and you must finish a Long Rest before you can cast it in this way again.</p><p>You gain another Warlock spell of your choice that can be cast in this way when you reach Warlock levels 13 (level 7 spell), 15 (level 8 spell), and 17 (level 9 spell). You regain all uses of your Mystic Arcanum when you finish a Long Rest.</p><p>Whenever you gain a Warlock level, you can replace one of your arcanum spells with another Warlock spell of the same level.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "004q4cac00qgq6te",
+        "name": "Otherworldly Leap",
+        "description": "<blockquote><p>Prerequisite: Level 2+ Warlock</p></blockquote><p>You can cast Jump on yourself without expending a spell slot.</p><section id=\"secret-JpQyXOJAkEKVXxff\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature can be used in place of the Jump spell and includes an Active Effect for tracking.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "000h96rc00brjqve",
+        "name": "Pact Magic",
+        "description": "<p>Through occult ceremony, you have formed a pact with a mysterious entity to gain magical powers. The entity is a voice in the shadows—its identity unclear—but its boon to you is concrete: the ability to cast spells. See the rules on spellcasting. The information below details how you use those rules with Warlock spells, which appear in the Warlock spell list.</p><p><strong>Cantrips.</strong> You know two Warlock cantrips of your choice. Eldritch Blast and Prestidigitation are recommended. Whenever you gain a Warlock level, you can replace one of your cantrips from this feature with another Warlock cantrip of your choice.</p><p>When you reach Warlock levels 4 and 10, you learn another Warlock cantrip of your choice, as shown in the Cantrips column of the Warlock Features table.</p><p><strong>Current Max Cantrips Known:</strong> </p><p><strong>Spell Slots.</strong> The Warlock Features table shows how many spell slots you have to cast your Warlock spells of levels 1–5. The table also shows the level of those slots, all of which are the same level. You regain all expended Pact Magic spell slots when you finish a Short or Long Rest.</p><p>For example, when you're a level 5 Warlock, you have two level 3 spell slots. To cast the level 1 spell Witch Bolt, you must spend one of those slots, and you cast it as a level 3 spell.</p><p><strong>Prepared Spells of Level 1+.</strong> You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Warlock spells. Charm Person and Hex are recommended.</p><p><strong>Current Max Prepared Spells:</strong> </p><p>The number of spells on your list increases as you gain Warlock levels, as shown in the Prepared Spells column of the Warlock Features table. Whenever that number increases, choose additional Warlock spells until the number of spells on your list matches the number in the table. The chosen spells must be of a level no higher than what's shown in the table's Slot Level column for your level. When you reach level 6, for example, you learn a new Warlock spell, which can be of levels 1–3.</p><p>If another Warlock feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Warlock spells for you.</p><p><strong>Changing Your Prepared Spells.</strong> Whenever you gain a Warlock level, you can replace one spell on your list with another Warlock spell of an eligible level.</p><p><strong>Spellcasting Ability.</strong> Charisma is the spellcasting ability for your Warlock spells.</p><p><strong>Spellcasting Focus.</strong> You can use an Arcane Focus as a Spellcasting Focus for your Warlock spells.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01wbkqzm01qz9ht8",
+        "name": "Pact of the Chain",
+        "description": "<p>You learn the Find Familiar spell and can cast it as a Magic action without expending a spell slot.</p><p>When you cast the spell, you choose one of the normal forms for your familiar or one of the following special forms: Imp, Pseudodragon, Quasit, Skeleton, Slaad Tadpole, Sphinx of Wonder, Sprite, or Venomous Snake.</p><p>Additionally, when you take the Attack action, you can forgo one of your own attacks to allow your familiar to make one attack of its own with its Reaction.</p><section class=\"secret\" id=\"secret-aKbhLPfPD3R9Y1KL\"><p><strong>Foundry Note</strong></p><p>The <strong>Summon Familiar</strong> activity includes the normal summoning options and the <strong>Summon Familiar (Expanded Options)</strong> activity includes the additional options.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01cd1q73016q083h",
+        "name": "Prestidigitation",
+        "description": "<p>You create a magical effect within range. Choose the effect from the options below. If you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time.</p><p><strong>Sensory Effect.</strong> You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor.</p><p><strong>Fire Play.</strong> You instantaneously light or snuff out a candle, a torch, or a small campfire.</p><p><strong>Clean or Soil.</strong> You instantaneously clean or soil an object no larger than 1 cubic foot.</p><p><strong>Minor Sensation.</strong> You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour.</p><p><strong>Magic Mark.</strong> You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.</p><p><strong>Minor Creation.</strong> You create a nonmagical trinket or an illusory image that can fit in your hand. It lasts until the end of your next turn. A trinket can deal no damage and has no monetary worth.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>10 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00hfpmvs01hm5jm6",
+        "name": "Remove Curse",
+        "description": "<p>At your touch, all curses affecting one creature or object end. If the object is a cursed magic item, its curse remains, but the spell breaks its owner's Attunement to the object so it can be removed or discarded.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00sossft00xmzayb",
+        "name": "Repelling Blast",
+        "description": "<blockquote><p>Prerequisite: Level 2+ Warlock, a Warlock Cantrip That Deals Damage via an Attack Roll</p></blockquote><p>Choose one of your known Warlock cantrips that requires an attack roll. When you hit a Large or smaller creature with that cantrip, you can push the creature up to 10 feet straight away from you.</p><p><strong>Repeatable.</strong> You can gain this invocation more than once. Each time you do so, choose a different eligible cantrip.</p><section class=\"secret\" id=\"secret-5xV7SaKI7sGaeKvq\"><p><strong>Foundry Note</strong></p><p>The <strong>Make Repelling</strong> activity can be used to enchant a cantrip which adds \", Repelling\" as a reminder.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "015t3jp20191pkgc",
+        "name": "Scorching Ray",
+        "description": "<p>You hurl three fiery rays. You can hurl them at one target within range or at several. Make a ranged spell attack for each ray. On a hit, the target takes 2d6 Fire damage.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You create one additional ray for each spell slot level above 2.</p><p>Total Rays</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00q4ot7100qbcz1r",
+        "name": "Sickle",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>lgt</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01eojgd600dayob4",
+        "name": "Stinking Cloud",
+        "description": "<p>You create a 20-foot-radius Sphere of yellow, nauseating gas centered on a point within range. The cloud is &amp;Reference[heavilyobscured]. The cloud lingers in the air for the duration or until a strong wind (such as the one created by <em>Gust of Wind</em>) disperses it.</p><p>Each creature that starts its turn in the Sphere must succeed on a Constitution saving throw or have the &amp;Reference[poisoned apply=false] condition until the end of the current turn. While Poisoned in this way, the creature can't take an action or a Bonus Action.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>90 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0065bj7t01joqelj",
+        "name": "Suggestion",
+        "description": "<p>You suggest a course of activity—described in no more than 25 words—to one creature you can see within range that can hear and understand you. The suggestion must sound achievable and not involve anything that would obviously deal damage to the target or its allies. For example, you could say, \"Fetch the key to the cult's treasure vault, and give the key to me.\" Or you could say, \"Stop fighting, leave this library peacefully, and don't return.\"</p><p>The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration or until you or your allies deal damage to the target. The Charmed target pursues the suggestion to the best of its ability. The suggested activity can continue for the entire duration, but if the suggested activity can be completed in a shorter time, the spell ends for the target upon completing it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>8 hour</td></tr><tr><th>Proprietes</th><td>vocal, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "006ujirp000qygiv",
+        "name": "Tongues",
+        "description": "<p>This spell grants the creature you touch the ability to understand any spoken or signed language that it hears or sees. Moreover, when the target communicates by speaking or signing, any creature that knows at least one language can understand it if that creature can hear the speech or see the signing.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0193ub9j0129hw0l",
+        "name": "Trance",
+        "description": "<p>You don't need to sleep, and magic can't put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0059q78y001g7npc",
+        "name": "Wall of Fire",
+        "description": "<p>You create a wall of fire on a solid surface within range. You can make the wall up to 60 feet long, 20 feet high, and 1 foot thick, or a ringed wall up to 20 feet in diameter, 20 feet high, and 1 foot thick. The wall is opaque and lasts for the duration.</p><p>When the wall appears, each creature in its area makes a Dexterity saving throw, taking 5d8 Fire damage on a failed save or half as much damage on a successful one.</p><p>One side of the wall, selected by you when you cast this spell, deals 5d8 Fire damage to each creature that ends its turn within 10 feet of that side or inside the wall. A creature takes the same damage when it enters the wall for the first time on a turn or ends its turn there. The other side of the wall deals no damage.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The damage increases by 1d8 for each spell slot level above 4.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Degats</th><td>Create Wall: fire; Create Ring: fire; : fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00osz98t00t68rjn"
+}

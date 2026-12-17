@@ -1,0 +1,247 @@
+{
+  "name": "Glabrezu",
+  "type": "npc",
+  "_id": "01r8n8ax01xt3db7",
+  "img": "systems/dnd5e/tokens/fiend/Glabrezu.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "OGPHF4sCVOAi87TU",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Glabrezu",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Glabrezu/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>9</td></tr><tr><th>CA</th><td>17</td></tr><tr><th>PV</th><td>157</td></tr><tr><th>Mouvement</th><td>walk 40</td></tr><tr><th>Caracteristiques</th><td>Force: 20, Dexterite: 15, Constitution: 21, Intelligence: 19, Sagesse: 17, Charisme: 16</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Confusion</strong> (spell): This spell assaults and twists creatures&#39; minds, spawning delusions and provoking uncontrolled action. Each creature in a 10-foot-radius sphere centered on a point you choose within range must succeed on a Wisdom saving throw when you cast this spell or be affected by it. An affected target can&#39;t take reactions and must roll 1d10 at the start of each </li><li><strong>Darkness</strong> (spell): Magical darkness spreads from a point you choose within range to fill a 15-foot-radius sphere for the duration. The darkness spreads around corners. A creature with darkvision can&#39;t see through this darkness, and nonmagical light can&#39;t illuminate it. If the point you choose is on an object you are holding or one that isn&#39;t being worn or carried, the darkness</li><li><strong>Detect Magic</strong> (spell): For the duration, you sense the presence of magic within 30 feet of you. If you sense magic in this way, you can use your action to see a faint aura around any visible creature or object in the area that bears magic, and you learn its school of magic, if any. The spell can penetrate most barriers, but it is blocked by 1 foot of stone, 1 inch of common metal,</li><li><strong>Dispel Magic</strong> (spell): Choose one creature, object, or magical effect within range. Any spell of 3rd level or lower on the target ends. For each spell of 4th level or higher on the target, make an ability check using your spellcasting ability. The DC equals 10 + the spell&#39;s level. On a successful check, the spell ends. Higher Levels. When you cast this spell using a spell slot of </li><li><strong>Fist</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Fly</strong> (spell): You touch a willing creature. The target gains a flying speed of 60 feet for the Duration. When the spell ends, the target falls if it is still aloft, unless it can stop the fall. At Higher Levels. When you cast this spell using a spell slot of 4th level or higher, you can target one additional creature for each slot level above 3rd. Donnees DnD converties T</li><li><strong>Innate Spellcasting</strong> (feat): The glabrezu&#39;s spellcasting ability is Intelligence (spell save DC 16). The glabrezu can innately cast the following spells, requiring no material components: At will: darkness, detect magic, dispel magic 1/day each: confusion, pincers and two with its fists. Alternatively, it makes two attacks with its pincers and casts one spell. Donnees DnD converties Type DnD feat</li><li><strong>Pincer</strong> (weapon):   If the target is a Medium or smaller creature, it is grappled (escape DC 15). The glabrezu has two pincers, each of which can grapple only one target. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes rch</li><li><strong>Power Word Stun</strong> (spell): You speak a word of power that can overwhelm the mind of one creature you can see within range, leaving it dumbfounded. If the target has 150 Hit Points or fewer, it is Stunned. Otherwise, the spell has no effect. The stunned target must make a Constitution saving throw at the end of each of its turns. On a successful save, this stunning effect ends. Donnees</li></ul>",
+    "history": "",
+    "level": 9,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 52,
+        "max": 52
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 60,
+      "dexterite": 45,
+      "endurance": 63,
+      "intelligence": 57,
+      "charisme": 48
+    },
+    "commonSkillValues": {
+      "courir-sauter": 55,
+      "discretion": 40,
+      "intimider": 45,
+      "mentir-convaincre": 45,
+      "perception": 45,
+      "psychologie": 45,
+      "reflexes": 40,
+      "soigner": 45,
+      "survie": 45,
+      "artisanat": 50,
+      "combat-rapproche": 75,
+      "combat-distance": 60
+    },
+    "specialSkills": [
+      {
+        "id": "01ctzezj01i55wpl",
+        "name": "Confusion",
+        "description": "<p>This spell assaults and twists creatures' minds, spawning delusions and provoking uncontrolled action. Each creature in a 10-foot-radius sphere centered on a point you choose within range must succeed on a Wisdom saving throw when you cast this spell or be affected by it.</p>\n<p>An affected target can't take reactions and must roll 1d10 at the start of each of its turns to determine its behavior for that turn.</p>\n<table style=\"height:80px;width:98.835%\">\n<thead>\n<tr style=\"height:16px;text-align:center\">\n<td style=\"width:10.1923%;height:16px\">d10</td>\n<td style=\"width:88.8254%;height:16px\">Behaviour</td>\n</tr>\n</thead>\n<tbody>\n<tr style=\"height:16px\">\n<td style=\"width:10.1923%;height:16px;text-align:center\">1</td>\n<td style=\"width:88.8254%;height:16px\">The creature uses all its movement to move in a random direction. To determine the direction, roll 1d8 and assign a direction to each die face. The creature doesn't take an action this turn.</td>\n</tr>\n<tr style=\"height:16px\">\n<td style=\"width:10.1923%;height:16px;text-align:center\">2-6</td>\n<td style=\"width:88.8254%;height:16px\">The creature doesn't move or take actions this turn.</td>\n</tr>\n<tr style=\"height:16px\">\n<td style=\"width:10.1923%;height:16px;text-align:center\">7-8</td>\n<td style=\"width:88.8254%;height:16px\">The creature uses its action to make a melee attack against a randomly determined creature within its reach. If there is no creature within its reach, the creature does nothing this turn.</td>\n</tr>\n<tr style=\"height:16px\">\n<td style=\"width:10.1923%;height:16px;text-align:center\">9-10</td>\n<td style=\"width:88.8254%;height:16px\">The creature can act and move normally. </td>\n</tr>\n</tbody>\n</table>\n<p><em><strong>At Higher Levels.</strong></em> When you cast this spell using a spell slot of 5th level or higher, the radius of the sphere increases by 5 feet for each slot level above 4th.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>90 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "014pa8i8002xx77i",
+        "name": "Darkness",
+        "description": "<p>Magical darkness spreads from a point you choose within range to fill a 15-foot-radius sphere for the duration. The darkness spreads around corners. A creature with darkvision can't see through this darkness, and nonmagical light can't illuminate it.</p><p>If the point you choose is on an object you are holding or one that isn't being worn or carried, the darkness emanates from the object and moves with it. Completely covering the source of the darkness with an opaque object, such as a bowl or a helm, blocks the darkness.</p><p>If any of this spell's area overlaps with an area of light created by a spell of 2nd level or lower, the spell that created the light is dispelled.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ib9atp01ve285v",
+        "name": "Detect Magic",
+        "description": "<p>For the duration, you sense the presence of magic within 30 feet of you. If you sense magic in this way, you can use your action to see a faint aura around any visible creature or object in the area that bears magic, and you learn its school of magic, if any.</p><p>The spell can penetrate most barriers, but it is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, ritual, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ccgrfu01rsuq78",
+        "name": "Dispel Magic",
+        "description": "<p>Choose one creature, object, or magical effect within range. Any spell of 3rd level or lower on the target ends. For each spell of 4th level or higher on the target, make an ability check using your spellcasting ability. The DC equals 10 + the spell's level. On a successful check, the spell ends.</p><p><strong>Higher Levels.</strong> When you cast this spell using a spell slot of 4th level or higher, you automatically end the effects of a spell on the target if the spell's level is equal to or less than the level of the spell slot you used.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0172fxvh00yj0ejn",
+        "name": "Fist",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 75
+      },
+      {
+        "id": "00j07hbu01qg000g",
+        "name": "Fly",
+        "description": "<p>You touch a willing creature. The target gains a flying speed of 60 feet for the Duration. When the spell ends, the target falls if it is still aloft, unless it can stop the fall.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 4th level or higher, you can target one additional creature for each slot level above 3rd.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00sn1p7y009ya3fw",
+        "name": "Innate Spellcasting",
+        "description": "<p>The glabrezu's spellcasting ability is Intelligence (spell save DC 16). The glabrezu can innately cast the following spells, requiring no material components:</p>\n<p>At will: darkness, detect magic, dispel magic</p>\n<p>1/day each: confusion, fly, power word stun</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01gdhcpm00um50uc",
+        "name": "Magic Resistance",
+        "description": "<p>The glabrezu has advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00qgn1mn00mjx741",
+        "name": "Multiattack",
+        "description": "<p>The glabrezu makes four attacks: two with its pincers and two with its fists. Alternatively, it makes two attacks with its pincers and casts one spell.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "006a9t1q01lak6wg",
+        "name": "Pincer",
+        "description": "<p>  </p><p>If the target is a Medium or smaller creature, it is grappled (escape DC 15). The glabrezu has two pincers, each of which can grapple only one target.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 75
+      },
+      {
+        "id": "00voi6dy001rb8m0",
+        "name": "Power Word Stun",
+        "description": "<p>You speak a word of power that can overwhelm the mind of one creature you can see within range, leaving it dumbfounded. If the target has 150 Hit Points or fewer, it is Stunned. Otherwise, the spell has no effect.</p><p>The stunned target must make a Constitution saving throw at the end of each of its turns. On a successful save, this stunning effect ends.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>8</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01r8n8ax01xt3db7"
+}

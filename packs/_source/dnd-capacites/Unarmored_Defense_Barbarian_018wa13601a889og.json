@@ -1,0 +1,44 @@
+{
+  "name": "Unarmored Defense (Barbarian)",
+  "type": "equipment",
+  "_id": "018wa13601a889og",
+  "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classfeatures",
+      "sourceLabel": "Class & Subclass Features (SRD)",
+      "sourceId": "SZbsNbaxFFGwBpNK",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>While you are not wearing any armor, your Armor Class equals 10 + your Dexterity modifier + your Constitution modifier. You can use a shield and still gain this benefit.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Class &amp; Subclass Features (SRD)</td></tr><tr><th>ID source</th><td>SZbsNbaxFFGwBpNK</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>unarmored-defense-barbarian</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!018wa13601a889og"
+}

@@ -1,0 +1,107 @@
+{
+  "name": "Gnomish Lineage",
+  "_id": "00iglfl7008pejg9",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": null,
+  "sort": 150000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "phbGnomishLineag",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "<p>You are part of a lineage that grants you supernatural abilities.</p>",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/species/gnome-forest.webp",
+      "_id": "AIWT6lRqac4IYvnv",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "AIWT6lRqac4IYvnv",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Gnome, Forest",
+      "documentUuid": "Compendium.dnd5e.origins24.Item.phbspForestGnome",
+      "description": "",
+      "_key": "!tables.results!00iglfl7008pejg9.AIWT6lRqac4IYvnv"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/species/gnome-rock.webp",
+      "_id": "tErs3uTFNYKl3gAu",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "tErs3uTFNYKl3gAu",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Gnome, Rock",
+      "documentUuid": "Compendium.dnd5e.origins24.Item.phbspRockGnome00",
+      "description": "",
+      "_key": "!tables.results!00iglfl7008pejg9.tErs3uTFNYKl3gAu"
+    }
+  ],
+  "formula": "1d2",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!00iglfl7008pejg9"
+}

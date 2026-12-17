@@ -1,0 +1,46 @@
+{
+  "name": "Case, Map or Scroll",
+  "type": "equipment",
+  "_id": "01r3x6n6016b9cz8",
+  "img": "icons/containers/bags/case-leather-tan.webp",
+  "folder": "do0cZuzren68K4Tu",
+  "sort": 800000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbagCaseMaporSc",
+      "sourceType": "container"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Contenant DnD",
+    "description": "<p>A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>container</td></tr><tr><th>Poids</th><td>1 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "1 gp",
+    "prices": {
+      "gp": 1
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbagCaseMaporSc</td></tr><tr><th>Type source</th><td>container</td></tr><tr><th>Identifiant DnD</th><td>case-map-or-scroll</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01r3x6n6016b9cz8"
+}

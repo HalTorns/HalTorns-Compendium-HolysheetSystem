@@ -1,0 +1,46 @@
+{
+  "name": "Cloak of Arachnida",
+  "type": "equipment",
+  "_id": "001ww9sd00gitkij",
+  "img": "icons/equipment/back/mantle-collared-black.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 7500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgCloakOfArachn",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<div><p><em>Wondrous Item, Very Rare (Requires Attunement)</em></p></div><p>This fine garment is made of black silk interwoven with faint, silvery threads. While wearing it, you gain the following benefits.</p><p><strong>Poison Resistance.</strong> You have Resistance to Poison damage.</p><p><strong>Spider Climb.</strong> You have a Climb Speed equal to your Speed and can move up, down, and across vertical surfaces and along ceilings, while leaving your hands free.</p><p><strong>Spider Walk.</strong> You can't be caught in webs of any sort and can move through webs as if they were Difficult Terrain.</p><p><strong>Web.</strong> You can cast <em>Web</em> (save DC 13). The web created by the spell fills twice its normal area. Once used, this property can't be used again until the next dawn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "40000 gp",
+    "prices": {
+      "gp": 40000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgCloakOfArachn</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>cloak-of-arachnida</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!001ww9sd00gitkij"
+}

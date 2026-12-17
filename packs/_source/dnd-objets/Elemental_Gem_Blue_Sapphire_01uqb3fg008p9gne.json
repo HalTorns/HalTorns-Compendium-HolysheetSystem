@@ -1,0 +1,46 @@
+{
+  "name": "Elemental Gem (Blue Sapphire)",
+  "type": "equipment",
+  "_id": "01uqb3fg008p9gne",
+  "img": "icons/commodities/gems/gem-rough-rose-teal.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgBlueElemental",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p><em>See: dmgElementalGem0</em></p><p>This gem contains a mote of elemental energy. When you take a Utilize action to break the gem, an Air Elemental is summoned, and the gem ceases to be magical. The elemental appears in an unoccupied space as close to the broken gem as possible, understands your languages, obeys your commands, and takes its turn immediately after you on your Initiative count. The elemental disappears after 1 hour, when it dies, or when you dismiss it as a Bonus Action.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Rareté</th><td>uncommon</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "400 gp",
+    "prices": {
+      "gp": 400
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgBlueElemental</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>blue-elemental-gem</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01uqb3fg008p9gne"
+}

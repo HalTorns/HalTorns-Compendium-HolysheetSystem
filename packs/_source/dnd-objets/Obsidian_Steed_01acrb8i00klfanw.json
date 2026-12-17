@@ -1,0 +1,46 @@
+{
+  "name": "Obsidian Steed",
+  "type": "equipment",
+  "_id": "01acrb8i00klfanw",
+  "img": "icons/commodities/bones/hooves-cloven-brown.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 106250,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgFwpObsidianSt",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>See Figurine of Wondrous Power</em></p><p>This polished obsidian horse can become a <strong>Nightmare</strong> for up to 24 hours. The nightmare fights only to defend itself. Once it has been used, it can't be used again until 5 days have passed.</p><p>The figurine has a 10 percent chance each time you use it to ignore your orders, including a command to revert to figurine form. If you mount the nightmare while it is ignoring your orders, you and the nightmare are instantly transported to a random location on the plane of Hades, where the nightmare reverts to figurine form.</p><section class=\"secret\" id=\"secret-OH9v7OxKinHyCnIQ\"><p><strong>Foundry Note</strong></p><p>This item's limited uses represent the 5 days required before the figurine can be used again.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "40000 gp",
+    "prices": {
+      "gp": 40000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgFwpObsidianSt</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>obsidian-steed-very-rare</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01acrb8i00klfanw"
+}

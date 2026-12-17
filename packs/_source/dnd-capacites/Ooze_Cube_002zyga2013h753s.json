@@ -1,0 +1,44 @@
+{
+  "name": "Ooze Cube",
+  "type": "equipment",
+  "_id": "002zyga2013h753s",
+  "img": "icons/commodities/materials/glass-cube.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 9300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmOozeCube000000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The monster fills its entire space and is transparent. Other creatures can enter that space, but a creature that does so is subjected to the monster's Engulf and has Disadvantage on the saving throw.</p><p class=\"feature\">Creatures inside the monster have &amp;Reference[Total Cover], and the monster can hold one Large creature or up to four Medium or Small creatures inside itself at a time.</p><p class=\"feature\">As an action, a creature within   of the monster can pull a creature or an object out of the monster by succeeding on a , and the puller takes  damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Puller Damage: acid</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmOozeCube000000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>ooze-cube</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!002zyga2013h753s"
+}

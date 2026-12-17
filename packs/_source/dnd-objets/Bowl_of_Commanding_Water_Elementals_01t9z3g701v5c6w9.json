@@ -1,0 +1,46 @@
+{
+  "name": "Bowl of Commanding Water Elementals",
+  "type": "equipment",
+  "_id": "01t9z3g701v5c6w9",
+  "img": "icons/commodities/materials/bowl-liquid-white.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 9200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "rRMaaGZ7qbzqMvoI",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p><em>Wondrous item</em></p>\n<p>While this bowl is filled with water, you can use an action to speak the bowl's command word and summon a <em>Water Elemental</em>, as if you had cast the <em>Conjure Elemental</em> spell. The bowl can't be used this way again until the next dawn.</p>\n<p>The bowl is about 1 foot in diameter and half as deep. It weighs 3 pounds and holds about 3 gallons.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Rareté</th><td>rare</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "4000 gp",
+    "prices": {
+      "gp": 4000
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>rRMaaGZ7qbzqMvoI</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>bowl-of-commanding-water-elementals</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01t9z3g701v5c6w9"
+}

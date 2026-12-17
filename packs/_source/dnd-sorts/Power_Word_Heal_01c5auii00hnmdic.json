@@ -1,0 +1,44 @@
+{
+  "name": "Power Word Heal",
+  "type": "equipment",
+  "_id": "01c5auii00hnmdic",
+  "img": "icons/magic/life/heart-red-blue.webp",
+  "folder": "UpkDyr7OSJoRu1XX",
+  "sort": 103125,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "spells24",
+      "sourceLabel": "Spells",
+      "sourceId": "phbsplPowerWordH",
+      "sourceType": "spell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sort DnD",
+    "description": "<p>A wave of healing energy washes over one creature you can see within range. The target regains all its Hit Points. If the creature has the &amp;Reference[Charmed], &amp;Reference[Frightened], &amp;Reference[Paralyzed], &amp;Reference[Poisoned], or &amp;Reference[Stunned] condition, the condition ends. If the creature has the &amp;Reference[Prone] condition, it can use its Reaction to stand up.</p><section id=\"secret-TZTRxIEOucKFdjFi\" class=\"secret\"><p>Foundry Note</p><p>The <strong>Heal Fully</strong> activity is configured to heal 1,000 Hit Points such that any single creature can be healed fully.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>9</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Spells</td></tr><tr><th>ID source</th><td>phbsplPowerWordH</td></tr><tr><th>Type source</th><td>spell</td></tr><tr><th>Identifiant DnD</th><td>power-word-heal</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01c5auii00hnmdic"
+}

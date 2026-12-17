@@ -1,0 +1,46 @@
+{
+  "name": "Robe of Useful Items",
+  "type": "equipment",
+  "_id": "00au4hl701u5q6d9",
+  "img": "icons/equipment/back/cloak-simple-tan.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "2ksm2KXCY3vBHTAx",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>Wondrous item</em></p><p>This robe has cloth patches of various shapes and colors covering it. While wearing the robe, you can use an action to detach one of the patches, causing it to become the object or creature it represents. Once the last patch is removed, the robe becomes an ordinary garment.</p><p>The robe has the following patches:</p><ul><li>x2 Dagger patches</li><li>x2 Bullseye lantern (filled and lit) patches</li><li>x2 Steel mirror patches</li><li>x2 10-foot pole patches</li><li>x2 Hempen rope (50 feet, coiled) patches</li><li>x2 Sack patches</li></ul><p>In addition, the robe has 4d4 other patches. The GM chooses the patches or determines them randomly from the Robe of Useful Items table.</p><section class=\"secret foundry-note\" id=\"secret-ueOtjenZ1TpxHOhG\"><p><strong>Foundry Note</strong></p><p>It is recommended to delete items here as necessary to track patches left.</p><p>The price guide has been calculated at 5 x item for the maximum number of items possible. Please adjust as necessary to reflect the number of patches and the DM's world economy.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>uncommon</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "400 gp",
+    "prices": {
+      "gp": 400
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>2ksm2KXCY3vBHTAx</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>robe-of-useful-items</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00au4hl701u5q6d9"
+}

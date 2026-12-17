@@ -1,0 +1,44 @@
+{
+  "name": "Transport via Plants",
+  "type": "equipment",
+  "_id": "00j9i5aj010fi6m1",
+  "img": "icons/magic/nature/leaf-glow-maple-teal.webp",
+  "folder": "oCLrZ3aWZkSBvrjn",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "spells",
+      "sourceLabel": "Spells (SRD)",
+      "sourceId": "s7nXgot5gGZVcMrv",
+      "sourceType": "spell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sort DnD",
+    "description": "<p>This spell creates a magical link between a Large or larger inanimate plant within range and another plant, at any distance, on the same plane of existence. You must have seen or touched the destination plant at least once before. For the Duration, any creature can step into the target plant and exit from the destination plant by using 5 feet of Movement.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>6</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>10 ft</td></tr><tr><th>Duree</th><td>1 round</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Spells (SRD)</td></tr><tr><th>ID source</th><td>s7nXgot5gGZVcMrv</td></tr><tr><th>Type source</th><td>spell</td></tr><tr><th>Identifiant DnD</th><td>transport-via-plants</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00j9i5aj010fi6m1"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Destroy Metal",
+  "type": "equipment",
+  "_id": "01ggcpmt01ooswi3",
+  "img": "icons/tools/smithing/furnace-fire-metal-orange.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 5900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmDestroyMetal00",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The monster  within  feet of itself  The touch destroys a -  of the </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmDestroyMetal00</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>destroy-metal</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01ggcpmt01ooswi3"
+}

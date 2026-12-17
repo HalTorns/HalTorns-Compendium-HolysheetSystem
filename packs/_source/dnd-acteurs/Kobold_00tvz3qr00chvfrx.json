@@ -1,0 +1,205 @@
+{
+  "name": "Kobold",
+  "type": "npc",
+  "_id": "00tvz3qr00chvfrx",
+  "img": "systems/dnd5e/tokens/humanoid/Kobold.webp",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "5ngbctIMeEnuC1p1",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Kobold",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Kobold/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 60,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0.125</td></tr><tr><th>CA</th><td>12</td></tr><tr><th>PV</th><td>5</td></tr><tr><th>Mouvement</th><td>walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 7, Dexterite: 15, Constitution: 9, Intelligence: 8, Sagesse: 7, Charisme: 8</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Dagger</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 1 lb Proprietes fin, lgt</li><li><strong>Pack Tactics</strong> (feat): The kobold has advantage on an attack roll against a creature if at least one of the kobold&#39;s allies is within 5 ft. of the creature and the ally isn&#39;t incapacitated. Donnees DnD converties Type DnD feat</li><li><strong>Sling</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 30 ft Poids 0 lb Proprietes amm</li><li><strong>Sunlight Sensitivity</strong> (feat): While in sunlight, the kobold has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 0,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 1
+      }
+    },
+    "aptitudeValues": {
+      "force": 21,
+      "dexterite": 45,
+      "endurance": 27,
+      "intelligence": 24,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 20,
+      "discretion": 40,
+      "intimider": 25,
+      "mentir-convaincre": 25,
+      "perception": 20,
+      "psychologie": 20,
+      "reflexes": 40,
+      "soigner": 20,
+      "survie": 20,
+      "artisanat": 25,
+      "combat-rapproche": 50,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "00h8xr7v003s4ll1",
+        "name": "Dagger",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01bmss4k01k21oxe",
+        "name": "Pack Tactics",
+        "description": "<p>The kobold has advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 ft. of the creature and the ally isn't incapacitated.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01v87g1u00dcv1a4",
+        "name": "Sling",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>amm</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "003rcjt500a4zjvf",
+        "name": "Sunlight Sensitivity",
+        "description": "<p>While in sunlight, the kobold has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00tvz3qr00chvfrx"
+}

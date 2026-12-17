@@ -1,0 +1,193 @@
+{
+  "name": "Lemure",
+  "type": "npc",
+  "_id": "004whc47015y5oph",
+  "img": "systems/dnd5e/tokens/fiend/Lemure.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 203125,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmLemure00000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Lemure",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Lemure/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1.5,
+      "scaleY": 1.5,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Actors",
+    "description": "<h1>Lemures</h1><p></p><h2>Lemure</h2><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0</td></tr><tr><th>CA</th><td>9</td></tr><tr><th>PV</th><td>9</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 5, Constitution: 11, Intelligence: 1, Sagesse: 11, Charisme: 3</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Hellish Restoration</strong> (feat): If the monster dies in the Nine Hells, it revives with all its Hit Points in 1d10 days unless it is killed by a creature under the effects of a Bless spell or its remains are sprinkled with Holy Water. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Vile Slime</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li></ul>",
+    "history": "<h1>Lemures</h1><p></p><h2>Lemure</h2><p></p>",
+    "level": 0,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 15,
+      "endurance": 33,
+      "intelligence": 33,
+      "charisme": 9
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 15,
+      "intimider": 10,
+      "mentir-convaincre": 10,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 15,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 5,
+      "combat-rapproche": 40,
+      "combat-distance": 25
+    },
+    "specialSkills": [
+      {
+        "id": "00pr4bs701yest51",
+        "name": "Hellish Restoration",
+        "description": "<p class=\"feature\">If the monster dies in the Nine Hells, it revives with all its Hit Points in 1d10 days unless it is killed by a creature under the effects of a <em>Bless</em> spell or its remains are sprinkled with Holy Water.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00yehx7800sjc8xy",
+        "name": "Vile Slime",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 40
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!004whc47015y5oph"
+}

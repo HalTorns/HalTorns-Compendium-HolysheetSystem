@@ -1,0 +1,46 @@
+{
+  "name": "Efficient Quiver",
+  "type": "equipment",
+  "_id": "01ek38ta00k4gckk",
+  "img": "icons/containers/ammunition/arrows-quiver-brown-grey.webp",
+  "folder": "do0cZuzren68K4Tu",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgQuiverOfEhlon",
+      "sourceType": "container"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Contenant DnD",
+    "description": "<p><em>Wondrous Item, Uncommon</em></p><p>Each of the quiver's three compartments connects to an extradimensional space that allows the quiver to hold numerous items while never weighing more than 2 pounds. The shortest compartment can hold up to 60 Arrows, Bolts, or similar objects. The midsize compartment holds up to 18 Javelins or similar objects. The longest compartment holds up to 6 long objects, such as bows, Quarterstaffs, or Spears.</p><p>You can draw any item the quiver contains as if doing so from a regular quiver or scabbard.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>container</td></tr><tr><th>Rareté</th><td>uncommon</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>mgc, weightlessContents</td></tr></table>",
+    "quantity": 1,
+    "price": "400 gp",
+    "prices": {
+      "gp": 400
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgQuiverOfEhlon</td></tr><tr><th>Type source</th><td>container</td></tr><tr><th>Identifiant DnD</th><td>efficient-quiver</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01ek38ta00k4gckk"
+}

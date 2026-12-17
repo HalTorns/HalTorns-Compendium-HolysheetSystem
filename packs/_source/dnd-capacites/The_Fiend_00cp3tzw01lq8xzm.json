@@ -1,0 +1,44 @@
+{
+  "name": "The Fiend",
+  "type": "equipment",
+  "_id": "00cp3tzw01lq8xzm",
+  "img": "icons/magic/control/fear-fright-monster-grin-red-orange.webp",
+  "folder": "t1OGMmjxWkI9X7H6",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "subclasses",
+      "sourceLabel": "Subclasses (SRD)",
+      "sourceId": "WPFVBg589uI8iOMH",
+      "sourceType": "subclass"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sous-classe DnD",
+    "description": "<p>You have made a pact with a fiend from the lower planes of existence, a being whose aims are evil, even if you strive against those aims. Such beings desire the corruption or destruction of all things, ultimately including you. Fiends powerful enough to forge a pact include demon lords such as Demogorgon, Orcus, Fraz'Urb-luu, and Baphomet; archdevils such as Asmodeus, Dispater, Mephistopheles, and Belial; pit fiends and balors that are especially mighty; and ultroloths and other lords of the yugoloths.</p><h4>Expanded Spell List</h4><p>The Fiend lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you.</p><table><caption>Fiend Expanded Spells</caption><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tbody><tr><td>1st</td><td>Burning Hands, Command</td></tr><tr><td>2nd</td><td>Blindness/Deafness, Scorching Ray</td></tr><tr><td>3rd</td><td>Fireball, Stinking Cloud</td></tr><tr><td>4th</td><td>Fire Shield, Wall of Fire</td></tr><tr><td>5th</td><td>Flame Strike, Hallow</td></tr></tbody></table>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>subclass</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Subclasses (SRD)</td></tr><tr><th>ID source</th><td>WPFVBg589uI8iOMH</td></tr><tr><th>Type source</th><td>subclass</td></tr><tr><th>Identifiant DnD</th><td>the-fiend</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00cp3tzw01lq8xzm"
+}

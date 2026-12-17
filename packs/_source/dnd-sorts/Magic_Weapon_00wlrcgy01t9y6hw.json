@@ -1,0 +1,44 @@
+{
+  "name": "Magic Weapon",
+  "type": "equipment",
+  "_id": "00wlrcgy01t9y6hw",
+  "img": "icons/skills/melee/sword-engraved-glow-purple.webp",
+  "folder": "UpkDyr7OSJoRu1XX",
+  "sort": 2000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "spells24",
+      "sourceLabel": "Spells",
+      "sourceId": "phbsplMagicWeapo",
+      "sourceType": "spell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sort DnD",
+    "description": "<p>You touch a nonmagical weapon. Until the spell ends, that weapon becomes a magic weapon with a +1 bonus to attack rolls and damage rolls. The spell ends early if you cast it again.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The bonus increases to +2 with a level 3–5 spell slot. The bonus increases to +3 with a level 6+ spell slot.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>bonus</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Spells</td></tr><tr><th>ID source</th><td>phbsplMagicWeapo</td></tr><tr><th>Type source</th><td>spell</td></tr><tr><th>Identifiant DnD</th><td>magic-weapon</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00wlrcgy01t9y6hw"
+}

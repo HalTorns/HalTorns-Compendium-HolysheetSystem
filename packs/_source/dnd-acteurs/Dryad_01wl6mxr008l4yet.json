@@ -1,0 +1,253 @@
+{
+  "name": "Dryad",
+  "type": "npc",
+  "_id": "01wl6mxr008l4yet",
+  "img": "systems/dnd5e/tokens/fey/Dryad.webp",
+  "folder": "01nnmfnd00ojyp9v",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmDryad000000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Dryad",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Dryad/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "fey",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>1</td></tr><tr><th>CA</th><td>16</td></tr><tr><th>PV</th><td>22</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 12, Constitution: 11, Intelligence: 14, Sagesse: 15, Charisme: 18</td></tr><tr><th>Competences</th><td>Perception: 1, Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Animal Friendship</strong> (spell): Target a Beast that you can see within range. The target must succeed on a Wisdom saving throw or have the &amp;amp;Reference[charmed apply=false] condition for the duration. If you or one of your allies deals damage to the target, the spells ends. Using a Higher-Level Spell Slot. You can target one additional Beast for each spell slot level above 1. Donnees DnD</li><li><strong>Charm Monster</strong> (spell): One creature you can see within range makes a Wisdom saving throw. It does so with Advantage if you or your allies are fighting it. On a failed save, the target has the &amp;amp;Reference[Charmed apply=false] condition until the spell ends or until you or your allies damage it. The Charmed creature is Friendly to you. When the spell ends, the target knows it was</li><li><strong>Druidcraft</strong> (spell): Whispering to the spirits of nature, you create one of the following effects within range. Weather Sensor. You create a Tiny, harmless sensory effect that predicts what the weather will be at your location for the next 24 hours. The effect might manifest as a golden orb for clear skies, a cloud for rain, falling snowflakes for snow, and so on. This effect pe</li><li><strong>Entangle</strong> (spell): Grasping plants sprout from the ground in a 20-foot square within range. For the duration, these plants turn the ground in the area into &amp;amp;Reference[difficultterrain]. They disappear when the spell ends. Each creature (other than you) in the area when you cast the spell must succeed on a Strength saving throw or have the &amp;amp;Reference[restrained apply=fa</li><li><strong>Magic Resistance</strong> (feat): The monster has Advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes one  or  attack, and it can use Spellcasting to cast  Donnees DnD converties Type DnD feat</li><li><strong>Pass without Trace</strong> (spell): You radiate a concealing aura in a 30-foot Emanation for the duration. While in the aura, you and each creature you choose have a +10 bonus to  checks and leave no tracks. Donnees DnD converties Type DnD spell Niveau 2 Ecole abj Activation action Portee self Duree 1 hour Proprietes vocal, somatic, material, concentration</li><li><strong>Speak with Beasts and Plants</strong> (feat): The monster can communicate with Beasts and Plants as if they shared a language. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Spellcasting</strong> (feat): The monster casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC ): At Will: Animal Friendship , Charm Monster (</li><li><strong>Thorn Burst</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 60 ft Poids 0 lb</li><li><strong>Tree Stride</strong> (feat): If within  feet of a , the monster teleports to an unoccupied space within  feet of a second  that is within 60 feet of the</li><li><strong>Vine Lash</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li></ul>",
+    "history": "",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 7,
+        "max": 7
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 36,
+      "endurance": 33,
+      "intelligence": 45,
+      "charisme": 54
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 55,
+      "intimider": 50,
+      "mentir-convaincre": 50,
+      "perception": 50,
+      "psychologie": 40,
+      "reflexes": 35,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 40,
+      "combat-rapproche": 45,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "0172ygyj0148h99h",
+        "name": "Animal Friendship",
+        "description": "<p>Target a Beast that you can see within range. The target must succeed on a Wisdom saving throw or have the &amp;Reference[charmed apply=false] condition for the duration. If you or one of your allies deals damage to the target, the spells ends.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional Beast for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>24 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00wbfp7m01q038q4",
+        "name": "Charm Monster",
+        "description": "<p>One creature you can see within range makes a Wisdom saving throw. It does so with Advantage if you or your allies are fighting it. On a failed save, the target has the &amp;Reference[Charmed apply=false] condition until the spell ends or until you or your allies damage it. The Charmed creature is Friendly to you. When the spell ends, the target knows it was Charmed by you.</p><p><strong>Using a Higher-Level Spell Slot.</strong>You can target one additional creature for each spell slot level above 4.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0167639v017e8fot",
+        "name": "Druidcraft",
+        "description": "<p>Whispering to the spirits of nature, you create one of the following effects within range.</p><p><strong>Weather Sensor.</strong> You create a Tiny, harmless sensory effect that predicts what the weather will be at your location for the next 24 hours. The effect might manifest as a golden orb for clear skies, a cloud for rain, falling snowflakes for snow, and so on. This effect persists for 1 round.</p><p><strong>Bloom.</strong> You instantly make a flower blossom, a seed pod open, or a leaf bud bloom.</p><p><strong>Sensory Effect.</strong> You create a harmless sensory effect, such as falling leaves, spectral dancing fairies, a gentle breeze, the sound of an animal, or the faint odor of skunk. The effect must fit in a 5-foot Cube.</p><p><strong>Fire Play.</strong> You light or snuff out a candle, a torch, or a campfire.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0074hvp900ue6za7",
+        "name": "Entangle",
+        "description": "<p>Grasping plants sprout from the ground in a 20-foot square within range. For the duration, these plants turn the ground in the area into &amp;Reference[difficultterrain]. They disappear when the spell ends.</p><p>Each creature (other than you) in the area when you cast the spell must succeed on a Strength saving throw or have the &amp;Reference[restrained apply=false] condition until the spell ends. A Restrained creature can take an action to make a  check against your spell save DC. On a success, it frees itself from the grasping plants and is no longer Restrained by them.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>90 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01uczlix00y8ehp3",
+        "name": "Magic Resistance",
+        "description": "<p>The monster has Advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes one  or  attack, and it can use Spellcasting to cast </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "004eewkk01n3ureq",
+        "name": "Pass without Trace",
+        "description": "<p>You radiate a concealing aura in a 30-foot Emanation for the duration. While in the aura, you and each creature you choose have a +10 bonus to  checks and leave no tracks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "011y58x7007lna4x",
+        "name": "Speak with Beasts and Plants",
+        "description": "<p class=\"feature\">The monster can communicate with Beasts and Plants as if they shared a language.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "017rciu5004ig1ln",
+        "name": "Spellcasting",
+        "description": "<p class=\"feature\">The monster casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC ):</p><p class=\"feature-trait\"><strong>At Will:</strong> <em>Animal Friendship</em>, <em>Charm Monster</em> (lasts 24 hours; ends early if the dryad casts the spell again), <em>Druidcraft</em></p><p class=\"feature-trait\"><strong>1/Day Each:</strong> <em>Entangle</em>, <em>Pass without Trace</em></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00nufnvn01tkv24t",
+        "name": "Thorn Burst",
+        "description": "<p class=\"feature\"> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 45
+      },
+      {
+        "id": "00w9vevn00g2th01",
+        "name": "Tree Stride",
+        "description": "<p>If within  feet of a , the monster teleports to an unoccupied space within  feet of a second  that is within 60 feet of the previous tree.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00awwxze0107yqjk",
+        "name": "Vine Lash",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 45
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fees",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01wl6mxr008l4yet"
+}

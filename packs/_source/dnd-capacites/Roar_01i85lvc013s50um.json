@@ -1,0 +1,44 @@
+{
+  "name": "Roar",
+  "type": "equipment",
+  "_id": "01i85lvc013s50um",
+  "img": "icons/creatures/abilities/lion-roar-yellow.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 18700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmRoar0000000000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The sphinx emits a magical roar. Whenever it roars, the roar has a different effect, as detailed below (the sequence resets when it takes a Long Rest):</p><p class=\"feature-trait\"><strong>First Roar.</strong> <em>Wisdom Saving Throw:</em> DC , each enemy in a -foot Emanation originating from the monster. <em>Failure:</em> The target has the &amp;Reference[Frightened apply=false] condition for  </p><p class=\"feature-trait\"><strong>Second Roar.</strong> <em>Wisdom Saving Throw:</em> DC , each  in a -foot Emanation originating from the monster. <em>Failure:</em> The target has the &amp;Reference[Paralyzed apply=false] condition, and it repeats the save at the end of each of its turns, ending the effect on itself on a success. After  , it succeeds automatically.</p><p class=\"feature-trait\"><strong>Third Roar.</strong> <em>Constitution Saving Throw:</em> DC , each  in a -foot Emanation originating from the monster. <em>Failure:</em>  damage, and the target has the &amp;Reference[Prone apply=false] condition. <em>Success:</em>  damage only.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Third Roar: Save: thunder</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmRoar0000000000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>roar</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01i85lvc013s50um"
+}

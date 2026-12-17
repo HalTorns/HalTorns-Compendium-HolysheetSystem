@@ -1,0 +1,205 @@
+{
+  "name": "Gladiator",
+  "type": "npc",
+  "_id": "00pl8ijw000jkzai",
+  "img": "systems/dnd5e/tokens/thumbs/humanoid/Gladiator.webp",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmGladiator00000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Gladiator",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Gladiator/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 3,
+      "scaleY": 3,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>5</td></tr><tr><th>CA</th><td>16</td></tr><tr><th>PV</th><td>112</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 15, Constitution: 16, Intelligence: 10, Sagesse: 12, Charisme: 15</td></tr><tr><th>Competences</th><td>Athletisme: 2, Representation: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Multiattack</strong> (feat): The monster makes three  attacks. It can replace one attack with a use of  Donnees DnD converties Type DnD feat</li><li><strong>Parry</strong> (feat): Trigger: The monster is  Response: The monster adds  to its AC against that attack, possibly causing it to miss. Donnees DnD converties Type DnD feat</li><li><strong>Shield</strong> (equipment): You gain the Armor Class benefit of a Shield only if you have training with it. Donnees DnD converties Type DnD equipment Poids 6 lb Proprietes gear</li><li><strong>Shield Bash</strong> (feat): Strength Saving Throw: DC , one  within   that the monster can see. Failure:  damage. If the target is a M</li><li><strong>Spear</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 20 ft Poids 3 lb Proprietes thr, ver, gear</li><li><strong>Studded Leather Armor</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 13 lb Proprietes gear</li></ul>",
+    "history": "",
+    "level": 5,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 37,
+        "max": 37
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 45,
+      "endurance": 48,
+      "intelligence": 36,
+      "charisme": 45
+    },
+    "commonSkillValues": {
+      "courir-sauter": 80,
+      "discretion": 40,
+      "intimider": 40,
+      "mentir-convaincre": 40,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 40,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 30,
+      "combat-rapproche": 65,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes three  attacks. It can replace one attack with a use of </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ml5bf000qahzpq",
+        "name": "Parry",
+        "description": "<p><em>Trigger:</em> The monster is  <em>Response:</em> The monster adds  to its AC against that attack, possibly causing it to miss.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "011w04zl00t3m82f",
+        "name": "Shield Bash",
+        "description": "<p class=\"feature\"><em>Strength Saving Throw:</em> DC , one  within   that the monster can see.</p><p><em>Failure:</em>  damage. If the target is a Medium or smaller creature, it has the &amp;Reference[Prone apply=false] condition.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: bludgeoning</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01v5z728012t67la",
+        "name": "Spear",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>thr, ver, gear</td></tr></table>",
+        "value": 55
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00pl8ijw000jkzai"
+}

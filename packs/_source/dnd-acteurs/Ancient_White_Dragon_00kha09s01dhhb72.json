@@ -1,0 +1,232 @@
+{
+  "name": "Ancient White Dragon",
+  "type": "npc",
+  "_id": "00kha09s01dhhb72",
+  "img": "systems/dnd5e/tokens/thumbs/dragon/WhiteDragonAncient.webp",
+  "folder": "018rkh6w00d9k2qa",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmAncientWhiteDr",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Ancient White Dragon",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 13,
+    "height": 13,
+    "texture": {
+      "src": "systems/dnd5e/tokens/dragon/WhiteDragonAncient.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 3,
+      "scaleY": 3,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 4
+  },
+  "system": {
+    "archetype": "dragon",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>20</td></tr><tr><th>CA</th><td>20</td></tr><tr><th>PV</th><td>333</td></tr><tr><th>Caracteristiques</th><td>Force: 26, Dexterite: 10, Constitution: 26, Intelligence: 10, Sagesse: 13, Charisme: 18</td></tr><tr><th>Competences</th><td>Perception: 2, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Cold Breath</strong> (feat): Constitution Saving Throw: DC , each  in a -foot Cone. Failure:  damage. Success: Half damage. Donnees DnD converties Type DnD feat Degats : cold</li><li><strong>Fear</strong> (spell): Each creature in a 30-foot Cone must succeed on a Wisdom saving throw or drop whatever it is holding and have the &amp;amp;Reference[frightened apply=false] condition for the duration. A Frightened creature takes the &amp;amp;Reference[dash] action and moves away from you by the safest route on each of its turns unless there is nowhere to move. If the creature ends </li><li><strong>Freezing Burst</strong> (feat): Constitution Saving Throw: DC , each  in a -foot-radius Sphere centered on a point the monster can see within  feet. </li><li><strong>Frightful Presence</strong> (feat): The monster casts Fear , requiring no Material components and using Charisma as the spellcasting ability (spell save DC ). The monster can&#39;t take this action again until the start of its next turn. Donnees DnD convert</li><li><strong>Ice Walk</strong> (feat): The monster can move across and climb icy surfaces without needing to make an ability check. Additionally, &amp;amp;Reference[Difficult Terrain] composed of ice or snow doesn&#39;t cost it extra movement. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Legendary Resistance</strong> (feat): If the monster fails a saving throw, it can choose to succeed instead. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes three  attacks. Donnees DnD converties Type DnD feat</li><li><strong>Pounce</strong> (feat): The monster moves up to half its Speed, and it makes one  attack. Donnees DnD converties Type DnD feat</li><li><strong>Rend</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : cold Poids 0 lb</li></ul>",
+    "history": "",
+    "level": 20,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 111,
+        "max": 111
+      },
+      "armure": {
+        "value": 5
+      }
+    },
+    "aptitudeValues": {
+      "force": 78,
+      "dexterite": 30,
+      "endurance": 78,
+      "intelligence": 39,
+      "charisme": 54
+    },
+    "commonSkillValues": {
+      "courir-sauter": 70,
+      "discretion": 60,
+      "intimider": 50,
+      "mentir-convaincre": 50,
+      "perception": 95,
+      "psychologie": 35,
+      "reflexes": 30,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 30,
+      "combat-rapproche": 95,
+      "combat-distance": 60
+    },
+    "specialSkills": [
+      {
+        "id": "012u02xi01msz6y8",
+        "name": "Cold Breath",
+        "description": "<p><em>Constitution Saving Throw: </em>DC , each  in a -foot Cone.</p><p><em>Failure: </em> damage.</p><p><em>Success:</em> Half damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: cold</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "002hjirv006rgvx1",
+        "name": "Fear",
+        "description": "<p>Each creature in a 30-foot Cone must succeed on a Wisdom saving throw or drop whatever it is holding and have the &amp;Reference[frightened apply=false] condition for the duration.</p><p>A Frightened creature takes the &amp;Reference[dash] action and moves away from you by the safest route on each of its turns unless there is nowhere to move. If the creature ends its turn in a space where it doesn't have line of sight to you, the creature makes a Wisdom saving throw. On a successful save, the spell ends on that creature.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00w0cv2o00sjkuwq",
+        "name": "Freezing Burst",
+        "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC , each  in a -foot-radius Sphere centered on a point the monster can see within  feet.</p><p class=\"feature\"><em>Failure:</em>  damage, and the target's Speed is 0 until the end of the target's next turn.</p><p class=\"feature\"><em>Failure or Success:</em> The monster can't take this action again until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: cold</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01dzqqzu01r0prt8",
+        "name": "Frightful Presence",
+        "description": "<p class=\"feature\">The monster casts <em>Fear</em>, requiring no Material components and using Charisma as the spellcasting ability (spell save DC ). The monster can't take this action again until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "018qmtng00gbq1qi",
+        "name": "Ice Walk",
+        "description": "<p>The monster can move across and climb icy surfaces without needing to make an ability check. Additionally, &amp;Reference[Difficult Terrain] composed of ice or snow doesn't cost it extra movement.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "016vui4b00xjhnfp",
+        "name": "Legendary Resistance",
+        "description": "<p>If the monster fails a saving throw, it can choose to succeed instead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes three  attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01813wt401njslxq",
+        "name": "Pounce",
+        "description": "<p>The monster moves up to half its Speed, and it makes one  attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01qnstyl00987t9z",
+        "name": "Rend",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: cold</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Dragons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00kha09s01dhhb72"
+}

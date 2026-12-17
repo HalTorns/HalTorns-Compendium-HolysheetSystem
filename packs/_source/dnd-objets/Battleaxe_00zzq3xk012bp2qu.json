@@ -1,0 +1,46 @@
+{
+  "name": "Battleaxe",
+  "type": "equipment",
+  "_id": "00zzq3xk012bp2qu",
+  "img": "icons/weapons/axes/axe-battle-black.webp",
+  "folder": "9Wvgfygw2wMqZcUD",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "I0WocDSuNpGJayPb",
+      "sourceType": "weapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Arme DnD",
+    "description": "<p>A stout crescent blade mounted on a thick shaft wrapped in a sturdy grip. This axe is large enough to be wielded with two hands and is adorned with a spike upon the back-side of the blade.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>4 lb</td></tr><tr><th>Proprietes</th><td>ver</td></tr></table>",
+    "quantity": 1,
+    "price": "10 gp",
+    "prices": {
+      "gp": 10
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 10,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>I0WocDSuNpGJayPb</td></tr><tr><th>Type source</th><td>weapon</td></tr><tr><th>Identifiant DnD</th><td>battleaxe</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00zzq3xk012bp2qu"
+}

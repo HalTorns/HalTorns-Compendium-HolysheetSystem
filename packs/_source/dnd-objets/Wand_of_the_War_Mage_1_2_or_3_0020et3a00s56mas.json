@@ -1,0 +1,46 @@
+{
+  "name": "Wand of the War Mage, +1, +2, or +3",
+  "type": "equipment",
+  "_id": "0020et3a00s56mas",
+  "img": "icons/weapons/wands/wand-gem-blue.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmg1WandOfTheWar",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>Wand, Uncommon (+1), Rare (+2), or Very Rare (+3) (Requires Attunement by a Spellcaster)</em></p><p>While holding this wand, you gain a bonus to spell attack rolls determined by the wand's rarity. In addition, you ignore &amp;Reference[HalfCover] when making a spell attack roll.</p><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>foc, mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "0 gp",
+    "prices": {
+      "gp": 0
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmg1WandOfTheWar</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>1-wand-of-the-war-mage</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!0020et3a00s56mas"
+}

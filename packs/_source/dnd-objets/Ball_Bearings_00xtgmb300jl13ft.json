@@ -1,0 +1,46 @@
+{
+  "name": "Ball Bearings",
+  "type": "equipment",
+  "_id": "00xtgmb300jl13ft",
+  "img": "icons/weapons/ammunition/shot-round-brown.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "79zrBwqEp2MCJ1Bl",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p>As an action, you can spill these 1,000 tiny metal balls from their pouch to cover a level area 10 feet square. A creature moving across the covered area must succeed on a DC 10 Dexterity saving throw or fall prone. A creature moving through the area at half speed doesn't need to make the saving throw.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Poids</th><td>0.002 lb</td></tr></table>",
+    "quantity": 1000,
+    "price": "0.1 cp",
+    "prices": {
+      "cp": 0.1
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>79zrBwqEp2MCJ1Bl</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>ball-bearings</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00xtgmb300jl13ft"
+}

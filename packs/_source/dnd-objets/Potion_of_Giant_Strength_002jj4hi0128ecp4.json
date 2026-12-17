@@ -1,0 +1,46 @@
+{
+  "name": "Potion of Giant Strength",
+  "type": "equipment",
+  "_id": "002jj4hi0128ecp4",
+  "img": "icons/consumables/potions/bottle-round-corked-blue.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgPotionofGiant",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p><em>Potion, Rarity Varies</em></p><p>When you drink this potion, your Strength score changes for 1 hour. The type of giant determines the score (see the table below). The potion has no effect on you if your Strength is equal to or greater than that score.</p><p>This potion's transparent liquid has floating in it a sliver of light resembling a giant's fingernail.</p><table><thead><tr><td>Potion</td><td>Str.</td><td>Rarity</td></tr></thead><tbody><tr><td><em>Potion of Giant Strength</em> (hill)</td><td>21</td><td>Uncommon</td></tr><tr><td><em>Potion of Giant Strength</em> (frost or stone)</td><td>23</td><td>Rare</td></tr><tr><td><em>Potion of Giant Strength</em> (fire)</td><td>25</td><td>Rare</td></tr><tr><td><em>Potion of Giant Strength</em> (cloud)</td><td>27</td><td>Very Rare</td></tr><tr><td><em>Potion of Giant Strength</em> (storm)</td><td>29</td><td>Legendary</td></tr></tbody></table>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "0 gp",
+    "prices": {
+      "gp": 0
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgPotionofGiant</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>potion-of-giant-strength</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!002jj4hi0128ecp4"
+}

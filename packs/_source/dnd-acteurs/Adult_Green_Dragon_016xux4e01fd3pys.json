@@ -1,0 +1,256 @@
+{
+  "name": "Adult Green Dragon",
+  "type": "npc",
+  "_id": "016xux4e01fd3pys",
+  "img": "systems/dnd5e/tokens/thumbs/dragon/GreenDragonAdult.webp",
+  "folder": "018rkh6w00d9k2qa",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmAdultGreenDrag",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Adult Green Dragon",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 3,
+    "height": 3,
+    "texture": {
+      "src": "systems/dnd5e/tokens/dragon/GreenDragonAdult.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2.3,
+      "scaleY": 2.3,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 3
+  },
+  "system": {
+    "archetype": "dragon",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>15</td></tr><tr><th>CA</th><td>19</td></tr><tr><th>PV</th><td>207</td></tr><tr><th>Caracteristiques</th><td>Force: 23, Dexterite: 12, Constitution: 21, Intelligence: 18, Sagesse: 15, Charisme: 18</td></tr><tr><th>Competences</th><td>Tromperie: 1, Perception: 2, Persuasion: 1, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Amphibious</strong> (feat): The monster can breathe air and water. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Detect Magic</strong> (spell): For the duration, you sense the presence of magical effects within 30 feet of yourself. If you sense such effects, you can take the Magic action to see a faint aura around any visible creature or object in the area that bears the magic, and if an effect was created by a spell, you learn the spell&#39;s school of magic. The spell is blocked by 1 foot of stone, di</li><li><strong>Geas</strong> (spell): You give a verbal command to a creature that you can see within range, ordering it to carry out some service or refrain from an action or a course of activity as you decide. The target must succeed on a Wisdom saving throw or have the &amp;amp;Reference[Charmed apply=false] condition for the duration. The target automatically succeeds if it can&#39;t understand your</li><li><strong>Legendary Resistance</strong> (feat): If the monster fails a saving throw, it can choose to succeed instead. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Mind Invasion</strong> (feat): The dragon uses  to cast Mind Spike (level 3 version). Donnees DnD converties Type DnD feat</li><li><strong>Mind Spike</strong> (spell): You drive a spike of psionic energy into the mind of one creature you can see within range. The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one. On a failed save, you also always know the target&#39;s location until the spell ends, but only while the two of you are on the same plane of exi</li><li><strong>Mind Spike</strong> (spell): You drive a spike of psionic energy into the mind of one creature you can see within range. The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one. On a failed save, you also always know the target&#39;s location until the spell ends, but only while the two of you are on the same plane of exi</li><li><strong>Multiattack</strong> (feat): The monster makes three  attacks. It can replace one attack with a use of  to cast Mind Spike (level 3 version). Donnees DnD converties Type DnD feat</li><li><strong>Noxious Miasma</strong> (feat): Constitution Saving Throw: DC , each  in a -foot-Radius Sphere centered on a point the monster can see within  feet. </li><li><strong>Poison Breath</strong> (feat): Constitution Saving Throw: DC , each creature in a -foot  Failure:  damage. Success:  damage. Donnee</li><li><strong>Pounce</strong> (feat): The monster moves up to half its Speed, and it makes one  attack. Donnees DnD converties Type DnD feat</li><li><strong>Rend</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : poison Poids 0 lb</li><li><strong>Spellcasting</strong> (feat): The monster casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC ): At Will: Detect Magic , Mind Spike (level 3 </li></ul>",
+    "history": "",
+    "level": 15,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 69,
+        "max": 69
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 69,
+      "dexterite": 36,
+      "endurance": 63,
+      "intelligence": 54,
+      "charisme": 54
+    },
+    "commonSkillValues": {
+      "courir-sauter": 60,
+      "discretion": 60,
+      "intimider": 50,
+      "mentir-convaincre": 75,
+      "perception": 90,
+      "psychologie": 40,
+      "reflexes": 35,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 50,
+      "combat-rapproche": 85,
+      "combat-distance": 60
+    },
+    "specialSkills": [
+      {
+        "id": "01i5a6kf009ld1b1",
+        "name": "Amphibious",
+        "description": "<p>The monster can breathe air and water.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00no9qef01lgn6xl",
+        "name": "Detect Magic",
+        "description": "<p>For the duration, you sense the presence of magical effects within 30 feet of yourself. If you sense such effects, you can take the Magic action to see a faint aura around any visible creature or object in the area that bears the magic, and if an effect was created by a spell, you learn the spell's school of magic.</p><p>The spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00gxanqs01toyysa",
+        "name": "Geas",
+        "description": "<p>You give a verbal command to a creature that you can see within range, ordering it to carry out some service or refrain from an action or a course of activity as you decide. The target must succeed on a Wisdom saving throw or have the &amp;Reference[Charmed apply=false] condition for the duration. The target automatically succeeds if it can't understand your command.</p><p>While Charmed, the creature takes  damage if it acts in a manner directly counter to your command. It takes this damage no more than once each day.</p><p>You can issue any command you choose, short of an activity that would result in certain death. Should you issue a suicidal command, the spell ends.</p><p>A <em>Remove Curse</em>, <em>Greater Restoration</em>, or <em>Wish</em> spell ends this spell.</p><p><strong>Using a Higher-Level Spell Slot.</strong> If you use a level 7 or 8 spell slot, the duration is 365 days. If you use a level 9 spell slot, the spell lasts until it is ended by one of the spells mentioned above.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>5</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>minute</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>30 day</td></tr><tr><th>Degats</th><td>: psychic</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "016vui4b00xjhnfp",
+        "name": "Legendary Resistance",
+        "description": "<p>If the monster fails a saving throw, it can choose to succeed instead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00wxmvc500vp9nr3",
+        "name": "Mind Invasion",
+        "description": "<p class=\"feature\">The dragon uses  to cast <em>Mind Spike</em> (level 3 version).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ub0l8t01acu99r",
+        "name": "Mind Spike",
+        "description": "<p>You drive a spike of psionic energy into the mind of one creature you can see within range. The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one. On a failed save, you also always know the target's location until the spell ends, but only while the two of you are on the same plane of existence. While you have this knowledge, the target can't become hidden from you, and if it has the &amp;Reference[invisible apply=false] condition, it gains no benefit from that condition against you.</p><p><strong>Using a Higher-Level Spell Slot. </strong>The damage increases by 1d8 for each spell slot level above 2.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Degats</th><td>Activite: psychic</td></tr><tr><th>Proprietes</th><td>somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "018ivqvp01vau6p7",
+        "name": "Mind Spike",
+        "description": "<p>You drive a spike of psionic energy into the mind of one creature you can see within range. The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one. On a failed save, you also always know the target's location until the spell ends, but only while the two of you are on the same plane of existence. While you have this knowledge, the target can't become hidden from you, and if it has the &amp;Reference[invisible apply=false] condition, it gains no benefit from that condition against you.</p><p><strong>Using a Higher-Level Spell Slot. </strong>The damage increases by 1d8 for each spell slot level above 2.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Degats</th><td>Activite: psychic</td></tr><tr><th>Proprietes</th><td>somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes three  attacks. It can replace one attack with a use of  to cast <em>Mind Spike</em> (level 3 version).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00izyoc50148css3",
+        "name": "Noxious Miasma",
+        "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC , each  in a -foot-Radius Sphere centered on a point the monster can see within  feet.</p><p class=\"feature\"><em>Failure:</em>  damage, and the target takes a −2 penalty to AC until the end of its next turn.</p><p class=\"feature\"><em>Failure or Success:</em> The monster can't take this action again until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: poison</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01lnbq2k001kvvcm",
+        "name": "Poison Breath",
+        "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC , each creature in a -foot </p><p class=\"feature\"><em>Failure:</em>  damage.</p><p class=\"feature\"><em>Success:</em>  damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: poison</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01813wt401njslxq",
+        "name": "Pounce",
+        "description": "<p>The monster moves up to half its Speed, and it makes one  attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01qnstyl00987t9z",
+        "name": "Rend",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: poison</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 85
+      },
+      {
+        "id": "017rciu5004ig1ln",
+        "name": "Spellcasting",
+        "description": "<p class=\"feature\">The monster casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC ):</p><p class=\"feature-trait\"><strong>At Will:</strong> <em>Detect Magic</em>, <em>Mind Spike</em> (level 3 version)</p><p class=\"feature-trait\"><strong>1/Day:</strong> <em>Geas</em></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Dragons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!016xux4e01fd3pys"
+}

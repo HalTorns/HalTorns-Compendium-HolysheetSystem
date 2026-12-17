@@ -1,0 +1,229 @@
+{
+  "name": "Drow",
+  "type": "npc",
+  "_id": "019rlckc01u3piw6",
+  "img": "systems/dnd5e/tokens/humanoid/Drow.webp",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "1vaBSMUfOy6JPJ14",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Drow",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Drow/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0.25</td></tr><tr><th>PV</th><td>13</td></tr><tr><th>Mouvement</th><td>walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 14, Constitution: 10, Intelligence: 11, Sagesse: 11, Charisme: 12</td></tr><tr><th>Competences</th><td>Perception: 1, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Chain Shirt</strong> (equipment): Made of interlocking metal rings, a chain shirt is worn between layers of clothing or leather. This armor offers modest protection to the wearer&#39;s upper body and allows the sound of the rings rubbing against one another to be muffled by outer layers. Donnees DnD converties Type DnD equipment Poids 20 lb</li><li><strong>Dancing Lights</strong> (spell): You create up to four torch-sized lights within range, making them appear as torches, lanterns, or glowing orbs that hover in the air for the duration. You can also combine the four lights into one glowing vaguely humanoid form of Medium size. Whichever form you choose, each light sheds dim light in a 10-foot radius. As a bonus action on your turn, you can m</li><li><strong>Darkness</strong> (spell): Magical darkness spreads from a point you choose within range to fill a 15-foot-radius sphere for the duration. The darkness spreads around corners. A creature with darkvision can&#39;t see through this darkness, and nonmagical light can&#39;t illuminate it. If the point you choose is on an object you are holding or one that isn&#39;t being worn or carried, the darkness</li><li><strong>Faerie Fire</strong> (spell): Each object in a 20-foot cube within range is outlined in blue, green, or violet light (your choice). Any creature in the area when the spell is cast is also outlined in light if it fails a Dexterity saving throw. For the duration, objects and affected creatures shed dim light in a 10-foot radius. Any attack roll against an affected creature or object has ad</li><li><strong>Fey Ancestry</strong> (feat): The drow has advantage on saving throws against being charmed, and magic can&#39;t put the drow to sleep. Donnees DnD converties Type DnD feat</li><li><strong>Hand Crossbow</strong> (weapon):   The target must succeed on a  saving throw or be &amp;amp;Reference[poisoned] for 1 hour. If the saving throw fails by 5 or more, the target is also &amp;amp;Reference[unconscious] while poisoned in this way. The target wakes up if it takes damage or if another creature takes an action to shake it awake. Donnees D</li><li><strong>Innate Spellcasting</strong> (feat): The drow&#39;s spellcasting ability is Charisma (spell save DC 11). It can innately cast the following spells, requiring no material components: At will: dancing lights 1/day each: darkness, faerie fire Donnees DnD converties Type DnD feat</li><li><strong>Shortsword</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Sunlight Sensitivity</strong> (feat): While in sunlight, the drow has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 0,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 42,
+      "endurance": 30,
+      "intelligence": 33,
+      "charisme": 36
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 50,
+      "intimider": 35,
+      "mentir-convaincre": 35,
+      "perception": 40,
+      "psychologie": 30,
+      "reflexes": 40,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 30,
+      "combat-rapproche": 50,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "00y8k50y005pe7s8",
+        "name": "Dancing Lights",
+        "description": "<p>You create up to four torch-sized lights within range, making them appear as torches, lanterns, or glowing orbs that hover in the air for the duration. You can also combine the four lights into one glowing vaguely humanoid form of Medium size. Whichever form you choose, each light sheds dim light in a 10-foot radius.</p><p>As a bonus action on your turn, you can move the lights up to 60 feet to a new spot within range. A light must be within 20 feet of another light created by this spell, and a light winks out if it exceeds the spell's range.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "014pa8i8002xx77i",
+        "name": "Darkness",
+        "description": "<p>Magical darkness spreads from a point you choose within range to fill a 15-foot-radius sphere for the duration. The darkness spreads around corners. A creature with darkvision can't see through this darkness, and nonmagical light can't illuminate it.</p><p>If the point you choose is on an object you are holding or one that isn't being worn or carried, the darkness emanates from the object and moves with it. Completely covering the source of the darkness with an opaque object, such as a bowl or a helm, blocks the darkness.</p><p>If any of this spell's area overlaps with an area of light created by a spell of 2nd level or lower, the spell that created the light is dispelled.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00xm7gf200jmuyhk",
+        "name": "Faerie Fire",
+        "description": "<p>Each object in a 20-foot cube within range is outlined in blue, green, or violet light (your choice). Any creature in the area when the spell is cast is also outlined in light if it fails a Dexterity saving throw. For the duration, objects and affected creatures shed dim light in a 10-foot radius.</p><p>Any attack roll against an affected creature or object has advantage if the attacker can see it, and the affected creature or object can't benefit from being invisible.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00qhv6cy004urtgs",
+        "name": "Fey Ancestry",
+        "description": "<p>The drow has advantage on saving throws against being charmed, and magic can't put the drow to sleep.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "008jao0q00qkgchg",
+        "name": "Hand Crossbow",
+        "description": "<p> </p><p>The target must succeed on a  saving throw or be &amp;Reference[poisoned] for 1 hour. If the saving throw fails by 5 or more, the target is also &amp;Reference[unconscious] while poisoned in this way. The target wakes up if it takes damage or if another creature takes an action to shake it awake.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>amm, lgt, lod</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "0111pd8101wmepzn",
+        "name": "Innate Spellcasting",
+        "description": "<p>The drow's spellcasting ability is Charisma (spell save DC 11). It can innately cast the following spells, requiring no material components:</p>\n<p>At will: dancing lights</p>\n<p>1/day each: darkness, faerie fire</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01vj2j8c00ec9a92",
+        "name": "Shortsword",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "00q52fy500ejh76b",
+        "name": "Sunlight Sensitivity",
+        "description": "<p>While in sunlight, the drow has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!019rlckc01u3piw6"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Cube of Force",
+  "type": "equipment",
+  "_id": "01ggo5h701jed0e5",
+  "img": "icons/sundries/gaming/dice-runed-brown.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 9500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "s4fR8bxQGSt4wbH7",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p><em>Wondrous item, (requires attunement)</em></p>\n<p>This cube is about an inch across. Each face has a distinct marking on it that can be pressed. The cube starts with 36 charges, and it regains 1d20 expended charges daily at dawn.</p>\n<p>You can use an action to press one of the cube's faces, expending a number of charges based on the chosen face, as shown in the Cube of Force Faces table. Each face has a different effect. If the cube has insufficient charges remaining, nothing happens. Otherwise, a barrier of invisible force springs into existence, forming a cube 15 feet on a side. The barrier is centered on you, moves with you, and lasts for 1 minute, until you use an action to press the cube's sixth face, or the cube runs out of charges. You can change the barrier's effect by pressing a different face of the cube and expending the requisite number of charges, resetting the duration.</p>\n<p>If your movement causes the barrier to come into contact with a solid object that can't pass through the cube, you can't move any closer to that object as long as the barrier remains.</p>\n<table border=\"1\">\n<tbody>\n<tr>\n<td><strong>Face</strong></td>\n<td><strong>Charges</strong></td>\n<td><strong>Effect</strong></td>\n</tr>\n<tr>\n<td>1</td>\n<td>1</td>\n<td>Gases, wind, and fog can't pass through the barrier.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>2</td>\n<td>Nonliving matter can't pass through the barrier. Walls, floors, and ceilings can pass through at your discretion.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>3</td>\n<td>Living matter can't pass through the barrier.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>4</td>\n<td>Spell effects can't pass through the barrier.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>5</td>\n<td>Nothing can pass through the barrier. Walls, floors, and ceilings can pass through at your discretion.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>0</td>\n<td>The barrier deactivates.</td>\n</tr>\n</tbody>\n</table>\n<p>The cube loses charges when the barrier is targeted by certain spells or comes into contact with certain spell or magic item effects, as shown in the table below.</p>\n<table border=\"1\">\n<tbody>\n<tr>\n<td><strong>Spell or Item</strong></td>\n<td><strong>Charges Lost</strong></td>\n</tr>\n<tr>\n<td>Disintegrate</td>\n<td>1d12</td>\n</tr>\n<tr>\n<td>Horn of Blasting</td>\n<td>1d10</td>\n</tr>\n<tr>\n<td>Passwall</td>\n<td>1d6</td>\n</tr>\n<tr>\n<td>Prismatic Spray</td>\n<td>1d20</td>\n</tr>\n<tr>\n<td>Wall of Fire</td>\n<td>1d4</td>\n</tr>\n</tbody>\n</table>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Rareté</th><td>rare</td></tr><tr><th>Poids</th><td>0.1 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "4000 gp",
+    "prices": {
+      "gp": 4000
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>s4fR8bxQGSt4wbH7</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>cube-of-force</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01ggo5h701jed0e5"
+}

@@ -1,0 +1,217 @@
+{
+  "name": "Mimic",
+  "type": "npc",
+  "_id": "00d312fq00is8cm4",
+  "img": "systems/dnd5e/tokens/monstrosity/Mimic.webp",
+  "folder": "01wgr4jj01au3sqp",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "hx240PG5r5qpRet3",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Mimic",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "color": null,
+      "attenuation": 0.5,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Mimic/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1.2,
+      "scaleY": 1.2,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 60,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "monstrosity",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>2</td></tr><tr><th>CA</th><td>12</td></tr><tr><th>PV</th><td>58</td></tr><tr><th>Mouvement</th><td>walk 15</td></tr><tr><th>Caracteristiques</th><td>Force: 17, Dexterite: 12, Constitution: 15, Intelligence: 5, Sagesse: 13, Charisme: 8</td></tr><tr><th>Competences</th><td>Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Adhesive (Object Form Only)</strong> (feat): The mimic adheres to anything that touches it. A Huge or smaller creature adhered to the mimic is also grappled by it escape DC 13. Ability checks made to escape this grapple have disadvantage. Donnees DnD converties Type DnD feat</li><li><strong>Bite</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats Activite: acid Poids 0 lb</li><li><strong>False Appearance (Object Form Only)</strong> (feat): While the mimic remains motionless, it is indistinguishable from an ordinary object. Donnees DnD converties Type DnD feat</li><li><strong>Grappler</strong> (feat): The mimic has advantage on attack rolls against any creature grappled by it. Donnees DnD converties Type DnD feat</li><li><strong>Pseudopod</strong> (weapon):   If the mimic is in object form, the target is subjected to its Adhesive trait. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Shapechanger</strong> (feat): The mimic can use its action to polymorph into an object or back into its true, amorphous form. Its statistics are the same in each form. Any equipment it is wearing or carrying isn&#39;t transformed. It reverts to its true form if it dies. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "",
+    "level": 2,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 19,
+        "max": 19
+      },
+      "armure": {
+        "value": 1
+      }
+    },
+    "aptitudeValues": {
+      "force": 51,
+      "dexterite": 36,
+      "endurance": 45,
+      "intelligence": 39,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 55,
+      "intimider": 25,
+      "mentir-convaincre": 25,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 35,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 15,
+      "combat-rapproche": 55,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "00ipo9y100hmwk4b",
+        "name": "Adhesive (Object Form Only)",
+        "description": "<p>The mimic adheres to anything that touches it. A Huge or smaller creature adhered to the mimic is also grappled by it escape DC 13. Ability checks made to escape this grapple have disadvantage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "012usj58018h9zx6",
+        "name": "Bite",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Activite: acid</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "01f2ja0w00qd7i9a",
+        "name": "False Appearance (Object Form Only)",
+        "description": "<p>While the mimic remains motionless, it is indistinguishable from an ordinary object.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01etkoq701tqft1t",
+        "name": "Grappler",
+        "description": "<p>The mimic has advantage on attack rolls against any creature grappled by it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01g7tuev01k2eqwd",
+        "name": "Pseudopod",
+        "description": "<p>  </p><p>If the mimic is in object form, the target is subjected to its Adhesive trait.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "0092flyp002brzwv",
+        "name": "Shapechanger",
+        "description": "<p>The mimic can use its action to polymorph into an object or back into its true, amorphous form. Its statistics are the same in each form.</p><p>Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Monstruosites",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00d312fq00is8cm4"
+}

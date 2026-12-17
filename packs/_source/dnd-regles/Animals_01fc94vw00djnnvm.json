@@ -1,0 +1,4403 @@
+{
+  "name": "Animals",
+  "_id": "01fc94vw00djnnvm",
+  "img": null,
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "content24",
+      "sourceLabel": "Rules",
+      "sourceId": "mmAppendixAAnima",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "type": "text",
+      "name": "Allosaurus",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "boTjWmd9sj4Ff62o",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "boTjWmd9sj4Ff62o",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.boTjWmd9sj4Ff62o"
+    },
+    {
+      "type": "text",
+      "name": "Ankylosaurus",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "a5txJkdnuJmV5xH3",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "a5txJkdnuJmV5xH3",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.a5txJkdnuJmV5xH3"
+    },
+    {
+      "type": "text",
+      "name": "Ape",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "czh3ZaFg7XKlcxYk",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 2000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "czh3ZaFg7XKlcxYk",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.czh3ZaFg7XKlcxYk"
+    },
+    {
+      "type": "text",
+      "name": "Archelon",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "AcSox4ZVvskoypvI",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 3000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "AcSox4ZVvskoypvI",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.AcSox4ZVvskoypvI"
+    },
+    {
+      "type": "text",
+      "name": "Baboon",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "GkLx8qGH75yHKX8x",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 4000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "GkLx8qGH75yHKX8x",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.GkLx8qGH75yHKX8x"
+    },
+    {
+      "type": "text",
+      "name": "Badger",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "HIgtnVFNmcAB77dd",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 5000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "HIgtnVFNmcAB77dd",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.HIgtnVFNmcAB77dd"
+    },
+    {
+      "type": "text",
+      "name": "Bat",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "Jdt7inWc4MIXwmRy",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 6000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "Jdt7inWc4MIXwmRy",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.Jdt7inWc4MIXwmRy"
+    },
+    {
+      "type": "text",
+      "name": "Black Bear",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "3p5w6mH7RBWrEcJK",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 7000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "3p5w6mH7RBWrEcJK",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.3p5w6mH7RBWrEcJK"
+    },
+    {
+      "type": "text",
+      "name": "Blood Hawk",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "FJ5occovKENUe5Oq",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 8000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "FJ5occovKENUe5Oq",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.FJ5occovKENUe5Oq"
+    },
+    {
+      "type": "text",
+      "name": "Boar",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "VFprtr4VdsEvQjr2",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 9000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "VFprtr4VdsEvQjr2",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.VFprtr4VdsEvQjr2"
+    },
+    {
+      "type": "text",
+      "name": "Brown Bear",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "lhJH1uwqdttA5lii",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 10000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "lhJH1uwqdttA5lii",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.lhJH1uwqdttA5lii"
+    },
+    {
+      "type": "text",
+      "name": "Camel",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "qzS0AMZVduN1xVts",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 11000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "qzS0AMZVduN1xVts",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.qzS0AMZVduN1xVts"
+    },
+    {
+      "type": "text",
+      "name": "Cat",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "BoFqf2ThVjLvZ4H1",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 12000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "BoFqf2ThVjLvZ4H1",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.BoFqf2ThVjLvZ4H1"
+    },
+    {
+      "type": "text",
+      "name": "Constrictor Snake",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "p4HBDVcNg2OX9pct",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 13000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "p4HBDVcNg2OX9pct",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.p4HBDVcNg2OX9pct"
+    },
+    {
+      "type": "text",
+      "name": "Crab",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "EhvyvdbH2bjgComK",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 14000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "EhvyvdbH2bjgComK",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.EhvyvdbH2bjgComK"
+    },
+    {
+      "type": "text",
+      "name": "Crocodile",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "twYp1c1osDo89qDM",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 15000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "twYp1c1osDo89qDM",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.twYp1c1osDo89qDM"
+    },
+    {
+      "type": "text",
+      "name": "Deer",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "fm8Yzam5Wxb7OeQh",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 16000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "fm8Yzam5Wxb7OeQh",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.fm8Yzam5Wxb7OeQh"
+    },
+    {
+      "type": "text",
+      "name": "Dire Wolf",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "ZxlZRBBDl8EypJmR",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 17000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "ZxlZRBBDl8EypJmR",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.ZxlZRBBDl8EypJmR"
+    },
+    {
+      "type": "text",
+      "name": "Draft Horse",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "7PsCDnXY0pGjXrXN",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 18000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "7PsCDnXY0pGjXrXN",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.7PsCDnXY0pGjXrXN"
+    },
+    {
+      "type": "text",
+      "name": "Eagle",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "vtnadpiROqSD24P9",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 19000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "vtnadpiROqSD24P9",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.vtnadpiROqSD24P9"
+    },
+    {
+      "type": "text",
+      "name": "Elephant",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "b9TbOuyLSTeOyEnG",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 20000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "b9TbOuyLSTeOyEnG",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.b9TbOuyLSTeOyEnG"
+    },
+    {
+      "type": "text",
+      "name": "Elk",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "wrIzYa8s8t4WYuyx",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 21000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "wrIzYa8s8t4WYuyx",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.wrIzYa8s8t4WYuyx"
+    },
+    {
+      "type": "text",
+      "name": "Flying Snake",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "IO3FQv6plccdlyiN",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 22000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "IO3FQv6plccdlyiN",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.IO3FQv6plccdlyiN"
+    },
+    {
+      "type": "text",
+      "name": "Frog",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "zFRmBXXTTcFTG9Lm",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 23000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "zFRmBXXTTcFTG9Lm",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.zFRmBXXTTcFTG9Lm"
+    },
+    {
+      "type": "text",
+      "name": "Giant Ape",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "JlXXtzdFo7W6Zcj7",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 24000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "JlXXtzdFo7W6Zcj7",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.JlXXtzdFo7W6Zcj7"
+    },
+    {
+      "type": "text",
+      "name": "Giant Badger",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "DktMoFqpU9kz4H08",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 25000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "DktMoFqpU9kz4H08",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.DktMoFqpU9kz4H08"
+    },
+    {
+      "type": "text",
+      "name": "Giant Bat",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "k8p9t7XRMLmgWKZr",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 26000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "k8p9t7XRMLmgWKZr",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.k8p9t7XRMLmgWKZr"
+    },
+    {
+      "type": "text",
+      "name": "Giant Boar",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "GDvf4czpKOh0rzEs",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 27000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "GDvf4czpKOh0rzEs",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.GDvf4czpKOh0rzEs"
+    },
+    {
+      "type": "text",
+      "name": "Giant Centipede",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "5SOuMdlM08DPALos",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 28000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "5SOuMdlM08DPALos",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.5SOuMdlM08DPALos"
+    },
+    {
+      "type": "text",
+      "name": "Giant Constrictor Snake",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "2D2IoGRcYJh3UBtK",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 29000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "2D2IoGRcYJh3UBtK",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.2D2IoGRcYJh3UBtK"
+    },
+    {
+      "type": "text",
+      "name": "Giant Crab",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "jh5Ng0qYr1y78DqO",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 30000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "jh5Ng0qYr1y78DqO",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.jh5Ng0qYr1y78DqO"
+    },
+    {
+      "type": "text",
+      "name": "Giant Crocodile",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "OJaSAdru9P6LEOJX",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 31000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "OJaSAdru9P6LEOJX",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.OJaSAdru9P6LEOJX"
+    },
+    {
+      "type": "text",
+      "name": "Giant Eagle",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "elcWGQGyU3lvuU5z",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 32000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "elcWGQGyU3lvuU5z",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.elcWGQGyU3lvuU5z"
+    },
+    {
+      "type": "text",
+      "name": "Giant Elk",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "neFAvivqaFHAKD49",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 33000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "neFAvivqaFHAKD49",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.neFAvivqaFHAKD49"
+    },
+    {
+      "type": "text",
+      "name": "Giant Fire Beetle",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "4pciwmCodavbh37k",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 34000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "4pciwmCodavbh37k",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.4pciwmCodavbh37k"
+    },
+    {
+      "type": "text",
+      "name": "Giant Frog",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "4nItoON53aHTT6Np",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 35000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "4nItoON53aHTT6Np",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.4nItoON53aHTT6Np"
+    },
+    {
+      "type": "text",
+      "name": "Giant Goat",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "2NJl3sJS76BRyxUo",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 36000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "2NJl3sJS76BRyxUo",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.2NJl3sJS76BRyxUo"
+    },
+    {
+      "type": "text",
+      "name": "Giant Hyena",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "U8YNCNPoZS2NeQwD",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 37000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "U8YNCNPoZS2NeQwD",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.U8YNCNPoZS2NeQwD"
+    },
+    {
+      "type": "text",
+      "name": "Giant Lizard",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "fxV4PwLNMDkDWR1v",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 38000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "fxV4PwLNMDkDWR1v",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.fxV4PwLNMDkDWR1v"
+    },
+    {
+      "type": "text",
+      "name": "Giant Octopus",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "jxiVjzp16SwzKsaX",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 39000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "jxiVjzp16SwzKsaX",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.jxiVjzp16SwzKsaX"
+    },
+    {
+      "type": "text",
+      "name": "Giant Owl",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "445bqbUoIKHvwBlJ",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 40000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "445bqbUoIKHvwBlJ",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.445bqbUoIKHvwBlJ"
+    },
+    {
+      "type": "text",
+      "name": "Giant Rat",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "n8TUtOLRih6gVCii",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 41000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "n8TUtOLRih6gVCii",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.n8TUtOLRih6gVCii"
+    },
+    {
+      "type": "text",
+      "name": "Giant Scorpion",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "n76bIbxf1pulhlA1",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 42000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "n76bIbxf1pulhlA1",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.n76bIbxf1pulhlA1"
+    },
+    {
+      "type": "text",
+      "name": "Giant Seahorse",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "w1Opj6ngpPLYpzhS",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 43000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "w1Opj6ngpPLYpzhS",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.w1Opj6ngpPLYpzhS"
+    },
+    {
+      "type": "text",
+      "name": "Giant Shark",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "SdUF7NzQS4SIlQ0N",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 44000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "SdUF7NzQS4SIlQ0N",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.SdUF7NzQS4SIlQ0N"
+    },
+    {
+      "type": "text",
+      "name": "Giant Spider",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "eoatHdLIlkdTpEee",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 45000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "eoatHdLIlkdTpEee",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.eoatHdLIlkdTpEee"
+    },
+    {
+      "type": "text",
+      "name": "Giant Toad",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "hsa2gVukJJ9SwJT0",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 47000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "hsa2gVukJJ9SwJT0",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.hsa2gVukJJ9SwJT0"
+    },
+    {
+      "type": "text",
+      "name": "Giant Venomous Snake",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "gozuPqBLq5CdFCRn",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 48000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "gozuPqBLq5CdFCRn",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.gozuPqBLq5CdFCRn"
+    },
+    {
+      "type": "text",
+      "name": "Giant Vulture",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "Uv5sBiJUmczYDNTf",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 49000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "Uv5sBiJUmczYDNTf",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.Uv5sBiJUmczYDNTf"
+    },
+    {
+      "type": "text",
+      "name": "Giant Wasp",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "fEe7XSeW72md375c",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 50000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "fEe7XSeW72md375c",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.fEe7XSeW72md375c"
+    },
+    {
+      "type": "text",
+      "name": "Giant Weasel",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "jQvnBOQd03L1jGrX",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 51000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "jQvnBOQd03L1jGrX",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.jQvnBOQd03L1jGrX"
+    },
+    {
+      "type": "text",
+      "name": "Giant Wolf Spider",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "Omk66TpbyCBK4VAo",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 52000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "Omk66TpbyCBK4VAo",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.Omk66TpbyCBK4VAo"
+    },
+    {
+      "type": "text",
+      "name": "Goat",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "37WXMK2WwtcRDkdm",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 53000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "37WXMK2WwtcRDkdm",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.37WXMK2WwtcRDkdm"
+    },
+    {
+      "type": "text",
+      "name": "Hawk",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "QUwo5emFmozN6HR0",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 54000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "QUwo5emFmozN6HR0",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.QUwo5emFmozN6HR0"
+    },
+    {
+      "type": "text",
+      "name": "Hippopotamus",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "13bD8Xxw7q0lmKWa",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 55000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "13bD8Xxw7q0lmKWa",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.13bD8Xxw7q0lmKWa"
+    },
+    {
+      "type": "text",
+      "name": "Hunter Shark",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "uTz3wXhNOzvpzPUb",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 56000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "uTz3wXhNOzvpzPUb",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.uTz3wXhNOzvpzPUb"
+    },
+    {
+      "type": "text",
+      "name": "Hyena",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "VKK4nyjpJeLwKWlc",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 57000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "VKK4nyjpJeLwKWlc",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.VKK4nyjpJeLwKWlc"
+    },
+    {
+      "type": "text",
+      "name": "Jackal",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "ieRVzfbn2KW6VRTD",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 58000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "ieRVzfbn2KW6VRTD",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.ieRVzfbn2KW6VRTD"
+    },
+    {
+      "type": "text",
+      "name": "Killer Whale",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "3EEBc1Q3WgEvIOag",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 59000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "3EEBc1Q3WgEvIOag",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.3EEBc1Q3WgEvIOag"
+    },
+    {
+      "type": "text",
+      "name": "Lion",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "OTvyXXmnLKlZF3WE",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 60000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "OTvyXXmnLKlZF3WE",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.OTvyXXmnLKlZF3WE"
+    },
+    {
+      "type": "text",
+      "name": "Lizard",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "t0mlUZQbdH2B2mHU",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 61000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "t0mlUZQbdH2B2mHU",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.t0mlUZQbdH2B2mHU"
+    },
+    {
+      "type": "text",
+      "name": "Mammoth",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "4tGjZ082H9TPphMu",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 62000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "4tGjZ082H9TPphMu",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.4tGjZ082H9TPphMu"
+    },
+    {
+      "type": "text",
+      "name": "Mastiff",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "dgJg7tuZWjBsn7hN",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 63000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "dgJg7tuZWjBsn7hN",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.dgJg7tuZWjBsn7hN"
+    },
+    {
+      "type": "text",
+      "name": "Mule",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "xFjCuguLB1XoSlbx",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 64000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "xFjCuguLB1XoSlbx",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.xFjCuguLB1XoSlbx"
+    },
+    {
+      "type": "text",
+      "name": "Octopus",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "GM6UQ2SSCRaT8OGu",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 65000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "GM6UQ2SSCRaT8OGu",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.GM6UQ2SSCRaT8OGu"
+    },
+    {
+      "type": "text",
+      "name": "Owl",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "6KI7zSxbWs0IsiRv",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 66000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "6KI7zSxbWs0IsiRv",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.6KI7zSxbWs0IsiRv"
+    },
+    {
+      "type": "text",
+      "name": "Panther",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "WUNl1zE74grQUcLv",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 67000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "WUNl1zE74grQUcLv",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.WUNl1zE74grQUcLv"
+    },
+    {
+      "type": "text",
+      "name": "Piranha",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "8h5EEu5HRIvcJrIz",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 68000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "8h5EEu5HRIvcJrIz",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.8h5EEu5HRIvcJrIz"
+    },
+    {
+      "type": "text",
+      "name": "Plesiosaurus",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "wQgeDjxOLkKUQB5e",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 69000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "wQgeDjxOLkKUQB5e",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.wQgeDjxOLkKUQB5e"
+    },
+    {
+      "type": "text",
+      "name": "Polar Bear",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "fznVlCTAdPJUaHM0",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 70000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "fznVlCTAdPJUaHM0",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.fznVlCTAdPJUaHM0"
+    },
+    {
+      "type": "text",
+      "name": "Pony",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "89QDRHWkdYr89DSG",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 71000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "89QDRHWkdYr89DSG",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.89QDRHWkdYr89DSG"
+    },
+    {
+      "type": "text",
+      "name": "Pteranodon",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "E96ZlrCHriUorDx1",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 72000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "E96ZlrCHriUorDx1",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.E96ZlrCHriUorDx1"
+    },
+    {
+      "type": "text",
+      "name": "Rat",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "0qRJvElPfvgHGz78",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 73000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "0qRJvElPfvgHGz78",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.0qRJvElPfvgHGz78"
+    },
+    {
+      "type": "text",
+      "name": "Raven",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "R9HVIaiL5SqZ1iw9",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 74000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "R9HVIaiL5SqZ1iw9",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.R9HVIaiL5SqZ1iw9"
+    },
+    {
+      "type": "text",
+      "name": "Reef Shark",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "JfDoHJpnBWjJJeRz",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 75000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "JfDoHJpnBWjJJeRz",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.JfDoHJpnBWjJJeRz"
+    },
+    {
+      "type": "text",
+      "name": "Rhinoceros",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "8bi3eca7gmGQcWcY",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 76000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "8bi3eca7gmGQcWcY",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.8bi3eca7gmGQcWcY"
+    },
+    {
+      "type": "text",
+      "name": "Riding Horse",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "ibiVEbFYaeqWBzGZ",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 77000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "ibiVEbFYaeqWBzGZ",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.ibiVEbFYaeqWBzGZ"
+    },
+    {
+      "type": "text",
+      "name": "Saber-Toothed Tiger",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "40R28GfmcwWg3Yft",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 78000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "40R28GfmcwWg3Yft",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.40R28GfmcwWg3Yft"
+    },
+    {
+      "type": "text",
+      "name": "Scorpion",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "hUYdZhpfslWujrSp",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 79000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "hUYdZhpfslWujrSp",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.hUYdZhpfslWujrSp"
+    },
+    {
+      "type": "text",
+      "name": "Seahorse",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "kCw8NHo2ppAOUoch",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 80000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "kCw8NHo2ppAOUoch",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.kCw8NHo2ppAOUoch"
+    },
+    {
+      "type": "text",
+      "name": "Spider",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "h9aXxE75mHc8X6TY",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 81000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "h9aXxE75mHc8X6TY",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.h9aXxE75mHc8X6TY"
+    },
+    {
+      "type": "text",
+      "name": "Swarm of Bats",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "WnWpnZ03SftzmcfW",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 82000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "WnWpnZ03SftzmcfW",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.WnWpnZ03SftzmcfW"
+    },
+    {
+      "type": "text",
+      "name": "Swarm of Insects",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "w4ty6cWbJfvzIkMZ",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 83000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "w4ty6cWbJfvzIkMZ",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.w4ty6cWbJfvzIkMZ"
+    },
+    {
+      "type": "text",
+      "name": "Swarm of Piranhas",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "S7rB7SAOoNmKJr5F",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 84000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "S7rB7SAOoNmKJr5F",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.S7rB7SAOoNmKJr5F"
+    },
+    {
+      "type": "text",
+      "name": "Swarm of Rats",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "UJnZTn2SUWeTfPu9",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 85000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "UJnZTn2SUWeTfPu9",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.UJnZTn2SUWeTfPu9"
+    },
+    {
+      "type": "text",
+      "name": "Swarm of Ravens",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "L0FocVGFlfjnoePN",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 86000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "L0FocVGFlfjnoePN",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.L0FocVGFlfjnoePN"
+    },
+    {
+      "type": "text",
+      "name": "Swarm of Venomous Snakes",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "gk15WhvhQVgUn3UG",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 87000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "gk15WhvhQVgUn3UG",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.gk15WhvhQVgUn3UG"
+    },
+    {
+      "type": "text",
+      "name": "Tiger",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "ozStXaLUa5m3Qdnu",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 88000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "ozStXaLUa5m3Qdnu",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.ozStXaLUa5m3Qdnu"
+    },
+    {
+      "type": "text",
+      "name": "Triceratops",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "8Ee3YGY7XA0ne3my",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 89000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "8Ee3YGY7XA0ne3my",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.8Ee3YGY7XA0ne3my"
+    },
+    {
+      "type": "text",
+      "name": "Tyrannosaurus Rex",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "aCqYOSQyjLzFs3FP",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 90000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "aCqYOSQyjLzFs3FP",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.aCqYOSQyjLzFs3FP"
+    },
+    {
+      "type": "text",
+      "name": "Venomous Snake",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "juxlYZeL7OUeznLt",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 91000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "juxlYZeL7OUeznLt",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.juxlYZeL7OUeznLt"
+    },
+    {
+      "type": "text",
+      "name": "Vulture",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "yJVGUXzX1AgIUhv8",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 92000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "yJVGUXzX1AgIUhv8",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.yJVGUXzX1AgIUhv8"
+    },
+    {
+      "type": "text",
+      "name": "Warhorse",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "RBoaA6zRfVsmokCc",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 93000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "RBoaA6zRfVsmokCc",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.RBoaA6zRfVsmokCc"
+    },
+    {
+      "type": "text",
+      "name": "Weasel",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "5gIc77Hzm2rqC84x",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 94000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "5gIc77Hzm2rqC84x",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.5gIc77Hzm2rqC84x"
+    },
+    {
+      "type": "text",
+      "name": "Wolf",
+      "text": {
+        "content": "<p></p>",
+        "format": 1
+      },
+      "_id": "Ls3RwFhjHWdrOSAK",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 95000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "Ls3RwFhjHWdrOSAK",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01fc94vw00djnnvm.Ls3RwFhjHWdrOSAK"
+    }
+  ],
+  "_key": "!journal!01fc94vw00djnnvm"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Saffron",
+  "type": "equipment",
+  "_id": "00y0mzk201mp1ng4",
+  "img": "icons/commodities/materials/powder-red-green-yellow.webp",
+  "folder": "xkxwnQrS7RPeMOkI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tradegoods",
+      "sourceLabel": "Trade Goods (SRD)",
+      "sourceId": "Mrmkw4uaWX6UKpbn",
+      "sourceType": "loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Butin DnD",
+    "description": "<p>Likely to be one of the most highly prized ingredients in the world, saffron is so expensive because it is so labor-intensive to produce. Made from the Crocus sativus, or more commonly the \"saffron crocus\", it takes 80,000 crocus flowers to produce 1 pound of saffron.By weight, it is worth more than gold. Treasured by the most discerning of cooks and apothecaries for its flavoring and purported health benefits.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>loot</td></tr><tr><th>Poids</th><td>1 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "15 gp",
+    "prices": {
+      "gp": 15
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Trade Goods (SRD)</td></tr><tr><th>ID source</th><td>Mrmkw4uaWX6UKpbn</td></tr><tr><th>Type source</th><td>loot</td></tr><tr><th>Identifiant DnD</th><td>saffron</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00y0mzk201mp1ng4"
+}

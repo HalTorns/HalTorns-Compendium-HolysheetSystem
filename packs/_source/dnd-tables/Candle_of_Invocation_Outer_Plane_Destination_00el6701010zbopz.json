@@ -1,0 +1,581 @@
+{
+  "name": "Candle of Invocation: Outer Plane Destination",
+  "_id": "00el6701010zbopz",
+  "img": "icons/sundries/lights/candle-lit-yellow.webp",
+  "folder": null,
+  "sort": 1700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "dmgCandleOfInvoc",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "range": [
+        1,
+        5
+      ],
+      "_id": "ag0urHCE1g8iDteP",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "ag0urHCE1g8iDteP",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Abyss",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.ag0urHCE1g8iDteP"
+    },
+    {
+      "type": "text",
+      "range": [
+        6,
+        10
+      ],
+      "_id": "OZ1lU2EWqnzeBQqm",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "OZ1lU2EWqnzeBQqm",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Acheron",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.OZ1lU2EWqnzeBQqm"
+    },
+    {
+      "type": "text",
+      "range": [
+        11,
+        17
+      ],
+      "_id": "jCH8BtBFKvOxQKe5",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "jCH8BtBFKvOxQKe5",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Arborea",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.jCH8BtBFKvOxQKe5"
+    },
+    {
+      "type": "text",
+      "range": [
+        18,
+        25
+      ],
+      "_id": "hMMK8Z1s2frHXEYN",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "hMMK8Z1s2frHXEYN",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Arcadia",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.hMMK8Z1s2frHXEYN"
+    },
+    {
+      "type": "text",
+      "range": [
+        26,
+        33
+      ],
+      "_id": "vctndF7xPiru2vGe",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "vctndF7xPiru2vGe",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Beastlands",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.vctndF7xPiru2vGe"
+    },
+    {
+      "type": "text",
+      "range": [
+        34,
+        41
+      ],
+      "_id": "5ajkPx3j34og3PQq",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "5ajkPx3j34og3PQq",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Bytopia",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.5ajkPx3j34og3PQq"
+    },
+    {
+      "type": "text",
+      "range": [
+        42,
+        46
+      ],
+      "_id": "ToqvjVmLEWuqyXV8",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "ToqvjVmLEWuqyXV8",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Carceri",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.ToqvjVmLEWuqyXV8"
+    },
+    {
+      "type": "text",
+      "range": [
+        47,
+        54
+      ],
+      "_id": "efnExAQ7h5U5JY9c",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "efnExAQ7h5U5JY9c",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Elysium",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.efnExAQ7h5U5JY9c"
+    },
+    {
+      "type": "text",
+      "range": [
+        55,
+        59
+      ],
+      "_id": "pCP4ICaQKzln5zTc",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "pCP4ICaQKzln5zTc",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Gehenna",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.pCP4ICaQKzln5zTc"
+    },
+    {
+      "type": "text",
+      "range": [
+        60,
+        64
+      ],
+      "_id": "vXez4BUgXFHAayCM",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "vXez4BUgXFHAayCM",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hades",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.vXez4BUgXFHAayCM"
+    },
+    {
+      "type": "text",
+      "range": [
+        65,
+        69
+      ],
+      "_id": "36NsH0b08cWRJ5S3",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "36NsH0b08cWRJ5S3",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Limbo",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.36NsH0b08cWRJ5S3"
+    },
+    {
+      "type": "text",
+      "range": [
+        70,
+        77
+      ],
+      "_id": "q7ketUvAJCoLBkHc",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "q7ketUvAJCoLBkHc",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mechanus",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.q7ketUvAJCoLBkHc"
+    },
+    {
+      "type": "text",
+      "range": [
+        78,
+        85
+      ],
+      "_id": "dmCLeLfvwj5jLDnN",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "dmCLeLfvwj5jLDnN",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mount Celestia",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.dmCLeLfvwj5jLDnN"
+    },
+    {
+      "type": "text",
+      "range": [
+        86,
+        90
+      ],
+      "_id": "FNEgnQ7Zo62CbsSo",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "FNEgnQ7Zo62CbsSo",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Nine Hells",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.FNEgnQ7Zo62CbsSo"
+    },
+    {
+      "type": "text",
+      "range": [
+        91,
+        95
+      ],
+      "_id": "5VNozBp2PgScksuZ",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "5VNozBp2PgScksuZ",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Pandemonium",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.5VNozBp2PgScksuZ"
+    },
+    {
+      "type": "text",
+      "range": [
+        96,
+        100
+      ],
+      "_id": "NPXTuTLfn13GTU2j",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "NPXTuTLfn13GTU2j",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ysgard",
+      "name": "",
+      "_key": "!tables.results!00el6701010zbopz.NPXTuTLfn13GTU2j"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!00el6701010zbopz"
+}

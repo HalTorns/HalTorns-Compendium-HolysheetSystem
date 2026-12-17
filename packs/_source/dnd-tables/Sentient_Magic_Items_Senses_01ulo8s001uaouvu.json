@@ -1,0 +1,173 @@
+{
+  "name": "Sentient Magic Items Senses",
+  "_id": "01ulo8s001uaouvu",
+  "img": "icons/weapons/polearms/spear-flared-silver-pink.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "gfR9uCe42xBCCktd",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "z5Yf0RYt4Kfhvhfa",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "z5Yf0RYt4Kfhvhfa",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hearing and normal vision out to 30 feet.",
+      "name": "",
+      "_key": "!tables.results!01ulo8s001uaouvu.z5Yf0RYt4Kfhvhfa"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "Fs0E2WLA6mfi1sUr",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "Fs0E2WLA6mfi1sUr",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hearing and normal vision out to 60 feet.",
+      "name": "",
+      "_key": "!tables.results!01ulo8s001uaouvu.Fs0E2WLA6mfi1sUr"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "rFdT3QtO3NDOz92d",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "rFdT3QtO3NDOz92d",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hearing and normal vision out to 120 feet.",
+      "name": "",
+      "_key": "!tables.results!01ulo8s001uaouvu.rFdT3QtO3NDOz92d"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "5vXfLp6f7vaFBd2o",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "5vXfLp6f7vaFBd2o",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hearing and darkvision out to 120 feet.",
+      "name": "",
+      "_key": "!tables.results!01ulo8s001uaouvu.5vXfLp6f7vaFBd2o"
+    }
+  ],
+  "formula": "1d4",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01ulo8s001uaouvu"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Sun Blade",
+  "type": "equipment",
+  "_id": "01nf1sra01264xco",
+  "img": "icons/commodities/treasure/sceptre-jeweled-gold.webp",
+  "folder": "9Wvgfygw2wMqZcUD",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "yiYCqmD5n08NftYk",
+      "sourceType": "weapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Arme DnD",
+    "description": "<p><em>(Requires attunement)</em></p>\n<p>This item appears to be a longsword hilt. While grasping the hilt, you can use a bonus action to cause a blade of pure radiance to spring into existence, or make the blade disappear. While the blade exists, this magic longsword has the finesse property. If you are proficient with shortswords or longswords, you are proficient with the Sun Blade.</p>\n<p>You gain a +2 bonus to attack and damage rolls made with this weapon, which deals radiant damage instead of slashing damage. When you hit an undead with it, that target takes an extra 1d8 radiant damage.</p>\n<p>The sword's luminous blade emits bright light in a 15-foot radius and dim light for an additional 15 feet. The light is sunlight. While the blade persists, you can use an action to expand or reduce its radius of bright and dim light by 5 feet each, to a maximum of 30 feet each or a minimum of 10 feet each.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Rareté</th><td>rare</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>ver, fin, mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "4000 gp",
+    "prices": {
+      "gp": 4000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 10,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>yiYCqmD5n08NftYk</td></tr><tr><th>Type source</th><td>weapon</td></tr><tr><th>Identifiant DnD</th><td>sun-blade</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01nf1sra01264xco"
+}

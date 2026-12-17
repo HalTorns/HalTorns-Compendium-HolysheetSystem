@@ -1,0 +1,214 @@
+{
+  "name": "Sahuagin Warrior",
+  "type": "npc",
+  "_id": "00k21msf00lgi7ml",
+  "img": "systems/dnd5e/tokens/humanoid/Sahuagin.webp",
+  "folder": "01ksnhz900ziu4xr",
+  "sort": 125196,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmSahuaginWarrio",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Sahuagin Warrior",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/tokens/humanoid/Sahuagin.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Actors",
+    "description": "<h1>Sahuagin</h1><p></p><h2>Sahuagin Warrior</h2><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0.5</td></tr><tr><th>CA</th><td>12</td></tr><tr><th>PV</th><td>22</td></tr><tr><th>Caracteristiques</th><td>Force: 13, Dexterite: 11, Constitution: 12, Intelligence: 12, Sagesse: 13, Charisme: 9</td></tr><tr><th>Competences</th><td>Perception: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Aquatic Charge</strong> (feat): The monster swims up to its Swim Speed straight toward an enemy it can see. Donnees DnD converties Type DnD feat</li><li><strong>Blood Frenzy</strong> (feat): The monster has Advantage on attack rolls against any creature that doesn&#39;t have all its Hit Points. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Claw</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Limited Amphibiousness</strong> (feat): The monster can breathe air and water, but it must be submerged at least once every 4 hours to avoid suffocating outside water. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes two  attacks. Donnees DnD converties Type DnD feat</li><li><strong>Shark Telepathy</strong> (feat): The monster can magically control sharks within 120 feet of itself, using a special telepathy. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "<h1>Sahuagin</h1><p></p><h2>Sahuagin Warrior</h2><p></p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 7,
+        "max": 7
+      },
+      "armure": {
+        "value": 1
+      }
+    },
+    "aptitudeValues": {
+      "force": 39,
+      "dexterite": 33,
+      "endurance": 36,
+      "intelligence": 39,
+      "charisme": 27
+    },
+    "commonSkillValues": {
+      "courir-sauter": 35,
+      "discretion": 30,
+      "intimider": 25,
+      "mentir-convaincre": 25,
+      "perception": 55,
+      "psychologie": 35,
+      "reflexes": 30,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 35,
+      "combat-rapproche": 45,
+      "combat-distance": 40
+    },
+    "specialSkills": [
+      {
+        "id": "007zaq3601iieudg",
+        "name": "Aquatic Charge",
+        "description": "<p>The monster swims up to its Swim Speed straight toward an enemy it can see.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0127gevs00zk8jue",
+        "name": "Blood Frenzy",
+        "description": "<p>The monster has Advantage on attack rolls against any creature that doesn't have all its Hit Points.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01uahpgh01g7enwj",
+        "name": "Claw",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 45
+      },
+      {
+        "id": "00hdy8m001ck4s0e",
+        "name": "Limited Amphibiousness",
+        "description": "<p class=\"feature\">The monster can breathe air and water, but it must be submerged at least once every 4 hours to avoid suffocating outside water.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two  attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00331g4r01c64o7l",
+        "name": "Shark Telepathy",
+        "description": "<p class=\"feature\">The monster can magically control sharks within 120 feet of itself, using a special telepathy.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Creatures marines",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00k21msf00lgi7ml"
+}

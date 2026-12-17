@@ -1,0 +1,44 @@
+{
+  "name": "Additional Fighting Style",
+  "type": "equipment",
+  "_id": "01gk0smp01r45rob",
+  "img": "icons/skills/melee/weapons-crossed-swords-purple.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classfeatures",
+      "sourceLabel": "Class & Subclass Features (SRD)",
+      "sourceId": "kYJsED0rqqqUcgKz",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>Choose a second fighting style class feature from the following:</p><p>Archery</p><p>Defense</p><p>Dueling</p><p>Great Weapon Fighting</p><p>Protection</p><p>Two Weapon Fighting</p><p>The choice must be different to the one made at level 1.</p><p>You can drag your choice from the above onto your character sheet and it will automatically update.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Class &amp; Subclass Features (SRD)</td></tr><tr><th>ID source</th><td>kYJsED0rqqqUcgKz</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>additional-fighting-style</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01gk0smp01r45rob"
+}

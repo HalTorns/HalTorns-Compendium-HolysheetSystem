@@ -1,0 +1,79 @@
+{
+  "name": "Conditions",
+  "_id": "01phw4ku00do7agg",
+  "img": null,
+  "folder": null,
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "content24",
+      "sourceLabel": "Rules",
+      "sourceId": "phbConditions000",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "sort": 0,
+      "name": "Overview",
+      "type": "text",
+      "_id": "BuIBCfux6QYAah3q",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>A condition is a temporary game state. The definition of a condition says how it affects its recipient, and various rules define how to end a condition. This glossary defines these conditions:</p><ul><li>Blinded</li><li>Charmed</li><li>Deafened</li><li>Exhaustion</li><li>Frightened</li><li>Grappled</li><li>Incapacitated</li><li>Invisible</li><li>Paralyzed</li><li>Petrified</li><li>Poisoned</li><li>Prone</li><li>Restrained</li><li>Stunned</li><li>Unconscious</li></ul><p>A condition doesn’t stack with itself; a recipient either has a condition or doesn’t. The &amp;Reference[Exhaustion] condition is an exception to that rule.</p><h2>Duration</h2><p>A condition lasts either for a duration specified by the effect that imposed the condition or until the condition is countered (the Prone condition is countered by standing up, for example).</p><h2>No Stacking</h2><p>If multiple effects impose the same condition on you, each instance of the condition has its own duration, but the condition’s effects don’t get worse. Either you have a condition or you don’t. The Exhaustion condition is an exception; its effects get worse if you have the condition and receive it again.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "BuIBCfux6QYAah3q",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01phw4ku00do7agg.BuIBCfux6QYAah3q"
+    }
+  ],
+  "_key": "!journal!01phw4ku00do7agg"
+}

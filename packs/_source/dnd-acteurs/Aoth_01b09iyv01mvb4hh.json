@@ -1,0 +1,514 @@
+{
+  "name": "Aoth",
+  "type": "character",
+  "_id": "01b09iyv01mvb4hh",
+  "img": "systems/dnd5e/tokens/heroes/DruidStaff.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "AothLv1700000000",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Aoth",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75,
+      "src": "systems/dnd5e/tokens/heroes/DruidStaff.webp",
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": ".Item.2S811nEAELQ2oSNc"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 60,
+      "angle": 360,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0,
+      "brightness": 0,
+      "saturation": -1,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "cMEhIqzMYKu7zlaO",
+    "origin": "caFi0Tslu7qxmXTK",
+    "description": "<p>Aoth lived among animals for so long that he now has difficulty speaking Common. His natural habitat in danger, he decided to join an adventuring group to return balance to his land.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>156</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 14, Constitution: 19, Intelligence: 12, Sagesse: 20, Charisme: 8</td></tr><tr><th>Competences</th><td>Dressage: 1, Perspicacite: 1, Medecine: 1, Nature: 1, Perception: 1, Religion: 1, Survie: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Aid</strong> (spell): Choose up to three creatures within range. Each target&#39;s Hit Point maximum and current Hit Points increase by 5 for the duration. Using a Higher-Level Spell Slot. Each target&#39;s Hit Points increase by 5 for each spell slot level above 2. Donnees DnD converties Type DnD spell Niveau 2 Ecole abj Activation action Portee 30 ft Duree 8 hour Proprietes vocal, soma</li><li><strong>Alert</strong> (feat): You gain the following benefits. Initiative Proficiency. When you roll Initiative, you can add your Proficiency Bonus to the roll. Initiative Swap. Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can&#39;t make this swap if you or the ally has the &amp;amp;Reference[Incapacitated] co</li><li><strong>Bag of Holding</strong> (container): This bag has an interior space considerably larger than its outside dimensions—roughly 2 feet square and 4 feet deep on the inside. The bag can hold up to 500 pounds, not exceeding a volume of 64 cubic feet. The bag weighs 5 pounds, regardless of its contents. Retrieving an item from the bag requires a Utilize action. If the bag is overloaded, pierced, or to</li><li><strong>Bedroll</strong> (loot): A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see Gameplay Toolbox). Donnees DnD converties Type DnD loot Poids 7 lb</li><li><strong>Blanket</strong> (loot): While wrapped in a blanket, you have Advantage on saving throws against extreme cold (see Gameplay Toolbox). Donnees DnD converties Type DnD loot Poids 3 lb</li><li><strong>Case, Map or Scroll</strong> (container): A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Censer of Controlling Air Elementals</strong> (equipment): Wondrous Item, Rare While gently swinging this censer, you can take a Magic action to summon an Air Elemental . The elemental appears in an unoccupied space as close to the censer as possible, understands your languages, obeys your commands, and takes its turn immediately after you on your Initiative c</li><li><strong>Circle of the Land</strong> (subclass): Celebrate Connection to the Natural World The Circle of the Land comprises mystics and sages who safeguard ancient knowledge and rites. These Druids meet within sacred circles of trees or standing stones to whisper primal secrets in Druidic. The circle&#39;s wisest members preside as the chief priests of their communities. Donnees DnD converties Type DnD subclas</li><li><strong>Circle of the Land Spells</strong> (feat): Whenever you finish a Long Rest, choose one type of land: arid, polar, temperate, or tropical. Consult the table below that corresponds to the chosen type; you have the spells listed for your Druid level and lower prepared. Arid Land Druid Level Circle Spells 3 Blur, Speak with Animals spell prepared. You can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a m</li><li><strong>Elemental Fury</strong> (feat): The might of the elements flows through you. You gain one of the following options of your choice. Potent Spellcasting. Add your Wisdom modifier to the damage you deal with any Druid cantrip. Primal Strike. Once on each of your turns when you hit a creature with an attack roll using a weapon or a Beast form&#39;s attack in Wild Shape, you can cause the target to</li><li><strong>Elemental Fury: Potent Spellcasting</strong> (feat): Add your Wisdom modifier to the damage you deal with any Druid cantrip (currently, ). Foundry Note This feature does not automate the addition of the Wisdom modifier to Druid cantrips. Donnees DnD converties Type DnD feat</li><li><strong>Explorer&#39;s Pack</strong> (container): An Explorer&#39;s Pack contains the following items: Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations,  For the duration, the target&#39;s movement is unaffected by &amp;amp;Reference[DifficultTerrain, and spells and other magical effects can neither reduce the target&#39;s Speed nor cause the target to have the &amp;amp;Reference[Paralyzed apply=false] or &amp;amp;Reference[Restrained apply=false] conditions. The target also has a Swim Speed equal </li><li><strong>Giant Insect</strong> (spell): You summon a giant centipede, spider, or wasp (chosen when you cast the spell). It manifests in an unoccupied space you can see within range and uses the Giant Insect stat block. The form you choose determines certain details in its stat block. The creature disappears when it drops to 0 Hit Points or w</li><li><strong>Goggles of Night</strong> (equipment): Wondrous Item, Uncommon While wearing these dark lenses, you have Darkvision out to 60 feet. If you already have Darkvision, wearing the goggles increases its range by 60 feet. Donnees DnD converties Type DnD equipment Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Goodberry</strong> (spell): Ten berries appear in your hand and are infused with magic for the duration. A creature can take a Bonus Action to eat one berry. Eating a berry restores 1 Hit Point, and the berry provides enough nourishment to sustain a creature for one day. Uneaten berries disappear when the spell ends. Donnees DnD c</li><li><strong>Guidance</strong> (spell): You touch a willing creature and choose a skill. Until the spell ends, the creature adds 1d4 to any ability check using the chosen skill. Donnees DnD converties Type DnD spell Niveau 0 Ecole div Activation action Portee touch Duree 1 minute Proprietes vocal, somatic, concentration</li><li><strong>Half Plate Armor</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 40 lb Proprietes stealthDisadvantage</li><li><strong>Heal</strong> (spell): Choose a creature that you can see within range. Positive energy washes through the target, restoring 70 Hit Points. This spell also ends the &amp;amp;Reference[Blinded], &amp;amp;Reference[Deafened], and &amp;amp;Reference[Poisoned] conditions on the target. Using a Higher-Level Spell Slot. The healing increases by 10 for each spell slot level above 6. Donnees DnD conv</li><li><strong>Healing Word</strong> (spell): A creature of your choice that you can see within range regains Hit Points equal to 2d4 plus your spellcasting ability modifier. Using a Higher-Level Spell Slot. The healing increases by 2d4 for each spell slot level above 1. Donnees DnD converties Type DnD spell Niveau 1 Ecole abj Activation bonus Portee 60 ft Duree inst Proprietes vocal</li><li><strong>Herbalism Kit</strong> (tool): Ability: Intelligence Utilize: Identify a plant (DC 10) Craft: Antitoxin, Candle, Healer&#39;s Kit, Potion of Healing Donnees Dn</li><li><strong>Human</strong> (race):  Human Traits Creature Type: Humanoid Size: Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species Speed: 30 feet As a Human, you have these special traits. Resourceful. You gain Heroic </li><li><strong>Improved Elemental Fury</strong> (feat): The option you chose for Elemental Fury grows more powerful, as detailed below. Potent Spellcasting. When you cast a Druid cantrip with a range of 10 feet or greater, the spell&#39;s range increases by 300 feet. Primal Strike. The extra damage of your Primal Strike increases to 2d8. Foundry Note The damage for Primal Strike is automatically increased at this lev</li><li><strong>Ioun Stone of Reserve</strong> (equipment): See: Ioun Stone When you take a Magic action to toss an Ioun Stone into the air, the stone orbits your head at a distance of 1d3 feet, conferring its benefit to you while doing so. You can have up to three Ioun Stones orbiting your head at the same time. As a Utilize action, you can seize and stow an</li><li><strong>Land&#39;s Aid</strong> (feat): As a Magic action, you can expend a use of your Wild Shape and choose a point within 60 feet of yourself. Vitality-giving flowers and life-draining thorns appear for a moment in a 10-foot-radius Sphere centered on that point. Each creature of your choice in the Sphere must make a Constitution saving throw against your spell save DC, taking 2d6 Necrotic damag</li><li><strong>Lesser Restoration</strong> (spell): You touch a creature and end one condition on it: &amp;amp;Reference[blinded], &amp;amp;Reference[deafened], &amp;amp;Reference[paralyzed], or &amp;amp;Reference[poisoned]. Donnees DnD converties Type DnD spell Niveau 2 Ecole abj Activation bonus Portee touch Duree inst Proprietes vocal, somatic</li><li><strong>Lightning Bolt</strong> (spell): A stroke of lightning forming a 100-foot-long, 5-foot-wide Line blasts out from you in a direction you choose. Each creature in the Line makes a Dexterity saving throw, taking 8d6 Lightning damage on a failed save or half as much damage on a successful one. Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 3. Donnee</li><li><strong>Longstrider</strong> (spell): You touch a creature. The target&#39;s Speed increases by 10 feet until the spell ends. Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1. Donnees DnD converties Type DnD spell Niveau 1 Ecole trs Activation action Portee touch Duree 1 hour Proprietes vocal, somatic, material</li><li><strong>Mantle of Spell Resistance</strong> (equipment): Wondrous Item, Rare (Requires Attunement) You have Advantage on saving throws against spells while you wear this cloak. Donnees DnD converties Type DnD equipment Rareté rare Poids 0 lb Proprietes mgc</li><li><strong>Misty Step</strong> (spell): Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied space you can see. Donnees DnD converties Type DnD spell Niveau 2 Ecole con Activation bonus Portee self Duree inst Proprietes vocal</li><li><strong>Moonbeam</strong> (spell): A silvery beam of pale light shines down in a 5-foot-radius, 40-foot-high Cylinder centered on a point within range. Until the spell ends, Dim Light fills the Cylinder, and you can take a Magic action on later turns to move the Cylinder up to 60 feet. When the Cylinder appears, each creature in it makes a Constitution saving throw. On a failed save, a creatu</li><li><strong>Natural Recovery</strong> (feat): You can cast one of the level 1+ spells that you have prepared from your Circle Spells feature without expending a spell slot, and you must finish a Long Rest before you do so again. In addition, when you finish a Short Rest, you can choose expended spell slots to recover. The spell slots can have a combined level that is equal to or less than half your Drui</li><li><strong>Nature&#39;s Sanctuary</strong> (feat): As a Magic action, you can expend a use of your Wild Shape and cause spectral trees and vines to appear in a 15-foot Cube on the ground within 120 feet of yourself. They last there for 1 minute or until you have the Incapacitated condition or die. You and your allies have Half Cover while in that area, and your allies gain the current Resistance of your Natu</li><li><strong>Nature&#39;s Ward</strong> (feat): You are immune to the Poisoned condition, and you have Resistance to a damage type associated with your current land choice in the Circle Spells feature, as shown in the Nature&#39;s Ward table. Nature&#39;s Ward Land Type Resistance Arid Fire Polar Cold Temperate Lightning Tropical Poison Foundry Note This feature includes an Active Effect for the Poison condition </li><li><strong>Oil</strong> (consumable): You can douse a creature, object, or space with Oil or use it as fuel, as detailed below. Dousing a Creature or an Object. When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modi</li><li><strong>Pass without Trace</strong> (spell): You radiate a concealing aura in a 30-foot Emanation for the duration. While in the aura, you and each creature you choose have a +10 bonus to  checks and leave no tracks. Donnees DnD converties Type DnD spell Niveau 2 Ecole abj Activation action Portee self Duree 1 hour Proprietes vocal, somatic, material, concentration</li><li><strong>Plant Growth</strong> (spell): Casting Time: Action (Overgrowth) or 8 hours (Enrichment) This spell channels vitality into plants. The casting time you use determines whether the spell has the Overgrowth or the Enrichment effect below. Overgrowth. Choose a point within range. All normal plants in a 100-foot-radius Sphere centered on that point become thick and overgrown. A creature moving</li><li><strong>Polymorph</strong> (spell): You attempt to transform a creature that you can see within range into a Beast. The target must succeed on a Wisdom saving throw or shape-shift into a Beast form for the duration. That form can be any Beast you choose that has a Challenge Rating equal to or less than the target&#39;s (or the target&#39;s level if it doesn&#39;t have a Challenge Rating). The target&#39;s gam</li><li><strong>Potion of Healing</strong> (consumable): Potion, Common You regain 2d4 + 2 Hit Points when you drink this potion. Whatever its potency, the potion&#39;s red liquid glimmers when agitated. Donnees DnD converties Type DnD consumable Rareté common Poids 0.5 lb Proprietes mgc</li><li><strong>Potion of Heroism</strong> (consumable): Potion, Rare When you drink this potion, you gain 10 Temporary Hit Points that last for 1 hour. For the same duration, you are under the effect of the Bless spell (no Concentration required). This potion&#39;s blue liquid bubbles and steams as if boiling. Donnees DnD converties Type DnD consumable Rareté ra</li><li><strong>Potion of Invulnerability</strong> (consumable): Potion, Rare For 1 minute after you drink this potion, you have Resistance to all damage. This potion&#39;s syrupy liquid looks like liquefied iron. Donnees DnD converties Type DnD consumable Rareté rare Poids 0.5 lb Proprietes mgc</li><li><strong>Primal Order</strong> (feat): You have dedicated yourself to one of the following sacred roles of your choice. Magician. You know one extra cantrip from the Druid spell list. In addition, your mystical connection to nature gives you a bonus to your Intelligence (Arcana or Nature) checks. The bonus equals your Wisdom modifier (minimum bonus of +1). Warden. Trained for battle, you gain pro</li><li><strong>Primal Order: Warden</strong> (feat): Trained for battle, you gain proficiency with Martial weapons and training with Medium armor. Foundry Note This feature includes an Active Effect which automates the addition of your Martial weapons proficiency and Medium armor training. Donnees DnD converties Type DnD feat</li><li><strong>Protection from Evil and Good</strong> (spell): Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead. The protection grants several benefits. Creatures of those types have Disadvantage on attack rolls against the target. The target also can&#39;t be possessed by or gain the &amp;amp;Reference[Charmed apply=false] o</li><li><strong>Rations</strong> (consumable): Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See &amp;amp;Reference[Malnutrition] in the rules glossary for the risks of not eating. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Recluse</strong> (background): Ability Scores: Dexterity, Constitution, Wisdom Feat: Alert Skill Proficiencies: Medicine, Religion Tool Proficiency: Herbalism Kit Equipment: Choose A or B: (A) Scroll Case, phbagBlanket0000, phbagClothesTrav,  You can bind an unwilling creature with the Rope only if the creature has the &amp;amp;Reference[Grappled, &amp;amp;Reference[Incapacitated], or &amp;amp;Reference[Restrained] condition.</li><li><strong>Shapechange</strong> (spell): You shape-shift into another creature for the duration or until you take a Magic action to shape-shift into a different eligible form. The new form must be of a creature that has a Challenge Rating no higher than your level or Challenge Rating. You must have seen the sort of creature before, and it can&#39;t be a Construct or an Undead. When you cast the spell, </li><li><strong>Shield</strong> (equipment): You gain the Armor Class benefit of a Shield only if you have training with it. Donnees DnD converties Type DnD equipment Poids 6 lb</li><li><strong>Shillelagh</strong> (spell): A Club or Quarterstaff you are holding is imbued with nature&#39;s power. For the duration, you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon, and the weapon&#39;s damage die becomes a d8. If the attack deals damage, it can be Force damage or the weapon&#39;s normal damage type (your choice). The</li><li><strong>Shocking Grasp</strong> (spell): Lightning springs from you to a creature that you try to touch. Make a melee spell attack against the target. On a hit, the target takes 1d8 Lightning damage, and it can&#39;t make Opportunity Attacks until the start of its next turn. Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8). Donnees DnD converties Type D</li><li><strong>Sickle</strong> (weapon): Donnees DnD converties Type DnD weapon Portee null ft Poids 2 lb Proprietes lgt</li><li><strong>Skilled</strong> (feat): You gain proficiency in any combination of three skills or tools of your choice. Repeatable. You can take this feat more than once. Donnees DnD converties Type DnD feat</li><li><strong>Skillful</strong> (feat): You gain proficiency in one skill of your choice. Foundry Note You will be prompted for this choice when you select this Species. Donnees DnD converties Type DnD feat</li><li><strong>Sleep</strong> (spell): Each creature of your choice in a 5-foot-radius Sphere centered on a point within range must succeed on a Wisdom saving throw or have the &amp;amp;Reference[incapacitated apply=false] condition until the end of its next turn, at which point it must repeat the save. If the target fails the second save, the target has the &amp;amp;Reference[unconscious] condition for </li><li><strong>Speak with Animals</strong> (spell): For the duration, you can comprehend and verbally communicate with Beasts, and you can use any of the Influence action&#39;s skill options with them. Most Beasts have little to say about topics that don&#39;t pertain to survival or companionship, but at minimum, a Beast can give you information about nearby locations and monsters, including whatever it has perceived</li><li><strong>Spell Scroll: Create or Destroy Water</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Detect Magic</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Detect Poison and Disease</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Protection from Evil and Good</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spellcasting</strong> (feat): You have learned to cast spells through studying the mystical forces of nature. See chapter 7 for the rules on spellcasting. The information below details how you use those rules with Druid spells, which appear on the  When a creature moves into or within the area, it takes 2d4  damage for every 5 feet it travels. The transformation of the ground is camouflaged to look natural. Any creature that</li><li><strong>Staff</strong> (weapon): An Arcane Focus is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus. This item also functions as a Quarterstaff Foundry Note This item has been configured with the additi</li><li><strong>Starry Wisp</strong> (spell): You launch a mote of light at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 Radiant damage, and until the end of your next turn, it emits Dim Light in a 10-foot radius and can&#39;t benefit from the &amp;amp;Reference[Invisible] condition. Cantrip Upgrade. The damage increases by 1d8 when you reach</li><li><strong>Sunburst</strong> (spell): Brilliant sunlight flashes in a 60-foot-radius Sphere centered on a point you choose within range. Each creature in the Sphere makes a Constitution saving throw. On a failed save, a creature takes 12d6 Radiant damage and has the &amp;amp;Reference[Blinded apply=false] condition for 1 minute. On a successful save, it takes half as much damage only. A creature Bli</li><li><strong>Tinderbox</strong> (equipment): A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Tree Stride</strong> (spell): You gain the ability to enter a tree and move from inside it to inside another tree of the same kind within 500 feet. Both trees must be living and at least the same size as you. You must use 5 feet of movement to enter a tree. You instantly know the location of all other trees of the same kind within 500 feet and, as part of the move used to enter the tree,</li><li><strong>Versatile</strong> (feat): You gain an Origin feat of your choice. Skilled is recommended. Foundry Note You will be prompted for your choice when you select this Species. Donnees DnD converties Type DnD feat</li><li><strong>Wall of Stone</strong> (spell): A nonmagical wall of solid stone springs into existence at a point you choose within range. The wall is 6 inches thick and is composed of ten 10-foot-by-10-foot panels. Each panel must be contiguous with another panel. Alternatively, you can create 10-foot-by-20-foot panels that are only 3 inches thick. If the wall cuts through a creature&#39;s space when it app</li><li><strong>Water (Pint)</strong> (consumable): If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD consumable Poids 1 lb</li><li><strong>Waterskin</strong> (container): A Waterskin holds up to 4 pints. If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Wild Companion</strong> (feat): You can summon a nature spirit that assumes an animal form to aid you. As a Magic action, you can expend a spell slot or a use of Wild Shape to cast the Find Familiar spell without Material components. When you cast the spell in this way, the familiar is Fey and disappears when you finish a Long Rest. F</li><li><strong>Wild Resurgence</strong> (feat): Once on each of your turns, if you have no uses of Wild Shape left, you can give yourself one use by expending a spell slot (no action required). In addition, you can expend one use of Wild Shape (no action required) to give yourself a level 1 spell slot, but you can&#39;t do so again until you finish a Long Rest. Foundry Note The Regain Wild Shape activity cons</li><li><strong>Wild Shape</strong> (feat): The power of nature allows you to assume the form of an animal. As a Bonus Action, you shape-shift into a Beast form that you have learned for this feature (see &quot;Known Forms&quot; below). You stay in that form for a number of hours equal to half your Druid level (currently ) or until you use Wild Shape again, have the Incapacitated</li></ul>",
+    "history": "<p>Aoth lived among animals for so long that he now has difficulty speaking Common. His natural habitat in danger, he decided to join an adventuring group to return balance to his land.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 42,
+      "endurance": 57,
+      "intelligence": 60,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 40,
+      "intimider": 25,
+      "mentir-convaincre": 25,
+      "perception": 65,
+      "psychologie": 65,
+      "reflexes": 40,
+      "soigner": 65,
+      "survie": 65,
+      "artisanat": 35,
+      "combat-rapproche": 50,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "00zicclz01vd1zfp",
+        "name": "Aid",
+        "description": "<p>Choose up to three creatures within range. Each target's Hit Point maximum and current Hit Points increase by 5 for the duration.</p><p><strong>Using a Higher-Level Spell Slot. </strong>Each target's Hit Points increase by 5 for each spell slot level above 2.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>8 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ex8zx800t1qane",
+        "name": "Alert",
+        "description": "<p>You gain the following benefits.</p><p><strong>Initiative Proficiency.</strong> When you roll Initiative, you can add your Proficiency Bonus to the roll.</p><p><strong>Initiative Swap.</strong> Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can't make this swap if you or the ally has the &amp;Reference[Incapacitated] condition.</p><section id=\"secret-yzfXk3D5M1jv9ixH\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature automatically includes the bonus to your Initiative.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ugqxhr010gj4kx",
+        "name": "Circle of the Land Spells",
+        "description": "<p>Whenever you finish a Long Rest, choose one type of land: arid, polar, temperate, or tropical. Consult the table below that corresponds to the chosen type; you have the spells listed for your Druid level and lower prepared.</p><table><caption>Arid Land</caption><thead><tr><td>Druid Level</td><td>Circle Spells</td></tr></thead><tbody><tr><td>3</td><td>Blur, Burning Hands, Fire Bolt</td></tr><tr><td>5</td><td>Fireball</td></tr><tr><td>7</td><td>Blight</td></tr><tr><td>9</td><td>Wall of Stone</td></tr></tbody></table><table><caption>Polar Land</caption><thead><tr><td>Druid Level</td><td>Circle Spells</td></tr></thead><tbody><tr><td>3</td><td>Fog Cloud, Hold Person, Ray of Frost</td></tr><tr><td>5</td><td>Sleet Storm</td></tr><tr><td>7</td><td>Ice Storm</td></tr><tr><td>9</td><td>Cone of Cold</td></tr></tbody></table><table><caption>Temperate Land</caption><thead><tr><td>Druid Level</td><td>Circle Spells</td></tr></thead><tbody><tr><td>3</td><td>Misty Step, Shocking Grasp, Sleep</td></tr><tr><td>5</td><td>Lightning Bolt</td></tr><tr><td>7</td><td>Freedom of Movement</td></tr><tr><td>9</td><td>Tree Stride</td></tr></tbody></table><table><caption>Tropical Land</caption><thead><tr><td>Druid Level</td><td>Circle Spells</td></tr></thead><tbody><tr><td>3</td><td>Acid Splash, Ray of Sickness, Web</td></tr><tr><td>5</td><td>Stinking Cloud</td></tr><tr><td>7</td><td>Polymorph</td></tr><tr><td>9</td><td>Insect Plague</td></tr></tbody></table><section class=\"secret\" id=\"secret-0B8V69GLRm5swkth\"><p><strong>Foundry Note</strong></p><p>This feature does not automate swapping between prepared spell options.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00q4hh5800r8fobm",
+        "name": "Conjure Woodland Beings",
+        "description": "<p>You conjure nature spirits that flit around you in a 10-foot Emanation for the duration. Whenever the Emanation enters the space of a creature you can see and whenever a creature you can see enters the Emanation or ends its turn there, you can force that creature to make a Wisdom saving throw. The creature takes 5d8 Force damage on a failed save or half as much damage on a successful one. A creature makes this save only once per turn.</p><p>In addition, you can take the &amp;Reference[Disengage] action as a Bonus Action for the spell's duration.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The damage increases by 1d8 for each spell slot level above 4.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Degats</th><td>Cast: force; Emanation Save: force</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "016qj6cl00leyoyn",
+        "name": "Create or Destroy Water",
+        "description": "<p>You do one of the following:</p><p><strong>Create Water.</strong> You create up to 10 gallons of clean water within range in an open container. Alternatively, the water falls as rain in a 30-foot Cube within range, extinguishing exposed flames there.</p><p><strong>Destroy Water.</strong> You destroy up to 10 gallons of water in an open container within range. Alternatively, you destroy fog in a 30-foot Cube within range.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You create or destroy 10 additional gallons of water, or the size of the Cube increases by 5 feet, for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "008npijc00njs7rm",
+        "name": "Cure Wounds",
+        "description": "<p>A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The healing increases by 2d8 for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00mxgoo900wx67ob",
+        "name": "Detect Magic",
+        "description": "<p>For the duration, you sense the presence of magical effects within 30 feet of yourself. If you sense such effects, you can take the Magic action to see a faint aura around any visible creature or object in the area that bears the magic, and if an effect was created by a spell, you learn the spell's school of magic.</p><p>The spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "004dmfmv00clep4x",
+        "name": "Detect Poison and Disease",
+        "description": "<p>For the duration, you sense the location of poisons, poisonous or venomous creatures, and magical contagions within 30 feet of yourself. You sense the kind of poison, creature, or contagion in each case.</p><p>The spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00rjeu5s010tvyzu",
+        "name": "Druidcraft",
+        "description": "<p>Whispering to the spirits of nature, you create one of the following effects within range.</p><p><strong>Weather Sensor.</strong> You create a Tiny, harmless sensory effect that predicts what the weather will be at your location for the next 24 hours. The effect might manifest as a golden orb for clear skies, a cloud for rain, falling snowflakes for snow, and so on. This effect persists for 1 round.</p><p><strong>Bloom.</strong> You instantly make a flower blossom, a seed pod open, or a leaf bud bloom.</p><p><strong>Sensory Effect.</strong> You create a harmless sensory effect, such as falling leaves, spectral dancing fairies, a gentle breeze, the sound of an animal, or the faint odor of skunk. The effect must fit in a 5-foot Cube.</p><p><strong>Fire Play.</strong> You light or snuff out a candle, a torch, or a campfire.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>330 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0104br7a00k40jpk",
+        "name": "Druidic",
+        "description": "<p>You know Druidic, the secret language of Druids. While learning this ancient tongue, you also unlocked the magic of communicating with animals; you always have the Speak with Animals spell prepared.</p><p>You can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a message. Others spot the message's presence with a successful  check but can't decipher it without magic.</p><section class=\"secret\" id=\"secret-5uD3Qi61JX7q2Fk8\"><p><strong>Foundry Note</strong></p><p>Druidic and Speak with Animals are automatically added during advancement.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01a5espx01refk5j",
+        "name": "Elemental Fury",
+        "description": "<p>The might of the elements flows through you. You gain one of the following options of your choice.</p><p><strong>Potent Spellcasting.</strong> Add your Wisdom modifier to the damage you deal with any Druid cantrip.</p><p><strong>Primal Strike.</strong> Once on each of your turns when you hit a creature with an attack roll using a weapon or a Beast form's attack in Wild Shape, you can cause the target to take an extra 1d8 cold, fire, lightning, or thunder damage (choose when you hit).</p><section id=\"secret-kkxN7n7UL9XB7kWf\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted to choose during advancement.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "018shmh7002zvppp",
+        "name": "Elemental Fury: Potent Spellcasting",
+        "description": "<p>Add your Wisdom modifier to the damage you deal with any Druid cantrip (currently, ).</p><section class=\"secret\" id=\"secret-kC2Lr5eZe550Tams\"><p><strong>Foundry Note</strong></p><p>This feature does not automate the addition of the Wisdom modifier to Druid cantrips.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00gcvu0000iaiu2y",
+        "name": "Freedom of Movement",
+        "description": "<p>You touch a willing creature. For the duration, the target's movement is unaffected by &amp;Reference[DifficultTerrain], and spells and other magical effects can neither reduce the target's Speed nor cause the target to have the &amp;Reference[Paralyzed apply=false] or &amp;Reference[Restrained apply=false] conditions. The target also has a Swim Speed equal to its Speed.</p><p>In addition, the target can spend 5 feet of movement to automatically escape from nonmagical restraints, such as manacles or a creature imposing the &amp;Reference[Grappled apply=false] condition on it.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 4.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01dgor9401pf86m6",
+        "name": "Giant Insect",
+        "description": "<p>You summon a giant centipede, spider, or wasp (chosen when you cast the spell). It manifests in an unoccupied space you can see within range and uses the <strong>Giant Insect</strong> stat block. The form you choose determines certain details in its stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.</p><p>The creature is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the &amp;Reference[Dodge] action and uses its movement to avoid danger.</p><p><strong>Using a Higher-Level Spell Slot.</strong> Use the spell slot's level for the spell's level in the stat block.</p><section class=\"fvtt advice\" style=\"margin:0.5rem;padding:0.5rem\"><article><p>In addition to the noted usage of the spell's level in the insect's Traits and Actions, the following attributes are also affected.</p><table><caption>Giant Insect</caption><tbody><tr><td><strong>AC</strong></td><td>11 + the spell's level</td></tr><tr><td><strong>HP</strong></td><td>30 + 10 for each spell level above 4</td></tr><tr><td><strong>Speed</strong></td><td>40 ft., Climb 40 ft., Fly 40 ft. (Wasp only)</td></tr><tr><td><strong>PB</strong></td><td>equals your Proficiency Bonus</td></tr></tbody></table></article></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00fjguba01jybl8s",
+        "name": "Goodberry",
+        "description": "<p>Ten berries appear in your hand and are infused with magic for the duration. A creature can take a Bonus Action to eat one berry. Eating a berry restores 1 Hit Point, and the berry provides enough nourishment to sustain a creature for one day.</p><p>Uneaten berries disappear when the spell ends.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>24 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00m2bjha01fsiv9w",
+        "name": "Guidance",
+        "description": "<p>You touch a willing creature and choose a skill. Until the spell ends, the creature adds 1d4 to any ability check using the chosen skill.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00571ky400bmqifa",
+        "name": "Heal",
+        "description": "<p>Choose a creature that you can see within range. Positive energy washes through the target, restoring 70 Hit Points. This spell also ends the &amp;Reference[Blinded], &amp;Reference[Deafened], and &amp;Reference[Poisoned] conditions on the target.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The healing increases by 10 for each spell slot level above 6.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>6</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01rhq3x500kgmpxr",
+        "name": "Healing Word",
+        "description": "<p>A creature of your choice that you can see within range regains Hit Points equal to 2d4 plus your spellcasting ability modifier.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The healing increases by 2d4 for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>bonus</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "011yglf5017qd25z",
+        "name": "Improved Elemental Fury",
+        "description": "<p>The option you chose for Elemental Fury grows more powerful, as detailed below.</p><p><strong>Potent Spellcasting.</strong> When you cast a Druid cantrip with a range of 10 feet or greater, the spell's range increases by 300 feet.</p><p><strong>Primal Strike.</strong> The extra damage of your Primal Strike increases to 2d8.</p><section id=\"secret-7G1qK3zQ41zJONSd\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>The damage for Primal Strike is automatically increased at this level. This feature does not automate the range changes.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01c79uqh01hqwic7",
+        "name": "Land's Aid",
+        "description": "<p>As a Magic action, you can expend a use of your Wild Shape and choose a point within 60 feet of yourself. Vitality-giving flowers and life-draining thorns appear for a moment in a 10-foot-radius Sphere centered on that point. Each creature of your choice in the Sphere must make a Constitution saving throw against your spell save DC, taking 2d6 Necrotic damage on a failed save or half as much damage on a successful one. One creature of your choice in that area regains  Hit Points.</p><p>The damage and healing increase by 1d6 when you reach Druid levels 10 (3d6) and 14 (4d6).</p><section class=\"secret\" id=\"secret-T1DFK6QJjzeJsysz\"><p><strong>Foundry Note</strong></p><p>This feature includes an activity for the saving throw and the healing.</p><p>The healing/damage values automatically scale as you level up.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: necrotic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01naqal600p57120",
+        "name": "Lesser Restoration",
+        "description": "<p>You touch a creature and end one condition on it: &amp;Reference[blinded], &amp;Reference[deafened], &amp;Reference[paralyzed], or &amp;Reference[poisoned].</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>bonus</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01cpovon00kv2xt9",
+        "name": "Lightning Bolt",
+        "description": "<p>A stroke of lightning forming a 100-foot-long, 5-foot-wide Line blasts out from you in a direction you choose. Each creature in the Line makes a Dexterity saving throw, taking 8d6 Lightning damage on a failed save or half as much damage on a successful one.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The damage increases by 1d6 for each spell slot level above 3.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>Activite: lightning</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01kkkgmo01a8s5lm",
+        "name": "Longstrider",
+        "description": "<p>You touch a creature. The target's Speed increases by 10 feet until the spell ends.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01an77z001fbl2tq",
+        "name": "Misty Step",
+        "description": "<p>Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied space you can see.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>bonus</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00l5nu8k00p2j04a",
+        "name": "Moonbeam",
+        "description": "<p>A silvery beam of pale light shines down in a 5-foot-radius, 40-foot-high Cylinder centered on a point within range. Until the spell ends, Dim Light fills the Cylinder, and you can take a Magic action on later turns to move the Cylinder up to 60 feet.</p><p>When the Cylinder appears, each creature in it makes a Constitution saving throw. On a failed save, a creature takes 2d10 Radiant damage, and if the creature is shape-shifted (as a result of the <em>Polymorph</em> spell, for example), it reverts to its true form and can't shape-shift until it leaves the Cylinder. On a successful save, a creature takes half as much damage only. A creature also makes this save when the spell's area moves into its space and when it enters the spell's area or ends its turn there. A creature makes this save only once per turn.</p><p><strong>Using a Higher-Level Spell Slot.</strong>The damage increases by 1d10 for each spell slot level above 2.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Degats</th><td>Activite: radiant</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00f9ircz00pagr2h",
+        "name": "Natural Recovery",
+        "description": "<p>You can cast one of the level 1+ spells that you have prepared from your Circle Spells feature without expending a spell slot, and you must finish a Long Rest before you do so again.</p><p>In addition, when you finish a Short Rest, you can choose expended spell slots to recover. The spell slots can have a combined level that is equal to or less than half your Druid level (round up, currently ), and none of them can be level 6+. For example, if you're a level 6 Druid, you can recover up to three levels' worth of spell slots. You can recover a level 3 spell slot, a level 2 and a level 1 spell slot, or three level 1 spell slots. Once you recover spell slots with this feature, you can't do so again until you finish a Long Rest.</p><section class=\"secret\" id=\"secret-xLFXthYlJ7wwFlSS\"><p><strong>Foundry Note</strong></p><p>The <strong>Cast Spell</strong> activity can be used to track its single free use.</p><p>The <strong>Recover Spell Slot</strong> activity does not automate the restoration of spell slots but can be used for tracking its own single use.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01tpcrxf01pojdv1",
+        "name": "Nature's Sanctuary",
+        "description": "<p>As a Magic action, you can expend a use of your Wild Shape and cause spectral trees and vines to appear in a 15-foot Cube on the ground within 120 feet of yourself. They last there for 1 minute or until you have the Incapacitated condition or die. You and your allies have Half Cover while in that area, and your allies gain the current Resistance of your Nature's Ward while there.</p><p>As a Bonus Action, you can move the Cube up to 60 feet to ground within 120 feet of yourself.</p><section class=\"secret\" id=\"secret-OyXlvV2zR9s0WXyn\"><p><strong>Foundry Note</strong></p><p>This feature includes Active Effects for each Nature's Ward land type and adds the Half Cover status effect which automatically applies the relevant bonuses. Apply the relevant effect to your allies.</p><p>These Active Effects are not automatically added/removed to/from Actors in the designated area however.</p><p>It also includes an activity which can be used for tracking your Bonus Action usage when moving the spectral trees and vines.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0084snjl00qc34hr",
+        "name": "Nature's Ward",
+        "description": "<p>You are immune to the Poisoned condition, and you have Resistance to a damage type associated with your current land choice in the Circle Spells feature, as shown in the Nature's Ward table.</p><table><caption>Nature's Ward</caption><thead><tr><td>Land Type</td><td>Resistance</td></tr></thead><tbody><tr><td>Arid</td><td>Fire</td></tr><tr><td>Polar</td><td>Cold</td></tr><tr><td>Temperate</td><td>Lightning</td></tr><tr><td>Tropical</td><td>Poison</td></tr></tbody></table><section class=\"secret\" id=\"secret-0muLLDjt1zqXptme\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect for the Poison condition immunity and an Active Effect for each land type. You can activate the Active Effect for your chosen land type.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01852h3i01jf98is",
+        "name": "Pass without Trace",
+        "description": "<p>You radiate a concealing aura in a 30-foot Emanation for the duration. While in the aura, you and each creature you choose have a +10 bonus to  checks and leave no tracks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01q19wxf01vtht4l",
+        "name": "Plant Growth",
+        "description": "<p><strong>Casting Time:</strong> Action (Overgrowth) or 8 hours (Enrichment)</p><p>This spell channels vitality into plants. The casting time you use determines whether the spell has the Overgrowth or the Enrichment effect below.</p><p><strong>Overgrowth.</strong> Choose a point within range. All normal plants in a 100-foot-radius Sphere centered on that point become thick and overgrown. A creature moving through that area must spend 4 feet of movement for every 1 foot it moves. You can exclude one or more areas of any size within the spell's area from being affected.</p><p><strong>Enrichment. </strong>All plants in a half-mile radius centered on a point within range become enriched for 365 days. The plants yield twice the normal amount of food when harvested. They can benefit from only one <em>Plant Growth</em> per year.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>special</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01yllroa00w1kkl4",
+        "name": "Polymorph",
+        "description": "<p>You attempt to transform a creature that you can see within range into a Beast. The target must succeed on a Wisdom saving throw or shape-shift into a Beast form for the duration. That form can be any Beast you choose that has a Challenge Rating equal to or less than the target's (or the target's level if it doesn't have a Challenge Rating). The target's game statistics are replaced by the stat block of the chosen Beast, but the target retains its alignment, personality, creature type, Hit Points, and Hit Point Dice. See appendix B for a sample of Beast stat blocks.</p><p>The target gains a number of Temporary Hit Points equal to the Hit Points of the Beast form. These Temporary Hit Points vanish if any remain when the spell ends. The spell ends early on the target if it has no Temporary Hit Points left.</p><p>The target is limited in the actions it can perform by the anatomy of its new form, and it can't speak or cast spells.</p><p>The target's gear melds into the new form. The creature can't use or otherwise benefit from any of that equipment.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "003yak11005b0kbv",
+        "name": "Primal Order",
+        "description": "<p>You have dedicated yourself to one of the following sacred roles of your choice.</p><p><strong>Magician.</strong> You know one extra cantrip from the Druid spell list. In addition, your mystical connection to nature gives you a bonus to your Intelligence (Arcana or Nature) checks. The bonus equals your Wisdom modifier (minimum bonus of +1).</p><p><strong>Warden.</strong> Trained for battle, you gain proficiency with Martial weapons and training with Medium armor.</p><section id=\"secret-SgYOtpnQW9hL4WJ8\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted to choose during advancement.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00p48njm01odkp68",
+        "name": "Primal Order: Warden",
+        "description": "<p>Trained for battle, you gain proficiency with Martial weapons and training with Medium armor.</p><section id=\"secret-hVQSjHcU93Zpf54G\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which automates the addition of your Martial weapons proficiency and Medium armor training.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "013i3eb801u05bf6",
+        "name": "Protection from Evil and Good",
+        "description": "<div><p>Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead. The protection grants several benefits. Creatures of those types have Disadvantage on attack rolls against the target. The target also can't be possessed by or gain the &amp;Reference[Charmed apply=false] or &amp;Reference[Frightened apply=false] conditions from them. If the target is already possessed, Charmed, or Frightened by such a creature, the target has Advantage on any new saving throw against the relevant effect.</p></div>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "003yqh03016wfcfh",
+        "name": "Resourceful",
+        "description": "<p>You gain Heroic Inspiration whenever you finish a Long Rest.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00z1fylq001t1xuo",
+        "name": "Reverse Gravity",
+        "description": "<p>This spell reverses gravity in a 50-foot-radius, 100-foot high Cylinder centered on a point within range. All creatures and objects in that area that aren't anchored to the ground fall upward and reach the top of the Cylinder. A creature can make a Dexterity saving throw to grab a fixed object it can reach, thus avoiding the fall upward.</p><p>If a ceiling or an anchored object is encountered in this upward fall, creatures and objects strike it just as they would during a downward fall. If an affected creature or object reaches the Cylinder's top without striking anything, it hovers there for the duration. When the spell ends, affected objects and creatures fall downward.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>7</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>100 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00judfky00xqqz80",
+        "name": "Revivify",
+        "description": "<p>You touch a creature that has died within the last minute. That creature revives with 1 Hit Point. This spell can't revive a creature that has died of old age, nor does it restore any missing body parts.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>nec</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>Activite: healing</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00qvsg74011xblxm",
+        "name": "Shapechange",
+        "description": "<p>You shape-shift into another creature for the duration or until you take a Magic action to shape-shift into a different eligible form. The new form must be of a creature that has a Challenge Rating no higher than your level or Challenge Rating. You must have seen the sort of creature before, and it can't be a Construct or an Undead.</p><p>When you cast the spell, you gain a number of Temporary Hit Points equal to the Hit Points of the first form into which you shape-shift. These Temporary Hit Points vanish if any remain when the spell ends.</p><p>Your game statistics are replaced by the stat block of the chosen form, but you retain your creature type; alignment; personality; Intelligence, Wisdom, and Charisma scores; Hit Points; Hit Point Dice; proficiencies; and ability to communicate. If you have the Spellcasting feature, you retain it too.</p><p>Upon shape-shifting, you determine whether your equipment drops to the ground or changes in size and shape to fit the new form while you're in it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>9</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0010e4e600acwddk",
+        "name": "Shillelagh",
+        "description": "<p>A Club or Quarterstaff you are holding is imbued with nature's power. For the duration, you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon, and the weapon's damage die becomes a d8. If the attack deals damage, it can be Force damage or the weapon's normal damage type (your choice).</p><p>The spell ends early if you cast it again or if you let go of the weapon.</p><p><strong>Cantrip Upgrade.</strong> The damage die changes when you reach levels 5 (d10), 11 (d12), and 17 (2d6).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>bonus</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01hbprim00nst2b8",
+        "name": "Shocking Grasp",
+        "description": "<p>Lightning springs from you to a creature that you try to touch. Make a melee spell attack against the target. On a hit, the target takes 1d8 Lightning damage, and it can't make Opportunity Attacks until the start of its next turn.</p><p><strong>Cantrip Upgrade.</strong> The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: lightning</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01myr39301xgoi4h",
+        "name": "Sickle",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>lgt</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01trtsfo00vckncu",
+        "name": "Skilled",
+        "description": "<p>You gain proficiency in any combination of three skills or tools of your choice.</p><p><strong>Repeatable.</strong> You can take this feat more than once.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01tf6k4800t0qyk2",
+        "name": "Skillful",
+        "description": "<p>You gain proficiency in one skill of your choice.</p><section id=\"secret-lvP62g2xTxkz2VN3\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted for this choice when you select this Species.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00kznkki00w7sdew",
+        "name": "Sleep",
+        "description": "<p>Each creature of your choice in a 5-foot-radius Sphere centered on a point within range must succeed on a Wisdom saving throw or have the &amp;Reference[incapacitated apply=false] condition until the end of its next turn, at which point it must repeat the save. If the target fails the second save, the target has the &amp;Reference[unconscious] condition for the duration. The spell ends on a target if it takes damage or someone within 5 feet of it takes an action to shake it out of the spell's effect.</p><p>Creatures that don't sleep, such as elves, or that have Immunity to the Exhaustion condition automatically succeed on saves against this spell.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ab9dzl01613wnr",
+        "name": "Speak with Animals",
+        "description": "<p>For the duration, you can comprehend and verbally communicate with Beasts, and you can use any of the Influence action's skill options with them.</p><p>Most Beasts have little to say about topics that don't pertain to survival or companionship, but at minimum, a Beast can give you information about nearby locations and monsters, including whatever it has perceived within the past day.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00xlmhyj01uua6n5",
+        "name": "Spellcasting",
+        "description": "<p>You have learned to cast spells through studying the mystical forces of nature. See chapter 7 for the rules on spellcasting. The information below details how you use those rules with Druid spells, which appear on the Druid spell list.</p><p><strong>Cantrips.</strong> You know two cantrips of your choice from the Druid spell list. Druidcraft and Produce Flame are recommended.</p><p>Whenever you gain a Druid level, you can replace one of your cantrips with another cantrip of your choice from the Druid spell list.</p><p>When you reach Druid levels 4 and 10, you learn another cantrip of your choice from the Druid spell list, as shown in the Cantrips column of the Druid Features table.</p><p><strong>Spell Slots.</strong> The Druid Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.</p><p><strong>Prepared Spells of Level 1+.</strong> You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose four level 1 spells from the Druid spell list. Animal Friendship, Cure Wounds, Faerie Fire, and Thunderwave are recommended.</p><p>The number of spells on your list increases as you gain Druid levels, as shown in the Prepared Spells column of the Druid Features table. Whenever that number increases, choose additional spells from the Druid spell list until the number of spells on your list matches the number on the table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 3 Druid, your list of prepared spells can include six spells of levels 1 and 2 in any combination.</p><p>If another Druid feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Druid spells for you.</p><p><strong>Changing Your Prepared Spells.</strong> Whenever you finish a Long Rest, you can change your list of prepared spells, replacing any of the spells with other Druid spells for which you have spell slots.</p><p><strong>Spellcasting Ability. </strong>Wisdom is your spellcasting ability for your Druid spells.</p><p><strong>Spellcasting Focus. </strong>You can use a Druidic Focus as a Spellcasting Focus for your Druid spells.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0060h63m00xcvyzw",
+        "name": "Spike Growth",
+        "description": "<p>The ground in a 20-foot-radius Sphere centered on a point within range sprouts hard spikes and thorns. The area becomes Difficult Terrain for the duration. When a creature moves into or within the area, it takes  damage for every 5 feet it travels.</p><p>The transformation of the ground is camouflaged to look natural. Any creature that can't see the area when the spell is cast must take a Search action and succeed on a  or  check against your spell save DC to recognize the terrain as hazardous before entering it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Degats</th><td>: piercing</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00je8m64004ts4ra",
+        "name": "Staff",
+        "description": "<p>An Arcane Focus is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.</p><p>This item also functions as a Quarterstaff</p><section class=\"secret\" id=\"secret-wJ4SJVg9unbYSBJb\"><p><strong>Foundry Note</strong></p><p>This item has been configured with the additional properties of a Quarterstaff.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>4 lb</td></tr><tr><th>Proprietes</th><td>foc, ver</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "006cc3rg00e630t2",
+        "name": "Starry Wisp",
+        "description": "<p>You launch a mote of light at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 Radiant damage, and until the end of your next turn, it emits Dim Light in a 10-foot radius and can't benefit from the &amp;Reference[Invisible] condition.</p><p><strong>Cantrip Upgrade.</strong> The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>360 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: radiant</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01yrxdja01j8xrjk",
+        "name": "Sunburst",
+        "description": "<p>Brilliant sunlight flashes in a 60-foot-radius Sphere centered on a point you choose within range. Each creature in the Sphere makes a Constitution saving throw. On a failed save, a creature takes 12d6 Radiant damage and has the &amp;Reference[Blinded apply=false] condition for 1 minute. On a successful save, it takes half as much damage only.</p><p>A creature Blinded by this spell makes another  at the end of each of its turns, ending the effect on itself on a success.</p><p>This spell dispels &amp;Reference[Darkness] in its area that was created by any spell.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>8</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: radiant</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00woz3ph01pdcgtv",
+        "name": "Tree Stride",
+        "description": "<p>You gain the ability to enter a tree and move from inside it to inside another tree of the same kind within 500 feet. Both trees must be living and at least the same size as you. You must use 5 feet of movement to enter a tree. You instantly know the location of all other trees of the same kind within 500 feet and, as part of the move used to enter the tree, can either pass into one of those trees or step out of the tree you're in. You appear in a spot of your choice within 5 feet of the destination tree, using another 5 feet of movement. If you have no movement left, you appear within 5 feet of the tree you entered.</p><p>You can use this transportation ability only once on each of your turns. You must end each turn outside a tree.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>5</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00h92f5601es96t0",
+        "name": "Versatile",
+        "description": "<p>You gain an Origin feat of your choice. Skilled is recommended.</p><section id=\"secret-9E1yve6WHohyBage\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted for your choice when you select this Species.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00asuwad00jrnk8n",
+        "name": "Wall of Stone",
+        "description": "<p>A nonmagical wall of solid stone springs into existence at a point you choose within range. The wall is 6 inches thick and is composed of ten 10-foot-by-10-foot panels. Each panel must be contiguous with another panel. Alternatively, you can create 10-foot-by-20-foot panels that are only 3 inches thick.</p><p>If the wall cuts through a creature's space when it appears, the creature is pushed to one side of the wall (you choose which side). If a creature would be surrounded on all sides by the wall (or the wall and another solid surface), that creature can make a Dexterity saving throw. On a success, it can use its Reaction to move up to its Speed so that it is no longer enclosed by the wall.</p><p>The wall can have any shape you desire, though it can't occupy the same space as a creature or object. The wall doesn't need to be vertical or rest on a firm foundation. It must, however, merge with and be solidly supported by existing stone. Thus, you can use this spell to bridge a chasm or create a ramp.</p><p>If you create a span greater than 20 feet in length, you must halve the size of each panel to create supports. You can crudely shape the wall to create battlements and the like.</p><p>The wall is an object made of stone that can be damaged and thus breached. Each panel has AC 15 and 30 Hit Points per inch of thickness, and it has Immunity to Poison and Psychic damage. Reducing a panel to 0 Hit Points destroys it and might cause connected panels to collapse at the DM's discretion.</p><p>If you maintain your Concentration on this spell for its full duration, the wall becomes permanent and can't be dispelled. Otherwise, the wall disappears when the spell ends.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>5</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00mgrnln00asczex",
+        "name": "Wild Companion",
+        "description": "<p>You can summon a nature spirit that assumes an animal form to aid you. As a Magic action, you can expend a spell slot or a use of Wild Shape to cast the Find Familiar spell without Material components.</p><p>When you cast the spell in this way, the familiar is Fey and disappears when you finish a Long Rest.</p><section id=\"secret-4iYtjsPCmpeQTKY5\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes a Summon activity which can be used to summon your wild companion. You can choose whether to expend a use of wild shape or a spell slot when activating it.</p><p>The summon does not automatically disappear when you finish a Long Rest.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "002eh0e30071mxo1",
+        "name": "Wild Resurgence",
+        "description": "<p>Once on each of your turns, if you have no uses of Wild Shape left, you can give yourself one use by expending a spell slot (no action required).</p><p>In addition, you can expend one use of Wild Shape (no action required) to give yourself a level 1 spell slot, but you can't do so again until you finish a Long Rest.</p><section class=\"secret\" id=\"secret-b0eq9t1Lkei4tN53\"><p><strong>Foundry Note</strong></p><p>The <strong>Regain Wild Shape</strong> activity consumes a spell slot and grants you another use of Wild Shape.</p><p>The <strong>Regain Spell Slot</strong> activity will consume a use of Wild Shape and grant you a level 1 spell slot.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01sjn8pd01kpdkrv",
+        "name": "Wild Shape",
+        "description": "<p>The power of nature allows you to assume the form of an animal. As a Bonus Action, you shape-shift into a Beast form that you have learned for this feature (see \"Known Forms\" below). You stay in that form for a number of hours equal to half your Druid level (currently ) or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action.</p><p><strong>Number of Uses.</strong> You can use Wild Shape twice. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.</p><p>You gain additional uses when you reach certain Druid levels, as shown in the Wild Shape column of the Druid Features table.</p><p><strong>Current Number of Uses:</strong> </p><p><strong>Known Forms. </strong>You know four Beast forms for this feature, chosen from among Beast stat blocks that have a maximum Challenge Rating of 1/4 and that lack a Fly Speed. The Rat, Riding Horse, Spider, and Wolf are recommended. Whenever you finish a Long Rest, you can replace one of your known forms with another eligible form.</p><section class=\"fvtt advice\"><figure class=\"icon\"><img src=\"icons/vtt-512.png\" /></figure><article><h3>Wild Shape Automation</h3><p>When you've selected the creature you would like to wild shape into you can drag it onto your character sheet, select the Wild Shape option, and Foundry will automatically update your sheet. You can revert the transformation at the top of your sheet or by right clicking on your Actor in the sidebar.</p></article></section><p>When you reach certain Druid levels, your number of known forms and the maximum Challenge Rating for those forms increases, as shown in the Beast Shapes table. In addition, starting at level 8, you can adopt a form that has a Fly Speed.</p><p><strong>Current Known Forms Limit:</strong> </p><p><strong>Current CR Limit:</strong> </p><p>When choosing known forms, you may look in the <em>Monster Manual</em> or elsewhere for eligible Beasts if the Dungeon Master permits you to do so.</p><table><caption>Beast Shapes</caption><thead><tr><td>Druid Level</td><td>Known Forms</td><td>Max CR</td><td>Fly Speed</td></tr></thead><tbody><tr><td>2</td><td>4</td><td>1/4</td><td>No</td></tr><tr><td>4</td><td>6</td><td>1/2</td><td>No</td></tr><tr><td>8</td><td>8</td><td>1</td><td>Yes</td></tr></tbody></table><p><strong>Rules While Shape-Shifted.</strong> While in a form, you retain your personality, memories, and ability to speak, and the following rules apply:</p><p><strong>Temporary Hit Points. </strong>When you assume a Wild Shape form, you gain a number of Temporary Hit Points equal to your Druid level.</p><p><strong>Game Statistics.</strong> Your game statistics are replaced by the Beast's stat block, but you retain your creature type; Hit Points; Hit Point Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. If a skill or saving throw modifier in the Beast's stat block is higher than yours, use the one in the stat block.</p><p><strong>No Spellcasting.</strong> You can't cast spells, but shape-shifting doesn't break your Concentration or otherwise interfere with a spell you've already cast.</p><p><strong>Objects. </strong>Your ability to handle objects is determined by the form's limbs rather than your own. In addition, you choose whether your equipment falls in your space, merges into your new form, or is worn by it. Worn equipment functions as normal, but the DM decides whether it's practical for the new form to wear a piece of equipment based on the creature's size and shape. Your equipment doesn't change size or shape to match the new form, and any equipment that the new form can't wear must either fall to the ground or merge with the form. Equipment that merges with the form has no effect while you're in that form.</p><section class=\"secret\" id=\"secret-FZNGONDktXDnwY0x\"><p><strong>Foundry Note</strong></p><p>You can activate this feature to track uses of your Wild Shape.</p><p>It will automatically restore a use on a Short Rest and all uses on a Long Rest.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01b09iyv01mvb4hh"
+}

@@ -1,0 +1,205 @@
+{
+  "name": "Grimlock",
+  "type": "npc",
+  "_id": "011rja1m015goo4g",
+  "img": "systems/dnd5e/tokens/humanoid/Grimlock.webp",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "GpeQYtlo8oGvGlkM",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Grimlock",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Grimlock/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 30,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0.25</td></tr><tr><th>CA</th><td>11</td></tr><tr><th>PV</th><td>11</td></tr><tr><th>Mouvement</th><td>walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 16, Dexterite: 12, Constitution: 12, Intelligence: 9, Sagesse: 8, Charisme: 6</td></tr><tr><th>Competences</th><td>Athletisme: 1, Perception: 2, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Blind Senses</strong> (feat): The grimlock can&#39;t use its blindsight while deafened and unable to smell. Donnees DnD converties Type DnD feat</li><li><strong>Keen Hearing and Smell</strong> (feat): The grimlock has advantage on Wisdom (Perception) checks that rely on hearing or smell. Donnees DnD converties Type DnD feat</li><li><strong>Spiked Bone Club</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats Activite: piercing Poids 0 lb</li><li><strong>Stone Camouflage</strong> (feat): The grimlock has advantage on Dexterity (Stealth) checks made to hide in rocky terrain. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 0,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 48,
+      "dexterite": 36,
+      "endurance": 36,
+      "intelligence": 27,
+      "charisme": 18
+    },
+    "commonSkillValues": {
+      "courir-sauter": 55,
+      "discretion": 45,
+      "intimider": 20,
+      "mentir-convaincre": 20,
+      "perception": 45,
+      "psychologie": 25,
+      "reflexes": 35,
+      "soigner": 25,
+      "survie": 25,
+      "artisanat": 25,
+      "combat-rapproche": 55,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "00ez6mqb012dwefx",
+        "name": "Blind Senses",
+        "description": "<p>The grimlock can't use its blindsight while deafened and unable to smell.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00p23vmh013yynlr",
+        "name": "Keen Hearing and Smell",
+        "description": "<p>The grimlock has advantage on Wisdom (Perception) checks that rely on hearing or smell.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00c4e9ib0045v4y5",
+        "name": "Spiked Bone Club",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Activite: piercing</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "01e28aji000efjmk",
+        "name": "Stone Camouflage",
+        "description": "<p>The grimlock has advantage on Dexterity (Stealth) checks made to hide in rocky terrain.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!011rja1m015goo4g"
+}

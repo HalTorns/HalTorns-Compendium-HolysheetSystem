@@ -1,0 +1,238 @@
+{
+  "name": "Krusk",
+  "type": "character",
+  "_id": "01bs9f5w01pup5iq",
+  "img": "systems/dnd5e/tokens/heroes/PaladinHammer.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 800000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "KruskLv010000000",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Krusk",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/tokens/heroes/PaladinHammer.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": ".Item.kzWwsxmfWiasoNME"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 120,
+      "angle": 360,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0,
+      "brightness": 0,
+      "saturation": -1,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "U5NjgwD8PCzNAGRb",
+    "origin": "ffwiR8N4kIQoLIFM",
+    "description": "<p>Roaming the land brigning justice to all, Krusk has just one goal: the destruction of evil wherever it lies.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>12</td></tr><tr><th>Caracteristiques</th><td>Force: 17, Dexterite: 8, Constitution: 14, Intelligence: 10, Sagesse: 12, Charisme: 14</td></tr><tr><th>Competences</th><td>Dressage: 1, Athletisme: 1, Intimidation: 1, Survie: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Adrenaline Rush</strong> (feat): You can take the Dash action as a Bonus Action. When you do so, you gain a number of Temporary Hit Points equal to your Proficiency Bonus. You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest. Donnees DnD converties Type DnD feat</li><li><strong>Alert</strong> (feat): You gain the following benefits. Initiative Proficiency. When you roll Initiative, you can add your Proficiency Bonus to the roll. Initiative Swap. Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can&#39;t make this swap if you or the ally has the &amp;amp;Reference[Incapacitated] co</li><li><strong>Amulet</strong> (equipment): Usage Requirement: Worn or held A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic. A Cleric or Paladin can use a Holy Symbol as a Spellcasting Focus. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Blanket</strong> (loot): While wrapped in a blanket, you have Advantage on saving throws against extreme cold (see Gameplay Toolbox). Donnees DnD converties Type DnD loot Poids 3 lb</li><li><strong>Chain Mail</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 55 lb Proprietes stealthDisadvantage</li><li><strong>Clothes, Traveler&#39;s</strong> (equipment): Traveler&#39;s Clothes are resilient garments designed for travel in various environments. Donnees DnD converties Type DnD equipment Poids 4 lb</li><li><strong>Heroism</strong> (spell): A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to the Frightened condition and gains Temporary Hit Points equal to your spellcasting ability modifier at the start of each of its turns. Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1. Donnees DnD conve</li><li><strong>Holy Water</strong> (consumable): When you take the Attack action, you can replace one of your attacks with throwing a flask of Holy Water. Target one creature you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d8 Radiant damage if it is a Fiend or an Undead. Donnees DnD converties Typ</li><li><strong>Javelin</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 30 ft Poids 2 lb Proprietes thr</li><li><strong>Lamp</strong> (equipment): A Lamp burns Oil as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Lay on Hands</strong> (feat): Your blessed touch can heal wounds. You have a pool of healing power that replenishes when you finish a Long Rest. With that pool, you can restore a total number of Hit Points equal to five times your Paladin level. As a Bonus Action, you can touch a creature (which could be yourself) and draw power from the pool of healing to restore a number of Hit Points </li><li><strong>Local Champion</strong> (background): Ability Scores: Strength, Constitution, Charisma Feat: Alert Skill Proficiencies: Animal Handling, Survival Tool Proficiency: Choose one kind of Artisan&#39;s Tools Equipment: Choose A or B: (A) Artisan&#39;s Tools (same as above), phbagClothesTrav,  or (B)  Donnees DnD converties Type DnD backgr</li><li><strong>Longsword</strong> (weapon): Donnees DnD converties Type DnD weapon Portee null ft Poids 3 lb Proprietes ver</li><li><strong>Orc</strong> (race):  Orc Traits Creature Type: Humanoid Size: Medium (about 6–7 feet tall) Speed: 30 feet As an Orc, you have these special traits. Adrenaline Rush. You can take the Dash action as a Bonus Action. When you do so, you gain a number o</li><li><strong>Paladin</strong> (class): Core Paladin Traits Primary Ability Strength and Charisma Hit Point Die D10 per Paladin level Saving Throw Proficiencies Wisdom and Charisma Skill Proficiencies Choose 2: Athletics, Insight, Intimidation, Medicine, Persuasion, or Religion Weapon Proficiencies Simple and Martial weapons Armor Training Light, Medium, and Heavy armor and Shields Starting Equipm</li><li><strong>Priest&#39;s Pack</strong> (container): A Priest&#39;s Pack contains the following items: Backpack, Blanket, Holy Water, Lamp, 7 days of  See &amp;amp;Reference[Malnutrition in the rules glossary for the risks of not eating. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Relentless Endurance</strong> (feat): When you are reduced to 0 Hit Points but not killed outright, you can drop to 1 Hit Point instead. Once you use this trait, you can&#39;t do so again until you finish a Long Rest. Donnees DnD converties Type DnD feat</li><li><strong>Robe</strong> (equipment): A Robe has vocational or ceremonial significance. Some events and locations admit only people wearing a Robe bearing certain colors or symbols. Donnees DnD converties Type DnD equipment Poids 4 lb</li><li><strong>Searing Smite</strong> (spell): As you hit the target, it takes an extra 1d6 Fire damage from the attack. At the start of each of its turns until the spell ends, the target takes 1d6 Fire damage and then makes a Constitution saving throw. On a failed save, the spell continues. On a successful save, the spell ends. Using a Higher-Level Spell Slot. All the damage increases by 1d6 for each sp</li><li><strong>Shield</strong> (equipment): You gain the Armor Class benefit of a Shield only if you have training with it. Donnees DnD converties Type DnD equipment Poids 6 lb</li><li><strong>Smith&#39;s Tools</strong> (tool): Ability: Strength Utilize: Pry open a door or container (DC 20) Craft: Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, rules on spellcasting. The information below details how you use those rules with Paladin spells, which appear in the </li><li><strong>Tinderbox</strong> (equipment): A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Weapon Mastery</strong> (feat): Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Longswords and Javelins. Whenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Halberds and Flails. Donnees DnD convertie</li></ul>",
+    "history": "<p>Roaming the land brigning justice to all, Krusk has just one goal: the destruction of evil wherever it lies.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 51,
+      "dexterite": 24,
+      "endurance": 42,
+      "intelligence": 36,
+      "charisme": 42
+    },
+    "commonSkillValues": {
+      "courir-sauter": 55,
+      "discretion": 25,
+      "intimider": 50,
+      "mentir-convaincre": 40,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 25,
+      "soigner": 35,
+      "survie": 45,
+      "artisanat": 30,
+      "combat-rapproche": 55,
+      "combat-distance": 35
+    },
+    "specialSkills": [
+      {
+        "id": "00vfh65v01ruuplx",
+        "name": "Adrenaline Rush",
+        "description": "<p>You can take the Dash action as a Bonus Action. When you do so, you gain a number of Temporary Hit Points equal to your Proficiency Bonus. You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01xzxt5u01jxxr6o",
+        "name": "Alert",
+        "description": "<p>You gain the following benefits.</p><p><strong>Initiative Proficiency.</strong> When you roll Initiative, you can add your Proficiency Bonus to the roll.</p><p><strong>Initiative Swap.</strong> Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can't make this swap if you or the ally has the &amp;Reference[Incapacitated] condition.</p><section id=\"secret-yzfXk3D5M1jv9ixH\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature automatically includes the bonus to your Initiative.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01n64qcn0171lt2l",
+        "name": "Heroism",
+        "description": "<p>A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to the Frightened condition and gains Temporary Hit Points equal to your spellcasting ability modifier at the start of each of its turns.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "005cku91009m5dyf",
+        "name": "Javelin",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>thr</td></tr></table>",
+        "value": 35
+      },
+      {
+        "id": "0056axno00idimr2",
+        "name": "Lay on Hands",
+        "description": "<p>Your blessed touch can heal wounds. You have a pool of healing power that replenishes when you finish a Long Rest. With that pool, you can restore a total number of Hit Points equal to five times your Paladin level.</p><p>As a Bonus Action, you can touch a creature (which could be yourself) and draw power from the pool of healing to restore a number of Hit Points to that creature, up to the maximum amount remaining in the pool.</p><p>You can also expend 5 Hit Points from the pool of healing power to remove the Poisoned condition from the creature; those points don't also restore Hit Points to the creature.</p><section id=\"secret-CgxYFHh5PcKwwbwk\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>The <strong>Heal</strong> activity allows you to select the number of Hit Points you would like to restore and reduces your Lay on Hands pool by that amount.</p><p>The <strong>Remove Poison</strong> activity reduces your pool by 5 but does not automatically remove the Poisoned condition.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ai230300sn8n5l",
+        "name": "Longsword",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>ver</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "001gojyw01m61v3q",
+        "name": "Relentless Endurance",
+        "description": "<p>When you are reduced to 0 Hit Points but not killed outright, you can drop to 1 Hit Point instead. Once you use this trait, you can't do so again until you finish a Long Rest.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01x2ae5b01q7vfm5",
+        "name": "Searing Smite",
+        "description": "<p>As you hit the target, it takes an extra 1d6 Fire damage from the attack. At the start of each of its turns until the spell ends, the target takes 1d6 Fire damage and then makes a Constitution saving throw. On a failed save, the spell continues. On a successful save, the spell ends.</p><p><strong>Using a Higher-Level Spell Slot. </strong>All the damage increases by 1d6 for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>bonus</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Degats</th><td>Start of Turn Save: fire; Damage: fire</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00iustux01kfa0h3",
+        "name": "Spellcasting",
+        "description": "<p>You have learned to cast spells through prayer and meditation. See the rules on spellcasting. The information below details how you use those rules with Paladin spells, which appear in the Paladin spell list.</p><p><strong>Spell Slots.</strong> The Paladin Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.</p><p><strong>Prepared Spells of Level 1+.</strong> You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Paladin spells. <em>Heroism</em> and <em>Searing Smite</em> are recommended.</p><p>The number of spells on your list increases as you gain Paladin levels, as shown in the Prepared Spells column of the Paladin Features table. Whenever that number increases, choose additional Paladin spells until the number of spells on your list matches the number in the Paladin Features table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 5 Paladin, your list of prepared spells can include six Paladin spells of level 1 or 2 in any combination.</p><p>If another Paladin feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Paladin spells for you.</p><p><strong>Changing Your Prepared Spells.</strong> Whenever you finish a Long Rest, you can replace one spell on your list with another Paladin spell for which you have spell slots.</p><p><strong>Spellcasting Ability. </strong>Charisma is your spellcasting ability for your Paladin spells.</p><p><strong>Spellcasting Focus. </strong>You can use a Holy Symbol as a Spellcasting Focus for your Paladin spells.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01n8ml2e019nh3gk",
+        "name": "Weapon Mastery",
+        "description": "<p>Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Longswords and Javelins.</p><p>Whenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Halberds and Flails.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01bs9f5w01pup5iq"
+}

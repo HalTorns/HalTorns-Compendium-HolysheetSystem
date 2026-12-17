@@ -1,0 +1,262 @@
+{
+  "name": "Adult Red Dragon",
+  "type": "npc",
+  "_id": "018vy9rb01bpnzwd",
+  "img": "systems/dnd5e/tokens/thumbs/dragon/RedDragonAdult.webp",
+  "folder": "018rkh6w00d9k2qa",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmAdultRedDragon",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Adult Red Dragon",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 3,
+    "height": 3,
+    "texture": {
+      "src": "systems/dnd5e/tokens/dragon/RedDragonAdult.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2.3,
+      "scaleY": 2.3,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 3
+  },
+  "system": {
+    "archetype": "dragon",
+    "origin": "Actors",
+    "description": "<h1>Red Dragons</h1><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>17</td></tr><tr><th>CA</th><td>19</td></tr><tr><th>PV</th><td>256</td></tr><tr><th>Caracteristiques</th><td>Force: 27, Dexterite: 10, Constitution: 25, Intelligence: 16, Sagesse: 13, Charisme: 23</td></tr><tr><th>Competences</th><td>Perception: 2, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Command</strong> (spell): You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. Choose the command from these options: Approach. The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you. Drop. The target drops whatever it i</li><li><strong>Command</strong> (spell): You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. Choose the command from these options: Approach. The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you. Drop. The target drops whatever it i</li><li><strong>Commanding Presence</strong> (feat): The monster uses  to cast Command (level 2 version). The monster can&#39;t take this action again until the start of its next turn. Donnees DnD converties Type DnD feat</li><li><strong>Detect Magic</strong> (spell): For the duration, you sense the presence of magical effects within 30 feet of yourself. If you sense such effects, you can take the Magic action to see a faint aura around any visible creature or object in the area that bears the magic, and if an effect was created by a spell, you learn the spell&#39;s school of magic. The spell is blocked by 1 foot of stone, di</li><li><strong>Fiery Rays</strong> (feat): The monster uses  to cast Scorching Ray . The monster can&#39;t take this action again until the start of its next turn. Donnees DnD converties Type DnD feat</li><li><strong>Fire Breath</strong> (feat): Dexterity Saving Throw: DC , each  in a -foot Cone. Failure:  damage. Success: Half damage. Donnees DnD converties Type DnD feat Degats : fire</li><li><strong>Fireball</strong> (spell): A bright streak flashes from you to a point you choose within range and then blossoms with a low roar into a fiery explosion. Each creature in a 20-foot-radius Sphere centered on that point makes a Dexterity saving throw, taking 8d6 Fire damage on a failed save or half as much damage on a successful one. Flammable objects in the area that aren&#39;t being worn o</li><li><strong>Legendary Resistance</strong> (feat): If the monster fails a saving throw, it can choose to succeed instead. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes three  attacks. It can replace one attack with a use of  to cast Scorching Ray . Donnees DnD converties Type DnD feat</li><li><strong>Pounce</strong> (feat): The monster moves up to half its Speed, and it makes one  attack. Donnees DnD converties Type DnD feat</li><li><strong>Rend</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : fire Poids 0 lb</li><li><strong>Scorching Ray</strong> (spell): You hurl three fiery rays. You can hurl them at one target within range or at several. Make a ranged spell attack for each ray. On a hit, the target takes 2d6 Fire damage. Using a Higher-Level Spell Slot. You create one additional ray for each spell slot level above 2. Total Rays Donnees DnD converties Type DnD spell Niveau 2 Ecole evo A</li><li><strong>Scorching Ray</strong> (spell): You hurl three fiery rays. You can hurl them at one target within range or at several. Make a ranged spell attack for each ray. On a hit, the target takes 2d6 Fire damage. Using a Higher-Level Spell Slot. You create one additional ray for each spell slot level above 2. Total Rays Donnees DnD converties Type DnD spell Niveau 2 Ecole evo A</li><li><strong>Spellcasting</strong> (feat): The monster casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC , +12 to hit with spell attacks): At Will: Command (level 2 version), </li></ul>",
+    "history": "<h1>Red Dragons</h1><p></p>",
+    "level": 17,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 85,
+        "max": 85
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 81,
+      "dexterite": 30,
+      "endurance": 75,
+      "intelligence": 48,
+      "charisme": 69
+    },
+    "commonSkillValues": {
+      "courir-sauter": 70,
+      "discretion": 60,
+      "intimider": 60,
+      "mentir-convaincre": 60,
+      "perception": 95,
+      "psychologie": 35,
+      "reflexes": 30,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 45,
+      "combat-rapproche": 95,
+      "combat-distance": 60
+    },
+    "specialSkills": [
+      {
+        "id": "00gpo0dw00g0fsnq",
+        "name": "Command",
+        "description": "<p>You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. Choose the command from these options:</p><p><strong>Approach.</strong> The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you.</p><p><strong>Drop.</strong> The target drops whatever it is holding and then ends its turn.</p><p><strong>Flee.</strong> The target spends its turn moving away from you by the fastest available means.</p><p><strong>Grovel.</strong> The target has the Prone condition and then ends its turn.</p><p><strong>Halt.</strong> On its turn, the target doesn't move and takes no action or Bonus Action.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can affect one additional creature for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00znvmzj009t5bo1",
+        "name": "Command",
+        "description": "<p>You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. Choose the command from these options:</p><p><strong>Approach.</strong> The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you.</p><p><strong>Drop.</strong> The target drops whatever it is holding and then ends its turn.</p><p><strong>Flee.</strong> The target spends its turn moving away from you by the fastest available means.</p><p><strong>Grovel.</strong> The target has the Prone condition and then ends its turn.</p><p><strong>Halt.</strong> On its turn, the target doesn't move and takes no action or Bonus Action.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can affect one additional creature for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00iuyzin01w4q7jh",
+        "name": "Commanding Presence",
+        "description": "<p class=\"feature\">The monster uses  to cast <em>Command</em> (level 2 version). The monster can't take this action again until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00t85oki01cdnvv0",
+        "name": "Detect Magic",
+        "description": "<p>For the duration, you sense the presence of magical effects within 30 feet of yourself. If you sense such effects, you can take the Magic action to see a faint aura around any visible creature or object in the area that bears the magic, and if an effect was created by a spell, you learn the spell's school of magic.</p><p>The spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01h4bnui01f6qems",
+        "name": "Fiery Rays",
+        "description": "<p class=\"feature\">The monster uses  to cast <em>Scorching Ray</em>. The monster can't take this action again until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "019ujqqw01gqjd8q",
+        "name": "Fire Breath",
+        "description": "<p><em>Dexterity Saving Throw: </em>DC , each  in a -foot Cone.</p><p><em>Failure: </em> damage.</p><p><em>Success:</em> Half damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: fire</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01vktrlm00x2squ8",
+        "name": "Fireball",
+        "description": "<p>A bright streak flashes from you to a point you choose within range and then blossoms with a low roar into a fiery explosion. Each creature in a 20-foot-radius Sphere centered on that point makes a Dexterity saving throw, taking 8d6 Fire damage on a failed save or half as much damage on a successful one.</p><p>Flammable objects in the area that aren't being worn or carried start burning.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The damage increases by 1d6 for each spell slot level above 3.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "016vui4b00xjhnfp",
+        "name": "Legendary Resistance",
+        "description": "<p>If the monster fails a saving throw, it can choose to succeed instead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes three  attacks. It can replace one attack with a use of  to cast <em>Scorching Ray</em>.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01813wt401njslxq",
+        "name": "Pounce",
+        "description": "<p>The monster moves up to half its Speed, and it makes one  attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01qnstyl00987t9z",
+        "name": "Rend",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "009lnf9x00ppuwk7",
+        "name": "Scorching Ray",
+        "description": "<p>You hurl three fiery rays. You can hurl them at one target within range or at several. Make a ranged spell attack for each ray. On a hit, the target takes 2d6 Fire damage.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You create one additional ray for each spell slot level above 2.</p><p>Total Rays</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00caupja01fnmqxw",
+        "name": "Scorching Ray",
+        "description": "<p>You hurl three fiery rays. You can hurl them at one target within range or at several. Make a ranged spell attack for each ray. On a hit, the target takes 2d6 Fire damage.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You create one additional ray for each spell slot level above 2.</p><p>Total Rays</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "017rciu5004ig1ln",
+        "name": "Spellcasting",
+        "description": "<p class=\"feature\">The monster casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC , +12 to hit with spell attacks):</p><p class=\"feature-trait\"><strong>At Will:</strong> <em>Command</em> (level 2 version), <em>Detect Magic</em>, <em>Scorching Ray</em></p><p class=\"feature-trait\"><strong>1/Day:</strong> <em>Fireball</em></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Dragons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!018vy9rb01bpnzwd"
+}

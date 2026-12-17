@@ -1,0 +1,44 @@
+{
+  "name": "Stunning Screech",
+  "type": "equipment",
+  "_id": "00trdwo901h5v84n",
+  "img": "icons/skills/toxins/cup-goblet-poisoned-spilled.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "aD3HKoBnJtZL6cDj",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\">\n<p>the monster emits a horrific screech. Each creature within 20 feet of it that can hear it and that isn't a monster must succeed on a <strong>DC 14 Constitution</strong> saving throw or be stunned until the end of the monster's next turn .</p>\n</section>\n<p>the monster emits a horrific screech. Each creature within 20 feet of it that can hear it and that isn't a monster must make a <strong>Constitution</strong> saving throw.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>aD3HKoBnJtZL6cDj</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>stunning-screech</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00trdwo901h5v84n"
+}

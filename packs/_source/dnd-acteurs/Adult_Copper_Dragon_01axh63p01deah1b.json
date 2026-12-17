@@ -1,0 +1,274 @@
+{
+  "name": "Adult Copper Dragon",
+  "type": "npc",
+  "_id": "01axh63p01deah1b",
+  "img": "systems/dnd5e/tokens/thumbs/dragon/CopperDragonAdult.webp",
+  "folder": "018rkh6w00d9k2qa",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmAdultCopperDra",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Adult Copper Dragon",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 3,
+    "height": 3,
+    "texture": {
+      "src": "systems/dnd5e/tokens/dragon/CopperDragonAdult.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2.33,
+      "scaleY": 2.33,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 3
+  },
+  "system": {
+    "archetype": "dragon",
+    "origin": "Actors",
+    "description": "<h1>Copper Dragons</h1><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>14</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>184</td></tr><tr><th>Caracteristiques</th><td>Force: 23, Dexterite: 12, Constitution: 21, Intelligence: 18, Sagesse: 15, Charisme: 18</td></tr><tr><th>Competences</th><td>Tromperie: 1, Perception: 2, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Acid Breath</strong> (feat): Dexterity Saving Throw: DC , each  in a -foot-long, -foot-wide Line. Failure:  damage. Success: ,  the monster can see within  feet. Failure:  damage. Until the end of its next turn, the target rolls 1d6 whe</li><li><strong>Greater Restoration</strong> (spell): You touch a creature and magically remove one of the following effects from it: 1 &amp;amp;Reference[Exhaustion] level The &amp;amp;Reference[Charmed] or &amp;amp;Reference[Petrified] condition A curse, including the target&#39;s Attunement to a cursed magic item Any reduction to one of the target&#39;s ability scores Any reduction to the target&#39;s Hit Point maximum Donnees DnD </li><li><strong>Legendary Resistance</strong> (feat): If the monster fails a saving throw, it can choose to succeed instead. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Major Image</strong> (spell): You create the image of an object, a creature, or some other visible phenomenon that is no larger than a 20-foot Cube. The image appears at a spot that you can see within range and lasts for the duration. It seems real, including sounds, smells, and temperature appropriate to the thing depicted, but it can&#39;t deal damage or cause conditions. If you are within</li><li><strong>Mind Jolt</strong> (feat): The monster uses Spellcasting to cast Mind Spike (level 4 version). The monster can&#39;t take this action again until the start of its next turn. Donnees DnD converties Type DnD feat</li><li><strong>Mind Spike</strong> (spell): You drive a spike of psionic energy into the mind of one creature you can see within range. The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one. On a failed save, you also always know the target&#39;s location until the spell ends, but only while the two of you are on the same plane of exi</li><li><strong>Mind Spike</strong> (spell): You drive a spike of psionic energy into the mind of one creature you can see within range. The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one. On a failed save, you also always know the target&#39;s location until the spell ends, but only while the two of you are on the same plane of exi</li><li><strong>Minor Illusion</strong> (spell): You create a sound or an image of an object within range that lasts for the duration. See the descriptions below for the effects of each. The illusion ends if you cast this spell again. If a creature takes a Study action to examine the sound or image, the creature can determine that it is an illusion with a successful monster makes three  attacks. It can replace one attack with a use of (A)  or (B)  to cast Mind Spike (level 4 version). Donnees DnD converties Type DnD feat</li><li><strong>Pounce</strong> (feat): The monster moves up to half its Speed, and it makes one  attack. Donnees DnD converties Type DnD feat</li><li><strong>Rend</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : acid Poids 0 lb</li><li><strong>Shapechange</strong> (spell): You shape-shift into another creature for the duration or until you take a Magic action to shape-shift into a different eligible form. The new form must be of a creature that has a Challenge Rating no higher than your level or Challenge Rating. You must have seen the sort of creature before, and it can&#39;t be a Construct or an Undead. When you shape-shift, you</li><li><strong>Slowing Breath</strong> (feat): Constitution Saving Throw: DC , each creature in a -foot Cone. Failure: The target can&#39;t take Reactions; its Speed is halved; and it can take either an action or a Bonus Action on its turn, not both. This effect lasts until the end of its next turn. D</li><li><strong>Spellcasting</strong> (feat): The monster casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC ): At Will: Detect Magic , Mind Spike (level 4 </li></ul>",
+    "history": "<h1>Copper Dragons</h1><p></p>",
+    "level": 14,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 61,
+        "max": 61
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 69,
+      "dexterite": 36,
+      "endurance": 63,
+      "intelligence": 54,
+      "charisme": 54
+    },
+    "commonSkillValues": {
+      "courir-sauter": 60,
+      "discretion": 60,
+      "intimider": 50,
+      "mentir-convaincre": 75,
+      "perception": 90,
+      "psychologie": 40,
+      "reflexes": 35,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 50,
+      "combat-rapproche": 85,
+      "combat-distance": 60
+    },
+    "specialSkills": [
+      {
+        "id": "00cu413100kwwzwj",
+        "name": "Acid Breath",
+        "description": "<p><em>Dexterity Saving Throw: </em>DC , each  in a -foot-long, -foot-wide Line.</p><p><em>Failure: </em> damage.</p><p><em>Success:</em>  damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: acid</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00rz521d0026ur9z",
+        "name": "Detect Magic",
+        "description": "<p>For the duration, you sense the presence of magical effects within 30 feet of yourself. If you sense such effects, you can take the Magic action to see a faint aura around any visible creature or object in the area that bears the magic, and if an effect was created by a spell, you learn the spell's school of magic.</p><p>The spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00459jqd00h70xb7",
+        "name": "Giggling Magic",
+        "description": "<p class=\"feature\"><em>Charisma Saving Throw:</em> DC ,  the monster can see within  feet.</p><p class=\"feature\"><em>Failure:</em>  damage. Until the end of its next turn, the target rolls 1d6 whenever it makes an ability check or attack roll and subtracts the number rolled from the D20 Test.</p><p class=\"feature\"><em>Failure or Success:</em> The monster can't take this action again until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: psychic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01cq1y1b008jvvg1",
+        "name": "Greater Restoration",
+        "description": "<p>You touch a creature and magically remove one of the following effects from it:</p><ul><li>1 &amp;Reference[Exhaustion] level</li><li>The &amp;Reference[Charmed] or &amp;Reference[Petrified] condition</li><li>A curse, including the target's Attunement to a cursed magic item</li><li>Any reduction to one of the target's ability scores</li><li>Any reduction to the target's Hit Point maximum</li></ul>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>5</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "016vui4b00xjhnfp",
+        "name": "Legendary Resistance",
+        "description": "<p>If the monster fails a saving throw, it can choose to succeed instead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01hjy4hr00j3xen1",
+        "name": "Major Image",
+        "description": "<p>You create the image of an object, a creature, or some other visible phenomenon that is no larger than a 20-foot Cube. The image appears at a spot that you can see within range and lasts for the duration. It seems real, including sounds, smells, and temperature appropriate to the thing depicted, but it can't deal damage or cause conditions.</p><p>If you are within range of the illusion, you can take a Magic action to cause the image to move to any other spot within range. As the image changes location, you can alter its appearance so that its movements appear natural for the image. For example, if you create an image of a creature and move it, you can alter the image so that it appears to be walking. Similarly, you can cause the illusion to make different sounds at different times, even making it carry on a conversation, for example.</p><p>Physical interaction with the image reveals it to be an illusion, for things can pass through it. A creature that takes a Study action to examine the image can determine that it is an illusion with a successful  check against your spell save DC. If a creature discerns the illusion for what it is, the creature can see through the image, and its other sensory qualities become faint to the creature.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The spell lasts until dispelled, without requiring Concentration, if cast with a level 4+ spell slot.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "000opp1d01l1at6f",
+        "name": "Mind Jolt",
+        "description": "<p class=\"feature\">The monster uses Spellcasting to cast <em>Mind Spike</em> (level 4 version). The monster can't take this action again until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01tefwtc01nyfqqm",
+        "name": "Mind Spike",
+        "description": "<p>You drive a spike of psionic energy into the mind of one creature you can see within range. The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one. On a failed save, you also always know the target's location until the spell ends, but only while the two of you are on the same plane of existence. While you have this knowledge, the target can't become hidden from you, and if it has the &amp;Reference[invisible apply=false] condition, it gains no benefit from that condition against you.</p><p><strong>Using a Higher-Level Spell Slot. </strong>The damage increases by 1d8 for each spell slot level above 2.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Degats</th><td>Activite: psychic</td></tr><tr><th>Proprietes</th><td>somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00lney3401xty3li",
+        "name": "Mind Spike",
+        "description": "<p>You drive a spike of psionic energy into the mind of one creature you can see within range. The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one. On a failed save, you also always know the target's location until the spell ends, but only while the two of you are on the same plane of existence. While you have this knowledge, the target can't become hidden from you, and if it has the &amp;Reference[invisible apply=false] condition, it gains no benefit from that condition against you.</p><p><strong>Using a Higher-Level Spell Slot. </strong>The damage increases by 1d8 for each spell slot level above 2.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Degats</th><td>Activite: psychic</td></tr><tr><th>Proprietes</th><td>somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01bncchu00tvhf2o",
+        "name": "Minor Illusion",
+        "description": "<p>You create a sound or an image of an object within range that lasts for the duration. See the descriptions below for the effects of each. The illusion ends if you cast this spell again.</p><p>If a creature takes a Study action to examine the sound or image, the creature can determine that it is an illusion with a successful  check against your spell save DC. If a creature discerns the illusion for what it is, the illusion becomes faint to the creature.</p><p><strong>Sound.</strong> If you create a sound, its volume can range from a whisper to a scream. It can be your voice, someone else's voice, a lion's roar, a beating of drums, or any other sound you choose. The sound continues unabated throughout the duration, or you can make discrete sounds at different times before the spell ends.</p><p><strong>Image.</strong> If you create an image of an object—such as a chair, muddy footprints, or a small chest—it must be no larger than a 5-foot Cube. The image can't create sound, light, smell, or any other sensory effect. Physical interaction with the image reveals it to be an illusion, since things can pass through it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes three  attacks. It can replace one attack with a use of (A)  or (B)  to cast <em>Mind Spike</em> (level 4 version).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01813wt401njslxq",
+        "name": "Pounce",
+        "description": "<p>The monster moves up to half its Speed, and it makes one  attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01qnstyl00987t9z",
+        "name": "Rend",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: acid</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 85
+      },
+      {
+        "id": "00997uba00nxcna8",
+        "name": "Shapechange",
+        "description": "<p>You shape-shift into another creature for the duration or until you take a Magic action to shape-shift into a different eligible form. The new form must be of a creature that has a Challenge Rating no higher than your level or Challenge Rating. You must have seen the sort of creature before, and it can't be a Construct or an Undead.</p><p>When you shape-shift, you gain a number of Temporary Hit Points equal to the Hit Points of the form. The spell ends early if you have no Temporary Hit Points left.</p><p>Your game statistics are replaced by the stat block of the chosen form, but you retain your creature type; alignment; personality; Intelligence, Wisdom, and Charisma scores; Hit Points; Hit Point Dice; proficiencies; and ability to communicate. If you have the Spellcasting feature, you retain it too.</p><p>Upon shape-shifting, you determine whether your equipment drops to the ground or changes in size and shape to fit the new form while you're in it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>9</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01obzfqd000jjx43",
+        "name": "Slowing Breath",
+        "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC , each creature in a -foot Cone.</p><p class=\"feature\"><em>Failure:</em> The target can't take Reactions; its Speed is halved; and it can take either an action or a Bonus Action on its turn, not both. This effect lasts until the end of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "017rciu5004ig1ln",
+        "name": "Spellcasting",
+        "description": "<p class=\"feature\">The monster casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC ):</p><p class=\"feature-trait\"><strong>At Will:</strong> <em>Detect Magic</em>, <em>Mind Spike</em> (level 4 version), <em>Minor Illusion</em>, <em>Shapechange</em> (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)</p><p class=\"feature-trait\"><strong>1/Day Each:</strong> <em>Greater Restoration</em>, <em>Major Image</em></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Dragons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01axh63p01deah1b"
+}

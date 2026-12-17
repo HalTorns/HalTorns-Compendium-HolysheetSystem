@@ -1,0 +1,46 @@
+{
+  "name": "Manual of Gainful Exercise",
+  "type": "equipment",
+  "_id": "012vsnwn00k7v3xp",
+  "img": "icons/sundries/books/book-symbol-axe-brown.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 21400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgManualOfGainf",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>Wondrous Item, Very Rare</em></p><p>This book describes fitness exercises, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Strength increases by 2, to a maximum of 30. The manual then loses its magic but regains it in a century.</p><section class=\"secret\" id=\"secret-rzQiysHGZvxuxsGz\"><p><strong>Foundry Note</strong></p><p>This item includes 48 max uses for tracking hours read.</p><p>The <strong>Read</strong> activity includes a scaling value that lets you enter the amount of hours you've read. Once you hit 48 you can use the included Active Effect to increase your Strength.</p><p>The <strong>Reset Progress</strong> activity resets your uses to 0 if you fail to complete the book within 6 days and need to start over.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "40000 gp",
+    "prices": {
+      "gp": 40000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgManualOfGainf</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>manual-of-gainful-exercise</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!012vsnwn00k7v3xp"
+}

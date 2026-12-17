@@ -1,0 +1,46 @@
+{
+  "name": "Essence of Ether",
+  "type": "equipment",
+  "_id": "01awk5v001221vzm",
+  "img": "icons/magic/air/fog-gas-smoke-brown.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgEssenceOfEthe",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p><em>Inhaled Poison</em></p><p>A creature subjected to Essence of Ether must succeed on a DC 15 Constitution saving throw or have the &amp;Reference[Poisoned apply=false] condition for 8 hours. The creature also has the &amp;Reference[Unconscious apply=false] condition while Poisoned in this way. The creature wakes up if it takes damage or if another creature takes an action to shake it awake.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "300 gp",
+    "prices": {
+      "gp": 300
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgEssenceOfEthe</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>essence-of-ether</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01awk5v001221vzm"
+}

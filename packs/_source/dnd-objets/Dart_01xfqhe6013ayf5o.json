@@ -1,0 +1,46 @@
+{
+  "name": "Dart",
+  "type": "equipment",
+  "_id": "01xfqhe6013ayf5o",
+  "img": "icons/weapons/thrown/dart-feathered.webp",
+  "folder": "9Wvgfygw2wMqZcUD",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbwepDart000000",
+      "sourceType": "weapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Arme DnD",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>0.25 lb</td></tr><tr><th>Proprietes</th><td>fin, thr</td></tr></table>",
+    "quantity": 1,
+    "price": "5 cp",
+    "prices": {
+      "cp": 5
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbwepDart000000</td></tr><tr><th>Type source</th><td>weapon</td></tr><tr><th>Identifiant DnD</th><td>dart</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01xfqhe6013ayf5o"
+}

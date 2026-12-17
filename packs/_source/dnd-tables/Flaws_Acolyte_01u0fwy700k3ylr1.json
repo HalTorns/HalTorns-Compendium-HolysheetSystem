@@ -1,0 +1,241 @@
+{
+  "name": "Flaws (Acolyte)",
+  "_id": "01u0fwy700k3ylr1",
+  "img": "icons/equipment/neck/necklace-runed-white-red.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "COIHGOnoJnmXduad",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "_id": "hqNgtftrPdWlwjkB",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "hqNgtftrPdWlwjkB",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I judge others harshly, and myself even more severely.",
+      "name": "",
+      "_key": "!tables.results!01u0fwy700k3ylr1.hqNgtftrPdWlwjkB"
+    },
+    {
+      "_id": "AGsooh2EWDp2lEsp",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "AGsooh2EWDp2lEsp",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I put too much trust in those who wield power within my temple’s hierarchy.",
+      "name": "",
+      "_key": "!tables.results!01u0fwy700k3ylr1.AGsooh2EWDp2lEsp"
+    },
+    {
+      "_id": "AS5r7gvTOLfMIpCs",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "AS5r7gvTOLfMIpCs",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "My piety sometimes leads me to blindly trust those that profess faith in my god.",
+      "name": "",
+      "_key": "!tables.results!01u0fwy700k3ylr1.AS5r7gvTOLfMIpCs"
+    },
+    {
+      "_id": "7KvHTsznkLADGFYz",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "7KvHTsznkLADGFYz",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I am inflexible in my thinking.",
+      "name": "",
+      "_key": "!tables.results!01u0fwy700k3ylr1.7KvHTsznkLADGFYz"
+    },
+    {
+      "_id": "lGyYBw17AcsiXEiW",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "lGyYBw17AcsiXEiW",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I am suspicious of strangers and expect the worst of them.",
+      "name": "",
+      "_key": "!tables.results!01u0fwy700k3ylr1.lGyYBw17AcsiXEiW"
+    },
+    {
+      "_id": "qflg9bXyxaRkuBgo",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "qflg9bXyxaRkuBgo",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Once I pick a goal, I become obsessed with it to the detriment of everything else in my life.",
+      "name": "",
+      "_key": "!tables.results!01u0fwy700k3ylr1.qflg9bXyxaRkuBgo"
+    }
+  ],
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01u0fwy700k3ylr1"
+}

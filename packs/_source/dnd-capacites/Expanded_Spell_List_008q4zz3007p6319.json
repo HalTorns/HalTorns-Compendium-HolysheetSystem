@@ -1,0 +1,44 @@
+{
+  "name": "Expanded Spell List",
+  "type": "equipment",
+  "_id": "008q4zz3007p6319",
+  "img": "icons/magic/control/encase-creature-monster-hold.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classfeatures",
+      "sourceLabel": "Class & Subclass Features (SRD)",
+      "sourceId": "4IHsIcBhAVDt8QjY",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>The Fiend lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you.</p><table><caption>Fiend Expanded Spells</caption><thead><tr><td><strong>Spell Level</strong></td><td><strong>Spells</strong></td></tr></thead><tbody><tr><td>1st</td><td>Burning Hands, Command</td></tr><tr><td>2nd</td><td>Blindness/Deafness, Scorching Ray</td></tr><tr><td>3rd</td><td>Fireball, Stinking Cloud</td></tr><tr><td>4th</td><td>Fire Shield, Wall of Fire</td></tr><tr><td>5th</td><td>Flame Strike, Hallow</td></tr></tbody></table>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Class &amp; Subclass Features (SRD)</td></tr><tr><th>ID source</th><td>4IHsIcBhAVDt8QjY</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>expanded-spell-list</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!008q4zz3007p6319"
+}

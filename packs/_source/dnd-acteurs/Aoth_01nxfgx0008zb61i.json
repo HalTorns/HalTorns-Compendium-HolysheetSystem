@@ -1,0 +1,286 @@
+{
+  "name": "Aoth",
+  "type": "character",
+  "_id": "01nxfgx0008zb61i",
+  "img": "systems/dnd5e/tokens/heroes/DruidStaff.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "AothLv0100000000",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Aoth",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/tokens/heroes/DruidStaff.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "cMEhIqzMYKu7zlaO",
+    "origin": "caFi0Tslu7qxmXTK",
+    "description": "<p>Aoth lived among animals for so long that he now has difficulty speaking Common. His natural habitat in danger, he decided to join an adventuring group to return balance to his land.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>10</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 14, Constitution: 14, Intelligence: 12, Sagesse: 17, Charisme: 8</td></tr><tr><th>Competences</th><td>Dressage: 1, Perspicacite: 1, Medecine: 1, Nature: 1, Perception: 1, Religion: 1, Survie: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Alert</strong> (feat): You gain the following benefits. Initiative Proficiency. When you roll Initiative, you can add your Proficiency Bonus to the roll. Initiative Swap. Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can&#39;t make this swap if you or the ally has the &amp;amp;Reference[Incapacitated] co</li><li><strong>Animal Friendship</strong> (spell): Target a Beast that you can see within range. The target must succeed on a Wisdom saving throw or have the &amp;amp;Reference[charmed apply=false] condition for the duration. If you or one of your allies deals damage to the target, the spells ends. Using a Higher-Level Spell Slot. You can target one additional Beast for each spell slot level above 1. Donnees DnD</li><li><strong>Bedroll</strong> (loot): A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see Gameplay Toolbox). Donnees DnD converties Type DnD loot Poids 7 lb</li><li><strong>Blanket</strong> (loot): While wrapped in a blanket, you have Advantage on saving throws against extreme cold (see Gameplay Toolbox). Donnees DnD converties Type DnD loot Poids 3 lb</li><li><strong>Case, Map or Scroll</strong> (container): A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Clothes, Traveler&#39;s</strong> (equipment): Traveler&#39;s Clothes are resilient garments designed for travel in various environments. Donnees DnD converties Type DnD equipment Poids 4 lb</li><li><strong>Cure Wounds</strong> (spell): A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier. Using a Higher-Level Spell Slot. The healing increases by 2d8 for each spell slot level above 1. Donnees DnD converties Type DnD spell Niveau 1 Ecole abj Activation action Portee touch Duree inst Proprietes vocal, somatic</li><li><strong>Druid</strong> (class): Core Druid Traits Primary Ability Wisdom Hit Point Die D8 per Druid level Saving Throw Proficiencies Intelligence and Wisdom Skill Proficiencies Choose 2: Animal Handling, Arcana, Insight, Medicine, Nature, Perception, Religion, or Survival Weapon Proficiencies Simple weapons Tool Proficiencies Herbalism Kit Armor Training Light armor and Shields Starting Eq</li><li><strong>Druidcraft</strong> (spell): Whispering to the spirits of nature, you create one of the following effects within range. Weather Sensor. You create a Tiny, harmless sensory effect that predicts what the weather will be at your location for the next 24 hours. The effect might manifest as a golden orb for clear skies, a cloud for rain, falling snowflakes for snow, and so on. This effect pe</li><li><strong>Druidic</strong> (feat): You know Druidic, the secret language of Druids. While learning this ancient tongue, you also unlocked the magic of communicating with animals; you always have the Speak with Animals spell prepared. You can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a m</li><li><strong>Explorer&#39;s Pack</strong> (container): An Explorer&#39;s Pack contains the following items: Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations,  For the duration, objects and affected creatures shed &amp;amp;Reference[dimlight in a 10-foot radius and can&#39;t benefit from the Invisible condition. Attack rolls against an affected </li><li><strong>Herbalism Kit</strong> (tool): Ability: Intelligence Utilize: Identify a plant (DC 10) Craft: Antitoxin, Candle, Healer&#39;s Kit, Potion of Healing Donnees Dn</li><li><strong>Human</strong> (race):  Human Traits Creature Type: Humanoid Size: Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species Speed: 30 feet As a Human, you have these special traits. Resourceful. You gain Heroic </li><li><strong>Leather Armor</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 10 lb</li><li><strong>Oil</strong> (consumable): You can douse a creature, object, or space with Oil or use it as fuel, as detailed below. Dousing a Creature or an Object. When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modi</li><li><strong>Primal Order</strong> (feat): You have dedicated yourself to one of the following sacred roles of your choice. Magician. You know one extra cantrip from the Druid spell list. In addition, your mystical connection to nature gives you a bonus to your Intelligence (Arcana or Nature) checks. The bonus equals your Wisdom modifier (minimum bonus of +1). Warden. Trained for battle, you gain pro</li><li><strong>Primal Order: Warden</strong> (feat): Trained for battle, you gain proficiency with Martial weapons and training with Medium armor. Foundry Note This feature includes an Active Effect which automates the addition of your Martial weapons proficiency and Medium armor training. Donnees DnD converties Type DnD feat</li><li><strong>Produce Flame</strong> (spell): A flickering flame appears in your hand and remains there for the duration. While there, the flame emits no heat and ignites nothing, and it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. The spell ends if you cast it again. Until the spell ends, you can take a Magic action to hurl fire at a creature or an object within 60 fe</li><li><strong>Rations</strong> (consumable): Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See &amp;amp;Reference[Malnutrition] in the rules glossary for the risks of not eating. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Recluse</strong> (background): Ability Scores: Dexterity, Constitution, Wisdom Feat: Alert Skill Proficiencies: Medicine, Religion Tool Proficiency: Herbalism Kit Equipment: Choose A or B: (A) Scroll Case, phbagBlanket0000, phbagClothesTrav,  You can bind an unwilling creature with the Rope only if the creature has the &amp;amp;Reference[Grappled, &amp;amp;Reference[Incapacitated], or &amp;amp;Reference[Restrained] condition.</li><li><strong>Shield</strong> (equipment): You gain the Armor Class benefit of a Shield only if you have training with it. Donnees DnD converties Type DnD equipment Poids 6 lb</li><li><strong>Sickle</strong> (weapon): Donnees DnD converties Type DnD weapon Portee null ft Poids 2 lb Proprietes lgt</li><li><strong>Skilled</strong> (feat): You gain proficiency in any combination of three skills or tools of your choice. Repeatable. You can take this feat more than once. Donnees DnD converties Type DnD feat</li><li><strong>Skillful</strong> (feat): You gain proficiency in one skill of your choice. Foundry Note You will be prompted for this choice when you select this Species. Donnees DnD converties Type DnD feat</li><li><strong>Speak with Animals</strong> (spell): For the duration, you can comprehend and verbally communicate with Beasts, and you can use any of the Influence action&#39;s skill options with them. Most Beasts have little to say about topics that don&#39;t pertain to survival or companionship, but at minimum, a Beast can give you information about nearby locations and monsters, including whatever it has perceived</li><li><strong>Spellcasting</strong> (feat): You have learned to cast spells through studying the mystical forces of nature. See chapter 7 for the rules on spellcasting. The information below details how you use those rules with Druid spells, which appear on the Arcane Focus is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus. This item also functions as a Quarterstaff Foundry Note This item has been configured with the additi</li><li><strong>Thunderwave</strong> (spell): You unleash a wave of thunderous energy. Each creature in a 15-foot Cube originating from you makes a Constitution saving throw. On a failed save, a creature takes 2d8 Thunder damage and is pushed 10 feet away from you. On a successful save, a creature takes half as much damage only. In addition, unsecured objects that are entirely within the Cube are pushed</li><li><strong>Tinderbox</strong> (equipment): A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Torch</strong> (consumable): A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage. Donnees DnD converties Type DnD consumable Degats : fire Poids 1 lb</li><li><strong>Versatile</strong> (feat): You gain an Origin feat of your choice. Skilled is recommended. Foundry Note You will be prompted for your choice when you select this Species. Donnees DnD converties Type DnD feat</li><li><strong>Water (Pint)</strong> (consumable): If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD consumable Poids 1 lb</li><li><strong>Waterskin</strong> (container): A Waterskin holds up to 4 pints. If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD container Poids 1 lb</li></ul>",
+    "history": "<p>Aoth lived among animals for so long that he now has difficulty speaking Common. His natural habitat in danger, he decided to join an adventuring group to return balance to his land.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 42,
+      "endurance": 42,
+      "intelligence": 51,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 40,
+      "intimider": 25,
+      "mentir-convaincre": 25,
+      "perception": 55,
+      "psychologie": 55,
+      "reflexes": 40,
+      "soigner": 55,
+      "survie": 55,
+      "artisanat": 35,
+      "combat-rapproche": 50,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "01ex8zx800t1qane",
+        "name": "Alert",
+        "description": "<p>You gain the following benefits.</p><p><strong>Initiative Proficiency.</strong> When you roll Initiative, you can add your Proficiency Bonus to the roll.</p><p><strong>Initiative Swap.</strong> Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can't make this swap if you or the ally has the &amp;Reference[Incapacitated] condition.</p><section id=\"secret-yzfXk3D5M1jv9ixH\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature automatically includes the bonus to your Initiative.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01awo1jb00ju7bv5",
+        "name": "Animal Friendship",
+        "description": "<p>Target a Beast that you can see within range. The target must succeed on a Wisdom saving throw or have the &amp;Reference[charmed apply=false] condition for the duration. If you or one of your allies deals damage to the target, the spells ends.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional Beast for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>24 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "008npijc00njs7rm",
+        "name": "Cure Wounds",
+        "description": "<p>A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The healing increases by 2d8 for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00gc9h4t00nuid6v",
+        "name": "Druidcraft",
+        "description": "<p>Whispering to the spirits of nature, you create one of the following effects within range.</p><p><strong>Weather Sensor.</strong> You create a Tiny, harmless sensory effect that predicts what the weather will be at your location for the next 24 hours. The effect might manifest as a golden orb for clear skies, a cloud for rain, falling snowflakes for snow, and so on. This effect persists for 1 round.</p><p><strong>Bloom.</strong> You instantly make a flower blossom, a seed pod open, or a leaf bud bloom.</p><p><strong>Sensory Effect.</strong> You create a harmless sensory effect, such as falling leaves, spectral dancing fairies, a gentle breeze, the sound of an animal, or the faint odor of skunk. The effect must fit in a 5-foot Cube.</p><p><strong>Fire Play.</strong> You light or snuff out a candle, a torch, or a campfire.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0104br7a00k40jpk",
+        "name": "Druidic",
+        "description": "<p>You know Druidic, the secret language of Druids. While learning this ancient tongue, you also unlocked the magic of communicating with animals; you always have the Speak with Animals spell prepared.</p><p>You can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a message. Others spot the message's presence with a successful  check but can't decipher it without magic.</p><section class=\"secret\" id=\"secret-5uD3Qi61JX7q2Fk8\"><p><strong>Foundry Note</strong></p><p>Druidic and Speak with Animals are automatically added during advancement.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01scz8rm00bct6ug",
+        "name": "Faerie Fire",
+        "description": "<p>Objects in a 20-foot Cube within range are outlined in blue, green, or violet light (your choice). Each creature in the Cube is also outlined if it fails a Dexterity saving throw. For the duration, objects and affected creatures shed &amp;Reference[dimlight] in a 10-foot radius and can't benefit from the Invisible condition.</p><p>Attack rolls against an affected creature or object have Advantage if the attacker can see it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "003yak11005b0kbv",
+        "name": "Primal Order",
+        "description": "<p>You have dedicated yourself to one of the following sacred roles of your choice.</p><p><strong>Magician.</strong> You know one extra cantrip from the Druid spell list. In addition, your mystical connection to nature gives you a bonus to your Intelligence (Arcana or Nature) checks. The bonus equals your Wisdom modifier (minimum bonus of +1).</p><p><strong>Warden.</strong> Trained for battle, you gain proficiency with Martial weapons and training with Medium armor.</p><section id=\"secret-SgYOtpnQW9hL4WJ8\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted to choose during advancement.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00p48njm01odkp68",
+        "name": "Primal Order: Warden",
+        "description": "<p>Trained for battle, you gain proficiency with Martial weapons and training with Medium armor.</p><section id=\"secret-hVQSjHcU93Zpf54G\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which automates the addition of your Martial weapons proficiency and Medium armor training.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01l3humu009u1yqg",
+        "name": "Produce Flame",
+        "description": "<p>A flickering flame appears in your hand and remains there for the duration. While there, the flame emits no heat and ignites nothing, and it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. The spell ends if you cast it again.</p><p>Until the spell ends, you can take a Magic action to hurl fire at a creature or an object within 60 feet of you. Make a ranged spell attack. On a hit, the target takes 1d8 Fire damage.</p><p><strong>Cantrip Upgrade.</strong> The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>bonus</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Degats</th><td>Hurl Fire: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "003yqh03016wfcfh",
+        "name": "Resourceful",
+        "description": "<p>You gain Heroic Inspiration whenever you finish a Long Rest.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01myr39301xgoi4h",
+        "name": "Sickle",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>lgt</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01trtsfo00vckncu",
+        "name": "Skilled",
+        "description": "<p>You gain proficiency in any combination of three skills or tools of your choice.</p><p><strong>Repeatable.</strong> You can take this feat more than once.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01tf6k4800t0qyk2",
+        "name": "Skillful",
+        "description": "<p>You gain proficiency in one skill of your choice.</p><section id=\"secret-lvP62g2xTxkz2VN3\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted for this choice when you select this Species.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ab9dzl01613wnr",
+        "name": "Speak with Animals",
+        "description": "<p>For the duration, you can comprehend and verbally communicate with Beasts, and you can use any of the Influence action's skill options with them.</p><p>Most Beasts have little to say about topics that don't pertain to survival or companionship, but at minimum, a Beast can give you information about nearby locations and monsters, including whatever it has perceived within the past day.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00xlmhyj01uua6n5",
+        "name": "Spellcasting",
+        "description": "<p>You have learned to cast spells through studying the mystical forces of nature. See chapter 7 for the rules on spellcasting. The information below details how you use those rules with Druid spells, which appear on the Druid spell list.</p><p><strong>Cantrips.</strong> You know two cantrips of your choice from the Druid spell list. Druidcraft and Produce Flame are recommended.</p><p>Whenever you gain a Druid level, you can replace one of your cantrips with another cantrip of your choice from the Druid spell list.</p><p>When you reach Druid levels 4 and 10, you learn another cantrip of your choice from the Druid spell list, as shown in the Cantrips column of the Druid Features table.</p><p><strong>Spell Slots.</strong> The Druid Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.</p><p><strong>Prepared Spells of Level 1+.</strong> You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose four level 1 spells from the Druid spell list. Animal Friendship, Cure Wounds, Faerie Fire, and Thunderwave are recommended.</p><p>The number of spells on your list increases as you gain Druid levels, as shown in the Prepared Spells column of the Druid Features table. Whenever that number increases, choose additional spells from the Druid spell list until the number of spells on your list matches the number on the table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 3 Druid, your list of prepared spells can include six spells of levels 1 and 2 in any combination.</p><p>If another Druid feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Druid spells for you.</p><p><strong>Changing Your Prepared Spells.</strong> Whenever you finish a Long Rest, you can change your list of prepared spells, replacing any of the spells with other Druid spells for which you have spell slots.</p><p><strong>Spellcasting Ability. </strong>Wisdom is your spellcasting ability for your Druid spells.</p><p><strong>Spellcasting Focus. </strong>You can use a Druidic Focus as a Spellcasting Focus for your Druid spells.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00je8m64004ts4ra",
+        "name": "Staff",
+        "description": "<p>An Arcane Focus is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.</p><p>This item also functions as a Quarterstaff</p><section class=\"secret\" id=\"secret-wJ4SJVg9unbYSBJb\"><p><strong>Foundry Note</strong></p><p>This item has been configured with the additional properties of a Quarterstaff.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>4 lb</td></tr><tr><th>Proprietes</th><td>foc, ver</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01ce6cs800qqn50i",
+        "name": "Thunderwave",
+        "description": "<p>You unleash a wave of thunderous energy. Each creature in a 15-foot Cube originating from you makes a Constitution saving throw. On a failed save, a creature takes 2d8 Thunder damage and is pushed 10 feet away from you. On a successful save, a creature takes half as much damage only.</p><p>In addition, unsecured objects that are entirely within the Cube are pushed 10 feet away from you, and a thunderous boom is audible within 300 feet.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The damage increases by 1d8 for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>Activite: thunder</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00h92f5601es96t0",
+        "name": "Versatile",
+        "description": "<p>You gain an Origin feat of your choice. Skilled is recommended.</p><section id=\"secret-9E1yve6WHohyBage\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted for your choice when you select this Species.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01nxfgx0008zb61i"
+}

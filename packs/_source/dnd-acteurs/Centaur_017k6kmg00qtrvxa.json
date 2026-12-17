@@ -1,0 +1,211 @@
+{
+  "name": "Centaur",
+  "type": "npc",
+  "_id": "017k6kmg00qtrvxa",
+  "img": "systems/dnd5e/tokens/thumbs/monstrosity/Centaur.webp",
+  "folder": "01wgr4jj01au3sqp",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "5kZNNWzZ6HrfKuWf",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Centaur",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Centaur/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1.5,
+      "scaleY": 1.5,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "monstrosity",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>2</td></tr><tr><th>CA</th><td>12</td></tr><tr><th>PV</th><td>45</td></tr><tr><th>Mouvement</th><td>walk 50</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 14, Constitution: 14, Intelligence: 9, Sagesse: 13, Charisme: 11</td></tr><tr><th>Competences</th><td>Athletisme: 1, Perception: 1, Survie: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Charge</strong> (feat): If the centaur moves at least 30 ft. straight toward a target and then hits it with a pike attack on the same turn, the target takes an extra 10 (3d6) piercing damage. Donnees DnD converties Type DnD feat Degats Activite: piercing Proprietes trait</li><li><strong>Hooves</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Longbow</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 150 ft Poids 2 lb Proprietes amm, hvy, two</li><li><strong>Multiattack</strong> (feat): The centaur makes two attacks: one with its pike and one with its hooves or two with its longbow. Donnees DnD converties Type DnD feat</li><li><strong>Pike</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 18 lb Proprietes hvy, rch, two</li></ul>",
+    "history": "",
+    "level": 2,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 15,
+        "max": 15
+      },
+      "armure": {
+        "value": 1
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 42,
+      "endurance": 42,
+      "intelligence": 39,
+      "charisme": 33
+    },
+    "commonSkillValues": {
+      "courir-sauter": 60,
+      "discretion": 40,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 45,
+      "psychologie": 35,
+      "reflexes": 40,
+      "soigner": 35,
+      "survie": 45,
+      "artisanat": 25,
+      "combat-rapproche": 60,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "009xke1000e5dut6",
+        "name": "Charge",
+        "description": "<p>If the centaur moves at least 30 ft. straight toward a target and then hits it with a pike attack on the same turn, the target takes an extra 10 (3d6) piercing damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Activite: piercing</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "014e12gj0066jgp5",
+        "name": "Hooves",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "01og3cjv01rhearx",
+        "name": "Longbow",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>amm, hvy, two</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01gktscb003e661l",
+        "name": "Multiattack",
+        "description": "<p>The centaur makes two attacks: one with its pike and one with its hooves or two with its longbow.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00g8az0s01arf0qu",
+        "name": "Pike",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>18 lb</td></tr><tr><th>Proprietes</th><td>hvy, rch, two</td></tr></table>",
+        "value": 60
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Monstruosites",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!017k6kmg00qtrvxa"
+}

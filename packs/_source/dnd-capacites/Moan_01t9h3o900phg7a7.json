@@ -1,0 +1,44 @@
+{
+  "name": "Moan",
+  "type": "equipment",
+  "_id": "01t9h3o900phg7a7",
+  "img": "icons/magic/death/projectile-skull-flaming-green.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "VvXrTnB2FscxqbG3",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\"><p>Each creature within 60 feet of the monster that can hear its moan and that isn't an monster must succeed on a  <strong>DC 13 Wisdom</strong> saving throw or become frightened until the end of the monster's next turn. </p><p>If a creature's saving throw is successful, the creature is immune to the monster's moan for the next 24 hours.</p></section><p>Each creature within 60 feet of the monster that can hear its moan and that isn't an monster must make a <strong>Wisdom</strong> saving throw.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>VvXrTnB2FscxqbG3</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>moan</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01t9h3o900phg7a7"
+}

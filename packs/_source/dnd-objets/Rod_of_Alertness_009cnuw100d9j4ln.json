@@ -1,0 +1,46 @@
+{
+  "name": "Rod of Alertness",
+  "type": "equipment",
+  "_id": "009cnuw100d9j4ln",
+  "img": "icons/weapons/staves/staff-ornate-wood-red.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "Do3qeSHtBjUsmfvz",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>(Requires attunement)</em></p>\n<p>This rod has a flanged head and the following properties.</p>\n<p><strong>Alertness</strong>. While holding the rod, you have advantage on Wisdom (Perception) checks and on rolls for initiative.</p>\n<p><strong>Spells</strong>. While holding the rod, you can use an action to cast one of the following spells from it: Detect Evil and Good, Detect Magic, Detect Poison and Disease, or See Invisibility.</p>\n<p><strong>Protective Aura</strong>. As an action, you can plant the haft end of the rod in the ground, whereupon the rod's head sheds bright light in a 60-foot radius and dim light for an additional 60 feet. While in that bright light, you and any creature that is friendly to you gain a +1 bonus to AC and saving throws and can sense the location of any invisible hostile creature that is also in the bright light.</p>\n<p>The rod's head stops glowing and the effect ends after 10 minutes, or when a creature uses an action to pull the rod from the ground.. This property can't be used again until the next dawn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>5 lb</td></tr><tr><th>Proprietes</th><td>foc, mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "40000 gp",
+    "prices": {
+      "gp": 40000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>Do3qeSHtBjUsmfvz</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>rod-of-alertness</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!009cnuw100d9j4ln"
+}

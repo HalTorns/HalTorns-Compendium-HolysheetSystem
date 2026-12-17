@@ -1,0 +1,46 @@
+{
+  "name": "Trident of Fish Command",
+  "type": "equipment",
+  "_id": "01v7ks72015xpp34",
+  "img": "icons/weapons/polearms/trident-ice-blue.webp",
+  "folder": "9Wvgfygw2wMqZcUD",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "o4Irx3hHiD3FnPbL",
+      "sourceType": "weapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Arme DnD",
+    "description": "<p><em>(Requires attunement)</em></p>\n<p>This trident is a magic weapon. It has 3 charges. While you carry it, you can use an action and expend 1 charge to cast Dominate Beast (save DC 15) from it on a beast that has an innate swimming speed. The trident regains 1d3 expended charges daily at dawn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Rareté</th><td>uncommon</td></tr><tr><th>Poids</th><td>4 lb</td></tr><tr><th>Proprietes</th><td>mgc, thr, ver</td></tr></table>",
+    "quantity": 1,
+    "price": "400 gp",
+    "prices": {
+      "gp": 400
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 10,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>o4Irx3hHiD3FnPbL</td></tr><tr><th>Type source</th><td>weapon</td></tr><tr><th>Identifiant DnD</th><td>trident-of-fish-command</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01v7ks72015xpp34"
+}

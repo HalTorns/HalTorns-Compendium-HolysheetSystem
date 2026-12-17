@@ -1,0 +1,223 @@
+{
+  "name": "Ettercap",
+  "type": "npc",
+  "_id": "00tg6tbj000lfx81",
+  "img": "systems/dnd5e/tokens/monstrosity/Ettercap.webp",
+  "folder": "01wgr4jj01au3sqp",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmEttercap000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Ettercap",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Ettercap/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "monstrosity",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>2</td></tr><tr><th>CA</th><td>13</td></tr><tr><th>PV</th><td>44</td></tr><tr><th>Caracteristiques</th><td>Force: 14, Dexterite: 15, Constitution: 13, Intelligence: 7, Sagesse: 12, Charisme: 8</td></tr><tr><th>Competences</th><td>Perception: 1, Discretion: 1, Survie: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite</strong> (weapon):  , and the target has the &amp;amp;Reference[Poisoned apply=false] condition until the start of the monster&#39;s next turn. Donnees DnD converties Type DnD weapon Portee null ft Degats : poison Poids 0 lb</li><li><strong>Claw</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Multiattack</strong> (feat): The monster makes one  attack and one  attack. Donnees DnD converties Type DnD feat</li><li><strong>Reel</strong> (feat): The monster pulls  within  feet of itself that is Restrained by its Web Strand up to 25 feet straight toward itself. Donnees DnD converties Type DnD feat</li><li><strong>Spider Climb</strong> (feat): The monster can climb difficult surfaces, including along ceilings, without needing to make an ability check. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Web Strand</strong> (feat): Dexterity Saving Throw: DC , one Large or smaller  the monster can see within  feet. Failure: The target has the &amp;amp;Reference[Restrained apply=false] condition until the web</li><li><strong>Web Walker</strong> (feat): The monster ignores movement restrictions caused by webs, and the monster knows the location of any other creature in contact with the same web. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "",
+    "level": 2,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 15,
+        "max": 15
+      },
+      "armure": {
+        "value": 1
+      }
+    },
+    "aptitudeValues": {
+      "force": 42,
+      "dexterite": 45,
+      "endurance": 39,
+      "intelligence": 36,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 40,
+      "discretion": 50,
+      "intimider": 25,
+      "mentir-convaincre": 25,
+      "perception": 45,
+      "psychologie": 35,
+      "reflexes": 40,
+      "soigner": 35,
+      "survie": 45,
+      "artisanat": 20,
+      "combat-rapproche": 50,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "00x4tnxk00fjrjfq",
+        "name": "Bite",
+        "description": "<p> , and the target has the &amp;Reference[Poisoned apply=false] condition until the start of the monster's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: poison</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01uahpgh01g7enwj",
+        "name": "Claw",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p><span style=\"font-family:'Roboto Condensed', sans-serif\">The </span>monster<span style=\"font-family:'Roboto Condensed', sans-serif\"> makes one </span><span style=\"font-family:'Roboto Condensed', sans-serif\"> attack and one </span><span style=\"font-family:'Roboto Condensed', sans-serif\"> attack.</span></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00rpjqnq0128smac",
+        "name": "Reel",
+        "description": "<p class=\"feature\">The monster pulls  within  feet of itself that is Restrained by its Web Strand up to 25 feet straight toward itself.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "015412gk01tcuh4e",
+        "name": "Spider Climb",
+        "description": "<p>The monster can climb difficult surfaces, including along ceilings, without needing to make an ability check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "007onvto01xilpoq",
+        "name": "Web Strand",
+        "description": "<p class=\"feature\"><em>Dexterity Saving Throw:</em> DC , one Large or smaller  the monster can see within  feet.</p><p class=\"feature\"><em>Failure:</em> The target has the &amp;Reference[Restrained apply=false] condition until the web is destroyed (AC 10; HP 5; Vulnerability to Fire damage; Immunity to Bludgeoning, Poison, and Psychic damage).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00exoole01lrt8d4",
+        "name": "Web Walker",
+        "description": "<p class=\"feature\">The monster ignores movement restrictions caused by webs, and the monster knows the location of any other creature in contact with the same web.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Monstruosites",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00tg6tbj000lfx81"
+}

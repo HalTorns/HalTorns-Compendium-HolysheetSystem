@@ -1,0 +1,46 @@
+{
+  "name": "Demon Armor",
+  "type": "equipment",
+  "_id": "008jsdct01w9dh8j",
+  "img": "icons/equipment/chest/breastplate-layered-leather-green.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "ejEt6hLQxOux04lS",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>(Requires attunement)</em></p>\n<p>While wearing this plate armor, you gain a +1 bonus to AC, and you can understand and speak Abyssal. In addition, the armor's clawed gauntlets turn unarmed strikes with your hands into magic weapons that deal slashing damage, with a +1 bonus to attack rolls and damage rolls and a damage die of 1d8.</p>\n<p><strong>Curse</strong>. Once you don this cursed armor, you can't doff it unless you are targeted by the Remove Curse spell or similar magic. While wearing the armor, you have disadvantage on attack rolls against demons and on saving throws against their spells and special abilities.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Degats</th><td>: slashing</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>65 lb</td></tr><tr><th>Proprietes</th><td>mgc, stealthDisadvantage</td></tr></table>",
+    "quantity": 1,
+    "price": "40000 gp",
+    "prices": {
+      "gp": 40000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 18,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>ejEt6hLQxOux04lS</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>demon-armor</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!008jsdct01w9dh8j"
+}

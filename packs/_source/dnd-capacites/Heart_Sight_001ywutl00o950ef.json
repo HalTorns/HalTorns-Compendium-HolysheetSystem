@@ -1,0 +1,44 @@
+{
+  "name": "Heart Sight",
+  "type": "equipment",
+  "_id": "001ywutl00o950ef",
+  "img": "icons/magic/life/heart-shadow-red.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 11300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmHeartSight0000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\"><em>Charisma Saving Throw:</em> DC , one  within  <span style=\"font-family:'Roboto Condensed', sans-serif\">feet </span>the monster can see (Celestials, Fiends, and Undead automatically fail the save).</p><p class=\"feature\"><em>Failure:</em> The monster knows the target's emotions and alignment.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmHeartSight0000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>heart-sight</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!001ywutl00o950ef"
+}

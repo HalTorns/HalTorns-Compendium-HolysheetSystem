@@ -1,0 +1,286 @@
+{
+  "name": "Mummy Lord",
+  "type": "npc",
+  "_id": "00grssw7002z4gop",
+  "img": "systems/dnd5e/tokens/undead/MummyLord.webp",
+  "folder": "01n1mmg101bzrk1n",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmMummyLord00000",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Mummy Lord",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/tokens/undead/MummyLord.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "undead",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>15</td></tr><tr><th>CA</th><td>17</td></tr><tr><th>PV</th><td>187</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 10, Constitution: 17, Intelligence: 11, Sagesse: 19, Charisme: 16</td></tr><tr><th>Competences</th><td>Histoire: 1, Perception: 1, Religion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Animate Dead</strong> (spell): Choose a pile of bones or a corpse of a Medium or Small Humanoid within range. The target becomes an Undead creature: a Skeleton if you chose bones or a Zombie if you chose a corpse. On each of your turns, you can take a Bonus Action to mentally </li><li><strong>Channel Negative Energy</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 60 ft Poids 0 lb</li><li><strong>Command</strong> (spell): You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. Choose the command from these options: Approach. The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you. Drop. The target drops whatever it i</li><li><strong>Dispel Magic</strong> (spell): Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make an ability check using your spellcasting ability (DC 10 plus that spell&#39;s level). On a successful check, the spell ends. Using a Higher-Level Spell Slot. You automatically end a</li><li><strong>Dread Command</strong> (feat): The monster casts Command (level 2 version), using the same spellcasting ability as Spellcasting. The monster can&#39;t take this action again until the start of its next turn. Donnees DnD converties Type DnD feat</li><li><strong>Dreadful Glare</strong> (feat): Wisdom Saving Throw: DC , one  the monster can see within  feet. Failure:  damage, and the target has the &amp;amp;Reference[Paralyzed apply=false] condition un</li><li><strong>Glare</strong> (feat): The monster uses  Donnees DnD converties Type DnD feat</li><li><strong>Harm</strong> (spell): You unleash virulent magic on a creature you can see within range. The target makes a Constitution saving throw. On a failed save, it takes 14d6 Necrotic damage, and its Hit Point maximum is reduced by an amount equal to the Necrotic damage it took. On a successful save, it takes half as much damage only. This spell can&#39;t reduce a target&#39;s Hit Point maximum </li><li><strong>Insect Plague</strong> (spell): Swarming locusts fill a 20-foot-radius Sphere centered on a point you choose within range. The Sphere remains for the duration, and its area is &amp;amp;Reference[LightlyObscured] and &amp;amp;Reference[DifficultTerrain]. When the swarm appears, each creature in it makes a Constitution saving throw, taking 4d10 Piercing damage on a failed save or half as much damage</li><li><strong>Legendary Resistance</strong> (feat): If the monster fails a saving throw, it can choose to succeed instead. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Magic Resistance</strong> (feat): The monster has Advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes one  or  attack, and it uses  Donnees DnD converties Type DnD feat</li><li><strong>Necrotic Strike</strong> (feat): The monster makes one  or  attack. Donnees DnD converties Type DnD feat</li><li><strong>Rotting Fist</strong> (weapon):   If the target is a creature, it is cursed. While cursed, the target can&#39;t regain Hit Points, its Hit Point maximum doesn&#39;t return to normal when finishing a Long Rest, and its Hit Point maximum decreases by 10 (3d6) every 24 hours that elapse. A creature dies and turns to dust if</li><li><strong>Spellcasting</strong> (feat): The monster casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC , +9 to hit with spell attacks): At Will: Dispel Magic ,  For the durati</li><li><strong>Undead Restoration</strong> (feat): If destroyed, the {monster} gains a new body in 24 hours if its heart is intact, reviving with all its Hit Points. The new body appears in an unoccupied space within the monster&#39;s lair. The heart is a Tiny object that has AC 17, HP 10, and Immunity to all damage except Fire. Donnees DnD converties Type Dn</li><li><strong>Whirlwind of Sand</strong> (feat): Trigger: The monster is hit by an attack roll. Response: The monster adds 2 to its AC against the attack, possibly causing the attack to miss, and the monster teleports up to   </li></ul>",
+    "history": "",
+    "level": 15,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 62,
+        "max": 62
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 30,
+      "endurance": 51,
+      "intelligence": 57,
+      "charisme": 48
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 30,
+      "intimider": 45,
+      "mentir-convaincre": 45,
+      "perception": 75,
+      "psychologie": 50,
+      "reflexes": 30,
+      "soigner": 50,
+      "survie": 50,
+      "artisanat": 30,
+      "combat-rapproche": 75,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "01osc0zc0081ib2a",
+        "name": "Animate Dead",
+        "description": "<p>Choose a pile of bones or a corpse of a Medium or Small Humanoid within range. The target becomes an Undead creature: a <strong>Skeleton</strong> if you chose bones or a <strong>Zombie</strong> if you chose a corpse.</p><p>On each of your turns, you can take a Bonus Action to mentally command any creature you made with this spell if the creature is within 60 feet of you (if you control multiple creatures, you can command any of them at the same time, issuing the same command to each one). You decide what action the creature will take and where it will move on its next turn, or you can issue a general command, such as to guard a chamber or corridor. If you issue no commands, the creature takes the Dodge action and moves only to avoid harm. Once given an order, the creature continues to follow it until its task is complete.</p><p>The creature is under your control for 24 hours, after which it stops obeying any command you've given it. To maintain control of the creature for another 24 hours, you must cast this spell on the creature again before the current 24-hour period ends. This use of the spell reasserts your control over up to four creatures you have animated with this spell rather than animating a new creature.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You animate or reassert control over two additional Undead creatures for each spell slot level above 3. Each of the creatures must come from a different corpse or pile of bones.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>nec</td></tr><tr><th>Activation</th><td>minute</td></tr><tr><th>Portee</th><td>10 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01p4971r00uu9k0l",
+        "name": "Channel Negative Energy",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "01ekkpw101ensser",
+        "name": "Command",
+        "description": "<p>You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. Choose the command from these options:</p><p><strong>Approach.</strong> The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you.</p><p><strong>Drop.</strong> The target drops whatever it is holding and then ends its turn.</p><p><strong>Flee.</strong> The target spends its turn moving away from you by the fastest available means.</p><p><strong>Grovel.</strong> The target has the Prone condition and then ends its turn.</p><p><strong>Halt.</strong> On its turn, the target doesn't move and takes no action or Bonus Action.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can affect one additional creature for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00bjjjqp015stgib",
+        "name": "Dispel Magic",
+        "description": "<p>Choose one creature, object, or magical effect within range. Any ongoing spell of level 3 or lower on the target ends. For each ongoing spell of level 4 or higher on the target, make an ability check using your spellcasting ability (DC 10 plus that spell's level). On a successful check, the spell ends.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You automatically end a spell on the target if the spell's level is equal to or less than the level of the spell slot you use.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00gjpsec00298elq",
+        "name": "Dread Command",
+        "description": "<p class=\"feature\">The monster casts <em>Command</em> (level 2 version), using the same spellcasting ability as Spellcasting. The monster can't take this action again until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00716v7k01y643ru",
+        "name": "Dreadful Glare",
+        "description": "<p class=\"feature\"><em>Wisdom Saving Throw:</em> DC , one  the monster can see within  feet.</p><p><em>Failure:</em>  damage, and the target has the &amp;Reference[Paralyzed apply=false] condition until the end of the monster's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: psychic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01kv285x00ardv53",
+        "name": "Glare",
+        "description": "<p class=\"feature\">The monster uses </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01iyq9tb00rq5omx",
+        "name": "Harm",
+        "description": "<p>You unleash virulent magic on a creature you can see within range. The target makes a Constitution saving throw. On a failed save, it takes 14d6 Necrotic damage, and its Hit Point maximum is reduced by an amount equal to the Necrotic damage it took. On a successful save, it takes half as much damage only. This spell can't reduce a target's Hit Point maximum below 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>6</td></tr><tr><th>Ecole</th><td>nec</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: necrotic</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01lok9ta00z6mv0g",
+        "name": "Insect Plague",
+        "description": "<p>Swarming locusts fill a 20-foot-radius Sphere centered on a point you choose within range. The Sphere remains for the duration, and its area is &amp;Reference[LightlyObscured] and &amp;Reference[DifficultTerrain].</p><p>When the swarm appears, each creature in it makes a Constitution saving throw, taking 4d10 Piercing damage on a failed save or half as much damage on a successful one. A creature also makes this save when it enters the spell's area for the first time on a turn or ends its turn there. A creature makes this save only once per turn.</p><p><strong>Using a Higher-Level Spell Slot.</strong>The damage increases by 1d10 for each spell slot level above 5.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>5</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>300 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Degats</th><td>Activite: piercing</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "016vui4b00xjhnfp",
+        "name": "Legendary Resistance",
+        "description": "<p>If the monster fails a saving throw, it can choose to succeed instead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01uczlix00y8ehp3",
+        "name": "Magic Resistance",
+        "description": "<p>The monster has Advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes one  or  attack, and it uses </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "004c6pu601w059vo",
+        "name": "Necrotic Strike",
+        "description": "<p class=\"feature\">The monster makes one  or  attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01dkmhnr01i1unfd",
+        "name": "Rotting Fist",
+        "description": "<p class=\"feature\">  If the target is a creature, it is cursed. While cursed, the target can't regain Hit Points, its Hit Point maximum doesn't return to normal when finishing a Long Rest, and its Hit Point maximum decreases by 10 (3d6) every 24 hours that elapse. A creature dies and turns to dust if reduced to 0 Hit Points by this attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: necrotic</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 75
+      },
+      {
+        "id": "017rciu5004ig1ln",
+        "name": "Spellcasting",
+        "description": "<p class=\"feature\">The monster casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC , +9 to hit with spell attacks):</p><p class=\"feature-trait\"><strong>At Will:</strong> <em>Dispel Magic</em>, <em>Thaumaturgy</em></p><p class=\"feature-trait\"><strong>1/Day Each:</strong> <em>Animate Dead</em>, <em>Harm</em>, <em>Insect Plague</em> (level 7 version)</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ff3c2101iu3f9j",
+        "name": "Thaumaturgy",
+        "description": "<p>You manifest a minor wonder within range. You create one of the effects below within range. If you cast this spell multiple times, you can have up to three of its 1-minute effects active at a time.</p><p><strong>Altered Eyes.</strong> You alter the appearance of your eyes for 1 minute.</p><p><strong>Booming Voice.</strong> Your voice booms up to three times as loud as normal for 1 minute. For the duration, you have Advantage on  checks.</p><p><strong>Fire Play.</strong> You cause flames to flicker, brighten, dim, or change color for 1 minute.</p><p><strong>Invisible Hand.</strong> You instantaneously cause an unlocked door or window to fly open or slam shut.</p><p><strong>Phantom Sound.</strong> You create an instantaneous sound that originates from a point of your choice within range, such as a rumble of thunder, the cry of a raven, or ominous whispers.</p><p><strong>Tremors.</strong> You cause harmless tremors in the ground for 1 minute.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00he5isp00zqoa67",
+        "name": "Undead Restoration",
+        "description": "<p>If destroyed, the  monster gains a new body in 24 hours if its heart is intact, reviving with all its Hit Points. The new body appears in an unoccupied space within the  monster's lair. The heart is a Tiny object that has AC 17, HP 10, and Immunity to all damage except Fire.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "011h1rck006b0mei",
+        "name": "Whirlwind of Sand",
+        "description": "<p class=\"feature\"><em>Trigger:</em> The monster is hit by an attack roll. <em>Response:</em> The monster adds 2 to its AC against the attack, possibly causing the attack to miss, and the monster teleports up to    Each creature of its choice that it can see within   of its destination space has the &amp;Reference[Blinded apply=false] condition until the end of the monster's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Morts-vivants",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00grssw7002z4gop"
+}

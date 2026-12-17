@@ -1,0 +1,241 @@
+{
+  "name": "Feather Tokens",
+  "_id": "01e5xvnw00zh6jee",
+  "img": "icons/commodities/treasure/token-brass-round.webp",
+  "folder": null,
+  "sort": 500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "dmgQuaalsFeather",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        20
+      ],
+      "drawn": false,
+      "_id": "6ts9sOOmi8asXRRY",
+      "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/quaals-feather-token-anchor.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "6ts9sOOmi8asXRRY",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Anchor (Uncommon)",
+      "name": "",
+      "_key": "!tables.results!01e5xvnw00zh6jee.6ts9sOOmi8asXRRY"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        21,
+        35
+      ],
+      "drawn": false,
+      "_id": "woWPcAMvykC0hSse",
+      "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/quaals-feather-token-bird.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "woWPcAMvykC0hSse",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Bird (Rare)",
+      "name": "",
+      "_key": "!tables.results!01e5xvnw00zh6jee.woWPcAMvykC0hSse"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        36,
+        50
+      ],
+      "drawn": false,
+      "_id": "uN2o6j8HCqjDSxin",
+      "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/quaals-feather-token-fan.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "uN2o6j8HCqjDSxin",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Fan (Uncommon)",
+      "name": "",
+      "_key": "!tables.results!01e5xvnw00zh6jee.uN2o6j8HCqjDSxin"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        51,
+        65
+      ],
+      "drawn": false,
+      "_id": "07qegfRyfFxCLRcu",
+      "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/quaals-feather-token-swan-boat.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "07qegfRyfFxCLRcu",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Swan boat (Rare)",
+      "name": "",
+      "_key": "!tables.results!01e5xvnw00zh6jee.07qegfRyfFxCLRcu"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        66,
+        90
+      ],
+      "drawn": false,
+      "_id": "PfCCS7GgUYI9rf5G",
+      "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/quaals-feather-token-tree.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "PfCCS7GgUYI9rf5G",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tree (Uncommon)",
+      "name": "",
+      "_key": "!tables.results!01e5xvnw00zh6jee.PfCCS7GgUYI9rf5G"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        91,
+        100
+      ],
+      "drawn": false,
+      "_id": "PdtTtSFdX9kIcD1O",
+      "img": "modules/dnd-dungeon-masters-guide/assets/icons/items/quaals-feather-token-whip.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "PdtTtSFdX9kIcD1O",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Whip (Rare)",
+      "name": "",
+      "_key": "!tables.results!01e5xvnw00zh6jee.PdtTtSFdX9kIcD1O"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01e5xvnw00zh6jee"
+}

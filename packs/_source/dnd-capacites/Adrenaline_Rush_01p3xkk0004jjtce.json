@@ -1,0 +1,44 @@
+{
+  "name": "Adrenaline Rush",
+  "type": "equipment",
+  "_id": "01p3xkk0004jjtce",
+  "img": "icons/skills/movement/arrow-upward-yellow.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "origins24",
+      "sourceLabel": "Character Origins",
+      "sourceId": "phbsptAdrenaline",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>You can take the Dash action as a Bonus Action. When you do so, you gain a number of Temporary Hit Points equal to your Proficiency Bonus. You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Character Origins</td></tr><tr><th>ID source</th><td>phbsptAdrenaline</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>adrenaline-rush</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01p3xkk0004jjtce"
+}

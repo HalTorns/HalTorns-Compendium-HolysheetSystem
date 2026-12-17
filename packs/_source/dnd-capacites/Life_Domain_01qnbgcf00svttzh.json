@@ -1,0 +1,44 @@
+{
+  "name": "Life Domain",
+  "type": "equipment",
+  "_id": "01qnbgcf00svttzh",
+  "img": "icons/magic/life/cross-yellow-green.webp",
+  "folder": "t1OGMmjxWkI9X7H6",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "subclasses",
+      "sourceLabel": "Subclasses (SRD)",
+      "sourceId": "H3RYLGqCiqm8BP3q",
+      "sourceType": "subclass"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sous-classe DnD",
+    "description": "<p>The Life domain focuses on the vibrant positive energy—one of the fundamental forces of the universe—that sustains all life. The gods of life promote vitality and health through healing the sick and wounded, caring for those in need, and driving away the forces of death and undeath. Almost any non-­evil deity can claim influence over this domain, particularly agricultural deities (such as Chauntea, Arawai, and Demeter), sun gods (such as Lathander, Pelor, and Re-­Horakhty), gods of healing or endurance (such as Ilmater, Mishakal, Apollo, and Diancecht), and gods of home and community (such as Hestia, Hathor, and Boldrei).</p><table><caption>Life Domain Spells</caption><thead><tr><td>Cleric Level</td><td>Spells</td></tr></thead><tbody><tr><td>1st</td><td>Bless, Cure Wounds</td></tr><tr><td>3rd</td><td>Lesser Restoration, Spiritual Weapon</td></tr><tr><td>5th</td><td>Beacon of Hope, Revivify</td></tr><tr><td>7th</td><td>Death Ward, Guardian of Faith</td></tr><tr><td>9th</td><td>Mass Cure Wounds, Raise Dead</td></tr></tbody></table>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>subclass</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Subclasses (SRD)</td></tr><tr><th>ID source</th><td>H3RYLGqCiqm8BP3q</td></tr><tr><th>Type source</th><td>subclass</td></tr><tr><th>Identifiant DnD</th><td>life-domain</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01qnbgcf00svttzh"
+}

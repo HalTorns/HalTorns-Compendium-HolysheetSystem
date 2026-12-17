@@ -1,0 +1,220 @@
+{
+  "name": "Ice Devil",
+  "type": "npc",
+  "_id": "00tv8zok01bhnkr2",
+  "img": "systems/dnd5e/tokens/thumbs/fiend/IceDevil.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 151563,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmIceDevil000000",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Ice Devil",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "systems/dnd5e/tokens/fiend/IceDevil.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Actors",
+    "description": "<h1>Ice Devil</h1><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>14</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>228</td></tr><tr><th>Caracteristiques</th><td>Force: 21, Dexterite: 14, Constitution: 18, Intelligence: 18, Sagesse: 15, Charisme: 18</td></tr><tr><th>Competences</th><td>Perspicacite: 1, Perception: 1, Persuasion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Diabolical Restoration</strong> (feat): If the monster dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells. Donnees DnD converties Type DnD feat</li><li><strong>Ice Spear</strong> (weapon):  Hit:  damage. Until the end of its next turn, the target can&#39;t take a &amp;amp;Reference[Bonus Action] or &amp;amp;Reference[Reaction], its Speed decreases by 10 feet, and it can move or take one action on its turn, not both. Hit or Miss: The spear magically returns to the monster&#39;s hand immediatel</li><li><strong>Ice Wall</strong> (feat): The monster casts Wall of Ice (level 8 version), requiring no spell components and using Intelligence as the spellcasting ability (spell save DC ). Donnees DnD converties Type DnD feat</li><li><strong>Magic Resistance</strong> (feat): The monster has Advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes three  attacks. It can replace one attack with a  attack. Donnees DnD converties Type DnD feat</li><li><strong>Tail</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : cold Poids 0 lb</li><li><strong>Wall of Ice</strong> (spell): You create a wall of ice on a solid surface within range. You can form it into a hemispherical dome or a globe with a radius of up to 10 feet, or you can shape a flat surface made up of ten 10-foot-square panels. Each panel must be contiguous with another panel. In any form, the wall is 1 foot thick and lasts for the duration. If the wall cuts through a crea</li></ul>",
+    "history": "<h1>Ice Devil</h1><p></p>",
+    "level": 14,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 76,
+        "max": 76
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 63,
+      "dexterite": 42,
+      "endurance": 54,
+      "intelligence": 54,
+      "charisme": 54
+    },
+    "commonSkillValues": {
+      "courir-sauter": 55,
+      "discretion": 40,
+      "intimider": 50,
+      "mentir-convaincre": 75,
+      "perception": 65,
+      "psychologie": 65,
+      "reflexes": 40,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 50,
+      "combat-rapproche": 80,
+      "combat-distance": 65
+    },
+    "specialSkills": [
+      {
+        "id": "018mn35q01jfd4kk",
+        "name": "Diabolical Restoration",
+        "description": "<p>If the monster dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01qcf05e00g1wssg",
+        "name": "Ice Spear",
+        "description": "<p class=\"feature\"></p><p class=\"feature\"><em>Hit:</em>  damage. Until the end of its next turn, the target can't take a &amp;Reference[Bonus Action] or &amp;Reference[Reaction], its Speed decreases by 10 feet, and it can move or take one action on its turn, not both.</p><p class=\"feature\"><em>Hit or Miss:</em> The spear magically returns to the monster's hand immediately after a ranged attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Degats</th><td>: cold</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01osmbnf00mf4d9p",
+        "name": "Ice Wall",
+        "description": "<p class=\"feature\">The monster casts <em>Wall of Ice</em> (level 8 version), requiring no spell components and using Intelligence as the spellcasting ability (spell save DC ).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01uczlix00y8ehp3",
+        "name": "Magic Resistance",
+        "description": "<p>The monster has Advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes three  attacks. It can replace one attack with a  attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "018byfxg00ap5ws6",
+        "name": "Tail",
+        "description": "<p>  </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: cold</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 80
+      },
+      {
+        "id": "00n00x4001n8awkq",
+        "name": "Wall of Ice",
+        "description": "<p>You create a wall of ice on a solid surface within range. You can form it into a hemispherical dome or a globe with a radius of up to 10 feet, or you can shape a flat surface made up of ten 10-foot-square panels. Each panel must be contiguous with another panel. In any form, the wall is 1 foot thick and lasts for the duration.</p><p>If the wall cuts through a creature's space when it appears, the creature is pushed to one side of the wall (you choose which side) and makes a Dexterity saving throw, taking 10d6 Cold damage on a failed save or half as much damage on a successful one.</p><p>The wall is an object that can be damaged and thus breached. It has AC 12 and 30 Hit Points per 10-foot section, and it has Immunity to Cold, Poison, and Psychic damage and Vulnerability to Fire damage. Reducing a 10-foot section of wall to 0 Hit Points destroys it and leaves behind a sheet of frigid air in the space the wall occupied.</p><p>A creature moving through the sheet of frigid air for the first time on a turn makes a Constitution saving throw, taking 5d6 Cold damage on a failed save or half as much damage on a successful one.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The damage the wall deals when it appears increases by 2d6 and the damage from passing through the sheet of frigid air increases by 1d6 for each spell slot level above 6.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>6</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Degats</th><td>Create Globe: cold; Create Panels: cold; Frigid Air: cold</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00tv8zok01bhnkr2"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Ink Pen",
+  "type": "equipment",
+  "_id": "01w4pzch0024757v",
+  "img": "icons/tools/scribal/pen-steel-grey-brown.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 67188,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "uBvsyY44RP4LJLzp",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p>Using Ink, an Ink Pen is used to write or draw.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+    "quantity": 5,
+    "price": "2 cp",
+    "prices": {
+      "cp": 2
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>uBvsyY44RP4LJLzp</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>ink-pen</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01w4pzch0024757v"
+}

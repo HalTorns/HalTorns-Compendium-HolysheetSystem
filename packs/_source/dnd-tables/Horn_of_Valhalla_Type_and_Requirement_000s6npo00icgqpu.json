@@ -1,0 +1,173 @@
+{
+  "name": "Horn of Valhalla: Type and Requirement",
+  "_id": "000s6npo00icgqpu",
+  "img": "icons/commodities/bones/horn-drinking-white.webp",
+  "folder": null,
+  "sort": 1100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "dmgHornOfValhall",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        40
+      ],
+      "drawn": false,
+      "_id": "eWS51SY5F1OCOHOT",
+      "img": "icons/commodities/metal/ingot-stamped-silver.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "eWS51SY5F1OCOHOT",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Silver (2 spirits); No requirement",
+      "name": "",
+      "_key": "!tables.results!000s6npo00icgqpu.eWS51SY5F1OCOHOT"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        41,
+        75
+      ],
+      "drawn": false,
+      "_id": "vsuTVLSnSFqxIfeV",
+      "img": "icons/commodities/metal/ingot-stamped-flat-gold.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "vsuTVLSnSFqxIfeV",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Brass (3 spirits); Proficiency with all Simple weapons",
+      "name": "",
+      "_key": "!tables.results!000s6npo00icgqpu.vsuTVLSnSFqxIfeV"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        76,
+        90
+      ],
+      "drawn": false,
+      "_id": "IawBPbUJ4QPD80hH",
+      "img": "icons/commodities/metal/ingot-stamped-bronze.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "IawBPbUJ4QPD80hH",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Bronze (4 spirits); Training with all Medium armor",
+      "name": "",
+      "_key": "!tables.results!000s6npo00icgqpu.IawBPbUJ4QPD80hH"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        91,
+        100
+      ],
+      "drawn": false,
+      "_id": "znOdbmKsZl4MZ96Q",
+      "img": "icons/commodities/metal/ingot-iron.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "znOdbmKsZl4MZ96Q",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Iron (5 spirits); Proficiency with all Martial weapons",
+      "name": "",
+      "_key": "!tables.results!000s6npo00icgqpu.znOdbmKsZl4MZ96Q"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!000s6npo00icgqpu"
+}

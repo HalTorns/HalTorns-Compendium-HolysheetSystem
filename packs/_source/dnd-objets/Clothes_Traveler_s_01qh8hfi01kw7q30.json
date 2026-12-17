@@ -1,0 +1,46 @@
+{
+  "name": "Clothes, Traveler's",
+  "type": "equipment",
+  "_id": "01qh8hfi01kw7q30",
+  "img": "icons/equipment/chest/shirt-collared-yellow.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 1300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbagClothesTrav",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p>Traveler's Clothes are resilient garments designed for travel in various environments.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Poids</th><td>4 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "2 gp",
+    "prices": {
+      "gp": 2
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbagClothesTrav</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>clothes-travelers</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01qh8hfi01kw7q30"
+}

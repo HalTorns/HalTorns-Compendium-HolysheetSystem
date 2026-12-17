@@ -1,0 +1,223 @@
+{
+  "name": "Clay Golem",
+  "type": "npc",
+  "_id": "0077yom201qs84xs",
+  "img": "systems/dnd5e/tokens/construct/ClayGolem.webp",
+  "folder": "01gaaemq0117aztc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmClayGolem00000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Clay Golem",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Clay Golem/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "construct",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>9</td></tr><tr><th>CA</th><td>14</td></tr><tr><th>PV</th><td>123</td></tr><tr><th>Caracteristiques</th><td>Force: 20, Dexterite: 9, Constitution: 18, Intelligence: 3, Sagesse: 8, Charisme: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Acid Absorption</strong> (feat): Whenever the monster is subjected to &amp;amp;Reference[Acid] damage, it takes no damage and instead regains a number of Hit Points equal to the Acid damage dealt. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Berserk</strong> (feat): Whenever the monster starts its turn &amp;amp;Reference[Bloodied], roll 1d6. On a 6, the monster goes berserk. On each of its turns while berserk, the monster attacks the nearest creature it can see. If no creature is near enough to move to and attack, the monster takes the &amp;amp;Reference[Dash] and &amp;amp;Reference[Disengage] actions. Donnees DnD converties Type DnD feat</li><li><strong>Immutable Form</strong> (feat): The monster can&#39;t shape-shift. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Magic Resistance</strong> (feat): The monster has Advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes two  attacks, or it makes three Slam attacks if it used Hasten this turn. Donnees DnD converties Type DnD feat</li><li><strong>Slam</strong> (weapon):  , and the target&#39;s Hit Point maximum decreases by an amount equal to the Acid damage taken. Donnees DnD converties Type DnD weapon Portee null ft Degats : acid Poids 0 lb</li></ul>",
+    "history": "",
+    "level": 9,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 41,
+        "max": 41
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 60,
+      "dexterite": 27,
+      "endurance": 54,
+      "intelligence": 24,
+      "charisme": 5
+    },
+    "commonSkillValues": {
+      "courir-sauter": 55,
+      "discretion": 25,
+      "intimider": 5,
+      "mentir-convaincre": 5,
+      "perception": 25,
+      "psychologie": 25,
+      "reflexes": 25,
+      "soigner": 25,
+      "survie": 25,
+      "artisanat": 10,
+      "combat-rapproche": 75,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "01rrtc460096jilw",
+        "name": "Acid Absorption",
+        "description": "<p>Whenever the monster is subjected to &amp;Reference[Acid] damage, it takes no damage and instead regains a number of Hit Points equal to the Acid damage dealt.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01gts6mo00wythfa",
+        "name": "Berserk",
+        "description": "<p>Whenever the monster starts its turn &amp;Reference[Bloodied], roll 1d6. On a 6, the monster goes berserk. On each of its turns while berserk, the monster attacks the nearest creature it can see. If no creature is near enough to move to and attack, the monster attacks an object. Once the monster goes berserk, it remains so until it is destroyed or it is no longer Bloodied.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00aylxy101c4352b",
+        "name": "Hasten",
+        "description": "<p class=\"feature\">The monster takes the &amp;Reference[Dash] and &amp;Reference[Disengage] actions.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "000a4zzs013e80ru",
+        "name": "Immutable Form",
+        "description": "<p class=\"feature\">The monster can't shape-shift.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01uczlix00y8ehp3",
+        "name": "Magic Resistance",
+        "description": "<p>The monster has Advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two  attacks, or it makes three Slam attacks if it used Hasten this turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01e7o59f00kkkyld",
+        "name": "Slam",
+        "description": "<p> , and the target's Hit Point maximum decreases by an amount equal to the Acid damage taken.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: acid</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 75
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Constructs",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!0077yom201qs84xs"
+}

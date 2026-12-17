@@ -1,0 +1,44 @@
+{
+  "name": "Contingency",
+  "type": "equipment",
+  "_id": "01twao950129in1j",
+  "img": "icons/magic/time/hourglass-tilted-glowing-gold.webp",
+  "folder": "UpkDyr7OSJoRu1XX",
+  "sort": 1700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "spells24",
+      "sourceLabel": "Spells",
+      "sourceId": "phbsplContingenc",
+      "sourceType": "spell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sort DnD",
+    "description": "<p>Choose a spell of level 5 or lower that you can cast, that has a casting time of an action, and that can target you. You cast that spell—called the contingent spell—as part of casting <em>Contingency</em>, expending spell slots for both, but the contingent spell doesn't come into effect. Instead, it takes effect when a certain trigger occurs. You describe that trigger when you cast the two spells. For example, a <em>Contingency</em> cast with <em>Water Breathing</em> might stipulate that <em>Water Breathing</em> comes into effect when you are engulfed in water or a similar liquid.</p><p>The contingent spell takes effect immediately after the trigger occurs for the first time, whether or not you want it to, and then <em>Contingency</em> ends.</p><p>The contingent spell takes effect only on you, even if it can normally target others. You can use only one <em>Contingency</em> spell at a time. If you cast this spell again, the effect of another <em>Contingency</em> spell on you ends. Also, <em>Contingency</em> ends on you if its material component is ever not on your person.</p><section class=\"secret\" id=\"secret-gnXQNvWGYfLGkrBe\"><p><strong>Foundry Note</strong></p><p>The \"create contingency\" activity is configured to optionally enchant a Scroll to track and serve as the triggered spell. Create a spell scroll by right clicking on a spell in your spell list, expend a spell slot of the created scroll's level, and enchant the scroll.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>6</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>minute</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 day</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Spells</td></tr><tr><th>ID source</th><td>phbsplContingenc</td></tr><tr><th>Type source</th><td>spell</td></tr><tr><th>Identifiant DnD</th><td>contingency</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01twao950129in1j"
+}

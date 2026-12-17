@@ -1,0 +1,208 @@
+{
+  "name": "Dragon Turtle",
+  "type": "npc",
+  "_id": "01348ti201r1t4q0",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "018rkh6w00d9k2qa",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmDragonTurtle00",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Dragon Turtle",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 4,
+    "height": 4,
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 4
+  },
+  "system": {
+    "archetype": "dragon",
+    "origin": "Actors",
+    "description": "<h1></h1>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>17</td></tr><tr><th>CA</th><td>20</td></tr><tr><th>PV</th><td>356</td></tr><tr><th>Caracteristiques</th><td>Force: 25, Dexterite: 10, Constitution: 20, Intelligence: 10, Sagesse: 12, Charisme: 12</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Amphibious</strong> (feat): The monster can breathe air and water. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Bite</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : fire Poids 0 lb</li><li><strong>Multiattack</strong> (feat): The monster makes three  attacks. It can replace one attack with a  Donnees DnD converties Type DnD feat</li><li><strong>Steam Breath</strong> (feat): Constitution Saving Throw: DC , each  in a -foot Cone. Failure:  damage. Success: Half damage. Failure or Success: Being underwater doesn&#39;t grant Resistance to this Fire damag</li><li><strong>Tail</strong> (weapon):   If the target is a Huge or smaller creature, it has the &amp;amp;Reference[Prone apply=false] condition. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li></ul>",
+    "history": "<h1></h1>",
+    "level": 17,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 119,
+        "max": 119
+      },
+      "armure": {
+        "value": 5
+      }
+    },
+    "aptitudeValues": {
+      "force": 75,
+      "dexterite": 30,
+      "endurance": 60,
+      "intelligence": 36,
+      "charisme": 36
+    },
+    "commonSkillValues": {
+      "courir-sauter": 65,
+      "discretion": 30,
+      "intimider": 35,
+      "mentir-convaincre": 35,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 30,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 30,
+      "combat-rapproche": 95,
+      "combat-distance": 60
+    },
+    "specialSkills": [
+      {
+        "id": "01i5a6kf009ld1b1",
+        "name": "Amphibious",
+        "description": "<p>The monster can breathe air and water.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00x4tnxk00fjrjfq",
+        "name": "Bite",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes three  attacks. It can replace one attack with a </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01c01wus00keqhtu",
+        "name": "Steam Breath",
+        "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC , each  in a -foot Cone.</p><p class=\"feature\"><em>Failure:</em>  damage.</p><p class=\"feature\"><em>Success: </em>Half damage.</p><p class=\"feature\"><em>Failure or Success:</em> Being underwater doesn't grant Resistance to this Fire damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: fire</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "018byfxg00ap5ws6",
+        "name": "Tail",
+        "description": "<p>  If the target is a Huge or smaller creature, it has the &amp;Reference[Prone apply=false] condition.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Dragons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01348ti201r1t4q0"
+}

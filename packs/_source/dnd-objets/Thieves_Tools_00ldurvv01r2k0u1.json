@@ -1,0 +1,46 @@
+{
+  "name": "Thieves' Tools",
+  "type": "equipment",
+  "_id": "00ldurvv01r2k0u1",
+  "img": "icons/tools/hand/lockpicks-steel-grey.webp",
+  "folder": "8aRUhR4IWrXPvhsB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "woWZ1sO5IUVGzo58",
+      "sourceType": "tool"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Outil DnD",
+    "description": "<p>This set of tools includes a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers. Proficiency with these tools lets you add your proficiency bonus to any ability checks you make to disarm traps or open locks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>tool</td></tr><tr><th>Poids</th><td>1 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "25 gp",
+    "prices": {
+      "gp": 25
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>woWZ1sO5IUVGzo58</td></tr><tr><th>Type source</th><td>tool</td></tr><tr><th>Identifiant DnD</th><td>thieves-tools</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00ldurvv01r2k0u1"
+}

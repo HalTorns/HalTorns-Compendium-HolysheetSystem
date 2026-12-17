@@ -1,0 +1,46 @@
+{
+  "name": "Druidic Focus (Varies)",
+  "type": "equipment",
+  "_id": "01r8dmfw00heasca",
+  "img": "icons/consumables/plants/fern-lady-green.webp",
+  "folder": "xkxwnQrS7RPeMOkI",
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbagDruidicFocu",
+      "sourceType": "loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Butin DnD",
+    "description": "<p>A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus.</p><table><caption>Druidic Focuses</caption><thead><tr><td>Focus</td><td>Weight</td><td>Cost</td></tr></thead><tbody><tr><td>Sprig of mistletoe</td><td>—</td><td>1 GP</td></tr><tr><td>Wooden staff (also a Quarterstaff)</td><td>4 lb.</td><td>5 GP</td></tr><tr><td>Yew wand</td><td>1 lb.</td><td>10 GP</td></tr></tbody></table>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>loot</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "0 gp",
+    "prices": {
+      "gp": 0
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbagDruidicFocu</td></tr><tr><th>Type source</th><td>loot</td></tr><tr><th>Identifiant DnD</th><td>druidic-focus-varies</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01r8dmfw00heasca"
+}

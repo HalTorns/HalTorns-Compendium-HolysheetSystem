@@ -1,0 +1,44 @@
+{
+  "name": "Skilled",
+  "type": "equipment",
+  "_id": "01dqb6em0154a9w4",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 101563,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "feats24",
+      "sourceLabel": "Feats",
+      "sourceId": "phbftSkilled0000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>You gain proficiency in any combination of three skills or tools of your choice.</p><p><strong>Repeatable.</strong> You can take this feat more than once.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Feats</td></tr><tr><th>ID source</th><td>phbftSkilled0000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>skilled</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01dqb6em0154a9w4"
+}

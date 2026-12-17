@@ -1,0 +1,44 @@
+{
+  "name": "Berserk",
+  "type": "equipment",
+  "_id": "01dbpzcg000p4nii",
+  "img": "icons/creatures/reptiles/lizard-mouth-glowing-red.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "QOWoa60SwvsQJifN",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\">\n<p>Whenever the monster starts its turn with <strong>60 hit points</strong> or fewer, roll a d6. On a 6, the monster goes berserk. On each of its turns while berserk, the monster attacks the nearest creature it can see.</p><p>If no creature is near enough to move to and attack, the monster attacks an object, with preference for an object smaller than itself. Once the monster goes berserk, it continues to do so until it is destroyed or regains all its<strong> hit points</strong>.</p>\n</section>\n<p>the monster goes berserk. On each of its turns while berserk, the monster attacks the nearest creature it can see. If no creature is near enough to move to and attack, the monster attacks an object, with preference for an object smaller than itself.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>QOWoa60SwvsQJifN</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>berserk</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01dbpzcg000p4nii"
+}

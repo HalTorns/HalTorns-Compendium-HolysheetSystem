@@ -1,0 +1,44 @@
+{
+  "name": "Hunter's Mark",
+  "type": "equipment",
+  "_id": "00mh147o00pg0fhy",
+  "img": "icons/skills/targeting/crosshair-scope-sniper-green.webp",
+  "folder": "UpkDyr7OSJoRu1XX",
+  "sort": 1900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "spells24",
+      "sourceLabel": "Spells",
+      "sourceId": "phbsplHuntersMar",
+      "sourceType": "spell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sort DnD",
+    "description": "<p>You magically mark one creature you can see within range as your quarry. Until the spell ends, you deal an extra  damage to the target whenever you hit it with an attack roll. You also have Advantage on any  or  check you make to find it.</p><p>If the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action to move the mark to a new creature you can see within range.</p><p><strong>Using a Higher-Level Spell Slot.</strong> Your Concentration can last longer with a spell slot of level 3–4 (up to 8 hours) or 5+ (up to 24 hours).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>bonus</td></tr><tr><th>Portee</th><td>90 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Degats</th><td>Bonus Mark Damage: force</td></tr><tr><th>Proprietes</th><td>vocal, concentration</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Spells</td></tr><tr><th>ID source</th><td>phbsplHuntersMar</td></tr><tr><th>Type source</th><td>spell</td></tr><tr><th>Identifiant DnD</th><td>hunters-mark</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00mh147o00pg0fhy"
+}

@@ -1,0 +1,253 @@
+{
+  "name": "Drider",
+  "type": "npc",
+  "_id": "009i2ije00w23u7c",
+  "img": "systems/dnd5e/tokens/monstrosity/Drider.webp",
+  "folder": "01wgr4jj01au3sqp",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "1OQbxoZI5BtlB2ME",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Drider",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Drider/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "monstrosity",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>6</td></tr><tr><th>CA</th><td>19</td></tr><tr><th>PV</th><td>123</td></tr><tr><th>Mouvement</th><td>climb 30, walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 16, Dexterite: 16, Constitution: 18, Intelligence: 13, Sagesse: 14, Charisme: 12</td></tr><tr><th>Competences</th><td>Perception: 1, Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : poison Poids 0 lb</li><li><strong>Dancing Lights</strong> (spell): You create up to four torch-sized lights within range, making them appear as torches, lanterns, or glowing orbs that hover in the air for the duration. You can also combine the four lights into one glowing vaguely humanoid form of Medium size. Whichever form you choose, each light sheds dim light in a 10-foot radius. As a bonus action on your turn, you can m</li><li><strong>Darkness</strong> (spell): Magical darkness spreads from a point you choose within range to fill a 15-foot-radius sphere for the duration. The darkness spreads around corners. A creature with darkvision can&#39;t see through this darkness, and nonmagical light can&#39;t illuminate it. If the point you choose is on an object you are holding or one that isn&#39;t being worn or carried, the darkness</li><li><strong>Faerie Fire</strong> (spell): Each object in a 20-foot cube within range is outlined in blue, green, or violet light (your choice). Any creature in the area when the spell is cast is also outlined in light if it fails a Dexterity saving throw. For the duration, objects and affected creatures shed dim light in a 10-foot radius. Any attack roll against an affected creature or object has ad</li><li><strong>Fey Ancestry</strong> (feat): The drider has advantage on saving throws against being charmed, and magic can&#39;t put the drider to sleep. Donnees DnD converties Type DnD feat</li><li><strong>Innate Spellcasting</strong> (feat): The drider&#39;s innate spellcasting ability is Wisdom (spell save DC 13). The drider can innately cast the following spells, requiring no material components: At will: dancing lights 1/day each: darkness, faerie fire Donnees DnD converties Type DnD feat</li><li><strong>Longbow</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 150 ft Degats Activite: poison Poids 2 lb Proprietes amm, hvy, two</li><li><strong>Longsword</strong> (weapon):  , or  damage if used with two hands. Donnees DnD converties Type DnD weapon Portee null ft Poids 3 lb Proprietes ver</li><li><strong>Multiattack</strong> (feat): The drider makes three attacks, either with its longsword or its longbow. It can replace one of those attacks with a bite attack. Donnees DnD converties Type DnD feat</li><li><strong>Spider Climb</strong> (feat): The drider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check. Donnees DnD converties Type DnD feat</li><li><strong>Sunlight Sensitivity</strong> (feat): While in sunlight, the drider has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight. Donnees DnD converties Type DnD feat</li><li><strong>Web Walker</strong> (feat): The drider ignores movement restrictions caused by webbing. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 6,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 41,
+        "max": 41
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 48,
+      "dexterite": 48,
+      "endurance": 54,
+      "intelligence": 42,
+      "charisme": 36
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 75,
+      "intimider": 35,
+      "mentir-convaincre": 35,
+      "perception": 55,
+      "psychologie": 40,
+      "reflexes": 45,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 35,
+      "combat-rapproche": 60,
+      "combat-distance": 60
+    },
+    "specialSkills": [
+      {
+        "id": "00awyd8801y84yvq",
+        "name": "Bite",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: poison</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "00y8k50y005pe7s8",
+        "name": "Dancing Lights",
+        "description": "<p>You create up to four torch-sized lights within range, making them appear as torches, lanterns, or glowing orbs that hover in the air for the duration. You can also combine the four lights into one glowing vaguely humanoid form of Medium size. Whichever form you choose, each light sheds dim light in a 10-foot radius.</p><p>As a bonus action on your turn, you can move the lights up to 60 feet to a new spot within range. A light must be within 20 feet of another light created by this spell, and a light winks out if it exceeds the spell's range.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "014pa8i8002xx77i",
+        "name": "Darkness",
+        "description": "<p>Magical darkness spreads from a point you choose within range to fill a 15-foot-radius sphere for the duration. The darkness spreads around corners. A creature with darkvision can't see through this darkness, and nonmagical light can't illuminate it.</p><p>If the point you choose is on an object you are holding or one that isn't being worn or carried, the darkness emanates from the object and moves with it. Completely covering the source of the darkness with an opaque object, such as a bowl or a helm, blocks the darkness.</p><p>If any of this spell's area overlaps with an area of light created by a spell of 2nd level or lower, the spell that created the light is dispelled.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00xm7gf200jmuyhk",
+        "name": "Faerie Fire",
+        "description": "<p>Each object in a 20-foot cube within range is outlined in blue, green, or violet light (your choice). Any creature in the area when the spell is cast is also outlined in light if it fails a Dexterity saving throw. For the duration, objects and affected creatures shed dim light in a 10-foot radius.</p><p>Any attack roll against an affected creature or object has advantage if the attacker can see it, and the affected creature or object can't benefit from being invisible.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ktf54f01gjz8cd",
+        "name": "Fey Ancestry",
+        "description": "<p>The drider has advantage on saving throws against being charmed, and magic can't put the drider to sleep.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00nerudo00eaikyi",
+        "name": "Innate Spellcasting",
+        "description": "<p>The drider's innate spellcasting ability is Wisdom (spell save DC 13). The drider can innately cast the following spells, requiring no material components:</p>\n<p>At will: dancing lights</p>\n<p>1/day each: darkness, faerie fire</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ff652x01xr0qk3",
+        "name": "Longbow",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Degats</th><td>Activite: poison</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>amm, hvy, two</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "017r5l8601npxaf0",
+        "name": "Longsword",
+        "description": "<p> , or  damage if used with two hands.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>ver</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "001ehc3600vdeurw",
+        "name": "Multiattack",
+        "description": "<p>The drider makes three attacks, either with its longsword or its longbow. It can replace one of those attacks with a bite attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "019cjtct00hhitzj",
+        "name": "Spider Climb",
+        "description": "<p>The drider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01d72o1t00qtklgj",
+        "name": "Sunlight Sensitivity",
+        "description": "<p>While in sunlight, the drider has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01crl3e200pp6rq4",
+        "name": "Web Walker",
+        "description": "<p>The drider ignores movement restrictions caused by webbing.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Monstruosites",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!009i2ije00w23u7c"
+}

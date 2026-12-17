@@ -1,0 +1,220 @@
+{
+  "name": "Iron Golem",
+  "type": "npc",
+  "_id": "01j1jc4100kb5n53",
+  "img": "systems/dnd5e/tokens/construct/IronGolem.webp",
+  "folder": "01gaaemq0117aztc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmIronGolem00000",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Iron Golem",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "systems/dnd5e/tokens/construct/IronGolem.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "construct",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>16</td></tr><tr><th>CA</th><td>20</td></tr><tr><th>PV</th><td>252</td></tr><tr><th>Caracteristiques</th><td>Force: 24, Dexterite: 9, Constitution: 20, Intelligence: 3, Sagesse: 11, Charisme: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bladed Arm</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : fire Poids 0 lb</li><li><strong>Fiery Bolt</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 120 ft Degats : fire Poids 0 lb</li><li><strong>Fire Absorption</strong> (feat): Whenever the monster is subjected to Fire damage, it regains a number of Hit Points equal to the Fire damage dealt. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Immutable Form</strong> (feat): The monster can&#39;t shape-shift. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Magic Resistance</strong> (feat): The monster has Advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes two attack, using  or  in any combination. Donnees DnD converties Type DnD feat</li><li><strong>Poison Breath</strong> (feat): Constitution Saving Throw: DC , each creature in a -foot  Failure:  damage. Success: Half damage. Donnees DnD converties Type DnD feat Degats Save: poison</li></ul>",
+    "history": "",
+    "level": 16,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 84,
+        "max": 84
+      },
+      "armure": {
+        "value": 5
+      }
+    },
+    "aptitudeValues": {
+      "force": 72,
+      "dexterite": 27,
+      "endurance": 60,
+      "intelligence": 33,
+      "charisme": 5
+    },
+    "commonSkillValues": {
+      "courir-sauter": 65,
+      "discretion": 25,
+      "intimider": 5,
+      "mentir-convaincre": 5,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 25,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 10,
+      "combat-rapproche": 90,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "010eeceu00j1e460",
+        "name": "Bladed Arm",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 90
+      },
+      {
+        "id": "000api5s0043v17m",
+        "name": "Fiery Bolt",
+        "description": "<p class=\"feature\"> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "013fjs1r00zscmdl",
+        "name": "Fire Absorption",
+        "description": "<p class=\"feature\">Whenever the monster is subjected to Fire damage, it regains a number of Hit Points equal to the Fire damage dealt.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "000a4zzs013e80ru",
+        "name": "Immutable Form",
+        "description": "<p class=\"feature\">The monster can't shape-shift.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01uczlix00y8ehp3",
+        "name": "Magic Resistance",
+        "description": "<p>The monster has Advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two attack, using  or  in any combination.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01lnbq2k001kvvcm",
+        "name": "Poison Breath",
+        "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC , each creature in a -foot </p><p class=\"feature\"><em>Failure:</em>  damage.</p><p class=\"feature\"><em>Success:</em> Half damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: poison</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Constructs",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01j1jc4100kb5n53"
+}

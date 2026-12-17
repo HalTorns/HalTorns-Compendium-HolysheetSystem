@@ -1,0 +1,46 @@
+{
+  "name": "Gold",
+  "type": "equipment",
+  "_id": "003eqc7701slnm8p",
+  "img": "icons/commodities/metal/ingot-gold.webp",
+  "folder": "xkxwnQrS7RPeMOkI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tradegoods",
+      "sourceLabel": "Trade Goods (SRD)",
+      "sourceId": "HHh7Ihuk8ToxJzQX",
+      "sourceType": "loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Butin DnD",
+    "description": "<p>Gold is the king of currency for many civilizations. Usually more common than the likes of platinum, but nowhere near as common as other metals like iron, it occupies a sweet spot in rarity and unreactiveness.</p>\n<p>Unlike silver, gold can be found more easily on the surface. Both surface and underground mining can be extremely profitable. Gold rushes can and have been a source a great happiness and huge tragedy.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>loot</td></tr><tr><th>Poids</th><td>1 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "50 gp",
+    "prices": {
+      "gp": 50
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Trade Goods (SRD)</td></tr><tr><th>ID source</th><td>HHh7Ihuk8ToxJzQX</td></tr><tr><th>Type source</th><td>loot</td></tr><tr><th>Identifiant DnD</th><td>gold</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!003eqc7701slnm8p"
+}

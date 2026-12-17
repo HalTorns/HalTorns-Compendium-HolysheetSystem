@@ -1,0 +1,46 @@
+{
+  "name": "Robe of the Archmagi",
+  "type": "equipment",
+  "_id": "01no5b9b00d82uzt",
+  "img": "icons/equipment/back/cloak-plain-white.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 32600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgRobeOfTheArch",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>Wondrous Item, Legendary (Requires Attunement by a Sorcerer, Warlock, or Wizard)</em></p><p>This elegant garment is made from exquisite cloth and adorned with runes.</p><p>You gain these benefits while wearing the robe.</p><p><em><strong>Armor.</strong></em> If you aren't wearing armor, your base Armor Class is 15 plus your Dexterity modifier.</p><p><em><strong>Magic Resistance.</strong></em> You have Advantage on saving throws against spells and other magical effects.</p><p><em><strong>War Mage.</strong></em> Your spell save DC and spell attack bonus each increase by 2.</p><section id=\"secret-IRNV3h4JDt2BjO62\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>The <strong>Archmagi Armor</strong> Active Effect sets your AC and should be disabled if you're still wearing armor.</p><p>The <strong>War Mage</strong> Active Effect automatically increases you spell save and attack bonus increases.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>legendary</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "200000 gp",
+    "prices": {
+      "gp": 200000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgRobeOfTheArch</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>robe-of-the-archmagi</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01no5b9b00d82uzt"
+}

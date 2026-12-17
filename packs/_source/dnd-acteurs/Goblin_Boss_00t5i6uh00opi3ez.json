@@ -1,0 +1,211 @@
+{
+  "name": "Goblin Boss",
+  "type": "npc",
+  "_id": "00t5i6uh00opi3ez",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "01nnmfnd00ojyp9v",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmGoblinBoss0000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Goblin Boss",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Goblin Boss/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "fey",
+    "origin": "Actors",
+    "description": "<h1>Goblins</h1><p></p><h2>Goblin Boss</h2><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>1</td></tr><tr><th>CA</th><td>17</td></tr><tr><th>PV</th><td>21</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 15, Constitution: 10, Intelligence: 10, Sagesse: 8, Charisme: 10</td></tr><tr><th>Competences</th><td>Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Chain Shirt</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 20 lb Proprietes gear</li><li><strong>Multiattack</strong> (feat): The monster makes two attacks, using  or  in any combination. Donnees DnD converties Type DnD feat</li><li><strong>Nimble Escape</strong> (feat): The monster takes the &amp;amp;Reference[Disengage] or &amp;amp;Reference[Hide] action. Donnees DnD converties Type DnD feat</li><li><strong>Redirect Attack</strong> (feat): Trigger: A creature the monster can see makes an attack roll against it. Response: The monster chooses  within  feet of itself. The monster and that  , plus  damage if the attack roll had Advantage. Donnees DnD converties Type DnD weapon Portee null ft Degats Attack at Advantage: slashing Poids 3 lb Proprietes fin, lgt, gear</li><li><strong>Shield</strong> (equipment): You gain the Armor Class benefit of a Shield only if you have training with it. Donnees DnD converties Type DnD equipment Poids 6 lb Proprietes gear</li><li><strong>Shortbow</strong> (weapon):  , plus  damage if the attack roll had Advantage. Donnees DnD converties Type DnD weapon Portee 80 ft Degats Attack at Advantage: piercing Poids 2 lb Proprietes amm, two, gear</li></ul>",
+    "history": "<h1>Goblins</h1><p></p><h2>Goblin Boss</h2><p></p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 7,
+        "max": 7
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 45,
+      "endurance": 30,
+      "intelligence": 30,
+      "charisme": 30
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 60,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 25,
+      "psychologie": 25,
+      "reflexes": 40,
+      "soigner": 25,
+      "survie": 25,
+      "artisanat": 30,
+      "combat-rapproche": 50,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two attacks, using  or  in any combination.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01s389g801lwp9ai",
+        "name": "Nimble Escape",
+        "description": "<p class=\"feature\">The monster takes the &amp;Reference[Disengage] or &amp;Reference[Hide] action.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "001a6nc200e5pt88",
+        "name": "Redirect Attack",
+        "description": "<p class=\"feature\"><em>Trigger:</em> A creature the monster can see makes an attack roll against it.</p><p class=\"feature\"><em>Response:</em> The monster chooses  within  feet of itself. The monster and that  swap places, and the  becomes the target of the attack instead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00jv7btp017nskw7",
+        "name": "Scimitar",
+        "description": "<p> , plus  damage if the attack roll had Advantage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Attack at Advantage: slashing</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt, gear</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01nk9x2x00vj8347",
+        "name": "Shortbow",
+        "description": "<p> , plus  damage if the attack roll had Advantage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>80 ft</td></tr><tr><th>Degats</th><td>Attack at Advantage: piercing</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>amm, two, gear</td></tr></table>",
+        "value": 50
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fees",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00t5i6uh00opi3ez"
+}

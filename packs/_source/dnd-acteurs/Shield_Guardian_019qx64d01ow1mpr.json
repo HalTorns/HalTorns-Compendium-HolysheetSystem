@@ -1,0 +1,217 @@
+{
+  "name": "Shield Guardian",
+  "type": "npc",
+  "_id": "019qx64d01ow1mpr",
+  "img": "systems/dnd5e/tokens/construct/ShieldGuardian.webp",
+  "folder": "01gaaemq0117aztc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmShieldGuardian",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Shield Guardian",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Shield Guardian/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "construct",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>7</td></tr><tr><th>CA</th><td>17</td></tr><tr><th>PV</th><td>142</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 8, Constitution: 18, Intelligence: 7, Sagesse: 10, Charisme: 3</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bound</strong> (feat): The monster is magically bound to an amulet. While the monster and its amulet are on the same plane of existence, the amulet&#39;s wearer can telepathically call the monster to travel to it, and the monster knows the distance and direction to the amule</li><li><strong>Fist</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : force Poids 0 lb</li><li><strong>Multiattack</strong> (feat): The monster makes two  attacks. Donnees DnD converties Type DnD feat</li><li><strong>Protection</strong> (feat): Trigger: An attack roll hits the wearer of the monster&#39;s amulet while the wearer is within 5 feet of the monster. Response: The wearer gains a +5 bonus to AC, including against the triggering attack and possibly causing it to miss, until the start of the monster&#39;s next turn. </li><li><strong>Regeneration</strong> (feat): The monster regains  Hit Points at the start of each of its turns if it has at least 1 Hit Point. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Spell Storing</strong> (feat): A spellcaster who wears the monster&#39;s amulet can cause the monster to store one spell of level 4 or lower. To do so, the wearer must cast the spell on the monster while within 5 feet of it. The spell has no effect but is stored within the monster. </li></ul>",
+    "history": "",
+    "level": 7,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 47,
+        "max": 47
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 24,
+      "endurance": 54,
+      "intelligence": 30,
+      "charisme": 9
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 25,
+      "intimider": 10,
+      "mentir-convaincre": 10,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 25,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 20,
+      "combat-rapproche": 65,
+      "combat-distance": 40
+    },
+    "specialSkills": [
+      {
+        "id": "018n0d9y005xo8l8",
+        "name": "Bound",
+        "description": "<p>The monster is magically bound to an amulet. While the monster and its amulet are on the same plane of existence, the amulet's wearer can telepathically call the monster to travel to it, and the monster knows the distance and direction to the amulet. If the monster is within 60 feet of the amulet's wearer, half of any damage the wearer takes (round up) is transferred to the monster.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01f6l2kg00e8mclm",
+        "name": "Fist",
+        "description": "<p class=\"feature\"> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: force</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two  attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ckmbhd00opeww7",
+        "name": "Protection",
+        "description": "<p class=\"feature\"><em>Trigger:</em> An attack roll hits the wearer of the monster's amulet while the wearer is within 5 feet of the monster.</p><p class=\"feature\"><em>Response:</em> The wearer gains a +5 bonus to AC, including against the triggering attack and possibly causing it to miss, until the start of the monster's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ay54ul01t68ui7",
+        "name": "Regeneration",
+        "description": "<p>The monster regains  Hit Points at the start of each of its turns if it has at least 1 Hit Point.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00r4zmna01h7oec0",
+        "name": "Spell Storing",
+        "description": "<p class=\"feature\">A spellcaster who wears the monster's amulet can cause the monster to store one spell of level 4 or lower. To do so, the wearer must cast the spell on the monster while within 5 feet of it. The spell has no effect but is stored within the monster. Any previously stored spell is lost when a new spell is stored. The monster can cast the spell stored with any parameters set by the original caster, requiring no spell components and using the caster's spellcasting ability. The stored spell is then lost.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Constructs",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!019qx64d01ow1mpr"
+}

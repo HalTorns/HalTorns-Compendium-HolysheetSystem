@@ -1,0 +1,44 @@
+{
+  "name": "Sorcerer",
+  "type": "equipment",
+  "_id": "00y4flga01p89z7g",
+  "img": "icons/magic/earth/projectiles-magma-stone-orange.webp",
+  "folder": "kDa9U4UqGWlG6g3O",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classes",
+      "sourceLabel": "Classes (SRD)",
+      "sourceId": "6T08zzKtmmpVwlXU",
+      "sourceType": "class"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Classe DnD",
+    "description": "<p>As a sorcerer, you gain the following class features.</p><h3>Hit Points</h3><p><strong>Hit Dice:</strong> 1d6 per sorcerer level<br /><strong>Hit Points at 1st Level:</strong> 6 + your Constitution modifier<br /><strong>Hit Points at Higher Levels:</strong> 1d6 (or 4) + your Constitution modifier per sorcerer level after 1st</p><h3>Proficiencies</h3><p><strong>Armor:</strong> None<br /><strong>Weapons:</strong> Daggers, darts, slings, quarterstaffs, light crossbows<br /><strong>Tools:</strong> None<br /><strong>Saving Throws:</strong> Constitution, Charisma<br /><strong>Skills:</strong> Choose two from Arcana, Deception, Insight, Intimidation, Persuasion, and Religion</p><h1>Sorcerer Advancement</h1><table><thead><tr><td>Level</td><td>Proficiency Bonus</td><td>Sorcery Points</td><td>Features</td></tr></thead><tbody><tr><td>1st</td><td>+2</td><td>̶</td><td>Spellcasting, Sorcerous Origins</td></tr><tr><td>2nd</td><td>+2</td><td>2</td><td>Font of Magic</td></tr><tr><td>3rd</td><td>+2</td><td>3</td><td>2nd Level Spell Slot, Metamagic</td></tr><tr><td>4th</td><td>+2</td><td>4</td><td>Ability Score Improvement</td></tr><tr><td>5th</td><td>+3</td><td>5</td><td>3rd Level Spell Slot</td></tr><tr><td>6th</td><td>+3</td><td>6</td><td>Sorcerous Origin feature</td></tr><tr><td>7th</td><td>+3</td><td>7</td><td>4th Level Spell Slot</td></tr><tr><td>8th</td><td>+3</td><td>8</td><td>Ability Score Improvement</td></tr><tr><td>9th</td><td>+4</td><td>9</td><td>5th Level Spell Slot</td></tr><tr><td>10th</td><td>+4</td><td>10</td><td>Metamagic improvement</td></tr><tr><td>11th</td><td>+4</td><td>11</td><td>6th Level Spell Slot</td></tr><tr><td>12th</td><td>+4</td><td>12</td><td>Ability Score Improvement</td></tr><tr><td>13th</td><td>+5</td><td>13</td><td>7th Level Spell Slot</td></tr><tr><td>14th</td><td>+5</td><td>14</td><td>Sorcerous Origin feature</td></tr><tr><td>15th</td><td>+5</td><td>15</td><td>8th Level Spell Slot</td></tr><tr><td>16th</td><td>+5</td><td>16</td><td>Ability Score Improvement</td></tr><tr><td>17th</td><td>+6</td><td>17</td><td>9th Level Spell Slot, Metamagic improvement</td></tr><tr><td>18th</td><td>+6</td><td>18</td><td>Sorcerous Origin feature</td></tr><tr><td>19th</td><td>+6</td><td>19</td><td>Ability Score Improvement</td></tr><tr><td>20th</td><td>+6</td><td>20</td><td>Sorcerous Restoration</td></tr></tbody></table><h1>Sorcerous Origins</h1><p>Different sorcerers claim different origins for their innate magic, such as a draconic bloodline.</p><p>Draconic Bloodline</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>class</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Classes (SRD)</td></tr><tr><th>ID source</th><td>6T08zzKtmmpVwlXU</td></tr><tr><th>Type source</th><td>class</td></tr><tr><th>Identifiant DnD</th><td>sorcerer</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00y4flga01p89z7g"
+}

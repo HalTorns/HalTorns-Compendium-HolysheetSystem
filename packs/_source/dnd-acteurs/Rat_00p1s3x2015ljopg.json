@@ -1,0 +1,193 @@
+{
+  "name": "Rat",
+  "type": "npc",
+  "_id": "00p1s3x2015ljopg",
+  "img": "systems/dnd5e/tokens/beast/Rat.webp",
+  "folder": "003plx2101vbww9n",
+  "sort": 3300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmRat00000000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Rat",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 0.5,
+    "height": 0.5,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Rat/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 0.5
+  },
+  "system": {
+    "archetype": "beast",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0</td></tr><tr><th>PV</th><td>1</td></tr><tr><th>Caracteristiques</th><td>Force: 2, Dexterite: 11, Constitution: 9, Intelligence: 2, Sagesse: 10, Charisme: 4</td></tr><tr><th>Competences</th><td>Perception: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Agile</strong> (feat): The monster doesn&#39;t provoke an &amp;amp;Reference[opportunityattacks]{Opportunity Attack} when it moves out of an enemy&#39;s reach. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Bite</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : piercing Poids 0 lb</li></ul>",
+    "history": "",
+    "level": 0,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 6,
+      "dexterite": 33,
+      "endurance": 27,
+      "intelligence": 30,
+      "charisme": 12
+    },
+    "commonSkillValues": {
+      "courir-sauter": 10,
+      "discretion": 30,
+      "intimider": 15,
+      "mentir-convaincre": 15,
+      "perception": 40,
+      "psychologie": 30,
+      "reflexes": 30,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 10,
+      "combat-rapproche": 40,
+      "combat-distance": 40
+    },
+    "specialSkills": [
+      {
+        "id": "00uu88dm01lympq0",
+        "name": "Agile",
+        "description": "<p>The monster doesn't provoke an &amp;Reference[opportunityattacks]{Opportunity Attack} when it moves out of an enemy's reach.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00x4tnxk00fjrjfq",
+        "name": "Bite",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: piercing</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 40
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Animaux",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00p1s3x2015ljopg"
+}

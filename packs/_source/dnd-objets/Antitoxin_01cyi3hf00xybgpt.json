@@ -1,0 +1,46 @@
+{
+  "name": "Antitoxin",
+  "type": "equipment",
+  "_id": "01cyi3hf00xybgpt",
+  "img": "icons/consumables/potions/bottle-round-corked-pink.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 7200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbagAntitoxin00",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p>As a Bonus Action, you can drink a vial of Antitoxin to gain Advantage on saving throws to avoid or end the Poisoned condition for 1 hour.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "50 gp",
+    "prices": {
+      "gp": 50
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbagAntitoxin00</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>antitoxin</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01cyi3hf00xybgpt"
+}

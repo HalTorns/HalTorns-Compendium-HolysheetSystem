@@ -1,0 +1,214 @@
+{
+  "name": "Horned Devil",
+  "type": "npc",
+  "_id": "00u3k2ly00rsj7x0",
+  "img": "systems/dnd5e/tokens/thumbs/fiend/HornedDevil.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "MADGs8pWMVyyFOf1",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Horned Devil",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/tokens/fiend/HornedDevil.webp",
+      "tint": "#ffffff",
+      "scaleX": 2,
+      "scaleY": 2,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>11</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>178</td></tr><tr><th>Mouvement</th><td>fly 60, walk 20</td></tr><tr><th>Caracteristiques</th><td>Force: 22, Dexterite: 17, Constitution: 21, Intelligence: 12, Sagesse: 16, Charisme: 17</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Devil&#39;s Sight</strong> (feat): Magical darkness doesn&#39;t impede the devil&#39;s darkvision. Donnees DnD converties Type DnD feat</li><li><strong>Fork</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes hvy, rch</li><li><strong>Hurl Flame</strong> (weapon):   If the target is a flammable object that isn&#39;t being worn or carried, it also catches fire. Donnees DnD converties Type DnD weapon Portee 150 ft Poids 0 lb</li><li><strong>Magic Resistance</strong> (feat): The devil has advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The devil makes three melee attacks: two with its fork and one with its tail. It can use Hurl Flame in place of any melee attack. Donnees DnD converties Type DnD feat</li><li><strong>Tail</strong> (weapon):   If the target is a creature other than an undead or a construct, it must succeed on a  saving throw or lose 10 (3d6) hit points at the start of each of its turns due to an infernal wound. Each time the devil hits the wounded target with this attack, the damage dealt by the wound increases by 10 (3d6). Any </li></ul>",
+    "history": "",
+    "level": 11,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 59,
+        "max": 59
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 66,
+      "dexterite": 51,
+      "endurance": 63,
+      "intelligence": 48,
+      "charisme": 51
+    },
+    "commonSkillValues": {
+      "courir-sauter": 60,
+      "discretion": 45,
+      "intimider": 45,
+      "mentir-convaincre": 45,
+      "perception": 45,
+      "psychologie": 45,
+      "reflexes": 45,
+      "soigner": 45,
+      "survie": 45,
+      "artisanat": 35,
+      "combat-rapproche": 80,
+      "combat-distance": 65
+    },
+    "specialSkills": [
+      {
+        "id": "01xad8bd00pij327",
+        "name": "Devil's Sight",
+        "description": "<p>Magical darkness doesn't impede the devil's darkvision.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0083phlp01g0xueb",
+        "name": "Fork",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>hvy, rch</td></tr></table>",
+        "value": 80
+      },
+      {
+        "id": "0114j886002rb2f8",
+        "name": "Hurl Flame",
+        "description": "<p> </p><p>If the target is a flammable object that isn't being worn or carried, it also catches fire.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "00abctha010gzpw4",
+        "name": "Magic Resistance",
+        "description": "<p>The devil has advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "000ssc3j00rxnscd",
+        "name": "Multiattack",
+        "description": "<p>The devil makes three melee attacks: two with its fork and one with its tail. It can use Hurl Flame in place of any melee attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01i54t5b01cj7grp",
+        "name": "Tail",
+        "description": "<p> </p><p>If the target is a creature other than an undead or a construct, it must succeed on a  saving throw or lose 10 (3d6) hit points at the start of each of its turns due to an infernal wound. Each time the devil hits the wounded target with this attack, the damage dealt by the wound increases by 10 (3d6). Any creature can take an action to stanch the wound with a successful DC 12 Wisdom (Medicine) check. The wound also closes if the target receives magical healing.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 80
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00u3k2ly00rsj7x0"
+}

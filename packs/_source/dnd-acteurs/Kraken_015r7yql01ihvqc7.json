@@ -1,0 +1,238 @@
+{
+  "name": "Kraken",
+  "type": "npc",
+  "_id": "015r7yql01ihvqc7",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "01wgr4jj01au3sqp",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmKraken00000000",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Kraken",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 4,
+    "height": 4,
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 4
+  },
+  "system": {
+    "archetype": "monstrosity",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>23</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>481</td></tr><tr><th>Caracteristiques</th><td>Force: 30, Dexterite: 11, Constitution: 26, Intelligence: 22, Sagesse: 18, Charisme: 20</td></tr><tr><th>Competences</th><td>Histoire: 1, Perception: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Amphibious</strong> (feat): The monster can breathe air and water. Donnees DnD converties Type DnD feat</li><li><strong>Fling</strong> (feat): The monster throws a  Grappled by it to a space it can see within  feet of itself  Dexterity Saving Throw: DC , the crea</li><li><strong>Legendary Resistance</strong> (feat): If the monster fails a saving throw, it can choose to succeed instead. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Lightning Strike</strong> (feat): Dexterity Saving Throw: DC , one  the monster can see within  feet. Failure:  damage. Success: Half damage. Donnees DnD converties Type DnD feat Degats Save</li><li><strong>Multiattack</strong> (feat): The monster makes two  attacks and uses , , or  Donnees DnD converties Type DnD feat</li><li><strong>Siege Monster</strong> (feat): The monster deals double damage to objects and structures. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Storm Bolt</strong> (feat): The monster uses  Donnees DnD converties Type DnD feat</li><li><strong>Swallow</strong> (feat): Dexterity Saving Throw: DC ,  Grappled by the monster (it can have up to four creatures swallowed at a time). Failure:  damage. If the target is Large or smaller, it i</li><li><strong>Tentacle</strong> (weapon):   The target has the &amp;amp;Reference[Grappled apply=false] condition (escape DC ) from one of ten tentacles, and it has the &amp;amp;Reference[Restrained apply=false] condition until the grapple ends. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Toxic Ink</strong> (feat): Constitution Saving Throw: DC , each  in a -foot Emanation originating from the monster while it is underwater. Failure: The target has the &amp;amp;Reference[Blinded app</li></ul>",
+    "history": "",
+    "level": 23,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 160,
+        "max": 160
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 90,
+      "dexterite": 33,
+      "endurance": 78,
+      "intelligence": 66,
+      "charisme": 60
+    },
+    "commonSkillValues": {
+      "courir-sauter": 80,
+      "discretion": 30,
+      "intimider": 55,
+      "mentir-convaincre": 55,
+      "perception": 85,
+      "psychologie": 50,
+      "reflexes": 30,
+      "soigner": 50,
+      "survie": 50,
+      "artisanat": 60,
+      "combat-rapproche": 95,
+      "combat-distance": 65
+    },
+    "specialSkills": [
+      {
+        "id": "01i5a6kf009ld1b1",
+        "name": "Amphibious",
+        "description": "<p>The monster can breathe air and water.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0150h90800tbwdmm",
+        "name": "Fling",
+        "description": "<p class=\"feature\">The monster throws a  Grappled by it to a space it can see within  feet of itself </p><p class=\"feature\"><em>Dexterity Saving Throw:</em> DC , the creature thrown and each creature in the destination space.</p><p class=\"feature\"><em>Failure:</em>  damage, and the target has the &amp;Reference[Prone apply=false] condition.</p><p class=\"feature\"><em>Success:</em> Half damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: bludgeoning</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "016vui4b00xjhnfp",
+        "name": "Legendary Resistance",
+        "description": "<p>If the monster fails a saving throw, it can choose to succeed instead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ti017f01x1s555",
+        "name": "Lightning Strike",
+        "description": "<p class=\"feature\"><em>Dexterity Saving Throw:</em> DC , one  the monster can see within  feet.</p><p><em>Failure:</em>  damage.</p><p><em>Success:</em> Half damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: lightning</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster  makes two   attacks and uses  , , or  </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00tcdat500m218yz",
+        "name": "Siege Monster",
+        "description": "<p>The monster deals double damage to objects and structures.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ovir1g000jhpte",
+        "name": "Storm Bolt",
+        "description": "<p class=\"feature\">The monster uses </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0187palr01xmkk8h",
+        "name": "Swallow",
+        "description": "<p class=\"feature\"><em>Dexterity Saving Throw:</em> DC ,  Grappled by the monster (it can have up to four creatures swallowed at a time).</p><p><em>Failure:</em>  damage. If the target is Large or smaller, it is swallowed and no longer Grappled. A swallowed creature has the &amp;Reference[Restrained apply=false] condition, has &amp;Reference[Total Cover] against attacks and other effects outside the monster, and takes  damage at the start of each of its turns.</p><p class=\"feature\">If the monster takes 50 damage or more on a single turn from a creature inside it, the monster must succeed on a  at the end of that turn or regurgitate all swallowed creatures, each of which falls in a space within 10 feet of the monster with the &amp;Reference[Prone apply=false] condition. If the monster dies, any swallowed creature no longer has the Restrained condition and can escape from the corpse using 15 feet of movement, exiting Prone.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: piercing; Damage: Swallowed: acid</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00c3m30g019f0zma",
+        "name": "Tentacle",
+        "description": "<p>  <span style=\"font-family:'Roboto Condensed', sans-serif\">The target has the </span>&amp;Reference[Grappled apply=false] <span style=\"font-family:'Roboto Condensed', sans-serif\">condition </span>(escape DC )<span style=\"font-family:'Roboto Condensed', sans-serif\"> from one of ten tentacles, and it has the &amp;Reference[Restrained apply=false] condition until the grapple ends.</span></p><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "01xio59r01i4w5z5",
+        "name": "Toxic Ink",
+        "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC , each  in a -foot Emanation originating from the monster while it is underwater.</p><p class=\"feature\"><em>Failure:</em> The target has the &amp;Reference[Blinded apply=false] and &amp;Reference[Poisoned apply=false] conditions until the end of the monster's next turn. The monster then moves up to its Speed.</p><p class=\"feature\"><em>Failure or Success:</em> The monster can't take this action again until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Monstruosites",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!015r7yql01ihvqc7"
+}

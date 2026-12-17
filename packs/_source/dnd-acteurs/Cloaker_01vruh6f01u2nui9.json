@@ -1,0 +1,229 @@
+{
+  "name": "Cloaker",
+  "type": "npc",
+  "_id": "01vruh6f01u2nui9",
+  "img": "systems/dnd5e/tokens/thumbs/aberration/Cloaker.webp",
+  "folder": "00e586gs00z2t9sq",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "HPUO3weiwRQnql0d",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Cloaker",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Cloaker/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1.5,
+      "scaleY": 1.5,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 60,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "aberration",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>8</td></tr><tr><th>CA</th><td>14</td></tr><tr><th>PV</th><td>78</td></tr><tr><th>Mouvement</th><td>fly 40, walk 10</td></tr><tr><th>Caracteristiques</th><td>Force: 17, Dexterite: 15, Constitution: 12, Intelligence: 13, Sagesse: 12, Charisme: 14</td></tr><tr><th>Competences</th><td>Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite</strong> (weapon):  , and if the target is Large or smaller, the cloaker attaches to it. If the cloaker has advantage against the target, the cloaker attaches to the target&#39;s head, and the target is &amp;amp;Reference[blinded] and unable to &amp;amp;Reference[suffocation apply=false]{breathe} while the cloaker is attached. While attached, the c</li><li><strong>Damage Transfer</strong> (feat): While attached to a creature, the cloaker takes only half the damage dealt to it (rounded down) and that creature takes the other half. Donnees DnD converties Type DnD feat</li><li><strong>False Appearance</strong> (feat): While the cloaker remains motionless without its underside exposed, it is indistinguishable from a dark leather cloak. Donnees DnD converties Type DnD feat</li><li><strong>Light Sensitivity</strong> (feat): While in bright light, the cloaker has disadvantage on attack rolls and Wisdom (Perception) checks that rely on sight. Donnees DnD converties Type DnD feat</li><li><strong>Moan</strong> (feat): Each creature within 60 feet of the cloaker that can hear its moan and that isn&#39;t an aberration must succeed on a  saving throw or become &amp;amp;Reference[frightened] until the end of the cloaker&#39;s next turn. If a creature&#39;s saving throw is successful, the creature is immune to the cloaker&#39;s moan for the next 24 hours. Donnees DnD converties Type DnD </li><li><strong>Multiattack</strong> (feat): The cloaker makes two attacks: one with its bite and one with its tail. Donnees DnD converties Type DnD feat</li><li><strong>Phantasms</strong> (feat): The cloaker magically creates three illusory duplicates of itself if it isn&#39;t in bright light. The duplicates move with it and mimic its actions, shifting position so as to make it impossible to track which cloaker is the real one. If the cloaker is ever in an area of bright light, the duplicates disappear. Whenever any creature targets the cloaker with an a</li><li><strong>Tail</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li></ul>",
+    "history": "",
+    "level": 8,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 26,
+        "max": 26
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 51,
+      "dexterite": 45,
+      "endurance": 36,
+      "intelligence": 39,
+      "charisme": 42
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 55,
+      "intimider": 40,
+      "mentir-convaincre": 40,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 40,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 35,
+      "combat-rapproche": 60,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "0137ajnu00sifw08",
+        "name": "Bite",
+        "description": "<p> , and if the target is Large or smaller, the cloaker attaches to it.</p><p>If the cloaker has advantage against the target, the cloaker attaches to the target's head, and the target is &amp;Reference[blinded] and unable to &amp;Reference[suffocation apply=false]{breathe} while the cloaker is attached. While attached, the cloaker can make this attack only against the target and has advantage on the attack roll. The cloaker can detach itself by spending 5 feet of its movement. A creature, including the target, can take its action to detach the cloaker by succeeding on a DC 16 Strength check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "008ijmy201d2wvag",
+        "name": "Damage Transfer",
+        "description": "<p>While attached to a creature, the cloaker takes only half the damage dealt to it (rounded down) and that creature takes the other half.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01fj0o1500mllgt7",
+        "name": "False Appearance",
+        "description": "<p>While the cloaker remains motionless without its underside exposed, it is indistinguishable from a dark leather cloak.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "013sjidx00v8w6bv",
+        "name": "Light Sensitivity",
+        "description": "<p>While in bright light, the cloaker has disadvantage on attack rolls and Wisdom (Perception) checks that rely on sight.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00lcbw88000pf4ea",
+        "name": "Moan",
+        "description": "<p>Each creature within 60 feet of the cloaker that can hear its moan and that isn't an aberration must succeed on a  saving throw or become &amp;Reference[frightened] until the end of the cloaker's next turn. If a creature's saving throw is successful, the creature is immune to the cloaker's moan for the next 24 hours.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00cse22b00y8q55t",
+        "name": "Multiattack",
+        "description": "<p>The cloaker makes two attacks: one with its bite and one with its tail.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01g61rpl0065mvjf",
+        "name": "Phantasms",
+        "description": "<p>The cloaker magically creates three illusory duplicates of itself if it isn't in bright light. The duplicates move with it and mimic its actions, shifting position so as to make it impossible to track which cloaker is the real one. If the cloaker is ever in an area of bright light, the duplicates disappear.</p>\n<p>Whenever any creature targets the cloaker with an attack or a harmful spell while a duplicate remains, that creature rolls randomly to determine whether it targets the cloaker or one of the duplicates. A creature is unaffected by this magical effect if it can't see or if it relies on senses other than sight.</p>\n<p>A duplicate has the cloaker's AC and uses its saving throws. If an attack hits a duplicate, or if a duplicate fails a saving throw against an effect that deals damage, the duplicate disappears.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00sph57n01cr862p",
+        "name": "Tail",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 60
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Aberrations",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01vruh6f01u2nui9"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Disguise Kit",
+  "type": "equipment",
+  "_id": "00ute07d00nbcov3",
+  "img": "icons/equipment/back/cloak-hooded-blue.webp",
+  "folder": "8aRUhR4IWrXPvhsB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbtulDisguiseKi",
+      "sourceType": "tool"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Outil DnD",
+    "description": "<p class=\"phb-meta\"><strong>Ability:</strong> Charisma</p><p class=\"phb-meta\"><strong>Utilize:</strong> Apply makeup (DC 10)</p><p class=\"phb-meta\"><strong>Craft:</strong> Costume</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>tool</td></tr><tr><th>Poids</th><td>3 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "25 gp",
+    "prices": {
+      "gp": 25
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbtulDisguiseKi</td></tr><tr><th>Type source</th><td>tool</td></tr><tr><th>Identifiant DnD</th><td>disguise-kit</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00ute07d00nbcov3"
+}

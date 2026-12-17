@@ -1,0 +1,217 @@
+{
+  "name": "Weretiger",
+  "type": "npc",
+  "_id": "01kaw0jn012c95b1",
+  "img": "systems/dnd5e/tokens/humanoid/Weretiger.webp",
+  "folder": "01wgr4jj01au3sqp",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmWeretiger00000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Weretiger",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Weretiger/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "monstrosity",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>4</td></tr><tr><th>PV</th><td>120</td></tr><tr><th>Caracteristiques</th><td>Force: 17, Dexterite: 15, Constitution: 16, Intelligence: 10, Sagesse: 13, Charisme: 11</td></tr><tr><th>Competences</th><td>Perception: 2, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite (Tiger or Hybrid Form Only)</strong> (weapon):   If the target is a Humanoid, it is subjected to the following effect. Constitution Saving Throw: DC  Failure: The target is cursed. If the cursed target drops to 0 Hit Points, it instead becomes a Wer</li><li><strong>Longbow (Humanoid or Hybrid Form Only)</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 150 ft Poids 2 lb Proprietes amm, hvy, two, gear</li><li><strong>Multiattack</strong> (feat): The monster two attacks, using {Scratch or Longbow in any combination. It can replace one attack with a Bite attack. Donnees DnD converties Type DnD feat</li><li><strong>Prowl (Tiger or Hybrid Form Only)</strong> (feat): The monster moves up to its Speed without provoking &amp;amp;Reference[OpportunityAttacks]. At the end of this movement, the monster can take the &amp;amp;Reference[Hide apply=false] action. Donnees DnD converties Type DnD feat</li><li><strong>Scratch</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Shape-Shift</strong> (feat): The monster shape-shifts into a Large tiger-humanoid hybrid form or a Large tiger, or it returns to its true humanoid form, or it returns to its true form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn&#39;t transformed. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 4,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 40,
+        "max": 40
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 51,
+      "dexterite": 45,
+      "endurance": 48,
+      "intelligence": 39,
+      "charisme": 33
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 50,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 55,
+      "psychologie": 35,
+      "reflexes": 40,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 30,
+      "combat-rapproche": 55,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "00x4tnxk00fjrjfq",
+        "name": "Bite (Tiger or Hybrid Form Only)",
+        "description": "<p>  If the target is a Humanoid, it is subjected to the following effect.</p><p><em>Constitution Saving Throw:</em> DC </p><p><em>Failure:</em> The target is cursed. If the cursed target drops to 0 Hit Points, it instead becomes a <strong>Weretiger</strong> under the DM's control and has 10 Hit Points.</p><p><em>Success:</em> The target is immune to this monster's' curse for 24 hours.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "01afebn8015kwdxe",
+        "name": "Longbow (Humanoid or Hybrid Form Only)",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>amm, hvy, two, gear</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster two attacks, using Scratch or Longbow in any combination. It can replace one attack with a Bite attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01k6bmw201jt49rs",
+        "name": "Prowl (Tiger or Hybrid Form Only)",
+        "description": "<p class=\"feature\">The monster moves up to its Speed without provoking &amp;Reference[OpportunityAttacks]. At the end of this movement, the monster can take the &amp;Reference[Hide apply=false] action.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0060jbfc01y7rviy",
+        "name": "Scratch",
+        "description": "<p class=\"feature\"> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "01qig49h00z5ic8r",
+        "name": "Shape-Shift",
+        "description": "<p class=\"feature\">The monster shape-shifts into a Large tiger-humanoid hybrid form or a Large tiger, or it returns to its true humanoid form, or it returns to its true form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Monstruosites",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01kaw0jn012c95b1"
+}

@@ -1,0 +1,190 @@
+{
+  "name": "Goblin Minion",
+  "type": "npc",
+  "_id": "00x30e9u00uhmzq0",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "01nnmfnd00ojyp9v",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmGoblinMinion00",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Goblin Minion",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "fey",
+    "origin": "Actors",
+    "description": "<h1>Goblins</h1><p></p><h2>Goblin Minion</h2><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0.125</td></tr><tr><th>PV</th><td>7</td></tr><tr><th>Caracteristiques</th><td>Force: 8, Dexterite: 15, Constitution: 10, Intelligence: 10, Sagesse: 8, Charisme: 8</td></tr><tr><th>Competences</th><td>Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Dagger</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 20 ft Poids 1 lb Proprietes fin, gear, lgt, thr</li><li><strong>Nimble Escape</strong> (feat): The monster takes the &amp;amp;Reference[Disengage] or &amp;amp;Reference[Hide] action. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "<h1>Goblins</h1><p></p><h2>Goblin Minion</h2><p></p>",
+    "level": 0,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 24,
+      "dexterite": 45,
+      "endurance": 30,
+      "intelligence": 30,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 25,
+      "discretion": 60,
+      "intimider": 25,
+      "mentir-convaincre": 25,
+      "perception": 25,
+      "psychologie": 25,
+      "reflexes": 40,
+      "soigner": 25,
+      "survie": 25,
+      "artisanat": 30,
+      "combat-rapproche": 50,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "007ks7c9010zwjdb",
+        "name": "Dagger",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>fin, gear, lgt, thr</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01s389g801lwp9ai",
+        "name": "Nimble Escape",
+        "description": "<p class=\"feature\">The monster takes the &amp;Reference[Disengage] or &amp;Reference[Hide] action.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fees",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00x30e9u00uhmzq0"
+}

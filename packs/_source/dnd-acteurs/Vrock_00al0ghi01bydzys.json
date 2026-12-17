@@ -1,0 +1,217 @@
+{
+  "name": "Vrock",
+  "type": "npc",
+  "_id": "00al0ghi01bydzys",
+  "img": "systems/dnd5e/tokens/thumbs/fiend/Vrock.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmVrock000000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Vrock",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Vrock/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Actors",
+    "description": "<h1>Vrock</h1><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>6</td></tr><tr><th>CA</th><td>15</td></tr><tr><th>PV</th><td>152</td></tr><tr><th>Caracteristiques</th><td>Force: 17, Dexterite: 15, Constitution: 18, Intelligence: 8, Sagesse: 13, Charisme: 8</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Demonic Restoration</strong> (feat): If the monster dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss. Donnees DnD converties Type DnD feat</li><li><strong>Magic Resistance</strong> (feat): The monster has Advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes two  attacks. Donnees DnD converties Type DnD feat</li><li><strong>Shred</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : poison Poids 0 lb</li><li><strong>Spores</strong> (feat): Constitution Saving Throw: DC , each creature in a -foot Emanation originating from the monster. Failure: The target has the &amp;amp;Reference[Poisoned apply=false] condition and repeats the save at the end of each of its turn</li><li><strong>Stunning Screech</strong> (feat): Constitution Saving Throw: DC , each creature in a -foot Emanation originating from the monster (demons succeed automatically). Failure:  damage, and the target has the &amp;amp;Reference[Stunned apply=false]</li></ul>",
+    "history": "<h1>Vrock</h1><p></p>",
+    "level": 6,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 51,
+        "max": 51
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 51,
+      "dexterite": 45,
+      "endurance": 54,
+      "intelligence": 39,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 40,
+      "intimider": 25,
+      "mentir-convaincre": 25,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 40,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 25,
+      "combat-rapproche": 60,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "001hho9501i5lfon",
+        "name": "Demonic Restoration",
+        "description": "<p>If the monster dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01uczlix00y8ehp3",
+        "name": "Magic Resistance",
+        "description": "<p>The monster has Advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two  attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01rwv4vk010o4uu2",
+        "name": "Shred",
+        "description": "<p class=\"feature\"> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: poison</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "019f34fo01k8829a",
+        "name": "Spores",
+        "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC , each creature in a -foot Emanation originating from the monster.</p><p class=\"feature\"><em>Failure:</em> The target has the &amp;Reference[Poisoned apply=false] condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. While Poisoned, the target takes  at the start of each of its turns. Emptying a flask of Holy Water on the target ends the effect early.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Damage While Poisoned: poison</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01f031gf00gfdtud",
+        "name": "Stunning Screech",
+        "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC , each creature in a -foot Emanation originating from the monster (demons succeed automatically).</p><p class=\"feature\"><em>Failure:</em>  damage, and the target has the &amp;Reference[Stunned apply=false] condition until the end of the monster's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: thunder</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00al0ghi01bydzys"
+}

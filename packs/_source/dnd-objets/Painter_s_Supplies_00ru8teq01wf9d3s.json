@@ -1,0 +1,46 @@
+{
+  "name": "Painter's Supplies",
+  "type": "equipment",
+  "_id": "00ru8teq01wf9d3s",
+  "img": "icons/tools/hand/brush-paint-brown-white.webp",
+  "folder": "8aRUhR4IWrXPvhsB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbtulPaintersSu",
+      "sourceType": "tool"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Outil DnD",
+    "description": "<p class=\"phb-meta\"><strong>Ability:</strong> Wisdom</p><p class=\"phb-meta\"><strong>Utilize:</strong> Paint a recognizable image of something you've seen (DC 10)</p><p class=\"phb-meta\"><strong>Craft:</strong> Druidic Focus, Holy Symbol</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>tool</td></tr><tr><th>Poids</th><td>5 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "10 gp",
+    "prices": {
+      "gp": 10
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbtulPaintersSu</td></tr><tr><th>Type source</th><td>tool</td></tr><tr><th>Identifiant DnD</th><td>painters-supplies</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00ru8teq01wf9d3s"
+}

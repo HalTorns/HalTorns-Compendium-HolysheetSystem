@@ -1,0 +1,46 @@
+{
+  "name": "Arrow",
+  "type": "equipment",
+  "_id": "0153qkeg00x4lyh6",
+  "img": "icons/weapons/ammunition/arrows-broadhead-white.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "3c7JXOzsv55gqJS5",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p>Standard ammunition used for bows of all varieties. These mundane arrows are made of smooth wooden shafts with goose feather fletching and hammer metal bodkins.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Poids</th><td>0.05 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "5 cp",
+    "prices": {
+      "cp": 5
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>3c7JXOzsv55gqJS5</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>arrow</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!0153qkeg00x4lyh6"
+}

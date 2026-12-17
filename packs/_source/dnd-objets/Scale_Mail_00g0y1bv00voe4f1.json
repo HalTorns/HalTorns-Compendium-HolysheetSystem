@@ -1,0 +1,46 @@
+{
+  "name": "Scale Mail",
+  "type": "equipment",
+  "_id": "00g0y1bv00voe4f1",
+  "img": "icons/equipment/chest/breastplate-banded-steel.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "XmnlF5fgIO3tg6TG",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p>This armor consists of a coat and leggings (and perhaps a separate skirt) of leather covered with overlapping pieces of metal, much like the scales of a fish. The suit includes gauntlets.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Poids</th><td>45 lb</td></tr><tr><th>Proprietes</th><td>stealthDisadvantage</td></tr></table>",
+    "quantity": 1,
+    "price": "50 gp",
+    "prices": {
+      "gp": 50
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 14,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>XmnlF5fgIO3tg6TG</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>scale-mail</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00g0y1bv00voe4f1"
+}

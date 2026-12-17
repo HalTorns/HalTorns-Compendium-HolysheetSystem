@@ -1,0 +1,211 @@
+{
+  "name": "Winter Wolf",
+  "type": "npc",
+  "_id": "00rv2sil00x63mxf",
+  "img": "systems/dnd5e/tokens/monstrosity/WinterWolf.webp",
+  "folder": "01wgr4jj01au3sqp",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "yGTh874etxUckmAf",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Winter Wolf",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Winter Wolf/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "monstrosity",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>3</td></tr><tr><th>CA</th><td>13</td></tr><tr><th>PV</th><td>75</td></tr><tr><th>Mouvement</th><td>walk 50</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 13, Constitution: 14, Intelligence: 7, Sagesse: 12, Charisme: 8</td></tr><tr><th>Competences</th><td>Perception: 2, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite</strong> (weapon):   If the target is a creature, it must succeed on a  saving throw or be knocked &amp;amp;Reference[prone]. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Cold Breath</strong> (feat): The wolf exhales a blast of freezing wind in a 15-foot cone. Each creature in that area must make a  saving throw, taking  damage on a failed save, or half as much damage on a successful one. Donnees DnD converties Type DnD feat Degats Activite: cold</li><li><strong>Keen Hearing and Smell</strong> (feat): The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell. Donnees DnD converties Type DnD feat</li><li><strong>Pack Tactics</strong> (feat): The wolf has advantage on an attack roll against a creature if at least one of the wolf&#39;s allies is within 5 feet of the creature and the ally isn&#39;t incapacitated. Donnees DnD converties Type DnD feat</li><li><strong>Snow Camouflage</strong> (feat): The wolf has advantage on Dexterity (Stealth) checks made to hide in snowy terrain. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 3,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 25,
+        "max": 25
+      },
+      "armure": {
+        "value": 1
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 39,
+      "endurance": 42,
+      "intelligence": 36,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 45,
+      "intimider": 25,
+      "mentir-convaincre": 25,
+      "perception": 55,
+      "psychologie": 35,
+      "reflexes": 35,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 20,
+      "combat-rapproche": 60,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "0009l7qp01jkp3yb",
+        "name": "Bite",
+        "description": "<p> </p><p>If the target is a creature, it must succeed on a  saving throw or be knocked &amp;Reference[prone].</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "01m44s2b01qpgxel",
+        "name": "Cold Breath",
+        "description": "<p>The wolf exhales a blast of freezing wind in a 15-foot cone. Each creature in that area must make a  saving throw, taking  damage on a failed save, or half as much damage on a successful one.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Activite: cold</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01x72fjz00h7hecd",
+        "name": "Keen Hearing and Smell",
+        "description": "<p>The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00b1n9du01euhsao",
+        "name": "Pack Tactics",
+        "description": "<p>The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 feet of the creature and the ally isn't incapacitated.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0073f9pt01btj5b7",
+        "name": "Snow Camouflage",
+        "description": "<p>The wolf has advantage on Dexterity (Stealth) checks made to hide in snowy terrain.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Monstruosites",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00rv2sil00x63mxf"
+}

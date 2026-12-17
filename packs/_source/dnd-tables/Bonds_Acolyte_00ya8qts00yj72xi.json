@@ -1,0 +1,241 @@
+{
+  "name": "Bonds (Acolyte)",
+  "_id": "00ya8qts00yj72xi",
+  "img": "icons/equipment/neck/necklace-runed-white-red.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "DZhd8JkjqlpCP8EB",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "_id": "4fCMSgyEYx75HEnV",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "4fCMSgyEYx75HEnV",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I would die to recover an ancient relic of my faith that was lost long ago.",
+      "name": "",
+      "_key": "!tables.results!00ya8qts00yj72xi.4fCMSgyEYx75HEnV"
+    },
+    {
+      "_id": "Myz1yhYGsD8ErL4X",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "Myz1yhYGsD8ErL4X",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I will someday get revenge on the corrupt temple hierarchy who branded me a heretic.",
+      "name": "",
+      "_key": "!tables.results!00ya8qts00yj72xi.Myz1yhYGsD8ErL4X"
+    },
+    {
+      "_id": "71f3FxPEoqBgd5zE",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "71f3FxPEoqBgd5zE",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I owe my life to the priest who took me in when my parents died.",
+      "name": "",
+      "_key": "!tables.results!00ya8qts00yj72xi.71f3FxPEoqBgd5zE"
+    },
+    {
+      "_id": "nDk0D6C44wpyZruA",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "nDk0D6C44wpyZruA",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Everything I do is for the common people.",
+      "name": "",
+      "_key": "!tables.results!00ya8qts00yj72xi.nDk0D6C44wpyZruA"
+    },
+    {
+      "_id": "ikrbmULfwsR1jmD8",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "ikrbmULfwsR1jmD8",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I will do anything to protect the temple where I served.",
+      "name": "",
+      "_key": "!tables.results!00ya8qts00yj72xi.ikrbmULfwsR1jmD8"
+    },
+    {
+      "_id": "LEnhWK6u96oGtQ4T",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "LEnhWK6u96oGtQ4T",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I seek to preserve a sacred text that my enemies consider heretical and seek to destroy.",
+      "name": "",
+      "_key": "!tables.results!00ya8qts00yj72xi.LEnhWK6u96oGtQ4T"
+    }
+  ],
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!00ya8qts00yj72xi"
+}

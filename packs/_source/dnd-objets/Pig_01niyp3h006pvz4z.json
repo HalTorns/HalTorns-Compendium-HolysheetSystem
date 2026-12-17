@@ -1,0 +1,46 @@
+{
+  "name": "Pig",
+  "type": "equipment",
+  "_id": "01niyp3h006pvz4z",
+  "img": "icons/consumables/meat/hock-leg-pink-brown.webp",
+  "folder": "xkxwnQrS7RPeMOkI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tradegoods",
+      "sourceLabel": "Trade Goods (SRD)",
+      "sourceId": "YJ2pBio6uEg5vhgN",
+      "sourceType": "loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Butin DnD",
+    "description": "<p>A creature for medium- or larger area farmers, pigs breed relatively quickly and are sturdy creatures that provide all manner of cooking possibilities for the enterprizing cook, foremost of which is of course bacon. Their skin can also be used as a cheaper leather, but it is less tear-resistant compared to lamb or goat. Pigs are also the source of lard.</p>\n<p>Most pigs weigh between 250 and 270 pounds at slaughter as it gives optimal retail cuts and medium fat covering.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>loot</td></tr><tr><th>Poids</th><td>260 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "3 gp",
+    "prices": {
+      "gp": 3
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Trade Goods (SRD)</td></tr><tr><th>ID source</th><td>YJ2pBio6uEg5vhgN</td></tr><tr><th>Type source</th><td>loot</td></tr><tr><th>Identifiant DnD</th><td>pig</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01niyp3h006pvz4z"
+}

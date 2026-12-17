@@ -1,0 +1,334 @@
+{
+  "name": "Merric",
+  "type": "character",
+  "_id": "01hg0qgz000bv0p1",
+  "img": "systems/dnd5e/tokens/heroes/BarbarianMaul.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "MerricLv11000000",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Merric",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75,
+      "src": "systems/dnd5e/tokens/heroes/BarbarianMaul.webp",
+      "scaleX": 1.25,
+      "scaleY": 1.25
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": ".Item.4RXzjEOjPViC4Kiy"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 60,
+      "angle": 360,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0,
+      "brightness": 0,
+      "saturation": -1,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "fkicaQa81kNeBqbg",
+    "origin": "nv4C6lqP8VYdEcVb",
+    "description": "<p>Merric was once a vigilante, due to her innate sense of street justice. Though her imposing stature makes her a force to be reckoned with in combat, it is her violent outbursts of rage that truly set her apart.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>115</td></tr><tr><th>Caracteristiques</th><td>Force: 20, Dexterite: 14, Constitution: 15, Intelligence: 8, Sagesse: 10, Charisme: 12</td></tr><tr><th>Competences</th><td>Dressage: 1, Athletisme: 1, Perspicacite: 1, Intimidation: 1, Perception: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Barbarian</strong> (class): Core Barbarian Traits Primary Ability Strength Hit Point Die D12 per Barbarian level Saving Throw Proficiencies Strength and Constitution Skill Proficiencies Choose 2: Animal Handling, Athletics, Intimidation, Nature, Perception, or Survival Weapon Proficiencies Simple and Martial weapons Armor Training Light and Medium armor and Shields Starting Equipment C</li><li><strong>Bedroll</strong> (loot): A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see Gameplay Toolbox). Donnees DnD converties Type DnD loot Poids 7 lb</li><li><strong>Belt of Dwarvenkind</strong> (equipment): Wondrous Item, Rare (Requires Attunement) While wearing this belt, you gain the following benefits: Dwarvish. You know Dwarvish. Friend of Dwarvenkind. You have Advantage on Charisma (Persuasion) checks made to interact with dwarves and duergar. Toughness. Your Constitution increases by 2, to a maximum of 20. In addition, while attuned to the belt, you have </li><li><strong>Brutal Strike</strong> (feat): If you use , you can forgo any Advantage on one Strength-based attack roll of your choice on your turn. The chosen attack roll mustn&#39;t have Disadvantage. If the chosen attack roll hits, the target takes an extra  damage of the same type dealt by the weapon or Unarmed Strike, and you can cause </li><li><strong>Clothes, Traveler&#39;s</strong> (equipment): Traveler&#39;s Clothes are resilient garments designed for travel in various environments. Donnees DnD converties Type DnD equipment Poids 4 lb</li><li><strong>Cloud&#39;s Jaunt</strong> (feat): As a Bonus Action, you magically teleport up to 30 feet to an unoccupied space you can see. Donnees DnD converties Type DnD feat</li><li><strong>Danger Sense</strong> (feat): You gain an uncanny sense of when things aren&#39;t as they should be, giving you an edge when you dodge perils. You have Advantage on Dexterity saving throws unless you have the &amp;amp;Reference[Incapacitated] condition. Foundry Note This feature automates the Advantage on Dexterity saving throws but is not automatically disabled when Incapacitated. It can be tem</li><li><strong>Efficient Quiver</strong> (container): Wondrous Item, Uncommon Each of the quiver&#39;s three compartments connects to an extradimensional space that allows the quiver to hold numerous items while never weighing more than 2 pounds. The shortest compartment can hold up to 60 Arrows, Bolts, or similar objects. The midsize compartment holds up to 18 Javelins or similar objects. The longest compartment h</li><li><strong>Enlarge/Reduce</strong> (spell): For the duration, the spell enlarges or reduces a creature or an object you can see within range (see the chosen effect below). A targeted object must be neither worn nor carried. If the target is an unwilling creature, it can make a Constitution saving throw. On a successful save, the spell has no effect. Everything that a targeted creature is wearing and c</li><li><strong>Explorer&#39;s Pack</strong> (container): An Explorer&#39;s Pack contains the following items: Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations,  Donnees DnD converties Type DnD feat</li><li><strong>Javelin</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 30 ft Poids 2 lb Proprietes thr</li><li><strong>Large Form</strong> (feat): Starting at character level 5, you can change your size to Large as a Bonus Action if you&#39;re in a big enough space. This transformation lasts for 10 minutes or until you end it (no action required). For that duration, you have Advantage on Strength checks, and your Speed increases by 10 feet. Once you use this trait, you can&#39;t use it again until you finish a</li><li><strong>Long Compartment</strong> (container): The longest compartment holds up to 6 long objects, such as bows, Quarterstaffs, or Spears. Donnees DnD converties Type DnD container Poids 0 lb</li><li><strong>Mason&#39;s Tools</strong> (tool): Ability: Strength Utilize: Chisel a symbol or hole in stone (DC 10) Craft: Block and Tackle Donnees DnD converties Type DnD tool Poids 8 lb</li><li><strong>Midsize Compartment</strong> (container): The midsize compartment holds up to 18 Javelins or similar objects. Donnees DnD converties Type DnD container Poids 0 lb</li><li><strong>Mindless Rage</strong> (feat): You have Immunity to the &amp;amp;Reference[Charmed] and &amp;amp;Reference[Frightened] conditions while your Rage is active. If you&#39;re Charmed or Frightened when you enter your Rage, the condition ends on you. Foundry Note This feature includes an Active Effect which grants the Charmed and Frightened condition immunity. It is not applied automatically when you begi</li><li><strong>Oil</strong> (consumable): You can douse a creature, object, or space with Oil or use it as fuel, as detailed below. Dousing a Creature or an Object. When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modi</li><li><strong>Path of the Berserker</strong> (subclass): Channel Rage into Violent Fury Barbarians who walk the Path of the Berserker direct their Rage primarily toward violence. Their path is one of untrammeled fury, and they thrill in the chaos of battle as they allow their Rage to seize and empower them. Donnees DnD converties Type DnD subclass</li><li><strong>Pike</strong> (weapon): Donnees DnD converties Type DnD weapon Portee null ft Poids 18 lb Proprietes hvy, rch, two</li><li><strong>Potion of Growth</strong> (consumable): Potion, Uncommon When you drink this potion, you gain the &quot;enlarge&quot; effect of the Enlarge/Reduce spell for 10 minutes (no Concentration required). The red in the potion&#39;s liquid continuously expands from a tiny bead to color the clear liquid around it and then contracts. Shaking the bottle fails to inte</li><li><strong>Potion of Healing</strong> (consumable): Potion, Common You regain 2d4 + 2 Hit Points when you drink this potion. Whatever its potency, the potion&#39;s red liquid glimmers when agitated. Donnees DnD converties Type DnD consumable Rareté common Poids 0.5 lb Proprietes mgc</li><li><strong>Potion of Healing (Greater)</strong> (consumable): Potion, Uncommon You regain 4d4 + 4 Hit Points when you drink this potion. Whatever its potency, the potion&#39;s red liquid glimmers when agitated. Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0.5 lb Proprietes mgc</li><li><strong>Powerful Build</strong> (feat): You have Advantage on any ability check you make to end the &amp;amp;Reference[Grappled apply=false] condition. You also count as one size larger when determining your carrying capacity. Foundry Note This feature includes an Active Effect which automatically upgrades your size when determining carrying capacity. Donnees DnD converties Type DnD feat</li><li><strong>Primal Knowledge</strong> (feat): You gain proficiency in another skill of your choice from the skill list available to Barbarians at level 1. In addition, while your Rage is active, you can channel primal power when you attempt certain tasks; whenever you make an ability check using one of the following skills, you can make it as a Strength check even if it normally uses a different ability</li><li><strong>Rage</strong> (feat): You can imbue yourself with a primal power called Rage, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren&#39;t wearing Heavy armor. You can enter your Rage the number of times shown for your Barbarian level in the Rages column of the Barbarian Features table (currently ). </li><li><strong>Rations</strong> (consumable): Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See &amp;amp;Reference[Malnutrition] in the rules glossary for the risks of not eating. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Reckless Attack</strong> (feat): You can throw aside all concern for defense to attack with increased ferocity. When you make your first attack roll on your turn, you can decide to attack recklessly. Doing so gives you Advantage on attack rolls using Strength until the start of your next turn, but attack rolls against you have Advantage during that time. Foundry Note This feature includes a</li><li><strong>Relentless Rage</strong> (feat): Your Rage can keep you fighting despite grievous wounds. If you drop to 0 Hit Points while your Rage is active and don&#39;t die outright, you can make a DC 10 Constitution saving throw. If you succeed, your Hit Points instead change to a number equal to twice your Barbarian level. Each time you use this feature after the first, the DC increases by 5. When you f</li><li><strong>Retaliation</strong> (feat): When you take damage from a creature that is within 5 feet of you, you can take a Reaction to make one melee attack against that creature, using a weapon or an Unarmed Strike. Donnees DnD converties Type DnD feat</li><li><strong>Ring</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 0 lb</li><li><strong>Rope</strong> (consumable): As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check. You can bind an unwilling creature with the Rope only if the creature has the &amp;amp;Reference[Grappled], &amp;amp;Reference[Incapacitated], or &amp;amp;Reference[Restrained] condition.</li><li><strong>Savage Attacker</strong> (feat): You&#39;ve trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon&#39;s damage dice twice and use either roll against the target. Donnees DnD converties Type DnD feat</li><li><strong>Short Compartment</strong> (container): The shortest compartment can hold up to 60 Arrows, Bolts, or similar objects. Donnees DnD converties Type DnD container Poids 0 lb</li><li><strong>Tinderbox</strong> (equipment): A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Torch</strong> (consumable): A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage. Donnees DnD converties Type DnD consumable Degats : fire Poids 1 lb</li><li><strong>Trident</strong> (weapon): Donnees DnD converties Type DnD weapon Portee 20 ft Poids 4 lb Proprietes thr, ver</li><li><strong>Unarmed Strike</strong> (weapon): See: &amp;amp;Reference[unarmedstrike] Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Unarmored Defense</strong> (feat): While you aren&#39;t wearing any armor, your base Armor Class equals 10 plus your Dexterity and Constitution modifiers. You can use a Shield and still gain this benefit. Donnees DnD converties Type DnD feat</li><li><strong>Vigilante</strong> (background): Ability Scores: Strength, Constitution, Charisma Feat: Savage Attacker Skill Proficiencies: Athletics, Insight Tool Proficiency: Choose one kind of Artisan&#39;s Tools Equipment: Choose A or B: (A) Artisan&#39;s Tools (same as above), phbagClothesTrav,  or (B)  Donnees DnD converties Type DnD bac</li><li><strong>Water (Pint)</strong> (consumable): If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD consumable Poids 1 lb</li><li><strong>Waterskin</strong> (container): A Waterskin holds up to 4 pints. If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Weapon Mastery</strong> (feat): Your training with weapons allows you to use the mastery properties of two kinds of Simple or Martial Melee weapons of your choice, such as Greataxes and Handaxes. Whenever you finish a Long Rest, you can practice weapon drills and change one of those weapon choices. When you reach certain Barbarian levels, you gain the ability to use the mastery properties </li><li><strong>Winged Boots</strong> (equipment): Wondrous Item, Uncommon (Requires Attunement) These boots have 4 charges and regain 1d4 expended charges daily at dawn. While wearing the boots, you can take a Magic action to expend 1 charge, gaining a Fly Speed of 30 feet for 1 hour. If you are flying when the duration expires, you descend at a rate of 30 feet per round until you land. Donnees DnD converti</li></ul>",
+    "history": "<p>Merric was once a vigilante, due to her innate sense of street justice. Though her imposing stature makes her a force to be reckoned with in combat, it is her violent outbursts of rage that truly set her apart.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 60,
+      "dexterite": 42,
+      "endurance": 45,
+      "intelligence": 30,
+      "charisme": 36
+    },
+    "commonSkillValues": {
+      "courir-sauter": 65,
+      "discretion": 40,
+      "intimider": 45,
+      "mentir-convaincre": 35,
+      "perception": 40,
+      "psychologie": 40,
+      "reflexes": 40,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 25,
+      "combat-rapproche": 65,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "01xfq6dr00dubo1l",
+        "name": "Brutal Strike",
+        "description": "<p>If you use , you can forgo any Advantage on one Strength-based attack roll of your choice on your turn. The chosen attack roll mustn't have Disadvantage. If the chosen attack roll hits, the target takes an extra  damage of the same type dealt by the weapon or Unarmed Strike, and you can cause one Brutal Strike effect of your choice. You have the following effect options.</p><p><strong>Forceful Blow. </strong>The target is pushed 15 feet straight away from you. You can then move up to half your Speed straight toward the target without provoking &amp;Reference[Opportunity Attacks].</p><p><strong>Hamstring Blow. </strong>The target's Speed is reduced by 15 feet until the start of your next turn. A target can be affected by only one Hamstring Blow at a time - the most recent one.</p><section class=\"secret\" id=\"secret-vLb1SoKHWW2796Ko\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect for the Hamstring Blow which can be applied to a target.</p><p>The <strong>damage</strong> activity automatically scales when you gain Improved Brutal Strike (2).</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Brutal Strike: acid/bludgeoning/cold/fire/force/lightning/necrotic/piercing/poison/psychic/radiant/slashing/thunder</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00hx21vz00hr1499",
+        "name": "Cloud's Jaunt",
+        "description": "<p>As a Bonus Action, you magically teleport up to 30 feet to an unoccupied space you can see.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0150389100q2pykb",
+        "name": "Danger Sense",
+        "description": "<p>You gain an uncanny sense of when things aren't as they should be, giving you an edge when you dodge perils. You have Advantage on Dexterity saving throws unless you have the &amp;Reference[Incapacitated] condition.</p><section id=\"secret-gIJELszWrIqRFCxF\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature automates the Advantage on Dexterity saving throws but is not automatically disabled when Incapacitated. It can be temporarily deactivated in the Effects tab.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "015tbyp500egbaa7",
+        "name": "Enlarge/Reduce",
+        "description": "<p>For the duration, the spell enlarges or reduces a creature or an object you can see within range (see the chosen effect below). A targeted object must be neither worn nor carried. If the target is an unwilling creature, it can make a Constitution saving throw. On a successful save, the spell has no effect.</p><p>Everything that a targeted creature is wearing and carrying changes size with it. Any item it drops returns to normal size at once. A thrown weapon or piece of ammunition returns to normal size immediately after it hits or misses a target.</p><p><strong>Enlarge.</strong> The target's size increases by one category—from Medium to Large, for example. The target also has Advantage on Strength checks and Strength saving throws. The target's attacks with its enlarged weapons or Unarmed Strikes deal an extra 1d4 damage on a hit.</p><p><strong>Reduce.</strong> The target's size decreases by one category—from Medium to Small, for example. The target also has Disadvantage on Strength checks and Strength saving throws. The target's attacks with its reduced weapons or Unarmed Strikes deal 1d4 less damage on a hit (this can't reduce the damage below 1).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01yykox600evvs68",
+        "name": "Extra Attack",
+        "description": "<p>You can attack twice instead of once whenever you take the Attack action on your turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00n6nvvp00463k8z",
+        "name": "Fast Movement",
+        "description": "<p>Your speed increases by 10 feet while you aren't wearing Heavy armor.</p><section id=\"secret-6cmMiIJhUk5cpOGz\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which will automatically increase your movement speed. Disable the Fast Movement Active Effect if you're wearing Heavy armor.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00a8ihfo01p23f86",
+        "name": "Feral Instinct",
+        "description": "<p>Your instincts are so honed that you have Advantage on Initiative rolls.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00eudr9000qbwxy6",
+        "name": "Frenzy",
+        "description": "<p>If you use Reckless Attack while your Rage is active, you deal extra damage to the first target you hit on your turn with a Strength-based attack. To determine the extra damage, roll a number of d6s equal to your Rage Damage bonus, and add them together. The damage has the same type as the weapon or Unarmed Strike used for the attack.</p><section id=\"secret-EsDSGWYhmnmiS9Cu\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>The <strong>Damage</strong> activity scales automatically as you level up and allows you to select the type of damage to use in the damage roll's dialog box. It will then remember your choice going forward.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: acid/bludgeoning/cold/fire/force/lightning/necrotic/piercing/poison/psychic/radiant/slashing/thunder</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01jjmjv401hgfo5i",
+        "name": "Giant Ancestry",
+        "description": "<p>You are descended from Giants. Choose one of the following benefits—a supernatural boon from your ancestry; you can use the chosen benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest:</p><p><strong>Cloud's Jaunt (Cloud Giant). </strong>As a Bonus Action, you magically teleport up to 30 feet to an unoccupied space you can see.</p><p><strong>Fire's Burn (Fire Giant).</strong> When you hit a target with an attack roll and deal damage to it, you can also deal 1d10 Fire damage to that target.</p><p><strong>Frost's Chill (Frost Giant).</strong> When you hit a target with an attack roll and deal damage to it, you can also deal 1d6 Cold damage to that target and reduce its Speed by 10 feet until the start of your next turn.</p><p><strong>Hill's Tumble (Hill Giant). </strong>When you hit a Large or smaller creature with an attack roll and deal damage to it, you can give that target the Prone condition.</p><p><strong>Stone's Endurance (Stone Giant).</strong> When you take damage, you can take a Reaction to roll 1d12. Add your Constitution modifier to the number rolled and reduce the damage by that total.</p><p><strong>Storm's Thunder (Storm Giant).</strong> When you take damage from a creature within 60 feet of you, you can take a Reaction to deal 1d8 Thunder damage to that creature.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0053z6v1009qkzhz",
+        "name": "Halberd",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>6 lb</td></tr><tr><th>Proprietes</th><td>hvy, rch, two</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01tadh6z00e2ab7p",
+        "name": "Instinctive Pounce",
+        "description": "<p>As part of the Bonus Action you take to enter your Rage, you can move up to half your Speed.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0132s4gp01ur926z",
+        "name": "Javelin",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>thr</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "00zj4zwh019ilnxb",
+        "name": "Large Form",
+        "description": "<p>Starting at character level 5, you can change your size to Large as a Bonus Action if you're in a big enough space. This transformation lasts for 10 minutes or until you end it (no action required). For that duration, you have Advantage on Strength checks, and your Speed increases by 10 feet. Once you use this trait, you can't use it again until you finish a Long Rest.</p><section class=\"secret\" id=\"secret-MnS2QCGjgh6nXxEa\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which automates the increase to your Speed and the Advantage on Strength checks.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00jem52c012foya6",
+        "name": "Mindless Rage",
+        "description": "<p>You have Immunity to the &amp;Reference[Charmed] and &amp;Reference[Frightened] conditions while your Rage is active. If you're Charmed or Frightened when you enter your Rage, the condition ends on you.</p><section class=\"secret\" id=\"secret-CnCRD0Dyvx4FFGfV\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which grants the Charmed and Frightened condition immunity. It is not applied automatically when you begin your Rage though.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "004shfu7006j5efx",
+        "name": "Pike",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>18 lb</td></tr><tr><th>Proprietes</th><td>hvy, rch, two</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "00rw7hta0116xg5g",
+        "name": "Powerful Build",
+        "description": "<p>You have Advantage on any ability check you make to end the &amp;Reference[Grappled apply=false] condition. You also count as one size larger when determining your carrying capacity.</p><section class=\"secret\" id=\"secret-7qaTRjmRe4PD41G3\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which automatically upgrades your size when determining carrying capacity.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01iqgf8k002vdcgq",
+        "name": "Primal Knowledge",
+        "description": "<p>You gain proficiency in another skill of your choice from the skill list available to Barbarians at level 1.</p><p>In addition, while your Rage is active, you can channel primal power when you attempt certain tasks; whenever you make an ability check using one of the following skills, you can make it as a Strength check even if it normally uses a different ability: Acrobatics, Intimidation, Perception, Stealth, or Survival. When you use this ability, your Strength represents primal power coursing through you, honing your agility, bearing, and senses.</p><section class=\"secret\" id=\"secret-himIRZuFGInNkZgU\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which will cause those skills to automatically use your Strength modifier if it is higher than the normal Ability Score associated with the Skill.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "005j1vex01oflpgj",
+        "name": "Rage",
+        "description": "<p>You can imbue yourself with a primal power called Rage, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren't wearing Heavy armor.</p><p>You can enter your Rage the number of times shown for your Barbarian level in the Rages column of the Barbarian Features table (currently ). You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.</p><p>While active, your Rage follows the rules below.</p><p><strong>Damage Resistance.</strong> You have Resistance to Bludgeoning, Piercing, and Slashing damage.</p><p><strong>Rage Damage.</strong> When you make an attack using Strength—with either a weapon or an Unarmed Strike—and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian Features table.</p><p><strong>Strength Advantage.</strong> You have Advantage on Strength checks and Strength saving throws.</p><p><strong>No Concentration or Spells.</strong> You can't maintain Concentration, and you can't cast spells.</p><p><strong>Duration.</strong> The Rage lasts until the end of your next turn, and it ends early if you don Heavy armor or have the Incapacitated condition. If your Rage is still active on your next turn, you can extend the Rage for another round by doing one of the following:</p><ul><li>Make an attack roll against an enemy.</li><li>Force an enemy to make a saving throw.</li><li>Take a Bonus Action to extend your Rage.</li></ul><p>Each time the Rage is extended, it lasts until the end of your next turn. You can maintain a Rage for up to 10 minutes.</p><section class=\"secret\" id=\"secret-o72MSFMdhSQC7kYa\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which automates the Resistance and additional damage. This feature will also automatically recharge your Rage uses on a Short and Long Rest.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00i037zl01abdk5b",
+        "name": "Reckless Attack",
+        "description": "<p>You can throw aside all concern for defense to attack with increased ferocity. When you make your first attack roll on your turn, you can decide to attack recklessly. Doing so gives you Advantage on attack rolls using Strength until the start of your next turn, but attack rolls against you have Advantage during that time.</p><section id=\"secret-W7MI2ZVKsMQcSW6d\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect for tracking whether you are reckless or not but it does not automate Advantage on your attacks or attacks against you.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01qkv9qq01lwlecc",
+        "name": "Relentless Rage",
+        "description": "<p>Your Rage can keep you fighting despite grievous wounds. If you drop to 0 Hit Points while your Rage is active and don't die outright, you can make a DC 10 Constitution saving throw. If you succeed, your Hit Points instead change to a number equal to twice your Barbarian level.</p><p>Each time you use this feature after the first, the DC increases by 5. When you finish a Short or Long Rest, the DC resets to 10.</p><section class=\"secret\" id=\"secret-GTpuSHXh1ZobcQYd\"><p><strong>Foundry Note</strong></p><p>This feature will automatically increase the DC by 5 if you consume the resource when activating it. It will also automatically reset to 10 after a Short or Long Rest.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "016rhw85006jmcxr",
+        "name": "Retaliation",
+        "description": "<p>When you take damage from a creature that is within 5 feet of you, you can take a Reaction to make one melee attack against that creature, using a weapon or an Unarmed Strike.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01x4ml1500agq9yv",
+        "name": "Savage Attacker",
+        "description": "<p>You've trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon's damage dice twice and use either roll against the target.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00jr937v00nfaggx",
+        "name": "Trident",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>4 lb</td></tr><tr><th>Proprietes</th><td>thr, ver</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "0054s50k01wp88uq",
+        "name": "Unarmed Strike",
+        "description": "<p><em>See: &amp;Reference[unarmedstrike]</em></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01y4ydfl01rczx77",
+        "name": "Unarmored Defense",
+        "description": "<p>While you aren't wearing any armor, your base Armor Class equals 10 plus your Dexterity and Constitution modifiers. You can use a Shield and still gain this benefit.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01es5c1701wn3ii1",
+        "name": "Weapon Mastery",
+        "description": "<p>Your training with weapons allows you to use the mastery properties of two kinds of Simple or Martial Melee weapons of your choice, such as Greataxes and Handaxes. Whenever you finish a Long Rest, you can practice weapon drills and change one of those weapon choices.</p><p>When you reach certain Barbarian levels, you gain the ability to use the mastery properties of more kinds of weapons, as shown in the Weapon Mastery column of the Barbarian Features table.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01hg0qgz000bv0p1"
+}

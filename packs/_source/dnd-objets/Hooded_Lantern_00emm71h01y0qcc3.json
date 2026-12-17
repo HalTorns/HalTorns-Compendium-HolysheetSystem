@@ -1,0 +1,46 @@
+{
+  "name": "Hooded Lantern",
+  "type": "equipment",
+  "_id": "00emm71h01y0qcc3",
+  "img": "icons/sundries/lights/lantern-iron-yellow.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 68750,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "DKYzehYrMUKiFDxt",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p>A hooded lantern casts bright light in a 30-foot radius and dim light for an additional 30 feet. Once lit, it burns for 6 hours on a flask (1 pint) of oil. As an action, you can lower the hood, reducing the light to dim light in a 5-foot radius.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Poids</th><td>2 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "10 gp",
+    "prices": {
+      "gp": 10
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>DKYzehYrMUKiFDxt</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>hooded-lantern</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00emm71h01y0qcc3"
+}

@@ -1,0 +1,205 @@
+{
+  "name": "Animated Armor",
+  "type": "npc",
+  "_id": "0129voqi00kusedw",
+  "img": "systems/dnd5e/tokens/construct/AnimatedArmor.webp",
+  "folder": "01gaaemq0117aztc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "eORmAXuV5v3nWsQL",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Animated Armor",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Animated Armor/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 60,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "construct",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>1</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>33</td></tr><tr><th>Mouvement</th><td>walk 25</td></tr><tr><th>Caracteristiques</th><td>Force: 14, Dexterite: 11, Constitution: 13, Intelligence: 1, Sagesse: 3, Charisme: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Antimagic Susceptibility</strong> (feat): The armor is incapacitated while in the area of an antimagic field . If targeted by dispel magic , the armor must succeed on a Constitution saving throw against the caster&#39;s spell save DC or fall unconscious for 1 minute. Donnees DnD converties Type DnD feat</li><li><strong>False Appearance</strong> (feat): While the armor remains motionless, it is indistinguishable from a normal suit of armor. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The armor makes two melee attacks. Donnees DnD converties Type DnD feat</li><li><strong>Slam</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li></ul>",
+    "history": "",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 11,
+        "max": 11
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 42,
+      "dexterite": 33,
+      "endurance": 39,
+      "intelligence": 9,
+      "charisme": 5
+    },
+    "commonSkillValues": {
+      "courir-sauter": 40,
+      "discretion": 30,
+      "intimider": 5,
+      "mentir-convaincre": 5,
+      "perception": 10,
+      "psychologie": 10,
+      "reflexes": 30,
+      "soigner": 10,
+      "survie": 10,
+      "artisanat": 5,
+      "combat-rapproche": 50,
+      "combat-distance": 40
+    },
+    "specialSkills": [
+      {
+        "id": "01jo4jt101ccunnn",
+        "name": "Antimagic Susceptibility",
+        "description": "<p>The armor is incapacitated while in the area of an <em>antimagic field</em>. If targeted by <em>dispel magic</em>, the armor must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01xxhq5t0028ghbv",
+        "name": "False Appearance",
+        "description": "<p>While the armor remains motionless, it is indistinguishable from a normal suit of armor.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00j1tr4p01w22k03",
+        "name": "Multiattack",
+        "description": "<p>The armor makes two melee attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00a9gxul01d5u95v",
+        "name": "Slam",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 50
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Constructs",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!0129voqi00kusedw"
+}

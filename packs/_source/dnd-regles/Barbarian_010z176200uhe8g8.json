@@ -1,0 +1,144 @@
+{
+  "name": "Barbarian",
+  "_id": "010z176200uhe8g8",
+  "img": null,
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "content24",
+      "sourceLabel": "Rules",
+      "sourceId": "phbBarbarian0000",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "sort": 0,
+      "name": "Barbarian",
+      "type": "class",
+      "_id": "z2RxKBICH6e6SkUT",
+      "system": {
+        "item": "Compendium.dnd5e.classes24.Item.phbbrbBarbarian0",
+        "description": {
+          "value": "<p></p><h2>Becoming a Barbarian …</h2><h3>As a Level 1 Character</h3><ul><li><p>Gain all the traits in the Core Barbarian Traits table.</p></li><li><p>Gain the Barbarian's level 1 features, which are listed in the Barbarian Features table.</p></li></ul><h3>As a Multiclass Character</h3><ul><li><p>Gain the following traits from the Core Barbarian Traits table: Hit Point Die, proficiency with Martial weapons, and training with Shields.</p></li><li><p>Gain the Barbarian's level 1 features, which are listed in the Barbarian Features table.</p></li></ul>",
+          "additionalHitPoints": "",
+          "additionalTraits": "",
+          "additionalEquipment": "",
+          "subclass": "<p>A Barbarian subclass is a specialization that grants you features at certain levels, as specified in the subclass. The next page presents the Path of the Berserker subclass.</p>"
+        },
+        "subclassItems": [],
+        "subclassHeader": "Barbarian Subclasses",
+        "style": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "z2RxKBICH6e6SkUT",
+          "sourceType": "class"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!010z176200uhe8g8.z2RxKBICH6e6SkUT"
+    },
+    {
+      "sort": 100000,
+      "name": "Path of the Berserker",
+      "type": "subclass",
+      "_id": "GvRPKO7EAbXB7TXM",
+      "system": {
+        "item": "Compendium.dnd5e.classes24.Item.phbbrbBerserker0",
+        "description": {
+          "value": "<blockquote><p>Channel Rage into Violent Fury</p></blockquote><p>Barbarians who walk the Path of the Berserker direct their Rage primarily toward violence. Their path is one of untrammeled fury, and they thrill in the chaos of battle as they allow their Rage to seize and empower them.</p>"
+        },
+        "style": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "GvRPKO7EAbXB7TXM",
+          "sourceType": "subclass"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!010z176200uhe8g8.GvRPKO7EAbXB7TXM"
+    }
+  ],
+  "_key": "!journal!010z176200uhe8g8"
+}

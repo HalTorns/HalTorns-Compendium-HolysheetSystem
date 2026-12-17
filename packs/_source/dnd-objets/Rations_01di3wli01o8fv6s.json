@@ -1,0 +1,46 @@
+{
+  "name": "Rations",
+  "type": "equipment",
+  "_id": "01di3wli01o8fv6s",
+  "img": "icons/consumables/food/berries-ration-round-red.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 65553,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "xP6OWuEaxQbDUfJV",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p>Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See &amp;Reference[Malnutrition] in the rules glossary for the risks of not eating.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Poids</th><td>2 lb</td></tr></table>",
+    "quantity": 9,
+    "price": "5 sp",
+    "prices": {
+      "sp": 5
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>xP6OWuEaxQbDUfJV</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>rations</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01di3wli01o8fv6s"
+}

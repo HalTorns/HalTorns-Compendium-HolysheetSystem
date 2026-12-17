@@ -1,0 +1,199 @@
+{
+  "name": "Magmin",
+  "type": "npc",
+  "_id": "00nnm8r600gpyb1w",
+  "img": "systems/dnd5e/tokens/elemental/Magmin.webp",
+  "folder": "01a857co01dkcbbq",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmMagmin00000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Magmin",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Magmin/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 0.8,
+      "scaleY": 0.8,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "elemental",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0.5</td></tr><tr><th>CA</th><td>14</td></tr><tr><th>PV</th><td>13</td></tr><tr><th>Caracteristiques</th><td>Force: 7, Dexterite: 15, Constitution: 12, Intelligence: 8, Sagesse: 11, Charisme: 10</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Death Burst</strong> (feat): The monster explodes  Dexterity Saving Throw: DC , each  in a -foot Emanation originating from the monster sets itself ablaze or extinguishes its flames. While ablaze, the monster sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet. Donnees DnD converties Type DnD feat</li><li><strong>Touch</strong> (weapon):   If the target is a creature or a flammable object that isn&#39;t being worn or carried, it starts burning. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li></ul>",
+    "history": "",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 21,
+      "dexterite": 45,
+      "endurance": 36,
+      "intelligence": 33,
+      "charisme": 30
+    },
+    "commonSkillValues": {
+      "courir-sauter": 20,
+      "discretion": 40,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 40,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 25,
+      "combat-rapproche": 50,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "00wcynd200nna7lg",
+        "name": "Death Burst",
+        "description": "<p>The monster explodes </p><p><em>Dexterity Saving Throw: </em>DC , each  in a -foot Emanation originating from the monster.</p><p><em>Failure: </em> damage.</p><p><em>Success:</em> Half damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01qfz7wu005bzzqc",
+        "name": "Ignited Illumination",
+        "description": "<p class=\"feature\">The monster sets itself ablaze or extinguishes its flames. While ablaze, the monster sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00eoxm5r0134mox5",
+        "name": "Touch",
+        "description": "<p class=\"feature\">  If the target is a creature or a flammable object that isn't being worn or carried, it starts burning.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 50
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Elementaires",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00nnm8r600gpyb1w"
+}

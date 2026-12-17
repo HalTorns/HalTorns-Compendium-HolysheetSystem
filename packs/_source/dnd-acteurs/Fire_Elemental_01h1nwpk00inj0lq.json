@@ -1,0 +1,217 @@
+{
+  "name": "Fire Elemental",
+  "type": "npc",
+  "_id": "01h1nwpk00inj0lq",
+  "img": "systems/dnd5e/tokens/elemental/FireElemental.webp",
+  "folder": "01a857co01dkcbbq",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmFireElemental0",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Fire Elemental",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Fire Elemental/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 30,
+      "color": null,
+      "coloration": 1,
+      "dim": 60,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "elemental",
+    "origin": "Actors",
+    "description": "<h1>Fire Elemental</h1><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>5</td></tr><tr><th>PV</th><td>93</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 17, Constitution: 16, Intelligence: 6, Sagesse: 10, Charisme: 7</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Burn</strong> (weapon):   If the target is a creature or a flammable object, it starts &amp;amp;Reference[burning]. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes fin</li><li><strong>Fire Aura</strong> (feat): At the end of each of the monster&#39;s turns, each  of the monster&#39;s choice in a -foot Emanation originating from the monster takes  damage. Crea</li><li><strong>Fire Form</strong> (feat): The monster can move through a space as narrow as 1 inch without expending extra movement to do so, and it can enter a creature&#39;s space and stop there. The first time it enters a creature&#39;s space on a turn, that creature takes  damage. Donnees DnD converties Type DnD feat Degats : fire Proprietes trait</li><li><strong>Illumination</strong> (feat): The monster sheds Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes two  attacks. Donnees DnD converties Type DnD feat</li><li><strong>Water Susceptibility</strong> (feat): The monster takes 3 (1d6) Cold damage damage for every 5 feet the monster moves in water or for every gallon of water splashed on it. Foundry Note Scaling is configured to roll the correct number of dice based on the distance traveled through water. 1 is default for 5 feet, 2 is for 10 feet, and so fort</li></ul>",
+    "history": "<h1>Fire Elemental</h1><p></p>",
+    "level": 5,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 31,
+        "max": 31
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 51,
+      "endurance": 48,
+      "intelligence": 30,
+      "charisme": 21
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 45,
+      "intimider": 20,
+      "mentir-convaincre": 20,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 45,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 20,
+      "combat-rapproche": 60,
+      "combat-distance": 60
+    },
+    "specialSkills": [
+      {
+        "id": "00yqkt0z012lrmah",
+        "name": "Burn",
+        "description": "<p>  If the target is a creature or a flammable object, it starts &amp;Reference[burning].</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>fin</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "0171221p01ha59ln",
+        "name": "Fire Aura",
+        "description": "<p>At the end of each of the monster's turns, each  of the monster's choice in a -foot Emanation originating from the monster takes  damage. <span style=\"font-family:'Roboto Condensed', sans-serif\">Creatures and flammable objects in the Emanation start burning.</span></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00d41gls01b1p4fq",
+        "name": "Fire Form",
+        "description": "<p class=\"feature\">The monster can move through a space as narrow as 1 inch without expending extra movement to do so, and it can enter a creature's space and stop there. The first time it enters a creature's space on a turn, that creature takes  damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00qxnq2t00qxfrpv",
+        "name": "Illumination",
+        "description": "<p>The monster sheds Bright Light in a 30-foot radius and Dim Light for an additional 30 feet.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two  attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0166wu8l00jtrilj",
+        "name": "Water Susceptibility",
+        "description": "<p class=\"feature\">The monster takes 3 (1d6) Cold damage damage for every 5 feet the monster moves in water or for every gallon of water splashed on it.</p><section class=\"secret\" id=\"secret-8tKSKGttxgiryprr\"><p><strong>Foundry Note</strong></p><p>Scaling is configured to roll the correct number of dice based on the distance traveled through water. 1 is default for 5 feet, 2 is for 10 feet, and so forth.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Cold Damage: cold</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Elementaires",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01h1nwpk00inj0lq"
+}

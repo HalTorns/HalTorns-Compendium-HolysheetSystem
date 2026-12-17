@@ -1,0 +1,27 @@
+{
+  "_id": "00xmioex002ci8tf",
+  "name": "Personnages",
+  "type": "Actor",
+  "sorting": "a",
+  "sort": 1500000,
+  "color": "#2f8f6f",
+  "folder": null,
+  "description": "",
+  "flags": {
+    "holysheetDndCompendiums": {
+      "generated": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!00xmioex002ci8tf"
+}

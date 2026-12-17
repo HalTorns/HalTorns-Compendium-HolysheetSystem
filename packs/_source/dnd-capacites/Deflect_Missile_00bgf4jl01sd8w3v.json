@@ -1,0 +1,44 @@
+{
+  "name": "Deflect Missile",
+  "type": "equipment",
+  "_id": "00bgf4jl01sd8w3v",
+  "img": "icons/magic/light/beam-impact-deflect-teal.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 7800000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmDeflectMissile",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\"><em>Trigger:</em> The monster is </p><p class=\"feature\"><em>Response:</em> The monster reduces the damage it takes from the attack by , and if that damage is reduced to 0, the monster can redirect some of the attack's force.</p><p class=\"feature\"><em>Dexterity Saving Throw:</em> DC , one  the monster can see within  feet. </p><p class=\"feature\"><em>Failure:</em>  damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: force</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmDeflectMissile</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>deflect-missile</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00bgf4jl01sd8w3v"
+}

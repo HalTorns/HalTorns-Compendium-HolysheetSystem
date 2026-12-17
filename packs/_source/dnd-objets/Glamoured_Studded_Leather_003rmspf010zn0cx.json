@@ -1,0 +1,46 @@
+{
+  "name": "Glamoured Studded Leather",
+  "type": "equipment",
+  "_id": "003rmspf010zn0cx",
+  "img": "icons/equipment/chest/breastplate-rivited-red.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgGlamouredStud",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>Armor (Studded Leather Armor), Rare</em></p><p>While wearing this armor, you gain a +1 bonus to Armor Class. You can also take a Bonus Action to cause the armor to assume the appearance of a normal set of clothing or some other kind of armor. You decide what it looks like—including color, style, and accessories—but the armor retains its normal bulk and weight. The illusory appearance lasts until you use this property again or doff the armor.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>rare</td></tr><tr><th>Poids</th><td>13 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "0 gp",
+    "prices": {
+      "gp": 0
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 12,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgGlamouredStud</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>glamoured-studded-leather</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!003rmspf010zn0cx"
+}

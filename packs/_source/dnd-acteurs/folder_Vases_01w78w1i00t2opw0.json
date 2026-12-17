@@ -1,0 +1,27 @@
+{
+  "_id": "01w78w1i00t2opw0",
+  "name": "Vases",
+  "type": "Actor",
+  "sorting": "a",
+  "sort": 1700000,
+  "color": "#8a8f3a",
+  "folder": null,
+  "description": "",
+  "flags": {
+    "holysheetDndCompendiums": {
+      "generated": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!01w78w1i00t2opw0"
+}

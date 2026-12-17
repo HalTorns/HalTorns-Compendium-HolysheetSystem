@@ -1,0 +1,46 @@
+{
+  "name": "Shovel",
+  "type": "equipment",
+  "_id": "0124i0ui007phgog",
+  "img": "icons/tools/hand/shovel-spade-steel-grey.webp",
+  "folder": "xkxwnQrS7RPeMOkI",
+  "sort": 5800000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbagShovel00000",
+      "sourceType": "loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Butin DnD",
+    "description": "<p>Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>loot</td></tr><tr><th>Poids</th><td>5 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "2 gp",
+    "prices": {
+      "gp": 2
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbagShovel00000</td></tr><tr><th>Type source</th><td>loot</td></tr><tr><th>Identifiant DnD</th><td>shovel</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!0124i0ui007phgog"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "College of Lore",
+  "type": "equipment",
+  "_id": "01daphsf013q7ptd",
+  "img": "systems/dnd5e/icons/classes/lore.webp",
+  "folder": "t1OGMmjxWkI9X7H6",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classes24",
+      "sourceLabel": "Character Classes",
+      "sourceId": "phbbrdLore000000",
+      "sourceType": "subclass"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sous-classe DnD",
+    "description": "<blockquote><p>Plumb the Depths of Magical Knowledge</p></blockquote><p>Bards of the College of Lore collect spells and secrets from diverse sources, such as scholarly tomes, mystical rites, and peasant tales. The college's members gather in libraries and universities to share their lore with one another. They also meet at festivals or affairs of state, where they can expose corruption, unravel lies, and poke fun at self-important figures of authority.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>subclass</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Character Classes</td></tr><tr><th>ID source</th><td>phbbrdLore000000</td></tr><tr><th>Type source</th><td>subclass</td></tr><tr><th>Identifiant DnD</th><td>lore</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01daphsf013q7ptd"
+}

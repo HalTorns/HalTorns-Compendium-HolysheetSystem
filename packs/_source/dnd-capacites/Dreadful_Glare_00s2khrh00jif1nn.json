@@ -1,0 +1,44 @@
+{
+  "name": "Dreadful Glare",
+  "type": "equipment",
+  "_id": "00s2khrh00jif1nn",
+  "img": "icons/magic/perception/hand-eye-pink.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "H306eluIH47Wfr0U",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\">\n<p>the monster targets one creature it can see within 60 ft. of it. If the target can see the monster, it must succeed on a <strong>DC 11 Wisdom</strong> saving throw against this magic or become frightened until the end of the monster's next turn.</p><p>If the target fails the saving throw by 5 or more, it is also paralyzed for the same duration. A target that succeeds on the saving throw is immune to the Dreadful Glare of all mummies (but not mummy lords) for the next 24 hours.</p>\n</section>\n<p>the monster targets one creature it can see within 60 ft. of it. If the target can see the monster, it must make a <strong>Wisdom</strong> saving throw against this magic.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>H306eluIH47Wfr0U</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>dreadful-glare</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00s2khrh00jif1nn"
+}

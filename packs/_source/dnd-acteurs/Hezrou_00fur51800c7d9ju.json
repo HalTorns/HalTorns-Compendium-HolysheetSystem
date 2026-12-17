@@ -1,0 +1,217 @@
+{
+  "name": "Hezrou",
+  "type": "npc",
+  "_id": "00fur51800c7d9ju",
+  "img": "systems/dnd5e/tokens/fiend/Hezrou.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 212500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmHezrou00000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Hezrou",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Hezrou/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Actors",
+    "description": "<h1>Hezrou</h1><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>8</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>157</td></tr><tr><th>Caracteristiques</th><td>Force: 19, Dexterite: 17, Constitution: 20, Intelligence: 5, Sagesse: 12, Charisme: 13</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Demonic Restoration</strong> (feat): If the monster dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss. Donnees DnD converties Type DnD feat</li><li><strong>Leap</strong> (feat): The monster jumps up to  feet by  Donnees DnD converties Type DnD feat</li><li><strong>Magic Resistance</strong> (feat): The monster has Advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes three  attacks. Donnees DnD converties Type DnD feat</li><li><strong>Rend</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : poison Poids 0 lb</li><li><strong>Stench</strong> (feat): Constitution Saving Throw: DC , any creature (other than a monster) that starts its turn in a -foot Emanation originating from the monster. Failure: The target has the &amp;amp;Reference[Poisoned app</li></ul>",
+    "history": "<h1>Hezrou</h1><p></p>",
+    "level": 8,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 52,
+        "max": 52
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 57,
+      "dexterite": 51,
+      "endurance": 60,
+      "intelligence": 36,
+      "charisme": 39
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 45,
+      "intimider": 35,
+      "mentir-convaincre": 35,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 45,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 15,
+      "combat-rapproche": 65,
+      "combat-distance": 60
+    },
+    "specialSkills": [
+      {
+        "id": "001hho9501i5lfon",
+        "name": "Demonic Restoration",
+        "description": "<p>If the monster dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "002ca2m400fkun1y",
+        "name": "Leap",
+        "description": "<p>The monster jumps up to  feet by </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01uczlix00y8ehp3",
+        "name": "Magic Resistance",
+        "description": "<p>The monster has Advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes three  attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01qnstyl00987t9z",
+        "name": "Rend",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: poison</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01mzu4mx00ur9zkf",
+        "name": "Stench",
+        "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC , any creature (other than a monster) that starts its turn in a -foot Emanation originating from the monster.</p><p><em>Failure:</em> The target has the &amp;Reference[Poisoned apply=false] condition until the start of its next turn.</p><p><em>Success:</em> The target is immune to the Stench of all monster for 1 hour.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00fur51800c7d9ju"
+}

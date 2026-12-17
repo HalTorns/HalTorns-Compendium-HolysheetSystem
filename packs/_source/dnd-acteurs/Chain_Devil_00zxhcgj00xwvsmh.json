@@ -1,0 +1,217 @@
+{
+  "name": "Chain Devil",
+  "type": "npc",
+  "_id": "00zxhcgj00xwvsmh",
+  "img": "systems/dnd5e/tokens/thumbs/fiend/ChainDevil.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "KtM6IV9I5l1MWUDk",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Chain Devil",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Chain Devil/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 3,
+      "scaleY": 3,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>8</td></tr><tr><th>CA</th><td>16</td></tr><tr><th>PV</th><td>85</td></tr><tr><th>Mouvement</th><td>walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 15, Constitution: 18, Intelligence: 11, Sagesse: 12, Charisme: 14</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Animate Chains</strong> (feat): Up to four chains the devil can see within 60 feet of it magically sprout razor-edged barbs and animate under the devil&#39;s control, provided that the chains aren&#39;t being worn or carried. Each animated chain is an object with AC 20, 20 hit points, resistance to piercing damage , and immunity to psychic and thunder damage. When the devil uses Multiattack on its</li><li><strong>Chain</strong> (weapon):   The target is grappled (escape DC 14) if the devil isn&#39;t already grappling a creature. Until this grapple ends, the target is restrained and takes  damage at the start of each of its turns. Donnees DnD converties Type DnD weapon Portee null ft Degats : piercing Poids 0 l</li><li><strong>Devil&#39;s Sight</strong> (feat): Magical darkness doesn&#39;t impede the devil&#39;s Darkvision. Donnees DnD converties Type DnD feat</li><li><strong>Magic Resistance</strong> (feat): The creature has advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The devil makes two attacks with its chains. Donnees DnD converties Type DnD feat</li><li><strong>Unnerving Mask</strong> (feat): When a creature the devil can see starts its turn within 30 feet of the devil, the devil can create the illusion that it looks like one of the creature&#39;s departed loved ones or bitter enemies. If the creature can see the devil, it must succeed on a  saving throw or be Frightened until the end of its turn. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 8,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 28,
+        "max": 28
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 45,
+      "endurance": 54,
+      "intelligence": 36,
+      "charisme": 42
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 40,
+      "intimider": 40,
+      "mentir-convaincre": 40,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 40,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 30,
+      "combat-rapproche": 65,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "018b4rli00q7azl0",
+        "name": "Animate Chains",
+        "description": "<p>Up to four chains the devil can see within 60 feet of it magically sprout razor-edged barbs and animate under the devil's control, provided that the chains aren't being worn or carried.</p><p>Each animated chain is an object with AC 20, 20 hit points, resistance to <em>piercing damage</em>, and immunity to psychic and thunder damage. When the devil uses Multiattack on its turn, it can use each animated chain to make one additional chain attack. An animated chain can grapple one creature of its own but can't make attacks while grappling. An animated chain reverts to its inanimate state if reduced to 0 hit points or if the devil is incapacitated or dies.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01qzncb700gchrrd",
+        "name": "Chain",
+        "description": "<p> </p><p>The target is grappled (escape DC 14) if the devil isn't already grappling a creature. Until this grapple ends, the target is restrained and takes  damage at the start of each of its turns.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: piercing</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "00jpw08n00laje2x",
+        "name": "Devil's Sight",
+        "description": "<p>Magical darkness doesn't impede the devil's Darkvision.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00cfyduu013r1mt8",
+        "name": "Magic Resistance",
+        "description": "<p>The creature has advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00wb60ia00t25vqo",
+        "name": "Multiattack",
+        "description": "<p>The devil makes two attacks with its chains.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01kh12yq01cdvanw",
+        "name": "Unnerving Mask",
+        "description": "<p>When a creature the devil can see starts its turn within 30 feet of the devil, the devil can create the illusion that it looks like one of the creature's departed loved ones or bitter enemies. If the creature can see the devil, it must succeed on a  saving throw or be Frightened until the end of its turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00zxhcgj00xwvsmh"
+}

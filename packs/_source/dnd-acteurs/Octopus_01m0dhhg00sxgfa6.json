@@ -1,0 +1,205 @@
+{
+  "name": "Octopus",
+  "type": "npc",
+  "_id": "01m0dhhg00sxgfa6",
+  "img": "systems/dnd5e/tokens/beast/Octopus.webp",
+  "folder": "01ksnhz900ziu4xr",
+  "sort": 2900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmOctopus0000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Octopus",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Octopus/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "beast",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0</td></tr><tr><th>PV</th><td>3</td></tr><tr><th>Caracteristiques</th><td>Force: 4, Dexterite: 15, Constitution: 11, Intelligence: 3, Sagesse: 10, Charisme: 4</td></tr><tr><th>Competences</th><td>Perception: 1, Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Compression</strong> (feat): The monster can move through a space as narrow as 1 inch without expending extra movement to do so. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Ink Cloud</strong> (feat): Trigger: A creature ends its turn within 5 feet of the octopus while underwater. Response: The octopus releases ink that fills a 5-foot Cube centered on itself, and the octopus moves up to its Swim Speed. The Cube is &amp;amp;Reference[heavilyobscured] for 1 minute or until a strong current or similar effect disperses the ink. Donnees DnD converties Type DnD fea</li><li><strong>Tentacles</strong> (weapon):   If the target is a Medium or smaller creature, it has the &amp;amp;Reference[Grappled apply=false] condition (escape DC ) from all four tentacles. Donnees DnD converties Type DnD weapon Portee null ft Degats : bludgeoning Poids 0 lb</li><li><strong>Water Breathing</strong> (feat): The monster can breathe only underwater. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "",
+    "level": 0,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 12,
+      "dexterite": 45,
+      "endurance": 33,
+      "intelligence": 30,
+      "charisme": 12
+    },
+    "commonSkillValues": {
+      "courir-sauter": 15,
+      "discretion": 60,
+      "intimider": 15,
+      "mentir-convaincre": 15,
+      "perception": 40,
+      "psychologie": 30,
+      "reflexes": 40,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 10,
+      "combat-rapproche": 50,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "00if8j2s00k86mc2",
+        "name": "Compression",
+        "description": "<p class=\"feature\">The monster can move through a space as narrow as 1 inch without expending extra movement to do so.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "001brn3100i6xxjz",
+        "name": "Ink Cloud",
+        "description": "<p><em>Trigger:</em> A creature ends its turn within 5 feet of the octopus while underwater. <em>Response:</em> The octopus releases ink that fills a 5-foot Cube centered on itself, and the octopus moves up to its Swim Speed. The Cube is &amp;Reference[heavilyobscured] for 1 minute or until a strong current or similar effect disperses the ink.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00l4eb0r00xmeog9",
+        "name": "Tentacles",
+        "description": "<p class=\"feature\">  If the target is a Medium or smaller creature, it has the &amp;Reference[Grappled apply=false] condition (escape DC ) from all four tentacles.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: bludgeoning</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "0072cguh00ihr8ib",
+        "name": "Water Breathing",
+        "description": "<p>The monster can breathe only underwater.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Creatures marines",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01m0dhhg00sxgfa6"
+}

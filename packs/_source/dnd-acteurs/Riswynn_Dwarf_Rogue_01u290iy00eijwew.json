@@ -1,0 +1,226 @@
+{
+  "name": "Riswynn (Dwarf Rogue)",
+  "type": "character",
+  "_id": "01u290iy00eijwew",
+  "img": "systems/dnd5e/tokens/heroes/RogueHalfling.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "heroes",
+      "sourceLabel": "Starter Heroes",
+      "sourceId": "bzlxBO5km3zCQA8G",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "flags": {},
+    "name": "Riswynn",
+    "displayName": 30,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": true,
+    "disposition": 1,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "attributes.ac.value"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "color": null,
+      "attenuation": 0.5,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/tokens/heroes/RogueHalfling.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": true,
+      "range": 60,
+      "brightness": 0,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "NvLVKDjXT1tPk6r4",
+    "origin": "kLWeji1tfubIJvfT",
+    "description": "<p>Once a well-respected bureaucrat at the dwarven halls, Riswynn dabbled in intrigue, picked up a few tricks, and ran intro trouble with some nobles. She looks to make a name for herself and regain her social status.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>11</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 15, Constitution: 16, Intelligence: 12, Sagesse: 14, Charisme: 8</td></tr><tr><th>Competences</th><td>Acrobaties: 1, Tromperie: 1, Perspicacite: 1, Persuasion: 1, Escamotage: 2, Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Arrow</strong> (consumable): Standard ammunition used for bows of all varieties. These mundane arrows are made of smooth wooden shafts with goose feather fletching and hammer metal bodkins. Donnees DnD converties Type DnD consumable Poids 0.05 lb</li><li><strong>Backpack</strong> (container): A backpack can hold one cubic foot or 30 pounds of gear. You can also strap items, such as a bedroll or a coil of rope, to the outside of a backpack. Donnees DnD converties Type DnD container Poids 5 lb</li><li><strong>Bedroll</strong> (loot): Roll of cloth used by traveller to sleep in. Donnees DnD converties Type DnD loot Poids 7 lb</li><li><strong>Bureaucrat</strong> (background): Skill Proficiencies: Insight, Persuasion Languages: Two of your choice Equipment: A set of fine clothes and a pouch containing 5 gp Donnees DnD converties Type DnD background</li><li><strong>Crowbar</strong> (loot): Using a crowbar grants advantage to Strength checks where the crowbar&#39;s leverage can be applied. Donnees DnD converties Type DnD loot Poids 5 lb</li><li><strong>Dagger</strong> (weapon): A short metal blade mounted to a small hilt and crossguard. The dagger makes an effective side armament for hardened warriors or a hidden blade for assassins and thieves. Donnees DnD converties Type DnD weapon Portee 20 ft Poids 1 lb Proprietes fin, lgt, thr</li><li><strong>Dwarven Resilience</strong> (feat): You have advantage on saving throws against poison, and you have resistance against poison damage. Donnees DnD converties Type DnD feat</li><li><strong>Expertise</strong> (feat): At 1st level, choose two of your skill proficiencies, or one of your skill proficiencies and your proficiency with thieves&#39; tools. Your proficiency bonus is doubled for any ability check you make that uses either of the chosen proficiencies. At 6th level, you can choose two more of your proficiencies (in skills or with thieves&#39; tools) to gain this benefit. D</li><li><strong>Fine Clothes</strong> (equipment): Set of clothes designed specifically to be expensive and show it. Donnees DnD converties Type DnD equipment Poids 6 lb</li><li><strong>Hammer</strong> (loot): A tool with a heavy metal head mounted at the end of its handle, used for jobs such as breaking things and driving in nails. Donnees DnD converties Type DnD loot Poids 3 lb</li><li><strong>Hempen Rope (50 ft.)</strong> (consumable): Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check. Donnees DnD converties Type DnD consumable Poids 10 lb</li><li><strong>Hill Dwarf</strong> (race): Your dwarf character has an assortment of inborn abilities, part and parcel of dwarven nature. Ability Score Increase. Your Constitution score increases by 2. Age. Dwarves mature at the same rate as humans, but they&#39;re considered young until they reach the age of 50. On average, they live about 350 years. Alignment. Most dwarves are lawful, believing firmly </li><li><strong>Leather Armor</strong> (equipment): The breastplate and shoulder protectors of this armor are made of leather that has been stiffened by being boiled in oil. The rest of the armor is made of softer and more flexible materials. Donnees DnD converties Type DnD equipment Poids 10 lb</li><li><strong>Mess Kit</strong> (loot): This tin box contains a cup and simple cutlery. The box clamps together, and one side can be used as a cooking pan and the other as a plate or shallow bowl. Donnees DnD converties Type DnD loot Poids 1 lb</li><li><strong>Piton</strong> (consumable): A metal spike that is drive into a seam in a climbing surface with a climbing hammer. It can also be used like iron spikes to block doors in a pinch. Donnees DnD converties Type DnD consumable Poids 0.25 lb</li><li><strong>Pouch</strong> (container): A cloth or leather pouch can hold up to 20 sling bullets or 50 blowgun needles, among other things. A compartmentalized pouch for holding spell components is called a component pouch. A pouch can hold up to ⅕ cubic foot or 6 pounds of gear. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Quiver</strong> (container): A quiver can hold up to 20 arrows. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Rapier</strong> (weapon): A thin tensile metal blade, light in weight but long in reach designed for quick darting attacks to target weak points in enemy defenses with lightning swiftness. Donnees DnD converties Type DnD weapon Portee null ft Poids 2 lb Proprietes fin</li><li><strong>Rations</strong> (consumable): Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Rogue</strong> (class): As a rogue, you have the following class features. Hit Points Hit Dice: 1d8 per rogue level Hit Points at 1st Level: 8 + your Constitution modifier Hit Points at Higher Levels: 1d8 (or 5) + your Constitution modifier per rogue level after 1st Proficiencies Armor: Light armor Weapons: Simple weapons, hand crossbows, longswords, rapiers, shortswords Tools: Thi</li><li><strong>Shortbow</strong> (weapon): This two handed bow is somewhat smaller than the traditional longbow variant, making it well suited for rapid attacks while on the move or mounted from horseback. Donnees DnD converties Type DnD weapon Portee 80 ft Poids 2 lb Proprietes amm, two</li><li><strong>Sneak Attack</strong> (feat): Beginning at 1st level, you know how to strike subtly and exploit a foe&#39;s distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack if you have advantage on the attack roll. The attack must use a finesse or a ranged weapon. You don&#39;t need advantage on the attack roll if another enemy of the target is within 5 feet of</li><li><strong>Stonecunning</strong> (feat): Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus. Donnees DnD converties Type DnD feat</li><li><strong>Thieves&#39; Cant</strong> (feat): During your rogue training you learned thieves&#39; cant, a secret mix of dialect, jargon, and code that allows you to hide messages in seemingly normal conversation. Only another creature that knows thieves&#39; cant understands such messages. It takes four times longer to convey such a message than it does to speak the same idea plainly. In addition, you understan</li><li><strong>Thieves&#39; Tools</strong> (tool): This set of tools includes a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers. Proficiency with these tools lets you add your proficiency bonus to any ability checks you make to disarm traps or open locks. Donnees DnD converties Type DnD tool Poids 1 lb</li><li><strong>Tinderbox</strong> (loot): This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch - or anything else with abundant, exposed fuel - takes an action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD loot Poids 1 lb</li><li><strong>Torch</strong> (consumable): A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage. Donnees DnD converties Type DnD consumable Degats Activite: fire Poids 1 lb</li><li><strong>Waterskin</strong> (consumable): A leather hide sewn into an enclosed skin which can contain up to 4 pints of liquid. It weighs 5 pounds when full; a pint of water is approximately 1 pound. Donnees DnD converties Type DnD consumable Poids 5 lb</li></ul>",
+    "history": "<p>Once a well-respected bureaucrat at the dwarven halls, Riswynn dabbled in intrigue, picked up a few tricks, and ran intro trouble with some nobles. She looks to make a name for herself and regain her social status.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 45,
+      "endurance": 48,
+      "intelligence": 42,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 60,
+      "intimider": 25,
+      "mentir-convaincre": 35,
+      "perception": 40,
+      "psychologie": 50,
+      "reflexes": 50,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 35,
+      "combat-rapproche": 50,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "011oquvg01n4rchi",
+        "name": "Dagger",
+        "description": "<p>A short metal blade mounted to a small hilt and crossguard. The dagger makes an effective side armament for hardened warriors or a hidden blade for assassins and thieves.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt, thr</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "01f7thk000x3tizi",
+        "name": "Dwarven Resilience",
+        "description": "<p>You have advantage on saving throws against poison, and you have resistance against poison damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01acfika00pszzog",
+        "name": "Expertise",
+        "description": "<p>At 1st level, choose two of your skill proficiencies, or one of your skill proficiencies and your proficiency with thieves' tools. Your proficiency bonus is doubled for any ability check you make that uses either of the chosen proficiencies.</p><p>At 6th level, you can choose two more of your proficiencies (in skills or with thieves' tools) to gain this benefit.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01j845bs00nhpofm",
+        "name": "Rapier",
+        "description": "<p>A thin tensile metal blade, light in weight but long in reach designed for quick darting attacks to target weak points in enemy defenses with lightning swiftness.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>fin</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "015uw1za004q6jw0",
+        "name": "Shortbow",
+        "description": "<p>This two handed bow is somewhat smaller than the traditional longbow variant, making it well suited for rapid attacks while on the move or mounted from horseback.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>80 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>amm, two</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "00e42uil00ao7l0n",
+        "name": "Sneak Attack",
+        "description": "<p>Beginning at 1st level, you know how to strike subtly and exploit a foe's distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack if you have advantage on the attack roll. The attack must use a finesse or a ranged weapon.</p><p>You don't need advantage on the attack roll if another enemy of the target is within 5 feet of it, that enemy isn't incapacitated, and you don't have disadvantage on the attack roll.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Activite: </td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01f0i4h3013cc3oh",
+        "name": "Stonecunning",
+        "description": "<p>Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "001rzhga00oiaaw0",
+        "name": "Thieves' Cant",
+        "description": "<p>During your rogue training you learned thieves' cant, a secret mix of dialect, jargon, and code that allows you to hide messages in seemingly normal conversation. Only another creature that knows thieves' cant understands such messages. It takes four times longer to convey such a message than it does to speak the same idea plainly.</p><p>In addition, you understand a set of secret signs and symbols used to convey short, simple messages, such as whether an area is dangerous or the territory of a thieves' guild, whether loot is nearby, or whether the people in an area are easy marks or will provide a safe house for thieves on the run.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "heroes",
+      "dnd5eSourceLabel": "Starter Heroes"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01u290iy00eijwew"
+}

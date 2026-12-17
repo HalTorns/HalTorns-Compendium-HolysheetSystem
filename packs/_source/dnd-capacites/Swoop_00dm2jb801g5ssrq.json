@@ -1,0 +1,44 @@
+{
+  "name": "Swoop",
+  "type": "equipment",
+  "_id": "00dm2jb801g5ssrq",
+  "img": "icons/creatures/claws/claw-talons-glowing-orange.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 23400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmSwoop000000000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">If the monster has a creature Grappled, the monster flies up to half its Fly Speed without provoking &amp;Reference[OpportunityAttacks] and drops that creature.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmSwoop000000000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>swoop</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00dm2jb801g5ssrq"
+}

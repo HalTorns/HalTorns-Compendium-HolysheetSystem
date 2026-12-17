@@ -1,0 +1,44 @@
+{
+  "name": "Animate Trees",
+  "type": "equipment",
+  "_id": "005luywb00i2duud",
+  "img": "icons/magic/nature/tree-spirit-green.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "j6F0v4guYhRYWddT",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\"><p>the monster magically animates one or two trees it can see <strong>within 60 feet</strong> of it. These trees have the same statistics as a monster, except they have Intelligence and Charisma scores of 1, they can't speak, and they have only the Slam action option. </p><p>An animated tree acts as an ally of the monster. The tree remains animate for 1 day or until it dies; until the monster dies or is more than 120 feet from the tree; or until the monster takes a bonus action to turn it back into an inanimate tree. The tree then takes root if possible.</p></section><p>the monster magically animates one or two trees it can see <strong>within 60 feet</strong> of it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>j6F0v4guYhRYWddT</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>animate-trees</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!005luywb00i2duud"
+}

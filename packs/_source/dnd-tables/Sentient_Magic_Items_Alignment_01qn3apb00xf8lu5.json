@@ -1,0 +1,343 @@
+{
+  "name": "Sentient Magic Items Alignment",
+  "_id": "01qn3apb00xf8lu5",
+  "img": "icons/weapons/polearms/spear-flared-silver-pink.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "NdjHJMSSVWw5fHsL",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        15
+      ],
+      "drawn": false,
+      "_id": "bUNUmfmbEVBGZhdW",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "bUNUmfmbEVBGZhdW",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Lawful good",
+      "name": "",
+      "_key": "!tables.results!01qn3apb00xf8lu5.bUNUmfmbEVBGZhdW"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        16,
+        35
+      ],
+      "drawn": false,
+      "_id": "kjVZfuylT17ctDgs",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "kjVZfuylT17ctDgs",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Neutral good",
+      "name": "",
+      "_key": "!tables.results!01qn3apb00xf8lu5.kjVZfuylT17ctDgs"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        36,
+        50
+      ],
+      "drawn": false,
+      "_id": "wDjHL9zlzYjiT9CS",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "wDjHL9zlzYjiT9CS",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Chaotic good",
+      "name": "",
+      "_key": "!tables.results!01qn3apb00xf8lu5.wDjHL9zlzYjiT9CS"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        51,
+        63
+      ],
+      "drawn": false,
+      "_id": "DNhEaIbA7LutSCm5",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "DNhEaIbA7LutSCm5",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Lawful neutral",
+      "name": "",
+      "_key": "!tables.results!01qn3apb00xf8lu5.DNhEaIbA7LutSCm5"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        64,
+        73
+      ],
+      "drawn": false,
+      "_id": "5cC3zLo90XNyH3Td",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "5cC3zLo90XNyH3Td",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Neutral",
+      "name": "",
+      "_key": "!tables.results!01qn3apb00xf8lu5.5cC3zLo90XNyH3Td"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        74,
+        85
+      ],
+      "drawn": false,
+      "_id": "MptR9qFAq2Je31Ax",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "MptR9qFAq2Je31Ax",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Chaotic neutral",
+      "name": "",
+      "_key": "!tables.results!01qn3apb00xf8lu5.MptR9qFAq2Je31Ax"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        86,
+        89
+      ],
+      "drawn": false,
+      "_id": "3X5lfA6w6U9RBLvy",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "3X5lfA6w6U9RBLvy",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Lawful evil",
+      "name": "",
+      "_key": "!tables.results!01qn3apb00xf8lu5.3X5lfA6w6U9RBLvy"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        90,
+        96
+      ],
+      "drawn": false,
+      "_id": "pycjgCIx93MAjrJn",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "pycjgCIx93MAjrJn",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Neutral evil",
+      "name": "",
+      "_key": "!tables.results!01qn3apb00xf8lu5.pycjgCIx93MAjrJn"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        97,
+        100
+      ],
+      "drawn": false,
+      "_id": "F8tMOTkFRP5NEOO4",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "F8tMOTkFRP5NEOO4",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Chaotic evil",
+      "name": "",
+      "_key": "!tables.results!01qn3apb00xf8lu5.F8tMOTkFRP5NEOO4"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01qn3apb00xf8lu5"
+}

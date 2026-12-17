@@ -1,0 +1,44 @@
+{
+  "name": "Draconic Sorcery",
+  "type": "equipment",
+  "_id": "011qpr0e01x97s80",
+  "img": "systems/dnd5e/icons/classes/draconic.webp",
+  "folder": "t1OGMmjxWkI9X7H6",
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classes24",
+      "sourceLabel": "Character Classes",
+      "sourceId": "phbscrDraconicSo",
+      "sourceType": "subclass"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sous-classe DnD",
+    "description": "<blockquote><p>Breathe the Magic of Dragons</p></blockquote><p>Your innate magic comes from the gift of a dragon. Perhaps an ancient dragon facing death bequeathed some of its magical power to you or your ancestor. You might have absorbed magic from a site infused with dragons' power. Or perhaps you handled a treasure taken from a dragon's hoard that was steeped in draconic power. Or you might have a dragon for an ancestor.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>subclass</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Character Classes</td></tr><tr><th>ID source</th><td>phbscrDraconicSo</td></tr><tr><th>Type source</th><td>subclass</td></tr><tr><th>Identifiant DnD</th><td>draconic</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!011qpr0e01x97s80"
+}

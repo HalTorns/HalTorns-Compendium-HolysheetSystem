@@ -1,0 +1,196 @@
+{
+  "name": "Swarm of Piranhas",
+  "type": "npc",
+  "_id": "01f0zh87011rl2g5",
+  "img": "systems/dnd5e/tokens/beast/SwarmQuippers.webp",
+  "folder": "003plx2101vbww9n",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmSwarmOfPiranha",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Swarm of Piranhas",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/tokens/beast/SwarmQuippers.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "beast",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>1</td></tr><tr><th>PV</th><td>28</td></tr><tr><th>Caracteristiques</th><td>Force: 13, Dexterite: 16, Constitution: 9, Intelligence: 1, Sagesse: 7, Charisme: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bites</strong> (weapon):  (), reach   , or  if  Donnees DnD converties Type DnD weapon</li><li><strong>Swarm</strong> (feat): The swarm can occupy another creature&#39;s space and vice versa, and the swarm can move through any opening large enough for a Tiny piranha. The swarm can&#39;t regain Hit Points or gain Temporary Hit Points. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Water Breathing</strong> (feat): The monster can breathe only underwater. It can hold its breath for 1 hour outside water. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 9,
+        "max": 9
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 39,
+      "dexterite": 48,
+      "endurance": 27,
+      "intelligence": 21,
+      "charisme": 6
+    },
+    "commonSkillValues": {
+      "courir-sauter": 35,
+      "discretion": 45,
+      "intimider": 10,
+      "mentir-convaincre": 10,
+      "perception": 20,
+      "psychologie": 20,
+      "reflexes": 45,
+      "soigner": 20,
+      "survie": 20,
+      "artisanat": 5,
+      "combat-rapproche": 55,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "000t9q6b004k4iwd",
+        "name": "Bites",
+        "description": "<p> (), reach   , or  if </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Bloodied Attack: piercing</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>spc</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "01f16eaa004avluw",
+        "name": "Swarm",
+        "description": "<p>The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny piranha. The swarm can't regain Hit Points or gain Temporary Hit Points.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0072cguh00ihr8ib",
+        "name": "Water Breathing",
+        "description": "<p>The monster can breathe only underwater. It can hold its breath for 1 hour outside water.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Animaux",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01f0zh87011rl2g5"
+}

@@ -1,0 +1,538 @@
+{
+  "name": "Riswynn",
+  "type": "character",
+  "_id": "01ymvt1900tzfvrf",
+  "img": "systems/dnd5e/tokens/heroes/RogueHalfling.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 1200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "RiswynnLv1700000",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Riswynn",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75,
+      "src": "systems/dnd5e/tokens/heroes/RogueHalfling.webp",
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 120,
+      "angle": 360,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0,
+      "brightness": 0,
+      "saturation": -1,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "8pH6fGe86boFgbnP",
+    "origin": "U9zW5tZLNMSn6vTJ",
+    "description": "<p>Once a well-respected bureaucrat at the dwarven halls, Riswynn dabbled in intrigue, picked up a few tricks, and ran intro trouble with some nobles. She looks to make a name for herself and regain her social status.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>139</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 20, Constitution: 15, Intelligence: 20, Sagesse: 12, Charisme: 8</td></tr><tr><th>Competences</th><td>Acrobaties: 1, Arcanes: 1, Tromperie: 2, Perspicacite: 1, Investigation: 1, Perception: 2, Persuasion: 1, Escamotage: 2, Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Arrows</strong> (consumable): Storage: Quiver Ammunition is required by a weapon that has the Ammunition property. A weapon&#39;s description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you bu</li><li><strong>Bag of Holding</strong> (container): This bag has an interior space considerably larger than its outside dimensions—roughly 2 feet square and 4 feet deep on the inside. The bag can hold up to 500 pounds, not exceeding a volume of 64 cubic feet. The bag weighs 5 pounds, regardless of its contents. Retrieving an item from the bag requires a Utilize action. If the bag is overloaded, pierced, or to</li><li><strong>Ball Bearings</strong> (consumable): As a Utilize action, you can spill Ball Bearings from their pouch. They spread to cover a level, 10-foot-square area within 10 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 10 Dexterity saving throw or have the &amp;amp;Reference[Prone] condition. It takes 10 minutes to recover the Ball Bearings. Foundry Not</li><li><strong>Bead of Force</strong> (consumable): Wondrous Item, Rare This small black sphere measures 3/4 of an inch in diameter and weighs an ounce. Typically, 1d4 + 4#Beads of Force Beads of Force are found together. You can take a Magic action to throw the bead up to 60 feet. The bead explodes in a 10-foot-radius Sphere on impact and is destroyed. Each creature in the Sphere must succeed on a DC </li><li><strong>Bell</strong> (equipment): When rung as a Utilize action, a Bell produces a sound that can be heard up to 60 feet away. Donnees DnD converties Type DnD equipment Poids 0 lb</li><li><strong>Bureaucrat</strong> (background): Ability Scores: Dexterity, Intelligence, Wisdom Feat: Skilled Skill Proficiencies: Insight, Persuasion Tool Proficiency: Calligrapher&#39;s Supplies Equipment: Choose A or B: (A) phbtulCalligraph, phbagClothesFine,  or (B)  Donnees DnD converties Type </li><li><strong>Burglar&#39;s Pack</strong> (container): A Burglar&#39;s Pack contains the following items: Backpack, Ball Bearings, Bell, 10 Candles, Ink, Spell Scroll Donnees DnD converties Type DnD tool Poids 5 lb</li><li><strong>Candle</strong> (consumable): For 1 hour, a lit Candle sheds Bright Light in a 5-foot radius and Dim Light for an additional 5 feet. Donnees DnD converties Type DnD consumable Poids 0 lb</li><li><strong>Cape of the Mountebank</strong> (equipment): Wondrous Item, Rare This cape smells faintly of brimstone. While wearing it, you can use it to cast Dimension Door as a Magic action. This property can&#39;t be used again until the next dawn. When you teleport with that spell, you leave behind a cloud of smoke. The space you left is &amp;amp;Reference[LightlyO</li><li><strong>Clothes, Fine</strong> (equipment): Fine Clothes are made of expensive fabrics and adorned with expertly crafted details. Some events and locations admit only people wearing these clothes. Donnees DnD converties Type DnD equipment Poids 6 lb</li><li><strong>Comprehend Languages</strong> (spell): For the duration, you understand the literal meaning of any language that you hear or see signed. You also understand any written language that you see, but you must be touching the surface on which the words are written. It takes about 1 minute to read one page of text. This spell doesn&#39;t decode symbols or secret messages. Donnees DnD converties Type DnD sp</li><li><strong>Create or Destroy Water</strong> (spell): You do one of the following: Create Water. You create up to 10 gallons of clean water within range in an open container. Alternatively, the water falls as rain in a 30-foot Cube within range, extinguishing exposed flames there. Destroy Water. You destroy up to 10 gallons of water in an open container within range. Alternatively, you destroy fog in a 30-foot </li><li><strong>Crowbar</strong> (loot): Using a Crowbar gives you Advantage on Strength checks where the Crowbar&#39;s leverage can be applied. Donnees DnD converties Type DnD loot Poids 5 lb</li><li><strong>Cube of Force</strong> (equipment): Wondrous Item, Rare (Requires Attunement) This cube is about an inch across. Each face has a distinct marking on it. You can press one of those faces, expend the number of charges required for it, and thereby cast the spell associated with it (save DC 17), as shown in the Cube of Force Faces table. The cube starts with 10 charges, and it regains 1d6 expended</li><li><strong>Cunning Action</strong> (feat): Your quick thinking and agility allow you to move and act quickly. On your turn, you can take one of the following actions as a Bonus Action: &amp;amp;Reference[Dash], &amp;amp;Reference[Disengage], or &amp;amp;Reference[Hide]. Donnees DnD converties Type DnD feat</li><li><strong>Cunning Strike</strong> (feat): You&#39;ve developed cunning ways to use your Sneak Attack. When you deal Sneak Attack damage, you can add one of the following Cunning Strike effects. Each effect has a die cost, which is the number of Sneak Attack damage dice you must forgo to add the effect. You remove the die before rolling, and the effect occurs immediately after the attack&#39;s damage is deal</li><li><strong>Dagger</strong> (weapon): Donnees DnD converties Type DnD weapon Portee 20 ft Poids 1 lb Proprietes fin, lgt, thr</li><li><strong>Decanter of Endless Water</strong> (equipment): Wondrous Item, Uncommon This stoppered flask sloshes when shaken, as if it contains water. The decanter weighs 2 pounds. You can take a Magic action to remove the stopper and issue one of three command words, whereupon an amount of fresh water or  The Sphere is &amp;amp;Reference[heavilyobscured. It lasts for the duration or until a strong wind (such as one created by Gust of Wind ) disperses it. Using a Higher-Level Spell Slot. The fog&#39;s radius increases by 20 feet for each</li><li><strong>Freedom of Movement</strong> (spell): You touch a willing creature. For the duration, the target&#39;s movement is unaffected by &amp;amp;Reference[DifficultTerrain], and spells and other magical effects can neither reduce the target&#39;s Speed nor cause the target to have the &amp;amp;Reference[Paralyzed apply=false] or &amp;amp;Reference[Restrained apply=false] conditions. The target also has a Swim Speed equal </li><li><strong>Gaseous Form</strong> (spell): A willing creature you touch shape-shifts, along with everything it&#39;s wearing and carrying, into a misty cloud for the duration. The spell ends on the target if it drops to 0 Hit Points or if it takes a Magic action to end the spell on itself. While in this form, the target&#39;s only method of movement is a Fly Speed of 10 feet, and it can hover. The target can</li><li><strong>Gem of Brightness</strong> (equipment): Wondrous Item, Uncommon This prism has 50 charges. While you are holding it, you can take a Magic action and use one of three command words to cause one of the following effects: First Command Word. The gem sheds Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. This effect doesn&#39;t expend a charge. It lasts until you take a Bonus Acti</li><li><strong>Goodberry</strong> (spell): Ten berries appear in your hand and are infused with magic for the duration. A creature can take a Bonus Action to eat one berry. Eating a berry restores 1 Hit Point, and the berry provides enough nourishment to sustain a creature for one day. Uneaten berries disappear when the spell ends. Donnees DnD c</li><li><strong>Grease</strong> (spell): Nonflammable grease covers the ground in a 10-foot square centered on a point within range and turns it into &amp;amp;Reference[difficultterrain] for the duration. When the grease appears, each creature standing in its area must succeed on a Dexterity saving throw or have the &amp;amp;Reference[prone] condition. A creature that enters the area or ends its turn there</li><li><strong>Heroism</strong> (spell): A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to the Frightened condition and gains Temporary Hit Points equal to your spellcasting ability modifier at the start of each of its turns. Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1. Donnees DnD conve</li><li><strong>Improved Cunning Strike</strong> (feat): You can use up to two Cunning Strike effects when you deal Sneak Attack damage, paying the die cost for each effect. Foundry Note After using Cunning Strike effects use the Cunning Sneak Attack activity. It will prompt you to select how many dice you expended on effects and deduct them from your Sneak A</li><li><strong>Iron Bands</strong> (equipment): Wondrous Item, Rare This rusty iron sphere measures 3 inches in diameter and weighs 1 pound. You can take a Magic action to throw the sphere at a Huge or smaller creature you can see within 60 feet of yourself. As the sphere moves through the air, it opens into a tangle of metal bands. Make a ranged attack roll with an attack bonus equal to your Dexterity mo</li><li><strong>Jump</strong> (spell): You touch a willing creature. Once on each of its turns until the spell ends, that creature can jump up to 30 feet by spending 10 feet of movement. Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1. Donnees DnD converties Type DnD spell Niveau 1 Ecole trs Activation bonus Portee touch Duree 1 minute Pro</li><li><strong>Lantern, Hooded</strong> (equipment): A Hooded Lantern burns Oil as fuel to cast Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. As a Bonus Action, you can lower the hood, reducing the light to Dim Light in a 5-foot radius, or raise it again. Donnees DnD converties Type DnD equipment Poids 2 lb</li><li><strong>Locate Object</strong> (spell): Describe or name an object that is familiar to you. You sense the direction to the object&#39;s location if that object is within 1,000 feet of you. If the object is in motion, you know the direction of its movement. The spell can locate a specific object known to you if you have seen it up close—within 30 feet—at least once. Alternatively, the spell can locate </li><li><strong>Long Compartment</strong> (container): The longest compartment holds up to 6 long objects, such as bows, Quarterstaffs, or Spears. Donnees DnD converties Type DnD container Poids 0 lb</li><li><strong>Longstrider</strong> (spell): You touch a creature. The target&#39;s Speed increases by 10 feet until the spell ends. Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1. Donnees DnD converties Type DnD spell Niveau 1 Ecole trs Activation action Portee touch Duree 1 hour Proprietes vocal, somatic, material</li><li><strong>Mage Armor</strong> (spell): You touch a willing creature who isn&#39;t wearing armor. Until the spell ends, the target&#39;s base AC becomes 13 plus its Dexterity modifier. The spell ends early if the target dons armor. Donnees DnD converties Type DnD spell Niveau 1 Ecole abj Activation action Portee touch Duree 8 hour Proprietes vocal, somatic, material</li><li><strong>Magic Missile</strong> (spell): You create three glowing darts of magical force. Each dart strikes a creature of your choice that you can see within range. A dart deals 1d4 + 1 Force damage to its target. The darts all strike simultaneously, and you can direct them to hit one creature or several. Using a Higher-Level Spell Slot. The spell creates one more dart for each spell slot level abo</li><li><strong>Magic Missile</strong> (spell): You create three glowing darts of magical force. Each dart strikes a creature of your choice that you can see within range. A dart deals 1d4 + 1 Force damage to its target. The darts all strike simultaneously, and you can direct them to hit one creature or several. Using a Higher-Level Spell Slot. The spell creates one more dart for each spell slot level abo</li><li><strong>Midsize Compartment</strong> (container): The midsize compartment holds up to 18 Javelins or similar objects. Donnees DnD converties Type DnD container Poids 0 lb</li><li><strong>Mirror Image</strong> (spell): Three illusory duplicates of yourself appear in your space. Until the spell ends, the duplicates move with you and mimic your actions, shifting position so it&#39;s impossible to track which image is real. Each time a creature hits you with an attack roll during the spell&#39;s duration, roll a  condition for 1 </li><li><strong>Potion of Healing</strong> (consumable): Potion, Common You regain 2d4 + 2 Hit Points when you drink this potion. Whatever its potency, the potion&#39;s red liquid glimmers when agitated. Donnees DnD converties Type DnD consumable Rareté common Poids 0.5 lb Proprietes mgc</li><li><strong>Potion of Water Breathing</strong> (consumable): Potion, Uncommon You can breathe underwater for 24 hours after drinking this potion. This potion&#39;s cloudy green fluid smells of the sea and has a jellyfish-like bubble floating in it. Foundry Note The Water Breather Active Effect can be used for tracking. Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0.5 lb Proprietes mgc</li><li><strong>Prayer of Healing</strong> (spell): Up to five creatures of your choice who remain within range for the spell&#39;s entire casting gain the benefits of a &amp;amp;Reference[shortrest] and also regain 2d8 Hit Points. A creature can&#39;t be affected by this spell again until that creature finishes a Long Rest. Using a Higher-Level Spell Slot. The healing increases by 1d8 for each spell slot level above 2. </li><li><strong>Private Sanctum</strong> (spell): You make an area within range magically secure. The area is a Cube that can be as small as 5 feet to as large as 100 feet on each side. The spell lasts for the duration. When you cast the spell, you decide what sort of security the spell provides, choosing any of the following properties: Sound can&#39;t pass through the barrier at the edge of the warded area. T</li><li><strong>Protection from Evil and Good</strong> (spell): Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead. The protection grants several benefits. Creatures of those types have Disadvantage on attack rolls against the target. The target also can&#39;t be possessed by or gain the &amp;amp;Reference[Charmed apply=false] o</li><li><strong>Rations</strong> (consumable): Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See &amp;amp;Reference[Malnutrition] in the rules glossary for the risks of not eating. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Reliable Talent</strong> (feat): Whenever you make an ability check that uses one of your skill or tool proficiencies, you can treat a d20 roll of 9 or lower as a 10. Foundry Note This feature includes an Active Effect which automates the minimum roll of 10 on your skill and tool proficiencies. Donnees DnD converties Type DnD feat</li><li><strong>Resilient Sphere</strong> (spell): A shimmering sphere encloses a Large or smaller creature or object within range. An unwilling creature must succeed on a Dexterity saving throw or be enclosed for the duration. Nothing—not physical objects, energy, or other spell effects—can pass through the barrier, in or out, though a creature in the sphere can breathe there. The sphere is immune to all da</li><li><strong>Revivify</strong> (spell): You touch a creature that has died within the last minute. That creature revives with 1 Hit Point. This spell can&#39;t revive a creature that has died of old age, nor does it restore any missing body parts. Donnees DnD converties Type DnD spell Niveau 3 Ecole nec Activation action Portee touch Duree inst Degats Activite: healing Proprietes vocal, somatic, mater</li><li><strong>Ring of Mind Shielding</strong> (equipment): Ring, Uncommon (Requires Attunement) While wearing this ring, you are immune to magic that allows other creatures to read your thoughts, determine whether you are lying, know your alignment, or know your creature type. Creatures can telepathically communicate with you only if you allow it. You can take a Magic action to cause the ring to become imperceptible</li><li><strong>Robe of Stars</strong> (equipment): Wondrous Item, Very Rare (Requires Attunement) This black or dark-blue robe is embroidered with small white or silver stars. You gain a +1 bonus to saving throws while you wear it. Six stars, located on the robe&#39;s upper-front portion, are particularly large. While wearing this robe, you can take a Magic action to remove one of the stars and expend it to cast</li><li><strong>Rogue</strong> (class): Core Rogue Traits Primary Ability Dexterity Hit Point Die D8 per Rogue level Saving Throw Proficiencies Dexterity and Intelligence Skill Proficiencies Choose 4: Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Persuasion, Sleight of Hand, or Stealth Weapon Proficiencies Simple weapons and Martial weapons that have the Fines</li><li><strong>Rope</strong> (consumable): As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check. You can bind an unwilling creature with the Rope only if the creature has the &amp;amp;Reference[Grappled], &amp;amp;Reference[Incapacitated], or &amp;amp;Reference[Restrained] condition.</li><li><strong>Second-Story Work</strong> (feat): You&#39;ve trained to get into especially hard-to-reach places, granting you these benefits. Climber. You gain a Climb Speed equal to your Speed. Jumper. You can determine your &amp;amp;Reference[Jumping]{jump distance using your Dexterity rather than your Strength. Donnees DnD converties Type DnD feat</li><li><strong>See Invisibility</strong> (spell): For the duration, you see creatures and objects that have the &amp;amp;Reference[invisible apply=false] condition as if they were visible, and you can see into the Ethereal Plane. Creatures and objects there appear ghostly. Donnees DnD converties Type DnD spell Niveau 2 Ecole div Activation action Portee self Duree 1 hour Proprietes vocal, somatic, material</li><li><strong>Shield</strong> (spell): An imperceptible barrier of magical force protects you. Until the start of your next turn, you have a +5 bonus to AC, including against the triggering attack, and you take no damage from Magic Missile . Donnees DnD converties Type DnD spell Niveau 1 Ecole abj Activation reaction Portee self Duree 1 roun</li><li><strong>Short Compartment</strong> (container): The shortest compartment can hold up to 60 Arrows, Bolts, or similar objects. Donnees DnD converties Type DnD container Poids 0 lb</li><li><strong>Shortbow</strong> (weapon): Donnees DnD converties Type DnD weapon Portee 80 ft Poids 2 lb Proprietes amm, two</li><li><strong>Shortsword</strong> (weapon): Donnees DnD converties Type DnD weapon Portee null ft Poids 2 lb Proprietes fin, lgt</li><li><strong>Skilled</strong> (feat): You gain proficiency in any combination of three skills or tools of your choice. Repeatable. You can take this feat more than once. Donnees DnD converties Type DnD feat</li><li><strong>Slippery Mind</strong> (feat): Your cunning mind is exceptionally difficult to control. You gain proficiency in Wisdom and Charisma saving throws. Foundry Note These proficiencies are granted automatically as you level up. Donnees DnD converties Type DnD feat</li><li><strong>Sneak Attack</strong> (feat): You know how to strike subtly and exploit a foe&#39;s distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack roll if you have Advantage on the roll and the attack uses a Finesse or a Ranged weapon. The extra damage&#39;s type is the same as the weapon&#39;s type. You don&#39;t need Advantage on the attack roll if at least one of </li><li><strong>Spell Scroll: Comprehend Languages</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Create or Destroy Water</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Detect Magic</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Detect Thoughts</strong> (consumable): 2nd Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Disguise Self</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Enlarge/Reduce</strong> (consumable): 2nd Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Find Familiar</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Fly</strong> (consumable): 3rd Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Fog Cloud</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Gaseous Form</strong> (consumable): 3rd Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Goodberry</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Heroism</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Jump</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Locate Object</strong> (consumable): 2nd Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Longstrider</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Mirror Image</strong> (consumable): 2nd Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Prayer of Healing</strong> (consumable): 2nd Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Protection from Evil and Good</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Revivify</strong> (consumable): 3rd Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: See Invisibility</strong> (consumable): 2nd Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Suggestion</strong> (consumable): 2nd Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Unseen Servant</strong> (consumable): 1st Level &amp;amp;Reference[Spell Scroll]  Donnees DnD converties Type DnD consumable Rareté common Poids 0 lb Proprietes mgc</li><li><strong>Spell Scroll: Web</strong> (consumable): 2nd Level &amp;amp;Reference[Spell Scroll], Requires Concentration  Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0 lb Proprietes mgc</li><li><strong>Steady Aim</strong> (feat): As a Bonus Action, you give yourself Advantage on your next attack roll on the current turn. You can use this feature only if you haven&#39;t moved during this turn, and after you use it, your Speed is 0 until the end of the current turn. Donnees DnD converties Type DnD feat</li><li><strong>Stonecunning</strong> (feat): As a Bonus Action, you gain &amp;amp;Reference[Tremorsense] with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked. You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest. F</li><li><strong>Studded Leather Armor</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 13 lb</li><li><strong>Suggestion</strong> (spell): You suggest a course of activity—described in no more than 25 words—to one creature you can see within range that can hear and understand you. The suggestion must sound achievable and not involve anything that would obviously deal damage to the target or its allies. For example, you could say, &quot;Fetch the key to the cult&#39;s treasure vault, and give the key to </li><li><strong>Supreme Sneak</strong> (feat): You gain the following Cunning Strike option. Stealth Attack (Cost: 1d6). If you have the &amp;amp;Reference[Hide] action&#39;s Invisible condition, this attack doesn&#39;t end that condition on you if you end the turn behind &amp;amp;Reference[Three-Quarters Cover] or &amp;amp;Reference[Total Cover]. Donnees DnD converties Type DnD feat</li><li><strong>Thief</strong> (subclass): Hunt for Treasure as a Classic Adventurer A mix of burglar, treasure hunter, and explorer, you are the epitome of an adventurer. In addition to improving your agility and stealth, you gain abilities useful for delving into ruins and getting maximum benefit from the magic items you find there. Donnees DnD converties Type DnD subclass</li><li><strong>Thief&#39;s Reflexes</strong> (feat): You are adept at laying ambushes and quickly escaping danger. You can take two turns during the first round of any combat. You take your first turn at your normal Initiative and your second turn at your Initiative minus 10. Donnees DnD converties Type DnD feat</li><li><strong>Thieves&#39; Cant</strong> (feat): You picked up various languages in the communities where you plied your roguish talents. You know Thieves&#39; Cant and one other language of your choice, which you choose from the language tables in Character Creation. Foundry Note Thieves&#39; Cant w</li><li><strong>Thieves&#39; Tools</strong> (tool): Ability: Dexterity Utilize: Pick a lock (DC 15), or disarm a trap (DC 15) Donnees DnD converties Type DnD tool Poids 1 lb</li><li><strong>Tinderbox</strong> (equipment): A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Tiny Hut</strong> (spell): A 10-foot Emanation springs into existence around you and remains stationary for the duration. The spell fails when you cast it if the Emanation isn&#39;t big enough to fully encapsulate all creatures in its area. Creatures and objects within the Emanation when you cast the spell can move through it freely. All other creatures and objects are barred from passing</li><li><strong>Uncanny Dodge</strong> (feat): When an attacker that you can see hits you with an attack roll, you can take a Reaction to halve the attack&#39;s damage against you (round down). Foundry Note With your token selected you can either right click on the damage roll&#39;s chat card and select Apply Half Damage or click the &quot;1/2&quot; button and then the Apply button. Donnees DnD converties Type DnD feat</li><li><strong>Unseen Servant</strong> (spell): This spell creates an Invisible, mindless, shapeless, Medium force that performs simple tasks at your command until the spell ends. The servant springs into existence in an unoccupied space on the ground within range. It has AC 10, 1 Hit Point, and a Strength of 2, and it can&#39;t attack. If it drops to 0 Hit Points, the spell ends. Once on each of your turns a</li><li><strong>Use Magic Device</strong> (feat): You&#39;ve learned how to maximize use of magic items, granting you the following benefits. Attunement. You can attune to up to four magic items at once. Charges. Whenever you use a magic item property that expends charges, roll 1d6. On a roll of 6, you use the property without expending the charges. Scrolls. You can use any Spell Scroll, using Intelligen</li><li><strong>Wall of Force</strong> (spell): An Invisible wall of force springs into existence at a point you choose within range. The wall appears in any orientation you choose, as a horizontal or vertical barrier or at an angle. It can be free floating or resting on a solid surface. You can form it into a hemispherical dome or a globe with a radius of up to 10 feet, or you can shape a flat surface ma</li><li><strong>Wand of Fireballs</strong> (equipment): Wand, Rare (Requires Attunement by a Spellcaster) This wand has 7 charges. While holding it, you can expend no more than 3 charges to cast Fireball (save DC 15) from it. For 1 charge, you cast the level 3 version of the spell. You can increase the spell&#39;s level by 1 for each additional charge you expend</li><li><strong>Wand of Magic Missiles</strong> (equipment): Wand, Uncommon This wand has 7 charges. While holding it, you can expend no more than 3 charges to cast Magic Missile from it. For 1 charge, you cast the level 1 version of the spell. You can increase the spell&#39;s level by 1 for each additional charge you expend. Regaining Charges. The wand regains 1d6 +</li><li><strong>Water (Pint)</strong> (consumable): If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD consumable Poids 1 lb</li><li><strong>Waterskin</strong> (container): A Waterskin holds up to 4 pints. If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Weapon Mastery</strong> (feat): Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Daggers and Shortbows. Whenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Scimitars and Shortswords. Donnees DnD conve</li><li><strong>Web</strong> (spell): You conjure a mass of sticky webbing at a point within range. The webs fill a 20-foot Cube there for the duration. The webs are &amp;amp;Reference[difficultterrain], and the area within them is &amp;amp;Reference[lightlyobscured]. If the webs aren&#39;t anchored between two solid masses (such as walls or trees) or layered across a floor, wall, or ceiling, the web collap</li></ul>",
+    "history": "<p>Once a well-respected bureaucrat at the dwarven halls, Riswynn dabbled in intrigue, picked up a few tricks, and ran intro trouble with some nobles. She looks to make a name for herself and regain her social status.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 60,
+      "endurance": 45,
+      "intelligence": 60,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 75,
+      "intimider": 25,
+      "mentir-convaincre": 45,
+      "perception": 55,
+      "psychologie": 45,
+      "reflexes": 65,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 55,
+      "combat-rapproche": 65,
+      "combat-distance": 65
+    },
+    "specialSkills": [
+      {
+        "id": "00y3ybn500qu9scz",
+        "name": "Comprehend Languages",
+        "description": "<p>For the duration, you understand the literal meaning of any language that you hear or see signed. You also understand any written language that you see, but you must be touching the surface on which the words are written. It takes about 1 minute to read one page of text. This spell doesn't decode symbols or secret messages.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01sz04gh017buli3",
+        "name": "Create or Destroy Water",
+        "description": "<p>You do one of the following:</p><p><strong>Create Water.</strong> You create up to 10 gallons of clean water within range in an open container. Alternatively, the water falls as rain in a 30-foot Cube within range, extinguishing exposed flames there.</p><p><strong>Destroy Water.</strong> You destroy up to 10 gallons of water in an open container within range. Alternatively, you destroy fog in a 30-foot Cube within range.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You create or destroy 10 additional gallons of water, or the size of the Cube increases by 5 feet, for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "002vllip00ia4zij",
+        "name": "Cunning Action",
+        "description": "<p>Your quick thinking and agility allow you to move and act quickly. On your turn, you can take one of the following actions as a Bonus Action: &amp;Reference[Dash], &amp;Reference[Disengage], or &amp;Reference[Hide].</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01meez0900s94d8z",
+        "name": "Cunning Strike",
+        "description": "<p>You've developed cunning ways to use your Sneak Attack. When you deal Sneak Attack damage, you can add one of the following Cunning Strike effects. Each effect has a die cost, which is the number of Sneak Attack damage dice you must forgo to add the effect. You remove the die before rolling, and the effect occurs immediately after the attack's damage is dealt. For example, if you add the Poison effect, remove 1d6 from the Sneak Attack's damage before rolling.</p><p>If a Cunning Strike effect requires a saving throw, the DC equals 8 plus your Dexterity modifier and Proficiency Bonus.</p><p><strong>Poison (Cost: 1d6).</strong> You add a toxin to your strike, forcing the target to make a Constitution saving throw. On a failed save, the target has the &amp;Reference[Poisoned] condition for 1 minute. At the end of each of its turns, the Poisoned target repeats the save, ending the effect on itself on a success.</p><p>To use this effect, you must have a Poisoner's Kit on your person.</p><p><strong>Trip (Cost: 1d6).</strong> If the target is Large or smaller, it must succeed on a Dexterity saving throw or have the &amp;Reference[Prone] condition.</p><p><strong>Withdraw (Cost: 1d6).</strong> Immediately after the attack, you move up to half your Speed without provoking Opportunity Attacks.</p><section class=\"secret\" id=\"secret-kCs7nMVrTvJRlkCy\"><p><strong>Foundry Note</strong></p><p>After using Cunning Strike effects use the <strong>Cunning Sneak Attack</strong> activity on this feature. It will prompt you to select how many dice you expended on effects and deduct them from your Sneak Attack roll automatically.</p><p>You can select the damage type in the damage roll dialog.</p><p>The <strong>Poison</strong> activity includes an Active Effect that applies the Poisoned condition.</p><p>The <strong>Trip</strong> activity includes an Active Effect that applies the Prone condition or you can use the inline condition above.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Cunning Sneak Attack: acid/bludgeoning/cold/fire/force/lightning/necrotic/piercing/poison/psychic/radiant/slashing/thunder</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01rxegb10010utpv",
+        "name": "Dagger",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt, thr</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "0069w6d000bukbpq",
+        "name": "Detect Magic",
+        "description": "<p>For the duration, you sense the presence of magical effects within 30 feet of yourself. If you sense such effects, you can take the Magic action to see a faint aura around any visible creature or object in the area that bears the magic, and if an effect was created by a spell, you learn the spell's school of magic.</p><p>The spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00pgcjbz008amgzd",
+        "name": "Detect Thoughts",
+        "description": "<p>You activate one of the effects below. Until the spell ends, you can activate either effect as a Magic action on your later turns.</p><p><strong>Sense Thoughts.</strong> You sense the presence of thoughts within 30 feet of yourself that belong to creatures that know languages or are telepathic. You don't read the thoughts, but you know that a thinking creature is present.</p><p>The spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.</p><p><strong>Read Thoughts.</strong> Target one creature you can see within 30 feet of yourself or one creature within 30 feet of yourself that you detected with the Sense Thoughts option. You learn what is most on the target's mind right now. If the target doesn't know any languages and isn't telepathic, you learn nothing.</p><p>As a Magic action on your next turn, you can try to probe deeper into the target's mind. If you probe deeper, the target makes a Wisdom saving throw. On a failed save, you discern the target's reasoning, emotions, and something that looms large in its mind (such as a worry, love, or hate). On a successful save, the spell ends. Either way, the target knows that you are probing into its mind, and until you shift your attention away from the target's mind, the target can take an action on its turn to make an  check against your spell save DC, ending the spell on a success.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00tm0neg01t5x3d6",
+        "name": "Devious Strikes",
+        "description": "<p>You've practiced new ways to use your Sneak Attack deviously. The following effects are now among your Cunning Strike options.</p><p><strong>Daze (Cost: 2d6).</strong> The target must succeed on a Constitution saving throw, or on its next turn, it can do only one of the following: move or take an action or a Bonus Action.</p><p><strong>Knock Out (Cost: 6d6).</strong> The target must succeed on a Constitution saving throw, or it has the &amp;Reference[Unconscious] condition for 1 minute or until it takes any damage. The Unconscious target repeats the save at the end of each of its turns, ending the effect on itself on a success.</p><p><strong>Obscure (Cost: 3d6).</strong> The target must succeed on a Dexterity saving throw, or it has the &amp;Reference[Blinded] condition until the end of its next turn.</p><section class=\"secret\" id=\"secret-1jUuw8B9GvVx5ctH\"><p><strong>Foundry Note</strong></p><p>After using Cunning Strike effects use the Cunning Sneak Attack activity. It will prompt you to select how many dice you expended on effects and deduct them from your Sneak Attack roll automatically.</p><p>You can control the damage type in the damage roll dialog box.</p><p>The <strong>Daze</strong> activity includes an Active Effect for tracking the dazed target but it does not automate the effect.</p><p>The <strong>Knock Out</strong> activity includes an Active Effect which applies the Unconscious condition.</p><p>The <strong>Obscure</strong> activity includes an Active Effect which applies the Blinded condition.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01rswchh018fweuz",
+        "name": "Dimension Door",
+        "description": "<p>You teleport to a location within range. You arrive at exactly the spot desired. It can be a place you can see, one you can visualize, or one you can describe by stating distance and direction, such as \"200 feet straight downward\" or \"300 feet upward to the northwest at a 45-degree angle.\"</p><p>You can also teleport one willing creature. The creature must be within 5 feet of you when you teleport, and it teleports to a space within 5 feet of your destination space.</p><p>If you, the other creature, or both would arrive in a space occupied by a creature or completely filled by one or more objects, you and any creature traveling with you each take 4d6 Force damage, and the teleportation fails.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>500 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: force</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00i6or3601qwvvec",
+        "name": "Disguise Self",
+        "description": "<p>You make yourself—including your clothing, armor, weapons, and other belongings on your person—look different until the spell ends. You can seem 1 foot shorter or taller and can appear heavier or lighter. You must adopt a form that has the same basic arrangement of limbs as you have. Otherwise, the extent of the illusion is up to you.</p><p>The changes wrought by this spell fail to hold up to physical inspection. For example, if you use this spell to add a hat to your outfit, objects pass through the hat, and anyone who touches it would feel nothing.</p><p>To discern that you are disguised, a creature must take the Study action to inspect your appearance and succeed on an  check against your spell save DC.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01dd9xqc0035ft46",
+        "name": "Dwarven Resilience",
+        "description": "<p>You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will automatically be granted Resistance to Poison damage but not Advantage on saving throws to avoid/end the Poisoned condition.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00kawp4401vpr1c6",
+        "name": "Dwarven Toughness",
+        "description": "<p>Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level.</p><section class=\"secret\" id=\"secret-FK9DFLudP5EzEss9\"><p><strong>Foundry Note</strong></p><p>The Hit Point maximum increase is handled automatically each level.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01crubpf01hbdnk1",
+        "name": "Enlarge/Reduce",
+        "description": "<p>For the duration, the spell enlarges or reduces a creature or an object you can see within range (see the chosen effect below). A targeted object must be neither worn nor carried. If the target is an unwilling creature, it can make a Constitution saving throw. On a successful save, the spell has no effect.</p><p>Everything that a targeted creature is wearing and carrying changes size with it. Any item it drops returns to normal size at once. A thrown weapon or piece of ammunition returns to normal size immediately after it hits or misses a target.</p><p><strong>Enlarge.</strong> The target's size increases by one category—from Medium to Large, for example. The target also has Advantage on Strength checks and Strength saving throws. The target's attacks with its enlarged weapons or Unarmed Strikes deal an extra 1d4 damage on a hit.</p><p><strong>Reduce.</strong> The target's size decreases by one category—from Medium to Small, for example. The target also has Disadvantage on Strength checks and Strength saving throws. The target's attacks with its reduced weapons or Unarmed Strikes deal 1d4 less damage on a hit (this can't reduce the damage below 1).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00lebrry008vxziw",
+        "name": "Evasion",
+        "description": "<p>You can nimbly dodge out of the way of certain dangers. When you're subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail. You can't use this feature if you have the Incapacitated condition.</p><section class=\"secret\" id=\"secret-mJSoikZHwVq6UUDf\"><p><strong>Foundry Note</strong></p><p>With your token selected you can either right click on the damage roll's chat card and select <span class=\"reference\"><em class=\"fas fa-user-shield\"> </em>Apply Half Damage</span> or click the \"1/2\" button and then the <span class=\"reference\"><em class=\"fa-solid fa-reply-all\"> </em>Apply</span> button.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00wvonz400naengu",
+        "name": "Expertise",
+        "description": "<p>You gain Expertise in two of your skill proficiencies of your choice. Sleight of Hand and Stealth are recommended if you have proficiency in them.</p><p>At Rogue level 6, you gain Expertise in two more of your skill proficiencies of your choice.</p><section id=\"secret-d8cc1fheUe7P6H44\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted for your expertise choices as you level up.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pe42n900oujjff",
+        "name": "Fast Hands",
+        "description": "<p>As a Bonus Action, you can do one of the following.</p><p><strong>Sleight of Hand.</strong> Make a Dexterity (Sleight of Hand) check to pick a lock or disarm a trap with Thieves' Tools or to pick a pocket.</p><p><strong>Use an Object.</strong> Take the Utilize action, or take the Magic action to use a magic item that requires that action.</p><section id=\"secret-jnQLm5F5Pq3fBPRp\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>The <strong>Sleight of Hand</strong> and <strong>Thieves' Tools</strong> activities include the relevant checks.</p><p>The <strong>Use an Object</strong> activity can be used for tracking Bonus Action use.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00y66f4l00c78dy7",
+        "name": "Find Familiar",
+        "description": "<p>You gain the service of a familiar, a spirit that takes an animal form you choose: <strong>Bat</strong>, <strong>Cat</strong>, <strong>Frog</strong>, <strong>Hawk</strong>, <strong>Lizard</strong>, <strong>Octopus</strong>, <strong>Owl</strong>, <strong>Rat</strong>, <strong>Raven</strong>, <strong>Spider</strong>, <strong>Weasel</strong>, or another Beast that has a Challenge Rating of 0. Appearing in an unoccupied space within range, the familiar has the statistics of the chosen form (see appendix B), though it is a Celestial, Fey, or Fiend (your choice) instead of a Beast. Your familiar acts independently of you, but it obeys your commands.</p><p><strong>Telepathic Connection.</strong> While your familiar is within 100 feet of you, you can communicate with it telepathically. Additionally, as a Bonus Action, you can see through the familiar's eyes and hear what it hears until the start of your next turn, gaining the benefits of any special senses it has.</p><p>Finally, when you cast a spell with a range of touch, your familiar can deliver the touch. Your familiar must be within 100 feet of you, and it must take a Reaction to deliver the touch when you cast the spell.</p><p><strong>Combat.</strong> The familiar is an ally to you and your allies. It rolls its own Initiative and acts on its own turn. A familiar can't attack, but it can take other actions as normal.</p><p><strong>Disappearance of the Familiar.</strong> When the familiar drops to 0 Hit Points, it disappears. It reappears after you cast this spell again. As a Magic action, you can temporarily dismiss the familiar to a pocket dimension. Alternatively, you can dismiss it forever. As a Magic action while it is temporarily dismissed, you can cause it to reappear in an unoccupied space within 30 feet of you. Whenever the familiar drops to 0 Hit Points or disappears into the pocket dimension, it leaves behind in its space anything it was wearing or carrying.</p><p><strong>One Familiar Only.</strong> You can't have more than one familiar at a time. If you cast this spell while you have a familiar, you instead cause it to adopt a new eligible form.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>hour</td></tr><tr><th>Portee</th><td>10 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00qd460j003asz9l",
+        "name": "Fireball",
+        "description": "<p>A bright streak flashes from you to a point you choose within range and then blossoms with a low roar into a fiery explosion. Each creature in a 20-foot-radius Sphere centered on that point makes a Dexterity saving throw, taking 8d6 Fire damage on a failed save or half as much damage on a successful one.</p><p>Flammable objects in the area that aren't being worn or carried start burning.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The damage increases by 1d6 for each spell slot level above 3.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00gxblyf01v7ontd",
+        "name": "Fly",
+        "description": "<p>You touch a willing creature. For the duration, the target gains a Fly Speed of 60 feet and can hover. When the spell ends, the target falls if it is still aloft unless it can stop the fall.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 3.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00m7jr8300lrhyzt",
+        "name": "Fog Cloud",
+        "description": "<p>You create a 20-foot-radius Sphere of fog centered on a point within range. The Sphere is &amp;Reference[heavilyobscured]. It lasts for the duration or until a strong wind (such as one created by <em>Gust of Wind</em>) disperses it.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The fog's radius increases by 20 feet for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01yk7z7f00u28qt5",
+        "name": "Freedom of Movement",
+        "description": "<p>You touch a willing creature. For the duration, the target's movement is unaffected by &amp;Reference[DifficultTerrain], and spells and other magical effects can neither reduce the target's Speed nor cause the target to have the &amp;Reference[Paralyzed apply=false] or &amp;Reference[Restrained apply=false] conditions. The target also has a Swim Speed equal to its Speed.</p><p>In addition, the target can spend 5 feet of movement to automatically escape from nonmagical restraints, such as manacles or a creature imposing the &amp;Reference[Grappled apply=false] condition on it.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 4.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01jz68590079uosj",
+        "name": "Gaseous Form",
+        "description": "<p>A willing creature you touch shape-shifts, along with everything it's wearing and carrying, into a misty cloud for the duration. The spell ends on the target if it drops to 0 Hit Points or if it takes a Magic action to end the spell on itself.</p><p>While in this form, the target's only method of movement is a Fly Speed of 10 feet, and it can hover. The target can enter and occupy the space of another creature. The target has Resistance to Bludgeoning, Piercing, and Slashing damage; it has Immunity to the &amp;Reference[prone apply=false] condition; and it has Advantage on Strength, Dexterity, and Constitution saving throws. The target can pass through narrow openings, but it treats liquids as though they were solid surfaces.</p><p>The target can't talk or manipulate objects, and any objects it was carrying or holding can't be dropped, used, or otherwise interacted with. Finally, the target can't attack or cast spells.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 3.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ge441100urzlnr",
+        "name": "Goodberry",
+        "description": "<p>Ten berries appear in your hand and are infused with magic for the duration. A creature can take a Bonus Action to eat one berry. Eating a berry restores 1 Hit Point, and the berry provides enough nourishment to sustain a creature for one day.</p><p>Uneaten berries disappear when the spell ends.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>24 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "017p3ibm01loogm8",
+        "name": "Grease",
+        "description": "<p>Nonflammable grease covers the ground in a 10-foot square centered on a point within range and turns it into &amp;Reference[difficultterrain] for the duration.</p><p>When the grease appears, each creature standing in its area must succeed on a Dexterity saving throw or have the &amp;Reference[prone] condition. A creature that enters the area or ends its turn there must also succeed on that save or fall Prone.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00s8yutd01es7q5b",
+        "name": "Heroism",
+        "description": "<p>A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to the Frightened condition and gains Temporary Hit Points equal to your spellcasting ability modifier at the start of each of its turns.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01up9b2f00w4ergp",
+        "name": "Improved Cunning Strike",
+        "description": "<p>You can use up to two Cunning Strike effects when you deal Sneak Attack damage, paying the die cost for each effect.</p><section class=\"secret\" id=\"secret-8yelsP7k8fXkEA5W\"><p><strong>Foundry Note</strong></p><p>After using Cunning Strike effects use the Cunning Sneak Attack activity. It will prompt you to select how many dice you expended on effects and deduct them from your Sneak Attack roll automatically.</p><p>You can control the damage type in the damage roll dialog box.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01orud2i00llylyc",
+        "name": "Jump",
+        "description": "<p>You touch a willing creature. Once on each of its turns until the spell ends, that creature can jump up to 30 feet by spending 10 feet of movement.</p><p><strong>Using a Higher-Level Spell Slot.</strong>You can target one additional creature for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>bonus</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "011v70c401tlfy1q",
+        "name": "Locate Object",
+        "description": "<p>Describe or name an object that is familiar to you. You sense the direction to the object's location if that object is within 1,000 feet of you. If the object is in motion, you know the direction of its movement.</p><p>The spell can locate a specific object known to you if you have seen it up close—within 30 feet—at least once. Alternatively, the spell can locate the nearest object of a particular kind, such as a certain kind of apparel, jewelry, furniture, tool, or weapon.</p><p>This spell can't locate an object if any thickness of lead blocks a direct path between you and the object.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00sh5tsg01v5kcne",
+        "name": "Longstrider",
+        "description": "<p>You touch a creature. The target's Speed increases by 10 feet until the spell ends.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>trs</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "015vyyn700l0wz89",
+        "name": "Mage Armor",
+        "description": "<p>You touch a willing creature who isn't wearing armor. Until the spell ends, the target's base AC becomes 13 plus its Dexterity modifier. The spell ends early if the target dons armor.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>8 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01cny7u8018zozn2",
+        "name": "Magic Missile",
+        "description": "<p>You create three glowing darts of magical force. Each dart strikes a creature of your choice that you can see within range. A dart deals 1d4 + 1 Force damage to its target. The darts all strike simultaneously, and you can direct them to hit one creature or several.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The spell creates one more dart for each spell slot level above 1.</p><p>Level  darts</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: force</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01xon2rb00qrjqqx",
+        "name": "Magic Missile",
+        "description": "<p>You create three glowing darts of magical force. Each dart strikes a creature of your choice that you can see within range. A dart deals 1d4 + 1 Force damage to its target. The darts all strike simultaneously, and you can direct them to hit one creature or several.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The spell creates one more dart for each spell slot level above 1.</p><p>Level  darts</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: force</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01p6yez2003qfeho",
+        "name": "Mirror Image",
+        "description": "<p>Three illusory duplicates of yourself appear in your space. Until the spell ends, the duplicates move with you and mimic your actions, shifting position so it's impossible to track which image is real.</p><p>Each time a creature hits you with an attack roll during the spell's duration, roll a d6 for each of your remaining duplicates. If any of the d6s rolls a 3 or higher, one of the duplicates is hit instead of you, and the duplicate is destroyed. The duplicates otherwise ignore all other damage and effects. The spell ends when all three duplicates are destroyed.</p><p>A creature is unaffected by this spell if it has the &amp;Reference[blinded apply=false] condition, &amp;Reference[blindsight], or &amp;Reference[truesight].</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0135070p005ktqdb",
+        "name": "Prayer of Healing",
+        "description": "<p>Up to five creatures of your choice who remain within range for the spell's entire casting gain the benefits of a &amp;Reference[shortrest] and also regain 2d8 Hit Points. A creature can't be affected by this spell again until that creature finishes a Long Rest.</p><p><strong>Using a Higher-Level Spell Slot. </strong>The healing increases by 1d8 for each spell slot level above 2.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>minute</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Proprietes</th><td>vocal</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01r8dlpm00wjs2xw",
+        "name": "Private Sanctum",
+        "description": "<div><p>You make an area within range magically secure. The area is a Cube that can be as small as 5 feet to as large as 100 feet on each side. The spell lasts for the duration.</p><p>When you cast the spell, you decide what sort of security the spell provides, choosing any of the following properties:</p><ul><li>Sound can't pass through the barrier at the edge of the warded area.</li><li>The barrier of the warded area appears dark and foggy, preventing vision (including &amp;Reference[Darkvision]) through it.</li><li>Sensors created by Divination spells can't appear inside the protected area or pass through the barrier at its perimeter.</li><li>Creatures in the area can't be targeted by Divination spells.</li><li>Nothing can teleport into or out of the warded area.</li><li>Planar travel is blocked within the warded area.</li></ul><p>Casting this spell on the same spot every day for 365 days makes the spell last until dispelled.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can increase the size of the Cube by 100 feet for each spell slot level above 4.</p></div>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>minute</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>24 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ougkc300n2hehd",
+        "name": "Protection from Evil and Good",
+        "description": "<div><p>Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead. The protection grants several benefits. Creatures of those types have Disadvantage on attack rolls against the target. The target also can't be possessed by or gain the &amp;Reference[Charmed apply=false] or &amp;Reference[Frightened apply=false] conditions from them. If the target is already possessed, Charmed, or Frightened by such a creature, the target has Advantage on any new saving throw against the relevant effect.</p></div>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "013tagy601cepdos",
+        "name": "Reliable Talent",
+        "description": "<p>Whenever you make an ability check that uses one of your skill or tool proficiencies, you can treat a d20 roll of 9 or lower as a 10.</p><section class=\"secret\" id=\"secret-FOATC0HOce35kD20\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which automates the minimum roll of 10 on your skill and tool proficiencies.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00cue0j900ga1l7v",
+        "name": "Resilient Sphere",
+        "description": "<p>A shimmering sphere encloses a Large or smaller creature or object within range. An unwilling creature must succeed on a Dexterity saving throw or be enclosed for the duration.</p><p>Nothing—not physical objects, energy, or other spell effects—can pass through the barrier, in or out, though a creature in the sphere can breathe there. The sphere is immune to all damage, and a creature or object inside can't be damaged by attacks or effects originating from outside, nor can a creature inside the sphere damage anything outside it.</p><p>The sphere is weightless and just large enough to contain the creature or object inside. An enclosed creature can take an action to push against the sphere's walls and thus roll the sphere at up to half the creature's Speed. Similarly, the globe can be picked up and moved by other creatures.</p><p>A <em>Disintegrate</em> spell targeting the globe destroys it without harming anything inside.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01d8spz101aap1fz",
+        "name": "Revivify",
+        "description": "<p>You touch a creature that has died within the last minute. That creature revives with 1 Hit Point. This spell can't revive a creature that has died of old age, nor does it restore any missing body parts.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>nec</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>Activite: healing</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00jzctq101jjapw3",
+        "name": "Second-Story Work",
+        "description": "<p>You've trained to get into especially hard-to-reach places, granting you these benefits.</p><p><strong>Climber.</strong> You gain a Climb Speed equal to your Speed.</p><p><strong>Jumper.</strong> You can determine your &amp;Reference[Jumping]{jump} distance using your Dexterity rather than your Strength.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00dxwib801e15m6u",
+        "name": "See Invisibility",
+        "description": "<p>For the duration, you see creatures and objects that have the &amp;Reference[invisible apply=false] condition as if they were visible, and you can see into the Ethereal Plane. Creatures and objects there appear ghostly.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0108jw4u012s5xpk",
+        "name": "Shield",
+        "description": "<p>An imperceptible barrier of magical force protects you. Until the start of your next turn, you have a +5 bonus to AC, including against the triggering attack, and you take no damage from <em>Magic Missile</em>.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>reaction</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 round</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "009prziz01jo8ei1",
+        "name": "Shortbow",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>80 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>amm, two</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01d45gt600xlhd84",
+        "name": "Shortsword",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "005rlp5z01al2qbh",
+        "name": "Skilled",
+        "description": "<p>You gain proficiency in any combination of three skills or tools of your choice.</p><p><strong>Repeatable.</strong> You can take this feat more than once.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0002ombj01w5zmed",
+        "name": "Slippery Mind",
+        "description": "<p>Your cunning mind is exceptionally difficult to control. You gain proficiency in Wisdom and Charisma saving throws.</p><section id=\"secret-57oM7wI8FDY1iw4F\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>These proficiencies are granted automatically as you level up.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00la6v1501npv9br",
+        "name": "Sneak Attack",
+        "description": "<p>You know how to strike subtly and exploit a foe's distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack roll if you have Advantage on the roll and the attack uses a Finesse or a Ranged weapon. The extra damage's type is the same as the weapon's type.</p><p>You don't need Advantage on the attack roll if at least one of your allies is within 5 feet of the target, the ally doesn't have the Incapacitated condition, and you don't have Disadvantage on the attack roll.</p><p>The extra damage increases as you gain Rogue levels, as shown in the Sneak Attack column of the Rogue Features table.</p><p><strong>Current Sneak Attack Damage:</strong> </p><section class=\"secret\" id=\"secret-ulLpai4CguAExpmN\"><p><strong>Foundry Note</strong></p><p>Your sneak attack damage will automatically scale as you level up. You can select the damage type in the damage roll's dialog box.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: acid/bludgeoning/cold/fire/force/lightning/necrotic/piercing/poison/psychic/radiant/slashing/thunder</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00b6x2oz01rbasgh",
+        "name": "Steady Aim",
+        "description": "<p>As a Bonus Action, you give yourself Advantage on your next attack roll on the current turn. You can use this feature only if you haven't moved during this turn, and after you use it, your Speed is 0 until the end of the current turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01eq1mg300fysfzp",
+        "name": "Stonecunning",
+        "description": "<p>As a Bonus Action, you gain &amp;Reference[Tremorsense] with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked. You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p><section class=\"secret\" id=\"secret-7BtT80083mC3Eavg\"><p><strong>Foundry Note</strong></p><p>This feature includes the limited uses and an Active Effect that grants you the 60 feet of Tremorsense. It does not automatically update your Token's vision settings.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "012cn48s01025lue",
+        "name": "Suggestion",
+        "description": "<p>You suggest a course of activity—described in no more than 25 words—to one creature you can see within range that can hear and understand you. The suggestion must sound achievable and not involve anything that would obviously deal damage to the target or its allies. For example, you could say, \"Fetch the key to the cult's treasure vault, and give the key to me.\" Or you could say, \"Stop fighting, leave this library peacefully, and don't return.\"</p><p>The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration or until you or your allies deal damage to the target. The Charmed target pursues the suggestion to the best of its ability. The suggested activity can continue for the entire duration, but if the suggested activity can be completed in a shorter time, the spell ends for the target upon completing it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>8 hour</td></tr><tr><th>Proprietes</th><td>vocal, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00drrtxq01mt4fgs",
+        "name": "Supreme Sneak",
+        "description": "<p>You gain the following Cunning Strike option.</p><p><strong>Stealth Attack (Cost: 1d6).</strong> If you have the &amp;Reference[Hide] action's Invisible condition, this attack doesn't end that condition on you if you end the turn behind &amp;Reference[Three-Quarters Cover] or &amp;Reference[Total Cover].</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ltq9we01h1lufk",
+        "name": "Thief's Reflexes",
+        "description": "<p>You are adept at laying ambushes and quickly escaping danger. You can take two turns during the first round of any combat. You take your first turn at your normal Initiative and your second turn at your Initiative minus 10.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01cfldgx00gc58bn",
+        "name": "Thieves' Cant",
+        "description": "<p>You picked up various languages in the communities where you plied your roguish talents. You know Thieves' Cant and one other language of your choice, which you choose from the language tables in Character Creation.</p><section class=\"secret\" id=\"secret-xG1Y223QZRsrOTCZ\"><p><strong>Foundry Note</strong></p><p>Thieves' Cant will be added to your sheet automatically and you will be prompted to choose the additional language.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00wd1ohj015xtqml",
+        "name": "Tiny Hut",
+        "description": "<p>A 10-foot Emanation springs into existence around you and remains stationary for the duration. The spell fails when you cast it if the Emanation isn't big enough to fully encapsulate all creatures in its area.</p><p>Creatures and objects within the Emanation when you cast the spell can move through it freely. All other creatures and objects are barred from passing through it. Spells of level 3 or lower can't be cast through it, and the effects of such spells can't extend into it.</p><p>The atmosphere inside the Emanation is comfortable and dry, regardless of the weather outside. Until the spell ends, you can command the interior to have &amp;Reference[dimlight] or &amp;Reference[darkness] (no action required). The Emanation is opaque from the outside and of any color you choose, but it's transparent from the inside.</p><p>The spell ends early if you leave the Emanation or if you cast it again.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>minute</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>8 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "013hadw7013t8eo9",
+        "name": "Uncanny Dodge",
+        "description": "<p>When an attacker that you can see hits you with an attack roll, you can take a Reaction to halve the attack's damage against you (round down).</p><section class=\"secret\" id=\"secret-fLqTNntX7T0swRsu\"><p><strong>Foundry Note</strong></p><p>With your token selected you can either right click on the damage roll's chat card and select <span class=\"reference\"><em class=\"fas fa-user-shield\"> </em>Apply Half Damage</span> or click the \"1/2\" button and then the <span class=\"reference\"><em class=\"fa-solid fa-reply-all\"> </em>Apply</span> button.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01sa3gx201utrkfs",
+        "name": "Unseen Servant",
+        "description": "<p>This spell creates an Invisible, mindless, shapeless, Medium force that performs simple tasks at your command until the spell ends. The servant springs into existence in an unoccupied space on the ground within range. It has AC 10, 1 Hit Point, and a Strength of 2, and it can't attack. If it drops to 0 Hit Points, the spell ends.</p><p>Once on each of your turns as a Bonus Action, you can mentally command the servant to move up to 15 feet and interact with an object. The servant can perform simple tasks that a human could do, such as fetching things, cleaning, mending, folding clothes, lighting fires, serving food, and pouring drinks. Once you give the command, the servant performs the task to the best of its ability until it completes the task, then waits for your next command.</p><p>If you command the servant to perform a task that would move it more than 60 feet away from you, the spell ends.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, ritual</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "006lq2wh00qwg68f",
+        "name": "Use Magic Device",
+        "description": "<p>You've learned how to maximize use of magic items, granting you the following benefits.</p><p><strong>Attunement.</strong> You can attune to up to four magic items at once.</p><p><strong>Charges.</strong> Whenever you use a magic item property that expends charges, roll 1d6. On a roll of 6, you use the property without expending the charges.</p><p><strong>Scrolls.</strong> You can use any <em>Spell Scroll,</em> using Intelligence as your spellcasting ability for the spell. If the spell is a cantrip or a level 1 spell, you can cast it reliably. If the scroll contains a higher-level spell, you must first succeed on an  check (DC 10 plus the spell's level). On a successful check, you cast the spell from the scroll. On a failed check, the scroll disintegrates.</p><section class=\"secret\" id=\"secret-2tHTpsolDU6Nggvo\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect that automatically increases your attunement maximum.</p><p>When using an item property that expends charges roll the d6 and uncheck the consumption box to use it for free.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01mnk89401x893n2",
+        "name": "Wall of Force",
+        "description": "<p>An Invisible wall of force springs into existence at a point you choose within range. The wall appears in any orientation you choose, as a horizontal or vertical barrier or at an angle. It can be free floating or resting on a solid surface. You can form it into a hemispherical dome or a globe with a radius of up to 10 feet, or you can shape a flat surface made up of ten 10-foot-by-10-foot panels. Each panel must be contiguous with another panel. In any form, the wall is 1/4 inch thick and lasts for the duration. If the wall cuts through a creature's space when it appears, the creature is pushed to one side of the wall (you choose which side).</p><p>Nothing can physically pass through the wall. It is immune to all damage and can't be dispelled by <em>Dispel Magic.</em> A <em>Disintegrate</em> spell destroys the wall instantly, however. The wall also extends into the Ethereal Plane and blocks ethereal travel through the wall.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>5</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>10 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01akohq001076mpm",
+        "name": "Weapon Mastery",
+        "description": "<p>Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Daggers and Shortbows.</p><p>Whenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Scimitars and Shortswords.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01smr1rj01mrlgul",
+        "name": "Web",
+        "description": "<p>You conjure a mass of sticky webbing at a point within range. The webs fill a 20-foot Cube there for the duration. The webs are &amp;Reference[difficultterrain], and the area within them is &amp;Reference[lightlyobscured].</p><p>If the webs aren't anchored between two solid masses (such as walls or trees) or layered across a floor, wall, or ceiling, the web collapses on itself, and the spell ends at the start of your next turn. Webs layered over a flat surface have a depth of 5 feet.</p><p>The first time a creature enters the webs on a turn or starts its turn there, it must succeed on a Dexterity saving throw or have the &amp;Reference[restrained] condition while in the webs or until it breaks free.</p><p>A creature Restrained by the webs can take an action to make a  check against your spell save DC. If it succeeds, it is no longer Restrained.</p><p>The webs are flammable. Any 5-foot Cube of webs exposed to fire burns away in 1 round, dealing  damage to any creature that starts its turn in the fire.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01ymvt1900tzfvrf"
+}

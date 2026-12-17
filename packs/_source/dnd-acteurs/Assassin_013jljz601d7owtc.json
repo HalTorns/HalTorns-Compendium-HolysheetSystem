@@ -1,0 +1,211 @@
+{
+  "name": "Assassin",
+  "type": "npc",
+  "_id": "013jljz601d7owtc",
+  "img": "systems/dnd5e/tokens/humanoid/Assassin.webp",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmAssassin000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Assassin",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Assassin/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>8</td></tr><tr><th>PV</th><td>97</td></tr><tr><th>Caracteristiques</th><td>Force: 11, Dexterite: 18, Constitution: 14, Intelligence: 16, Sagesse: 11, Charisme: 10</td></tr><tr><th>Competences</th><td>Acrobaties: 1, Perception: 2, Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Cunning Action</strong> (feat): The monster takes the &amp;amp;Reference[Dash apply=false], the &amp;amp;Reference[Disengage apply=false], or &amp;amp;Reference[Hide apply=false] action. Donnees DnD converties Type DnD feat</li><li><strong>Evasion</strong> (feat): If the monster is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the monster instead takes no damage if it succeeds on the save and only half damage if it fails. It can&#39;t use this trait if it has the Incapacitated condition. Donnees DnD converties Type D</li><li><strong>Light Crossbow</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 80 ft Degats : poison Poids 5 lb Proprietes amm, lod, two, gear</li><li><strong>Multiattack</strong> (feat): The monster makes three attacks, using  or  in any combination. Donnees DnD converties Type DnD feat</li><li><strong>Shortsword</strong> (weapon):  , and the target has the &amp;amp;Reference[Poisoned apply=false] condition until the start of the assassin&#39;s next turn. Donnees DnD converties Type DnD weapon Portee null ft Degats : poison Poids 2 lb Proprietes fin, lgt, gear</li><li><strong>Studded Leather Armor</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 13 lb Proprietes gear</li></ul>",
+    "history": "",
+    "level": 8,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 32,
+        "max": 32
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 33,
+      "dexterite": 54,
+      "endurance": 42,
+      "intelligence": 48,
+      "charisme": 30
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 80,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 60,
+      "psychologie": 30,
+      "reflexes": 65,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 45,
+      "combat-rapproche": 65,
+      "combat-distance": 65
+    },
+    "specialSkills": [
+      {
+        "id": "01b1x13k01go7nh6",
+        "name": "Cunning Action",
+        "description": "<p class=\"feature\">The monster takes the &amp;Reference[Dash apply=false], the &amp;Reference[Disengage apply=false], or &amp;Reference[Hide apply=false] action.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01omrn6300dm7lhp",
+        "name": "Evasion",
+        "description": "<p class=\"feature\">If the monster is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the monster instead takes no damage if it succeeds on the save and only half damage if it fails. It can't use this trait if it has the Incapacitated condition.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0117l3v101j9omsz",
+        "name": "Light Crossbow",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>80 ft</td></tr><tr><th>Degats</th><td>: poison</td></tr><tr><th>Poids</th><td>5 lb</td></tr><tr><th>Proprietes</th><td>amm, lod, two, gear</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes three attacks, using  or  in any combination.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00hzweqw004rfxlm",
+        "name": "Shortsword",
+        "description": "<p> , and the target has the &amp;Reference[Poisoned apply=false] condition until the start of the assassin's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: poison</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt, gear</td></tr></table>",
+        "value": 65
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!013jljz601d7owtc"
+}

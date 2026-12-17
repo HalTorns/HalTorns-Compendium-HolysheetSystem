@@ -1,0 +1,46 @@
+{
+  "name": "Water (Pint)",
+  "type": "equipment",
+  "_id": "01tibt4c0039hii6",
+  "img": "icons/magic/water/water-drop-swirl-blue.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "aWEY8Xh0wfn69Q1w",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p>If you don't drink sufficient water, you risk &amp;Reference[dehydration].</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Poids</th><td>1 lb</td></tr></table>",
+    "quantity": 4,
+    "price": "0 gp",
+    "prices": {
+      "gp": 0
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>aWEY8Xh0wfn69Q1w</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>water-pint</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01tibt4c0039hii6"
+}

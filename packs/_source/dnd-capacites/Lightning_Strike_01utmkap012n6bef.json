@@ -1,0 +1,44 @@
+{
+  "name": "Lightning Strike",
+  "type": "equipment",
+  "_id": "01utmkap012n6bef",
+  "img": "icons/magic/lightning/bolt-strike-blue-white.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 13600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmLightningStrik",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\"><em>Dexterity Saving Throw:</em> DC , one  the monster can see within  feet. <em>Failure:</em>  damage. <em>Success:</em>Half damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: lightning</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmLightningStrik</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>lightning-strike</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01utmkap012n6bef"
+}

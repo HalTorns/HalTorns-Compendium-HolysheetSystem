@@ -1,0 +1,266 @@
+{
+  "name": "Running Combat",
+  "_id": "01vts20p01maki63",
+  "img": null,
+  "folder": null,
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "content24",
+      "sourceLabel": "Rules",
+      "sourceId": "dmgRunningCombat",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Introduction",
+      "type": "text",
+      "_id": "sROdfuMVLjteRbir",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>This section builds on the combat rules in the <em>Player’s Handbook</em> and offers tips for keeping the game running smoothly when a fight breaks out.</p><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "sROdfuMVLjteRbir",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01vts20p01maki63.sROdfuMVLjteRbir"
+    },
+    {
+      "sort": 200000,
+      "name": "Rolling Initiative",
+      "type": "text",
+      "_id": "lj8TIvxtNvsoETJj",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Combat starts when—and only when—you say it does. Some characters have abilities that trigger on an Initiative roll; you, not the players, decide if and when Initiative is rolled. A high-level Barbarian can’t just punch their Paladin friend and roll Initiative to regain expended uses of Rage.</p><p>In any situation where a character’s actions initiate combat, you can give the acting character Advantage on their Initiative roll. For example, if a conversation with an NPC is cut short because the Sorcerer is convinced that NPC is a doppelganger and targets it with a <em>Chromatic Orb </em>spell, everyone rolls Initiative, and the Sorcerer does so with Advantage. If the doppelganger rolls well, it might still act before the Sorcerer’s spell goes off, reflecting the monster’s ability to anticipate the spell.</p><h2>Using Initiative Scores</h2><p>You can get to the action of combat more quickly by using Initiative scores instead of rolling. You might use Initiative scores just for characters, just for monsters, or for both.</p><p><em><strong>Initiative Scores for Characters.</strong></em> A character’s Initiative score is typically 10 plus all modifiers to the character’s Initiative roll (including their Dexterity modifier and any special modifiers). If you want your players to use Initiative scores, have them record those scores on their character sheets, and keep your own list of those scores.</p><p><em><strong>Initiative Scores for Monsters.</strong></em> A monster’s stat block in the <em>Monster Manual</em> includes its Initiative score after its Initiative bonus.</p><p><em><strong>Advantage and Disadvantage.</strong></em> If a creature has Advantage on Initiative rolls, increase its Initiative score by 5. If it has Disadvantage on those rolls, decrease that score by 5.</p><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "lj8TIvxtNvsoETJj",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01vts20p01maki63.lj8TIvxtNvsoETJj"
+    },
+    {
+      "sort": 300000,
+      "name": "Tracking Initiative",
+      "type": "text",
+      "_id": "a1W1UdaRwUndfdeS",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>The following sections describe different methods for keeping track of who goes when in combat.</p><h2>Hidden List</h2><p>You can track Initiative on a list your players can’t see using any of the following tools:</p><ul><li>Paper or a notebook behind the DM screen</li><li>A spreadsheet or document on a laptop or tablet</li><li>An app on your tablet or phone</li><li>Index cards for each character and each group of identical monsters, placed in Initiative order in a stack you cycle through</li></ul><p>A hidden list allows you to track combatants who haven’t been revealed yet, and you can use the list as a place to record the current Hit Points of monsters, as well as other useful notes.</p><p>If you use this approach, you tell the players when it’s their characters’ turn. When you call out the character whose turn is starting, consider also mentioning who’s next, prompting that character’s player to think ahead.</p><h2>Open List</h2><p>You can track Initiative on a list that is visible to the players using any of the following tools:</p><ul><li>A whiteboard on a wall or propped up nearby</li><li>A battle mat you use for miniatures</li><li>Folded index cards for each character and each group of identical monsters, placed like tents in Initiative order across the top of your DM screen</li><li>A virtual tabletop program you’re using or a group text chat</li><li>Magnets, clothespins, or an accessory designed to represent the Initiative order spatially</li></ul><p>An open list makes everyone aware of the order of play. Players know when their characters’ turns are coming up so they can plan their actions in advance. An open list also lets the players know when the monsters act in the fight, although you can hold off on adding monsters to the list until they take their first turns.</p><section class=\"fvtt advice\"><figure class=\"icon\"><img src=\"icons/vtt-512.png\"></figure><article><h3>The Combat Tracker</h3><p>The Combat Tracker is visible to your players and shows the initiative order so everyone can know when their turn is coming up.</p></article></section><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "a1W1UdaRwUndfdeS",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01vts20p01maki63.a1W1UdaRwUndfdeS"
+    },
+    {
+      "sort": 400000,
+      "name": "Tracking Monsters' Hit Points",
+      "type": "text",
+      "_id": "CeXh0qTXx51SiKq3",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>During a combat encounter, you or a player should track how much damage each monster takes. Most DMs track damage in secret so their players don’t know how many Hit Points a monster has remaining.</p><p>It helps to have a system to track damage for groups of monsters. If you aren’t using miniatures or other visual aids, one way to track your monsters is to assign them unique features. For example, imagine that you’re running an encounter with three ogres. You might attach descriptions such as “the ogre with a big scar” and “the ogre with the helmet” to help you and your players track which monster is which. Once Initiative is rolled, jot down each ogre’s Hit Points and add notes (and even a name, if you like) to differentiate each one:</p><ul><li><p><strong>Krag (ogre w/ scar):</strong> 68</p></li><li><p><strong>Thod (ogre w/ helm):</strong> 71</p></li><li><p><strong>Mur (ogre smeared w/ dirt):</strong> 59</p></li></ul><p>If you use miniatures to represent monsters, one way to differentiate them is to give each one a unique miniature. If you use identical miniatures to represent multiple monsters, you can tag the miniatures with small stickers of different colors or stickers with different letters or numbers on them.</p><p>For example, in a combat encounter with three ogres, you could use three identical ogre miniatures tagged with stickers marked A, B, and C, respectively. To track the ogres’ Hit Points, you can sort them by letter, then subtract damage from their Hit Points as they take it. Your records might look something like this after a few rounds of combat:</p><ul><li><p><strong>Ogre A:</strong> <span class=\"CharOverride-3\"><s>68</s></span><s> </s><span class=\"CharOverride-3\"><s>59</s></span><s> </s><span class=\"CharOverride-3\"><s>53</s></span><s> </s><span class=\"CharOverride-3\"><s>45</s></span><s> </s><span class=\"CharOverride-3\"><s>24</s></span><s> </s><span class=\"CharOverride-3\"><s>14</s></span><s> </s><span class=\"CharOverride-3\"><s>9</s></span> dead</p></li><li><p><strong>Ogre B:</strong> <span class=\"CharOverride-3\"><s>71</s></span><s> </s><span class=\"CharOverride-3\"><s>62</s></span><s> </s><span class=\"CharOverride-3\"><s>54</s></span> 33</p></li><li><p><strong>Ogre C:</strong> 59</p></li></ul><p>Some DMs prefer to track how much damage a monster has taken, adding to that number as characters deal damage (instead of subtracting from the monster’s Hit Points). Adding is generally easier than subtracting, and you can track damage on a visible list of Initiative (such as a whiteboard) without revealing to the players how many Hit Points the monsters have. The tracking might look like this:</p><p><strong>Ogre A:</strong> <span class=\"CharOverride-3\"><s>9</s></span><s> </s><span class=\"CharOverride-3\"><s>15</s></span><s> </s><span class=\"CharOverride-3\"><s>23</s></span><s> </s><span class=\"CharOverride-3\"><s>44</s></span><s> </s><span class=\"CharOverride-3\"><s>54</s></span><s> </s><span class=\"CharOverride-3\"><s>59</s></span> dead</p><p><strong>Ogre B:</strong> <span class=\"CharOverride-3\"><s>9</s></span><s> </s><span class=\"CharOverride-3\"><s>17</s></span> 38</p><p><strong>Ogre C:</strong></p><section class=\"fvtt advice\"><figure class=\"icon\"><img src=\"icons/vtt-512.png\"></figure><article><h3>Tracking Hit Points</h3><p>It's easy to track Hit Points in a VTT. When your monsters or a player deals damage you can apply that damage directly to their Token and the math will be handled for you automatically.</p></article></section><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "CeXh0qTXx51SiKq3",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01vts20p01maki63.CeXh0qTXx51SiKq3"
+    },
+    {
+      "sort": 500000,
+      "name": "Using and Tracking Conditions",
+      "type": "text",
+      "_id": "yL4YR3RUoMIqiCH7",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Many rules and features in the game apply conditions to creatures. You can also apply conditions on the fly when it makes sense to do so. For example, the &amp;Reference[Poisoned] condition can reflect a variety of impairments, from influenza to intoxication.</p><p>You can track monsters’ conditions wherever you track their Hit Points. Players should track any conditions affecting their characters. Character conditions can also be marked on index cards or a whiteboard.</p><section class=\"fvtt advice\"><figure class=\"icon\"><img src=\"icons/vtt-512.png\"></figure><article><h3>Track Conditions with Active Effects</h3><p>Actors can have their conditions tracked on their character sheet in the Effects (<span class=\"reference\"><em class=\"fas fa-bolt\"> </em></span>) tab. They can also be controlled in the Status Effects tray by right clicking on their Token. Any applied conditions or Active Effects will appear on your Token starting in the top-left.</p></article></section><p>You might also mark index cards or sticky notes with conditions and their effects or use tokens or some other tangible reminder. Then hand the cards, notes, or tokens to players when their characters have a condition. Putting a sticky note with a condition’s rules on a player’s character sheet can help that player remember the effects of the condition. You can also place tokens or colored plastic rings (the rings from soda bottle caps work well) on a creature’s miniature, helping everyone remember which creatures are affected by conditions.</p><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "yL4YR3RUoMIqiCH7",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01vts20p01maki63.yL4YR3RUoMIqiCH7"
+    }
+  ],
+  "_key": "!journal!01vts20p01maki63"
+}

@@ -1,0 +1,386 @@
+{
+  "name": "Reincarnated Species",
+  "_id": "013dd5x401pvuo5a",
+  "img": "icons/creatures/magical/spirit-undead-horned-blue.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "phbsplReincarnat",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "<p>Roll 1d10 and consult the table below to determine the body’s species, or the DM chooses another playable species.</p>",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/race.svg",
+      "_id": "DLKTRYgF1vpG4ons",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "DLKTRYgF1vpG4ons",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Aasimar",
+      "name": "",
+      "_key": "!tables.results!013dd5x401pvuo5a.DLKTRYgF1vpG4ons"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/race.svg",
+      "_id": "lCG2E5mLJL43oGk4",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "lCG2E5mLJL43oGk4",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Dragonborn",
+      "documentUuid": "Compendium.dnd5e.origins24.Item.phbspDragonborn0",
+      "description": "",
+      "_key": "!tables.results!013dd5x401pvuo5a.lCG2E5mLJL43oGk4"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/species/dwarf.webp",
+      "_id": "Ym4LPQm1DMZ3iUBH",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "Ym4LPQm1DMZ3iUBH",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Dwarf",
+      "documentUuid": "Compendium.dnd5e.origins24.Item.phbspDwarf000000",
+      "description": "",
+      "_key": "!tables.results!013dd5x401pvuo5a.Ym4LPQm1DMZ3iUBH"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/race.svg",
+      "_id": "8g4dm4vqB60zPWw5",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "8g4dm4vqB60zPWw5",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Elven Lineage",
+      "documentUuid": "Compendium.dnd5e.tables24.RollTable.phbElvenLineage0",
+      "description": "",
+      "_key": "!tables.results!013dd5x401pvuo5a.8g4dm4vqB60zPWw5"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/race.svg",
+      "_id": "ncs8GLvSuavCJAqf",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "ncs8GLvSuavCJAqf",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Gnomish Lineage",
+      "documentUuid": "Compendium.dnd5e.tables24.RollTable.phbGnomishLineag",
+      "description": "",
+      "_key": "!tables.results!013dd5x401pvuo5a.ncs8GLvSuavCJAqf"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/race.svg",
+      "_id": "9FtTDJCOwnD97SOu",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "9FtTDJCOwnD97SOu",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Goliath",
+      "documentUuid": "Compendium.dnd5e.origins24.Item.phbspGoliath0000",
+      "description": "",
+      "_key": "!tables.results!013dd5x401pvuo5a.9FtTDJCOwnD97SOu"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/species/halfling.webp",
+      "_id": "RI73kNpd5iAababR",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "RI73kNpd5iAababR",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Halfling",
+      "documentUuid": "Compendium.dnd5e.origins24.Item.phbspHalfling000",
+      "description": "",
+      "_key": "!tables.results!013dd5x401pvuo5a.RI73kNpd5iAababR"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/species/human.webp",
+      "_id": "6L3KbE75ugKNdbhg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "6L3KbE75ugKNdbhg",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Human",
+      "documentUuid": "Compendium.dnd5e.origins24.Item.phbspHuman000000",
+      "description": "",
+      "_key": "!tables.results!013dd5x401pvuo5a.6L3KbE75ugKNdbhg"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/race.svg",
+      "_id": "xNcsrma8ucsEEgz3",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "xNcsrma8ucsEEgz3",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Orc",
+      "documentUuid": "Compendium.dnd5e.origins24.Item.phbspOrc00000000",
+      "description": "",
+      "_key": "!tables.results!013dd5x401pvuo5a.xNcsrma8ucsEEgz3"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/race.svg",
+      "_id": "PkXN8vlW5cXx8vbB",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "PkXN8vlW5cXx8vbB",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Fiendish Legacy",
+      "documentUuid": "Compendium.dnd5e.tables24.RollTable.phbFiendishLegac",
+      "description": "",
+      "_key": "!tables.results!013dd5x401pvuo5a.PkXN8vlW5cXx8vbB"
+    }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!013dd5x401pvuo5a"
+}

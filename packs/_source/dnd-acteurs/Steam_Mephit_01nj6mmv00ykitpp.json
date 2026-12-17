@@ -1,0 +1,211 @@
+{
+  "name": "Steam Mephit",
+  "type": "npc",
+  "_id": "01nj6mmv00ykitpp",
+  "img": "systems/dnd5e/tokens/elemental/SteamMephit.webp",
+  "folder": "01ksnhz900ziu4xr",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "UthHOT7QfZfEIUue",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Steam Mephit",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Steam Mephit/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "elemental",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0.25</td></tr><tr><th>CA</th><td>10</td></tr><tr><th>PV</th><td>21</td></tr><tr><th>Mouvement</th><td>fly 30, walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 5, Dexterite: 11, Constitution: 10, Intelligence: 11, Sagesse: 10, Charisme: 12</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Blur</strong> (spell): Your body becomes blurred, shifting and wavering to all who can see you. For the duration, any creature has disadvantage on attack rolls against you. An attacker is immune to this effect if it doesn&#39;t rely on sight, as with blindsight, or can see through illusions, as with truesight. Donnees DnD converties Type DnD spell Niveau 2 Ecole ill Activation action </li><li><strong>Claws</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null Degats Activite: fire Poids 0 lb</li><li><strong>Death Burst</strong> (feat): When the mephit dies, it explodes in a cloud of steam. Each creature within 5 ft. of the mephit must succeed on a  saving throw or take  damage. Donnees DnD converties Type DnD feat Degats : fire</li><li><strong>Innate Spellcasting</strong> (feat): The mephit can innately cast blur, requiring no material components. Its innate spellcasting ability is Charisma. Donnees DnD converties Type DnD feat</li><li><strong>Steam Breath</strong> (feat): The mephit exhales a 15-foot cone of scalding steam. Each creature in that area must succeed on a  saving throw, taking  damage on a failed save, or half as much damage on a successful one. Donnees DnD converties Type DnD feat Degats : fire</li></ul>",
+    "history": "",
+    "level": 0,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 7,
+        "max": 7
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 15,
+      "dexterite": 33,
+      "endurance": 30,
+      "intelligence": 33,
+      "charisme": 36
+    },
+    "commonSkillValues": {
+      "courir-sauter": 15,
+      "discretion": 30,
+      "intimider": 35,
+      "mentir-convaincre": 35,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 30,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 30,
+      "combat-rapproche": 40,
+      "combat-distance": 40
+    },
+    "specialSkills": [
+      {
+        "id": "01nr9m5001lu4mnq",
+        "name": "Blur",
+        "description": "<p>Your body becomes blurred, shifting and wavering to all who can see you. For the duration, any creature has disadvantage on attack rolls against you. An attacker is immune to this effect if it doesn't rely on sight, as with blindsight, or can see through illusions, as with truesight.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00aklg7n01owxaa5",
+        "name": "Claws",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 40
+      },
+      {
+        "id": "01ufg5nc00eiflz6",
+        "name": "Death Burst",
+        "description": "<p>When the mephit dies, it explodes in a cloud of steam. Each creature within 5 ft. of the mephit must succeed on a  saving throw or take  damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: fire</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00nj0d4200ypjc5s",
+        "name": "Innate Spellcasting",
+        "description": "<p>The mephit can innately cast blur, requiring no material components. Its innate spellcasting ability is Charisma.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "000y2gvh0114uptv",
+        "name": "Steam Breath",
+        "description": "<p>The mephit exhales a 15-foot cone of scalding steam. Each creature in that area must succeed on a  saving throw, taking  damage on a failed save, or half as much damage on a successful one.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: fire</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Creatures marines",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01nj6mmv00ykitpp"
+}

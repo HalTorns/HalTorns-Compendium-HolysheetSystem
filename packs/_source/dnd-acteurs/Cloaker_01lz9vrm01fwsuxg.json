@@ -1,0 +1,223 @@
+{
+  "name": "Cloaker",
+  "type": "npc",
+  "_id": "01lz9vrm01fwsuxg",
+  "img": "systems/dnd5e/tokens/thumbs/aberration/Cloaker.webp",
+  "folder": "00e586gs00z2t9sq",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmCloaker0000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Cloaker",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Cloaker/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1.5,
+      "scaleY": 1.5,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "aberration",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>8</td></tr><tr><th>CA</th><td>14</td></tr><tr><th>PV</th><td>91</td></tr><tr><th>Caracteristiques</th><td>Force: 17, Dexterite: 15, Constitution: 12, Intelligence: 13, Sagesse: 14, Charisme: 7</td></tr><tr><th>Competences</th><td>Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Attach</strong> (weapon):   If the target is a Large or smaller creature, the monster attaches to it. While the monster is attached, the target has the &amp;amp;Reference[Blinded apply=false] condition, and the monster can&#39;t make Attach attacks against oth</li><li><strong>Light Sensitivity</strong> (feat): While in Bright Light, the monster has Disadvantage on attack rolls. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Mirror Image</strong> (spell): Three illusory duplicates of yourself appear in your space. Until the spell ends, the duplicates move with you and mimic your actions, shifting position so it&#39;s impossible to track which image is real. Each time a creature hits you with an attack roll during the spell&#39;s duration, roll a (@flags.dnd-players-handbook.mirrorImages)d6kh1cs&amp;gt;2#Duplicate de</li><li><strong>Moan</strong> (feat): Wisdom Saving Throw: DC  in a - Emanation originating from the monster. Failure: The target has the</li><li><strong>Multiattack</strong> (feat): The monster makes one  attack and two  attacks. Donnees DnD converties Type DnD feat</li><li><strong>Phantasms</strong> (feat): The monster casts the Mirror Image spell, requiring no spell components and using Wisdom as the spellcasting ability. The spell ends early if the monster starts or ends its turn in Bright Light. Donnees DnD converties Type DnD feat</li><li><strong>Tail</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li></ul>",
+    "history": "",
+    "level": 8,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 30,
+        "max": 30
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 51,
+      "dexterite": 45,
+      "endurance": 36,
+      "intelligence": 42,
+      "charisme": 21
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 55,
+      "intimider": 20,
+      "mentir-convaincre": 20,
+      "perception": 40,
+      "psychologie": 40,
+      "reflexes": 40,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 35,
+      "combat-rapproche": 60,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "00vtj35701ym83ex",
+        "name": "Attach",
+        "description": "<p>  If the target is a Large or smaller creature, the monster attaches to it. While the monster is attached, the target has the &amp;Reference[Blinded apply=false] condition, and the monster can't make Attach attacks against other targets. In addition, the monster halves the damage it takes (round down), and the target takes the same amount of damage.</p><p>The monster can detach itself by spending 5 feet of movement. The target or a creature within  feet of it can take an action to try to detach the monster, doing so by succeeding on a DC  Strength (Athletics) check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "0113c30600boh0ac",
+        "name": "Light Sensitivity",
+        "description": "<p class=\"feature\">While in Bright Light, the monster has Disadvantage on attack rolls.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01x7boha00n7vlzk",
+        "name": "Mirror Image",
+        "description": "<p>Three illusory duplicates of yourself appear in your space. Until the spell ends, the duplicates move with you and mimic your actions, shifting position so it's impossible to track which image is real.</p><p>Each time a creature hits you with an attack roll during the spell's duration, roll a d6 for each of your remaining duplicates. If any of the d6s rolls a 3 or higher, one of the duplicates is hit instead of you, and the duplicate is destroyed. The duplicates otherwise ignore all other damage and effects. The spell ends when all three duplicates are destroyed.</p><p>A creature is unaffected by this spell if it has the &amp;Reference[blinded apply=false] condition, &amp;Reference[blindsight], or &amp;Reference[truesight].</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>2</td></tr><tr><th>Ecole</th><td>ill</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>self</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "000l3xmh00kvrxqb",
+        "name": "Moan",
+        "description": "<p class=\"feature\"><em>Wisdom Saving Throw:</em> DC , each  in a - Emanation originating from the monster.</p><p><em>Failure:</em> The target has the &amp;Reference[Frightened apply=false] condition until the end of the monster's next turn.</p><p><em>Success:</em> The target is immune to this monster's Moan for the next 24 hours.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes one  attack and two  attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01016s1h00p7537v",
+        "name": "Phantasms",
+        "description": "<p class=\"feature\">The monster casts the <em>Mirror Image</em> spell, requiring no spell components and using Wisdom as the spellcasting ability. The spell ends early if the monster starts or ends its turn in Bright Light.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "018byfxg00ap5ws6",
+        "name": "Tail",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 60
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Aberrations",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01lz9vrm01fwsuxg"
+}

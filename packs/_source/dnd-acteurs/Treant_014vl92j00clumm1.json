@@ -1,0 +1,217 @@
+{
+  "name": "Treant",
+  "type": "npc",
+  "_id": "014vl92j00clumm1",
+  "img": "systems/dnd5e/tokens/thumbs/plant/Treant.webp",
+  "folder": "01dwur0p00b1nlxj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "NB6wUgVqeOQtsQKu",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Treant",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 3,
+    "height": 3,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Treant/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 3
+  },
+  "system": {
+    "archetype": "plant",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>9</td></tr><tr><th>CA</th><td>16</td></tr><tr><th>PV</th><td>138</td></tr><tr><th>Mouvement</th><td>walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 23, Dexterite: 8, Constitution: 21, Intelligence: 12, Sagesse: 16, Charisme: 12</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Animate Trees</strong> (feat): The treant magically animates one or two trees it can see within 60 feet of it. These trees have the same statistics as a treant, except they have Intelligence and Charisma scores of 1, they can&#39;t speak, and they have only the Slam action option. An animated tree acts as an ally of the treant. The tree remains animate for 1 day or until it dies; until the tr</li><li><strong>False Appearance</strong> (feat): While the treant remains motionless, it is indistinguishable from a normal tree. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The treant makes two slam attacks. Donnees DnD converties Type DnD feat</li><li><strong>Rock</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 60 ft Poids 0 lb</li><li><strong>Siege Monster</strong> (feat): The treant deals double damage to objects and structures. Donnees DnD converties Type DnD feat</li><li><strong>Slam</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null Poids 0 lb</li></ul>",
+    "history": "",
+    "level": 9,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 46,
+        "max": 46
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 69,
+      "dexterite": 24,
+      "endurance": 63,
+      "intelligence": 48,
+      "charisme": 36
+    },
+    "commonSkillValues": {
+      "courir-sauter": 60,
+      "discretion": 25,
+      "intimider": 35,
+      "mentir-convaincre": 35,
+      "perception": 45,
+      "psychologie": 45,
+      "reflexes": 25,
+      "soigner": 45,
+      "survie": 45,
+      "artisanat": 35,
+      "combat-rapproche": 80,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "01cex7im00hwa7ig",
+        "name": "Animate Trees",
+        "description": "<p>The treant magically animates one or two trees it can see within 60 feet of it. These trees have the same statistics as a treant, except they have Intelligence and Charisma scores of 1, they can't speak, and they have only the Slam action option.</p><p>An animated tree acts as an ally of the treant. The tree remains animate for 1 day or until it dies; until the treant dies or is more than 120 feet from the tree; or until the treant takes a bonus action to turn it back into an inanimate tree. The tree then takes root if possible.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00h0otl600vqteqc",
+        "name": "False Appearance",
+        "description": "<p>While the treant remains motionless, it is indistinguishable from a normal tree.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00vu7sql00a765pj",
+        "name": "Multiattack",
+        "description": "<p>The treant makes two slam attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01x12cf800qlrbti",
+        "name": "Rock",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 45
+      },
+      {
+        "id": "01obcirs010087f6",
+        "name": "Siege Monster",
+        "description": "<p>The treant deals double damage to objects and structures.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00zlljcg01o207ae",
+        "name": "Slam",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 80
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Plantes",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!014vl92j00clumm1"
+}

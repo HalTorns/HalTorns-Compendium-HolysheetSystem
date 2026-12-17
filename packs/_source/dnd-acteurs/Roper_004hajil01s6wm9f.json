@@ -1,0 +1,211 @@
+{
+  "name": "Roper",
+  "type": "npc",
+  "_id": "004hajil01s6wm9f",
+  "img": "systems/dnd5e/tokens/monstrosity/Roper.webp",
+  "folder": "00e586gs00z2t9sq",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmRoper000000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Roper",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Roper/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "aberration",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>5</td></tr><tr><th>CA</th><td>20</td></tr><tr><th>PV</th><td>93</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 8, Constitution: 17, Intelligence: 7, Sagesse: 16, Charisme: 6</td></tr><tr><th>Competences</th><td>Perception: 1, Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Multiattack</strong> (feat): The monster makes two  attacks, uses , and makes two  attacks. Donnees DnD converties Type DnD feat</li><li><strong>Reel</strong> (feat): The monster pulls each creature Grappled by it up to 30 feet straight toward it. Donnees DnD converties Type DnD feat</li><li><strong>Spider Climb</strong> (feat): The monster can climb difficult surfaces, including along ceilings, without needing to make an ability check. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Tentacle</strong> (weapon):  Hit: The target has the &amp;amp;Reference[Grappled apply=false] condition (escape DC ) from one of six tentacles, and the target has the &amp;amp;Reference[Poisoned apply=false] condition until the grapple ends. The tentacle can be damaged, freeing a creature it has Grappled when destroyed (AC 20, HP 10, Immunity </li></ul>",
+    "history": "",
+    "level": 5,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 31,
+        "max": 31
+      },
+      "armure": {
+        "value": 5
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 24,
+      "endurance": 51,
+      "intelligence": 48,
+      "charisme": 18
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 55,
+      "intimider": 20,
+      "mentir-convaincre": 20,
+      "perception": 60,
+      "psychologie": 45,
+      "reflexes": 25,
+      "soigner": 45,
+      "survie": 45,
+      "artisanat": 20,
+      "combat-rapproche": 65,
+      "combat-distance": 40
+    },
+    "specialSkills": [
+      {
+        "id": "00x4tnxk00fjrjfq",
+        "name": "Bite",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two  attacks, uses , and makes two  attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00rpjqnq0128smac",
+        "name": "Reel",
+        "description": "<p>The monster pulls each creature Grappled by it up to 30 feet straight toward it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "015412gk01tcuh4e",
+        "name": "Spider Climb",
+        "description": "<p>The monster can climb difficult surfaces, including along ceilings, without needing to make an ability check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00c3m30g019f0zma",
+        "name": "Tentacle",
+        "description": "<p> <em>Hit:</em> The target has the &amp;Reference[Grappled apply=false] condition (escape DC ) from one of six tentacles, and the target has the &amp;Reference[Poisoned apply=false] condition until the grapple ends.</p><p>The tentacle can be damaged, freeing a creature it has Grappled when destroyed (AC 20, HP 10, Immunity to Poison and Psychic damage). Damaging the tentacle deals no damage to the monster, and a destroyed tentacle regrows at the start of the monster's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 65
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Aberrations",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!004hajil01s6wm9f"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Ooze Cube",
+  "type": "equipment",
+  "_id": "00obl4nl01bgem9f",
+  "img": "icons/magic/water/barrier-ice-water-cube.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "CvtGj6YimGuZdrhB",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\">\n<p>the monster takes up its entire space. Other creatures can enter the space, but a creature that does so is subjected to the monster's Engulf and has<strong> disadvantage </strong>on the saving throw<strong>. C</strong>reatures inside the monster can be seen but have total cover.</p><p>A creature <strong>within 5 feet</strong> of the monster can take an action to pull a creature or object out of the monster. Doing so requires a successful <strong>DC 12 Strength check</strong>, and the creature making the attempt takes <strong><strong>10 (3d6) <em>acid damage</em></strong></strong><strong>.</strong> the monster can hold only one Large creature or up to four Medium or smaller creatures inside it at a time.</p>\n</section>\n<p>the monster takes up its entire space. Other creatures can enter the space, but a creature that does so is subjected to the monster's Engulf and has<strong> disadvantage </strong>on the saving throw<strong>. </strong>Creatures inside the cube can be seen but have total cover<strong>. A</strong> creature <strong>within 5 feet</strong> of the monster can take an action to pull a creature or object out of the monster. Doing so requires a successful Strength check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>CvtGj6YimGuZdrhB</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>ooze-cube</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00obl4nl01bgem9f"
+}

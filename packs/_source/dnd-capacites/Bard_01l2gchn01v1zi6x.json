@@ -1,0 +1,44 @@
+{
+  "name": "Bard",
+  "type": "equipment",
+  "_id": "01l2gchn01v1zi6x",
+  "img": "icons/tools/instruments/harp-yellow-teal.webp",
+  "folder": "kDa9U4UqGWlG6g3O",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classes",
+      "sourceLabel": "Classes (SRD)",
+      "sourceId": "ILvRZGEx3aXqSVUt",
+      "sourceType": "class"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Classe DnD",
+    "description": "<p>As a bard, you gain the following class features.</p><h3>Hit Points</h3><p><strong>Hit Dice:</strong> 1d8 per bard level<br /><strong>Hit Points at 1st Level:</strong> 8 + your Constitution modifier<br /><strong>Hit Points at Higher Levels:</strong> 1d8 (or 5) + your Constitution modifier per bard level after 1st</p><h3>Proficiencies</h3><p><strong>Armor:</strong> Light armor<br /><strong>Weapons:</strong> Simple weapons, hand crossbows, longswords, rapiers, shortswords<br /><strong>Tools:</strong> Three musical instruments of your choice<br /><strong>Saving Throws:</strong> Dexterity, Charisma<br /><strong>Skills:</strong> Choose any three</p><h1>Bard Advancement</h1><table border=\"0\"><thead><tr><td>Level</td><td>Proficiency Bonus</td><td>Features</td></tr></thead><tbody><tr><td>1st</td><td>+2</td><td>Spellcasting, Bardic Inspiration (d6)</td></tr><tr><td>2nd</td><td>+2</td><td>Jack of All Trades, Song of Rest (d6)</td></tr><tr><td>3rd</td><td>+2</td><td>Bard College Expertise</td></tr><tr><td>4th</td><td>+2</td><td>Ability Score Improvement</td></tr><tr><td>5th</td><td>+3</td><td>Bardic Inspiration (d8), Font of Inspiration</td></tr><tr><td>6th</td><td>+3</td><td>Countercharm, Bard College feature</td></tr><tr><td>7th</td><td>+3</td><td>4th Level Spell Slot</td></tr><tr><td>8th</td><td>+3</td><td>Ability Score Improvement</td></tr><tr><td>9th</td><td>+4</td><td>5th Level Spell Slot Song of Rest (d8)</td></tr><tr><td>10th</td><td>+4</td><td>Bardic Inspiration (d10), Expertise, Magical Secrets</td></tr><tr><td>11th</td><td>+4</td><td>6th Level Spell Slot</td></tr><tr><td>12th</td><td>+4</td><td>Ability Score Improvement</td></tr><tr><td>13th</td><td>+5</td><td>7th Level Spell Slot, Song of Rest (d10)</td></tr><tr><td>14th</td><td>+5</td><td>Magical Secrets, Bard College feature</td></tr><tr><td>15th</td><td>+5</td><td>8th Level Spell Slot, Bardic Inspiration (d12)</td></tr><tr><td>16th</td><td>+5</td><td>Ability Score Improvement</td></tr><tr><td>17th</td><td>+6</td><td>9th Level Spell Slot, Song of Rest (d12)</td></tr><tr><td>18th</td><td>+6</td><td>Magical Secrets</td></tr><tr><td>19th</td><td>+6</td><td>Ability Score Improvement</td></tr><tr><td>20th</td><td>+6</td><td>Superior Inspiration</td></tr></tbody></table><h1>Bard Colleges</h1><p>College of Lore</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>class</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Classes (SRD)</td></tr><tr><th>ID source</th><td>ILvRZGEx3aXqSVUt</td></tr><tr><th>Type source</th><td>class</td></tr><tr><th>Identifiant DnD</th><td>bard</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01l2gchn01v1zi6x"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Mask of Many Faces",
+  "type": "equipment",
+  "_id": "012p4q4200mydfs0",
+  "img": "icons/creatures/magical/spirit-undead-masked-blue.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classes24",
+      "sourceLabel": "Character Classes",
+      "sourceId": "phbinvMaskofMany",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<blockquote><p>Prerequisite: Level 2+ Warlock</p></blockquote><p>You can cast Disguise Self without expending a spell slot.</p><section class=\"secret\" id=\"secret-vIzXrLvsSDtyMciU\"><p><strong>Foundry Note</strong></p><p>The <strong>Cast</strong> activity can be used in-place of Disguise Self and includes an Active Effect for tracking when you are disguised.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Character Classes</td></tr><tr><th>ID source</th><td>phbinvMaskofMany</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>mask-of-many-faces</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!012p4q4200mydfs0"
+}

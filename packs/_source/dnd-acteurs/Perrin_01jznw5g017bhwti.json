@@ -1,0 +1,262 @@
+{
+  "name": "Perrin",
+  "type": "character",
+  "_id": "01jznw5g017bhwti",
+  "img": "systems/dnd5e/tokens/heroes/MonkStaff.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "PerrinLv01000000",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Perrin",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/tokens/heroes/MonkStaff.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 0.8,
+      "scaleY": 0.8,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "ER14IzcXYpPQASGF",
+    "origin": "sD185Jmjcgcc4WFa",
+    "description": "<p>A devoted student of his local monastery, Perrin has been tasked with bringing balance to the surrounding lands.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>10</td></tr><tr><th>Caracteristiques</th><td>Force: 8, Dexterite: 17, Constitution: 14, Intelligence: 12, Sagesse: 14, Charisme: 10</td></tr><tr><th>Competences</th><td>Acrobaties: 1, Athletisme: 1, Perspicacite: 1, Religion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bedroll</strong> (loot): A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see Gameplay Toolbox). Donnees DnD converties Type DnD loot Poids 7 lb</li><li><strong>Bless</strong> (spell): You bless up to three creatures within range. Whenever a target makes an attack roll or a saving throw before the spell ends, the target adds 1d4 to the attack roll or save. Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1. Donnees DnD converties Type DnD spell Niveau 1 Ecole enc Activation action Port</li><li><strong>Book (prayers)</strong> (loot): A Book contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic. Donnees DnD converties Type DnD loot Poids 5 lb</li><li><strong>Brave</strong> (feat): You have Advantage on saving throws you make to avoid or end the &amp;amp;Reference[Frightened] condition. Donnees DnD converties Type DnD feat</li><li><strong>Brewer&#39;s Supplies</strong> (tool): Ability: Intelligence Utilize: Detect poisoned drink (DC 15), or identify alcohol (DC 10) Craft: Antitoxin Donnees DnD converties Type DnD tool Poids 9 lb</li><li><strong>Calligrapher&#39;s Supplies</strong> (tool): Ability: Dexterity Utilize: Write text with impressive flourishes that guard against forgery (DC 15) Craft: Ink, Spell Scroll Donnees DnD converties Type DnD tool Poids 5 lb</li><li><strong>Dagger</strong> (weapon): Donnees DnD converties Type DnD weapon Portee 20 ft Poids 1 lb Proprietes fin, lgt, thr</li><li><strong>Explorer&#39;s Pack</strong> (container): An Explorer&#39;s Pack contains the following items: Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations, dn</li><li><strong>Javelin</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 30 ft Poids 2 lb Proprietes thr</li><li><strong>Luck</strong> (feat): When you roll a 1 on the d20 of a D20 Test, you can reroll the die, and you must use the new roll. Donnees DnD converties Type DnD feat</li><li><strong>Magic Initiate</strong> (feat): You gain the following benefits. Two Cantrips. You learn two cantrips of your choice from the Cleric, Druid, or  Bonus Unarmed St</li><li><strong>Monk</strong> (class): Core Monk Traits Primary Ability Dexterity and Wisdom Hit Point Die D8 per Monk level Saving Throw Proficiencies Strength and Dexterity Skill Proficiencies Choose 2: Acrobatics, Athletics, History, Insight, Religion, or Stealth Weapon Proficiencies Simple weapons and Martial weapons that have the Light property Tool Proficiencies Choose one type of Artisan&#39;s</li><li><strong>Naturally Stealthy</strong> (feat): You can take the &amp;amp;Reference[Hide action even when you are obscured only by a creature that is at least one size larger than you. Donnees DnD converties Type DnD feat</li><li><strong>Oil</strong> (consumable): You can douse a creature, object, or space with Oil or use it as fuel, as detailed below. Dousing a Creature or an Object. When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modi</li><li><strong>Parchment</strong> (loot): One sheet of Parchment can hold about 250 handwritten words. Donnees DnD converties Type DnD loot Poids 0 lb</li><li><strong>Priest</strong> (background): Ability Scores: Dexterity, Intelligence, Wisdom Feat: Magic Initiate (Cleric) Skill Proficiencies: Insight, Religion Tool Proficiency: Calligrapher&#39;s Supplies Equipment: Choose A or B: (A) phbagHolySymbolV, phbagBook0000000,  See &amp;amp;Reference[Malnutrition in the rules glossary for the risks of not eating. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Rope</strong> (consumable): As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check. You can bind an unwilling creature with the Rope only if the creature has the &amp;amp;Reference[Grappled], &amp;amp;Reference[Incapacitated], or &amp;amp;Reference[Restrained] condition.</li><li><strong>Sacred Flame</strong> (spell): Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 Radiant damage. The target gains no benefit from Half Cover or Three-Quarters Cover for this save. Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8). Donnees DnD converties </li><li><strong>Spear</strong> (weapon): Donnees DnD converties Type DnD weapon Portee 20 ft Poids 3 lb Proprietes thr, ver</li><li><strong>Tinderbox</strong> (equipment): A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Torch</strong> (consumable): A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage. Donnees DnD converties Type DnD consumable Degats : fire Poids 1 lb</li><li><strong>Unarmed Strike</strong> (weapon): See: Martial Arts (Monk) Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes fin</li><li><strong>Unarmored Defense</strong> (feat): While you aren&#39;t wearing armor or wielding a Shield, your base Armor Class equals 10 plus your Dexterity and Wisdom modifiers. Foundry Note This feature includes an Active Effect which updates your Armor Class. Donnees DnD converties Type DnD feat</li><li><strong>Water (Pint)</strong> (consumable): If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD consumable Poids 1 lb</li><li><strong>Waterskin</strong> (container): A Waterskin holds up to 4 pints. If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD container Poids 1 lb</li></ul>",
+    "history": "<p>A devoted student of his local monastery, Perrin has been tasked with bringing balance to the surrounding lands.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 24,
+      "dexterite": 51,
+      "endurance": 42,
+      "intelligence": 42,
+      "charisme": 30
+    },
+    "commonSkillValues": {
+      "courir-sauter": 35,
+      "discretion": 45,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 40,
+      "psychologie": 50,
+      "reflexes": 55,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 35,
+      "combat-rapproche": 55,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "00ubahmj003tf9el",
+        "name": "Bless",
+        "description": "<p>You bless up to three creatures within range. Whenever a target makes an attack roll or a saving throw before the spell ends, the target adds 1d4 to the attack roll or save.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01dy9jue01983hg4",
+        "name": "Brave",
+        "description": "<p>You have Advantage on saving throws you make to avoid or end the &amp;Reference[Frightened] condition.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01x1a1ed00s8gneb",
+        "name": "Dagger",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt, thr</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "010gdcr201g2kxbg",
+        "name": "Guidance",
+        "description": "<p>You touch a willing creature and choose a skill. Until the spell ends, the creature adds 1d4 to any ability check using the chosen skill.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01sa7uex00uzhpin",
+        "name": "Halfling Nimbleness",
+        "description": "<p>You can move through the space of any creature that is a size larger than you, but you can't stop in the same space.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01amwuk201fhhxp8",
+        "name": "Javelin",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>thr</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "00kmmv4000rkhsdq",
+        "name": "Luck",
+        "description": "<p>When you roll a 1 on the d20 of a D20 Test, you can reroll the die, and you must use the new roll.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01n3yemb01fnthe9",
+        "name": "Magic Initiate",
+        "description": "<p>You gain the following benefits.</p><p><strong>Two Cantrips.</strong> You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat).</p><p><strong>Level 1 Spell.</strong> Choose a level 1 spell from the same list you selected for this feat's cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have.</p><p><strong>Spell Change.</strong> Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list.</p><p><strong>Repeatable.</strong> You can take this feat more than once, but you must choose a different spell list each time.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01b7hgh60035kupg",
+        "name": "Martial Arts",
+        "description": "<p>Your practice of martial arts gives you mastery of combat styles that use your Unarmed Strike and Monk weapons, which are the following:</p><ul><li>Simple Melee weapons</li><li>Martial Melee weapons that have the Light property</li></ul><p>You gain the following benefits while you are unarmed or wielding only Monk weapons and you aren't wearing armor or wielding a Shield.</p><p><strong>Bonus Unarmed Strike.</strong> You can make an Unarmed Strike as a Bonus Action.</p><p><strong>Martial Arts Die.</strong> You can roll 1d6 in place of the normal damage of your Unarmed Strike or Monk weapons. This die changes as you gain Monk levels, as shown in the Martial Arts column of the Monk Features table.</p><p><strong>Current Martial Arts Die:</strong> </p><p><strong>Dexterous Attacks.</strong>You can use your Dexterity modifier instead of your Strength modifier for the attack and damage rolls of your Unarmed Strikes and Monk weapons. In addition, when you use the Grapple or Shove option of your Unarmed Strike, you can use your Dexterity modifier instead of your Strength modifier to determine the save DC.</p><section class=\"secret\" id=\"secret-krbGYn2lplFe7kOG\"><p><strong>Foundry Note</strong></p><p>This feature includes activities for enchanting a weapon which adds a <strong>Monk Attack</strong> activity to it that integrates the changes mentioned above.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00cpiw3401qfc4oq",
+        "name": "Naturally Stealthy",
+        "description": "<p>You can take the &amp;Reference[Hide] action even when you are obscured only by a creature that is at least one size larger than you.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0169scum01dml9cc",
+        "name": "Sacred Flame",
+        "description": "<p>Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 Radiant damage. The target gains no benefit from Half Cover or Three-Quarters Cover for this save.</p><p><strong>Cantrip Upgrade.</strong> The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: radiant</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pe4yys004tvv02",
+        "name": "Spear",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>thr, ver</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "00dydqwu003dnuzg",
+        "name": "Unarmed Strike",
+        "description": "<p><em>See: Martial Arts (Monk)</em></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>fin</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "002fnrii00xbsg4o",
+        "name": "Unarmored Defense",
+        "description": "<p>While you aren't wearing armor or wielding a Shield, your base Armor Class equals 10 plus your Dexterity and Wisdom modifiers.</p><section class=\"secret\" id=\"secret-yjsIRRlbUz035Dnj\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which updates your Armor Class.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01jznw5g017bhwti"
+}

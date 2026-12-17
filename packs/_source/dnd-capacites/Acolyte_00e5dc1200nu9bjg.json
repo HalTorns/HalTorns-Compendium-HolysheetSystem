@@ -1,0 +1,44 @@
+{
+  "name": "Acolyte",
+  "type": "equipment",
+  "_id": "00e5dc1200nu9bjg",
+  "img": "icons/equipment/neck/necklace-runed-white-red.webp",
+  "folder": "nPFz46PDjqipVJIq",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "origins24",
+      "sourceLabel": "Character Origins",
+      "sourceId": "phbbgAcolyte0000",
+      "sourceType": "background"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Historique DnD",
+    "description": "<p><strong>Ability Scores:</strong> Intelligence, Wisdom, Charisma</p><p><strong>Feat:</strong> Magic Initiate (Cleric)</p><p><strong>Skill Proficiencies:</strong> Insight and Religion</p><p><strong>Tool Proficiency:</strong> Calligrapher's Supplies</p><p><strong>Equipment:</strong> <em>Choose A or B:</em> (A) Calligrapher's Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP</p><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>background</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Character Origins</td></tr><tr><th>ID source</th><td>phbbgAcolyte0000</td></tr><tr><th>Type source</th><td>background</td></tr><tr><th>Identifiant DnD</th><td>acolyte</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00e5dc1200nu9bjg"
+}

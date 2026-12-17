@@ -1,0 +1,46 @@
+{
+  "name": "Staff of Thunder and Lightning",
+  "type": "equipment",
+  "_id": "016cyoc50157osab",
+  "img": "icons/weapons/staves/staff-ornate-teal.webp",
+  "folder": "9Wvgfygw2wMqZcUD",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "F6v3Q7dz1SlpLTMf",
+      "sourceType": "weapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Arme DnD",
+    "description": "<p><em>(Requires attunement)</em></p><p>This staff can be wielded as a magic quarterstaff that grants a +2 bonus to attack and damage rolls made with it. It also has the following additional properties. When one of these properties is used, it can't be used again until the next dawn.</p><p><strong>Lightning</strong>. When you hit with a melee attack using the staff, you can cause the target to take an extra  damage.</p><p><strong>Thunder</strong>. When you hit with a melee attack using the staff, you can cause the staff to emit a crack of thunder, audible out to 300 feet. The target you hit must succeed on a  saving throw or become &amp;Reference[stunned] until the end of your next turn.</p><p><strong>Lightning Strike</strong>. You can use an action to cause a bolt of lightning to leap from the staff's tip in a line that is 5 feet wide and 120 feet long. Each creature in that line must make a  saving throw, taking  damage on a failed save, or half as much damage on a successful one.</p><p><strong>Thunderclap</strong>. You can use an action to cause the staff to issue a deafening thunderclap, audible out to 600 feet. Each creature within 60 feet of you (not including you) must make a  saving throw. On a failed save, a creature takes  damage and becomes &amp;Reference[deafened] for 1 minute. On a successful save, a creature takes half damage and isn't deafened.</p><p><strong>Thunder and Lightning</strong>. You can use an action to use the Lightning Strike and Thunderclap properties at the same time. Doing so doesn't expend the daily use of those properties, only the use of this one.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>4 lb</td></tr><tr><th>Proprietes</th><td>foc, mgc, ver</td></tr></table>",
+    "quantity": 1,
+    "price": "40000 gp",
+    "prices": {
+      "gp": 40000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 10,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>F6v3Q7dz1SlpLTMf</td></tr><tr><th>Type source</th><td>weapon</td></tr><tr><th>Identifiant DnD</th><td>staff-of-thunder-and-lightning</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!016cyoc50157osab"
+}

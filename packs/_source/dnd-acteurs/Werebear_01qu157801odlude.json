@@ -1,0 +1,217 @@
+{
+  "name": "Werebear",
+  "type": "npc",
+  "_id": "01qu157801odlude",
+  "img": "systems/dnd5e/tokens/humanoid/Werebear.webp",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "oRBnO5OHoOZzlCOr",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Werebear",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Werebear/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>5</td></tr><tr><th>CA</th><td>10</td></tr><tr><th>PV</th><td>135</td></tr><tr><th>Mouvement</th><td>climb 30, walk 40</td></tr><tr><th>Caracteristiques</th><td>Force: 19, Dexterite: 10, Constitution: 17, Intelligence: 11, Sagesse: 12, Charisme: 12</td></tr><tr><th>Competences</th><td>Perception: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite (Bear or Hybrid Form Only)</strong> (weapon):   If the target is a humanoid, it must succeed on a  saving throw or be cursed with were bear lycanthropy. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Claw (Bear or Hybrid Form Only)</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Greataxe (Humanoid or Hybrid Form Only)</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 7 lb Proprietes hvy, two</li><li><strong>Keen Smell</strong> (feat): The werebear has advantage on Wisdom (Perception) checks that rely on smell. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): In bear form, the werebear makes two claw attacks. In humanoid form, it makes two greataxe attacks. In hybrid form, it can attack like a bear or a humanoid. Donnees DnD converties Type DnD feat</li><li><strong>Shapechanger</strong> (feat): The werebear can use its action to polymorph into a Large bear-humanoid hybrid or into a Large bear, or back into its true form, which is humanoid. Its statistics, other than its size and AC, are the same in each form. Any equipment it. is wearing or carrying isn&#39;t transformed. It reverts to its true form if it dies. Donnees DnD converties Type DnD feat Prop</li></ul>",
+    "history": "",
+    "level": 5,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 45,
+        "max": 45
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 57,
+      "dexterite": 30,
+      "endurance": 51,
+      "intelligence": 36,
+      "charisme": 36
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 30,
+      "intimider": 35,
+      "mentir-convaincre": 35,
+      "perception": 65,
+      "psychologie": 35,
+      "reflexes": 30,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 30,
+      "combat-rapproche": 65,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "01ui0tti01uppeik",
+        "name": "Bite (Bear or Hybrid Form Only)",
+        "description": "<p> </p><p>If the target is a humanoid, it must succeed on a  saving throw or be cursed with were bear lycanthropy.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "00nral6w01nuwnyi",
+        "name": "Claw (Bear or Hybrid Form Only)",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01d383cc01k2s2wq",
+        "name": "Greataxe (Humanoid or Hybrid Form Only)",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>7 lb</td></tr><tr><th>Proprietes</th><td>hvy, two</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01msdcya01ty5xtg",
+        "name": "Keen Smell",
+        "description": "<p>The werebear has advantage on Wisdom (Perception) checks that rely on smell.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00nk2scq019qba0c",
+        "name": "Multiattack",
+        "description": "<p>In bear form, the werebear makes two claw attacks. In humanoid form, it makes two greataxe attacks. In hybrid form, it can attack like a bear or a humanoid.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00jwiwe801deplbm",
+        "name": "Shapechanger",
+        "description": "<p>The werebear can use its action to <strong>polymorph</strong> into a Large bear-humanoid hybrid or into a Large bear, or back into its true form, which is humanoid. </p><p>Its statistics, other than its size and AC, are the same in each form. Any equipment it. is wearing or carrying isn't transformed. It reverts to its true form if it dies.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01qu157801odlude"
+}

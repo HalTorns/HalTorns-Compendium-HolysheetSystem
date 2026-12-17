@@ -1,0 +1,44 @@
+{
+  "name": "Defensive Tactics",
+  "type": "equipment",
+  "_id": "01sslnl7012pwtbd",
+  "img": "icons/skills/melee/shield-block-gray-yellow.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classes24",
+      "sourceLabel": "Character Classes",
+      "sourceId": "phbrgrDefensiveT",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>You gain one of the following feature options of your choice. Whenever you finish a Short or Long Rest, you can replace the chosen option with the other one.</p><p><strong>Escape the Horde.</strong> Opportunity Attacks have Disadvantage against you.</p><p><strong>Multiattack Defense.</strong> When a creature hits you with an attack roll, that creature has Disadvantage on all other attack rolls against you this turn.</p><section class=\"secret\" id=\"secret-5BXeADNIjwRdwzBf\"><p><strong>Foundry Note</strong></p><p>This feature includes a <strong>Multiattack Defense</strong> activity with an Active Effect which can be used to track a creature that has Disadvantage against you but it does not automate the effect.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Character Classes</td></tr><tr><th>ID source</th><td>phbrgrDefensiveT</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>defensive-tactics</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01sslnl7012pwtbd"
+}

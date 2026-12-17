@@ -1,0 +1,196 @@
+{
+  "name": "Avatar of Death",
+  "type": "npc",
+  "_id": "0181v5ak00kdivdm",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": "01n1mmg101bzrk1n",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "XiSWKZzAUxdmFOLL",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Avatar of Death",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 60,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "undead",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CA</th><td>20</td></tr><tr><th>PV</th><td>1</td></tr><tr><th>Mouvement</th><td>fly 60, walk 60</td></tr><tr><th>Caracteristiques</th><td>Force: 16, Dexterite: 16, Constitution: 16, Intelligence: 16, Sagesse: 16, Charisme: 16</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Incorporeal Movement</strong> (feat): The avatar can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object. Donnees DnD converties Type DnD feat Degats Activite: force</li><li><strong>Reaping Scythe</strong> (feat): The avatar sweeps its spectral scythe through a creature within 5 feet of it, dealing 7 (1d8 + 3) slashing damage plus 4 (1d8) necrotic damage. Donnees DnD converties Type DnD feat Degats Activite: slashing, necrotic</li><li><strong>Turn Immunity</strong> (feat): The avatar is immune to features that turn undead. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 5
+      }
+    },
+    "aptitudeValues": {
+      "force": 48,
+      "dexterite": 48,
+      "endurance": 48,
+      "intelligence": 48,
+      "charisme": 48
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 45,
+      "intimider": 45,
+      "mentir-convaincre": 45,
+      "perception": 45,
+      "psychologie": 45,
+      "reflexes": 45,
+      "soigner": 45,
+      "survie": 45,
+      "artisanat": 45,
+      "combat-rapproche": 55,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "00qrnpq600os9k5w",
+        "name": "Incorporeal Movement",
+        "description": "<p>The avatar can move through other creatures and objects as if they were difficult terrain.</p><p>It takes 5 (1d10) force damage if it ends its turn inside an object.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Activite: force</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00xvad98003tsp4a",
+        "name": "Reaping Scythe",
+        "description": "<p>The avatar sweeps its spectral scythe through a creature within 5 feet of it, dealing 7 (1d8 + 3) slashing damage plus 4 (1d8) necrotic damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Activite: slashing, necrotic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01or6bum01qabe0k",
+        "name": "Turn Immunity",
+        "description": "<p>The avatar is immune to features that turn undead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Morts-vivants",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!0181v5ak00kdivdm"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Chicken",
+  "type": "equipment",
+  "_id": "01keipko00hifqu6",
+  "img": "icons/commodities/bones/beak-orange-green.webp",
+  "folder": "xkxwnQrS7RPeMOkI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tradegoods",
+      "sourceLabel": "Trade Goods (SRD)",
+      "sourceId": "l1YRv9sdhQPaSQop",
+      "sourceType": "loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Butin DnD",
+    "description": "<p>The source of omelettes and chicken wings, the average adult chicken weighs between 5 and 10 pounds.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>loot</td></tr><tr><th>Poids</th><td>8 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "2 cp",
+    "prices": {
+      "cp": 2
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Trade Goods (SRD)</td></tr><tr><th>ID source</th><td>l1YRv9sdhQPaSQop</td></tr><tr><th>Type source</th><td>loot</td></tr><tr><th>Identifiant DnD</th><td>chicken</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01keipko00hifqu6"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Carpet of Flying (3x5)",
+  "type": "equipment",
+  "_id": "00c9uq7k00m26iey",
+  "img": "icons/commodities/cloth/cloth-bolt-embroidered-pink.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 6300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "XwqNHyox5OQQio8q",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p><em>Wondrous item</em></p><p>You can speak the carpet's command word as an action to make the carpet hover and fly. It moves according to your spoken directions, provided that you are within 30 feet of it.</p><p>This carpet is 3 ft. x 5 ft. and has a speed of 80 feet carrying up to 200 lb, or half that speed when carrying up to 400 lb.</p>\n<p>Four sizes of carpet of flying exist. The GM chooses the size of a given carpet or determines it randomly from the Carpet of Flying table.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>10 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "40000 gp",
+    "prices": {
+      "gp": 40000
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>XwqNHyox5OQQio8q</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>carpet-of-flying-3x5</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00c9uq7k00m26iey"
+}

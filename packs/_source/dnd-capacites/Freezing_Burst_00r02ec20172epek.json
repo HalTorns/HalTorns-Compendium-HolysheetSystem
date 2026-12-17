@@ -1,0 +1,44 @@
+{
+  "name": "Freezing Burst",
+  "type": "equipment",
+  "_id": "00r02ec20172epek",
+  "img": "icons/magic/water/projectile-ice-chunk-blue.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmFreezingBurst0",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC , each  in a -foot-radius Sphere centered on a point the monster can see within  feet.</p><p class=\"feature\"><em>Failure:</em>  damage, and the target's Speed is 0 until the end of the target's next turn.</p><p class=\"feature\"><em>Failure or Success:</em> The monster can't take this action again until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: cold</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmFreezingBurst0</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>freezing-burst</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00r02ec20172epek"
+}

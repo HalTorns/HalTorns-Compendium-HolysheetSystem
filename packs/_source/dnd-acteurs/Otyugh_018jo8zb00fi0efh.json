@@ -1,0 +1,208 @@
+{
+  "name": "Otyugh",
+  "type": "npc",
+  "_id": "018jo8zb00fi0efh",
+  "img": "systems/dnd5e/tokens/thumbs/aberration/Otyugh.webp",
+  "folder": "00e586gs00z2t9sq",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "jcZblJ6lqtW0ePxe",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Otyugh",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/tokens/aberration/Otyugh.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "aberration",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>5</td></tr><tr><th>CA</th><td>14</td></tr><tr><th>PV</th><td>114</td></tr><tr><th>Mouvement</th><td>walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 16, Dexterite: 11, Constitution: 19, Intelligence: 6, Sagesse: 13, Charisme: 6</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite</strong> (weapon):   If the target is a creature, it must succeed on a  saving throw against disease or become &amp;amp;Reference[poisoned apply=false] until the disease is cured. Every 24 hours that elapse, the target must repeat the saving throw, reducing its hit point maximum by 5 (1d10) on a failure. The disease is cure</li><li><strong>Limited Telepathy</strong> (feat): The otyugh can magically transmit simple messages and images to any creature within 120 ft. of it that can understand a language. This form of telepathy doesn&#39;t allow the receiving creature to telepathically respond. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The otyugh makes three attacks: one with its bite and two with its tentacles. Donnees DnD converties Type DnD feat</li><li><strong>Tentacle</strong> (weapon):   If the target is Medium or smaller, it is &amp;amp;Reference[grappled apply=false] (escape DC 13) and &amp;amp;Reference[restrained apply=false] until the grapple ends. The otyugh has two tentacles, each of which can grapple one target. Donnees DnD converties Type DnD weapon Portee null ft Degats Activite: piercing Poids 0</li><li><strong>Tentacle Slam</strong> (feat): The otyugh slams creatures grappled by it into each other or a solid surface. Each creature must succeed on a  saving throw or take  damage and be &amp;amp;Reference[stunned apply=false] until the end of the otyugh&#39;s next turn. On a successful save, the target takes half the bludgeoning damage and isn&#39;t stunned. Donnees DnD converties</li></ul>",
+    "history": "",
+    "level": 5,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 38,
+        "max": 38
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 48,
+      "dexterite": 33,
+      "endurance": 57,
+      "intelligence": 39,
+      "charisme": 18
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 30,
+      "intimider": 20,
+      "mentir-convaincre": 20,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 30,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 20,
+      "combat-rapproche": 60,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "01xcqj8r01orhv3d",
+        "name": "Bite",
+        "description": "<p> </p><p>If the target is a creature, it must succeed on a  saving throw against disease or become &amp;Reference[poisoned apply=false] until the disease is cured. Every 24 hours that elapse, the target must repeat the saving throw, reducing its hit point maximum by 5 (1d10) on a failure. The disease is cured on a success. The target dies if the disease reduces its hit point maximum to 0. This reduction to the target's hit point maximum lasts until the disease is cured.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "0160bg7v01qurr6x",
+        "name": "Limited Telepathy",
+        "description": "<p>The otyugh can magically transmit simple messages and images to any creature within 120 ft. of it that can understand a language. This form of telepathy doesn't allow the receiving creature to telepathically respond.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00eyshwd00suokqj",
+        "name": "Multiattack",
+        "description": "<p>The otyugh makes three attacks: one with its bite and two with its tentacles.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0047b74j00a9l6j1",
+        "name": "Tentacle",
+        "description": "<p> </p><p>If the target is Medium or smaller, it is &amp;Reference[grappled apply=false] (escape DC 13) and &amp;Reference[restrained apply=false] until the grapple ends. The otyugh has two tentacles, each of which can grapple one target.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Activite: piercing</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "00kjlav001517r0u",
+        "name": "Tentacle Slam",
+        "description": "<p>The otyugh slams creatures grappled by it into each other or a solid surface. Each creature must succeed on a  saving throw or take  damage and be &amp;Reference[stunned apply=false] until the end of the otyugh's next turn.</p><p>On a successful save, the target takes half the bludgeoning damage and isn't stunned.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: bludgeoning</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Aberrations",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!018jo8zb00fi0efh"
+}

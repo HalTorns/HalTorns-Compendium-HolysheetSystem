@@ -1,0 +1,44 @@
+{
+  "name": "Shriek",
+  "type": "equipment",
+  "_id": "01z0atb700xrq2u5",
+  "img": "icons/creatures/abilities/mouth-teeth-human.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "OqRnKL4703RuReS1",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\"><p>When bright light or a creature is within 30 feet of the monster, it emits a shriek audible within 300 feet of it. the monster continues to shriek until the disturbance moves out of range and for 1d4 of the monster's turns afterward</p><p></p></section><p>When bright light or a creature is within 30 feet of the monster, it emits a shriek audible within 300 feet of it. </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>OqRnKL4703RuReS1</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>shriek</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01z0atb700xrq2u5"
+}

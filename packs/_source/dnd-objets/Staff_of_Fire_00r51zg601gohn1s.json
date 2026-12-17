@@ -1,0 +1,46 @@
+{
+  "name": "Staff of Fire",
+  "type": "equipment",
+  "_id": "00r51zg601gohn1s",
+  "img": "icons/weapons/staves/staff-ornate-red.webp",
+  "folder": "9Wvgfygw2wMqZcUD",
+  "sort": 100049,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgStaffOfFire00",
+      "sourceType": "weapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Arme DnD",
+    "description": "<p><em>Staff, Very Rare (Requires Attunement by a Druid, Sorcerer, Warlock, or Wizard)</em></p><p>You have Resistance to Fire damage while you hold this staff.</p><p><em><strong>Spells.</strong></em> The staff has 10 charges. While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.</p><table><thead><tr><th>Spell</th><th>Charge Cost</th></tr></thead><tbody><tr><td>Burning Hands</td><td>1</td></tr><tr><td>Fireball</td><td>3</td></tr><tr><td>Wall of Fire</td><td>4</td></tr></tbody></table><p><em><strong>Regaining Charges.</strong></em> The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, the staff crumbles into cinders and is destroyed.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>4 lb</td></tr><tr><th>Proprietes</th><td>mgc, ver</td></tr></table>",
+    "quantity": 1,
+    "price": "40000 gp",
+    "prices": {
+      "gp": 40000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgStaffOfFire00</td></tr><tr><th>Type source</th><td>weapon</td></tr><tr><th>Identifiant DnD</th><td>staff-of-fire</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00r51zg601gohn1s"
+}

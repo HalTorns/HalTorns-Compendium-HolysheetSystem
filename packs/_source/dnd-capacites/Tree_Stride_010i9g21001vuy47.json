@@ -1,0 +1,44 @@
+{
+  "name": "Tree Stride",
+  "type": "equipment",
+  "_id": "010i9g21001vuy47",
+  "img": "icons/magic/nature/tree-spirit-glow-black-yellow.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 22800000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmTreeStride0000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>If within  feet of a , the monster teleports to an unoccupied space within  feet of a second  that is within 60 feet of the previous tree.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmTreeStride0000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>tree-stride</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!010i9g21001vuy47"
+}

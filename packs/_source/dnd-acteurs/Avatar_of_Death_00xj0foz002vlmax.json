@@ -1,0 +1,196 @@
+{
+  "name": "Avatar of Death",
+  "type": "npc",
+  "_id": "00xj0foz002vlmax",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": "01n1mmg101bzrk1n",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "dmgAvatarofDeath",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Avatar of Death",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "undead",
+    "origin": "Actors",
+    "description": "<p>Skull (Deck of Many Things)</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CA</th><td>20</td></tr><tr><th>PV</th><td>0</td></tr><tr><th>Caracteristiques</th><td>Force: 16, Dexterite: 16, Constitution: 16, Intelligence: 16, Sagesse: 16, Charisme: 16</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Incorporeal Movement</strong> (feat): The avatar can move through other creatures and objects as if they were &amp;amp;Reference[DifficultTerrain]. It takes 5 (1d10) Force damage if it ends its turn inside an object. Donnees DnD converties Type DnD feat Degats Self Damage: force</li><li><strong>Multiattack</strong> (feat): The avatar makes a number of Reaping Scythe attacks equal to half the summoner&#39;s Proficiency Bonus (ro unded up). Number of Attacks Donnees DnD converties Type DnD feat</li><li><strong>Reaping Scythe</strong> (feat): Melee Attack Roll: Automatic hit, reach 5 ft. Hit: 7 ( 1d8 + 3 ) Slashing damage plus 4 (1d8) Necrotic damage. Donnees DnD converties Type DnD feat Degats Attack: slashing, necrotic</li></ul>",
+    "history": "<p>Skull (Deck of Many Things)</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 5
+      }
+    },
+    "aptitudeValues": {
+      "force": 48,
+      "dexterite": 48,
+      "endurance": 48,
+      "intelligence": 48,
+      "charisme": 48
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 45,
+      "intimider": 45,
+      "mentir-convaincre": 45,
+      "perception": 45,
+      "psychologie": 45,
+      "reflexes": 45,
+      "soigner": 45,
+      "survie": 45,
+      "artisanat": 45,
+      "combat-rapproche": 55,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "01739oen00mhjomh",
+        "name": "Incorporeal Movement",
+        "description": "<p>The avatar can move through other creatures and objects as if they were &amp;Reference[DifficultTerrain]. It takes 5 (1d10) Force damage if it ends its turn inside <span class=\"no-break\">an object.</span></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Self Damage: force</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01nmb3vz01v4s1il",
+        "name": "Multiattack",
+        "description": "<p>The avatar makes a number of Reaping Scythe attacks equal to half the summoner's Proficiency Bonus (ro<span class=\"no-break\">unded up).</span></p><p>Number of Attacks</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00zlnf5u00gjkark",
+        "name": "Reaping Scythe",
+        "description": "<p><em>Melee Attack Roll:</em> Automatic hit, reach 5 ft. <em>Hit:</em> 7 ( <span class=\"no-break\">1d8 + 3</span> ) Slashing damage plus 4 (1d8) <span class=\"no-break\">Necrotic</span> <span class=\"no-break\">damage.</span></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Attack: slashing, necrotic</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Morts-vivants",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00xj0foz002vlmax"
+}

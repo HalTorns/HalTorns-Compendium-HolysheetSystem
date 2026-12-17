@@ -1,0 +1,244 @@
+{
+  "name": "Riswynn",
+  "type": "character",
+  "_id": "012k2uno01ij4rse",
+  "img": "systems/dnd5e/tokens/heroes/RogueHalfling.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "RiswynnLv0100000",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Riswynn",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/tokens/heroes/RogueHalfling.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 120,
+      "angle": 360,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0,
+      "brightness": 0,
+      "saturation": -1,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "8pH6fGe86boFgbnP",
+    "origin": "0UyZyBVxIBWtfscq",
+    "description": "<p>Once a well-respected bureaucrat at the dwarven halls, Riswynn dabbled in intrigue, picked up a few tricks, and ran intro trouble with some nobles. She looks to make a name for herself and regain her social status.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>11</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 17, Constitution: 14, Intelligence: 14, Sagesse: 12, Charisme: 8</td></tr><tr><th>Competences</th><td>Acrobaties: 1, Arcanes: 1, Tromperie: 1, Perspicacite: 1, Investigation: 1, Perception: 1, Persuasion: 1, Escamotage: 2, Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Arrows</strong> (consumable): Storage: Quiver Ammunition is required by a weapon that has the Ammunition property. A weapon&#39;s description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you bu</li><li><strong>Ball Bearings</strong> (consumable): As a Utilize action, you can spill Ball Bearings from their pouch. They spread to cover a level, 10-foot-square area within 10 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 10 Dexterity saving throw or have the &amp;amp;Reference[Prone] condition. It takes 10 minutes to recover the Ball Bearings. Foundry Not</li><li><strong>Bell</strong> (equipment): When rung as a Utilize action, a Bell produces a sound that can be heard up to 60 feet away. Donnees DnD converties Type DnD equipment Poids 0 lb</li><li><strong>Bureaucrat</strong> (background): Ability Scores: Dexterity, Intelligence, Wisdom Feat: Skilled Skill Proficiencies: Insight, Persuasion Tool Proficiency: Calligrapher&#39;s Supplies Equipment: Choose A or B: (A) phbtulCalligraph, phbagClothesFine,  or (B)  Donnees DnD converties Type </li><li><strong>Burglar&#39;s Pack</strong> (container): A Burglar&#39;s Pack contains the following items: Backpack, Ball Bearings, Bell, 10 Candles, Ink, Spell Scroll Donnees DnD converties Type DnD tool Poids 5 lb</li><li><strong>Candle</strong> (consumable): For 1 hour, a lit Candle sheds Bright Light in a 5-foot radius and Dim Light for an additional 5 feet. Donnees DnD converties Type DnD consumable Poids 0 lb</li><li><strong>Clothes, Fine</strong> (equipment): Fine Clothes are made of expensive fabrics and adorned with expertly crafted details. Some events and locations admit only people wearing these clothes. Donnees DnD converties Type DnD equipment Poids 6 lb</li><li><strong>Crowbar</strong> (loot): Using a Crowbar gives you Advantage on Strength checks where the Crowbar&#39;s leverage can be applied. Donnees DnD converties Type DnD loot Poids 5 lb</li><li><strong>Dagger</strong> (weapon): Donnees DnD converties Type DnD weapon Portee 20 ft Poids 1 lb Proprietes fin, lgt, thr</li><li><strong>Dwarf</strong> (race):  Dwarf Traits Creature Type: Humanoid Size: Medium (about 4–5 feet tall) Speed: 30 feet As a Dwarf, you have these special traits. Darkvision. You have Darkvision with a range of 120 feet. Dwarven Resilience. You have Resistance</li><li><strong>Dwarven Resilience</strong> (feat): You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition. Foundry Note You will automatically be granted Resistance to Poison damage but not Advantage on saving throws to avoid/end the Poisoned condition. Donnees DnD converties Type DnD feat</li><li><strong>Dwarven Toughness</strong> (feat): Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level. Foundry Note The Hit Point maximum increase is handled automatically each level. Donnees DnD converties Type DnD feat</li><li><strong>Expertise</strong> (feat): You gain Expertise in two of your skill proficiencies of your choice. Sleight of Hand and Stealth are recommended if you have proficiency in them. At Rogue level 6, you gain Expertise in two more of your skill proficiencies of your choice. Foundry Note You will be prompted for your expertise choices as you level up. Donnees DnD converties Type DnD feat</li><li><strong>Lantern, Hooded</strong> (equipment): A Hooded Lantern burns Oil as fuel to cast Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. As a Bonus Action, you can lower the hood, reducing the light to Dim Light in a 5-foot radius, or raise it again. Donnees DnD converties Type DnD equipment Poids 2 lb</li><li><strong>Leather Armor</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 10 lb</li><li><strong>Oil</strong> (consumable): You can douse a creature, object, or space with Oil or use it as fuel, as detailed below. Dousing a Creature or an Object. When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modi</li><li><strong>Quiver</strong> (container): A Quiver holds up to 20 Arrows. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Rations</strong> (consumable): Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See &amp;amp;Reference[Malnutrition] in the rules glossary for the risks of not eating. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Rogue</strong> (class): Core Rogue Traits Primary Ability Dexterity Hit Point Die D8 per Rogue level Saving Throw Proficiencies Dexterity and Intelligence Skill Proficiencies Choose 4: Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Persuasion, Sleight of Hand, or Stealth Weapon Proficiencies Simple weapons and Martial weapons that have the Fines</li><li><strong>Rope</strong> (consumable): As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check. You can bind an unwilling creature with the Rope only if the creature has the &amp;amp;Reference[Grappled], &amp;amp;Reference[Incapacitated], or &amp;amp;Reference[Restrained] condition.</li><li><strong>Shortbow</strong> (weapon): Donnees DnD converties Type DnD weapon Portee 80 ft Poids 2 lb Proprietes amm, two</li><li><strong>Shortsword</strong> (weapon): Donnees DnD converties Type DnD weapon Portee null ft Poids 2 lb Proprietes fin, lgt</li><li><strong>Skilled</strong> (feat): You gain proficiency in any combination of three skills or tools of your choice. Repeatable. You can take this feat more than once. Donnees DnD converties Type DnD feat</li><li><strong>Sneak Attack</strong> (feat): You know how to strike subtly and exploit a foe&#39;s distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack roll if you have Advantage on the roll and the attack uses a Finesse or a Ranged weapon. The extra damage&#39;s type is the same as the weapon&#39;s type. You don&#39;t need Advantage on the attack roll if at least one of </li><li><strong>Stonecunning</strong> (feat): As a Bonus Action, you gain &amp;amp;Reference[Tremorsense] with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked. You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest. F</li><li><strong>Thieves&#39; Cant</strong> (feat): You picked up various languages in the communities where you plied your roguish talents. You know Thieves&#39; Cant and one other language of your choice, which you choose from the language tables in Character Creation. Foundry Note Thieves&#39; Cant w</li><li><strong>Thieves&#39; Tools</strong> (tool): Ability: Dexterity Utilize: Pick a lock (DC 15), or disarm a trap (DC 15) Donnees DnD converties Type DnD tool Poids 1 lb</li><li><strong>Tinderbox</strong> (equipment): A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Water (Pint)</strong> (consumable): If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD consumable Poids 1 lb</li><li><strong>Waterskin</strong> (container): A Waterskin holds up to 4 pints. If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Weapon Mastery</strong> (feat): Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Daggers and Shortbows. Whenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Scimitars and Shortswords. Donnees DnD conve</li></ul>",
+    "history": "<p>Once a well-respected bureaucrat at the dwarven halls, Riswynn dabbled in intrigue, picked up a few tricks, and ran intro trouble with some nobles. She looks to make a name for herself and regain her social status.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 51,
+      "endurance": 42,
+      "intelligence": 42,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 65,
+      "intimider": 25,
+      "mentir-convaincre": 35,
+      "perception": 45,
+      "psychologie": 45,
+      "reflexes": 55,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 40,
+      "combat-rapproche": 55,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "01rxegb10010utpv",
+        "name": "Dagger",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt, thr</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "01dd9xqc0035ft46",
+        "name": "Dwarven Resilience",
+        "description": "<p>You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will automatically be granted Resistance to Poison damage but not Advantage on saving throws to avoid/end the Poisoned condition.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00kawp4401vpr1c6",
+        "name": "Dwarven Toughness",
+        "description": "<p>Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level.</p><section class=\"secret\" id=\"secret-FK9DFLudP5EzEss9\"><p><strong>Foundry Note</strong></p><p>The Hit Point maximum increase is handled automatically each level.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00tighhf01e91i49",
+        "name": "Expertise",
+        "description": "<p>You gain Expertise in two of your skill proficiencies of your choice. Sleight of Hand and Stealth are recommended if you have proficiency in them.</p><p>At Rogue level 6, you gain Expertise in two more of your skill proficiencies of your choice.</p><section id=\"secret-d8cc1fheUe7P6H44\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted for your expertise choices as you level up.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "009prziz01jo8ei1",
+        "name": "Shortbow",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>80 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>amm, two</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "01d45gt600xlhd84",
+        "name": "Shortsword",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "00jemknj0153gcal",
+        "name": "Skilled",
+        "description": "<p>You gain proficiency in any combination of three skills or tools of your choice.</p><p><strong>Repeatable.</strong> You can take this feat more than once.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01xsmuz000mzdr3y",
+        "name": "Sneak Attack",
+        "description": "<p>You know how to strike subtly and exploit a foe's distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack roll if you have Advantage on the roll and the attack uses a Finesse or a Ranged weapon. The extra damage's type is the same as the weapon's type.</p><p>You don't need Advantage on the attack roll if at least one of your allies is within 5 feet of the target, the ally doesn't have the Incapacitated condition, and you don't have Disadvantage on the attack roll.</p><p>The extra damage increases as you gain Rogue levels, as shown in the Sneak Attack column of the Rogue Features table.</p><p><strong>Current Sneak Attack Damage:</strong> </p><section class=\"secret\" id=\"secret-ulLpai4CguAExpmN\"><p><strong>Foundry Note</strong></p><p>Your sneak attack damage will automatically scale as you level up. You can select the damage type in the damage roll's dialog box.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: acid/bludgeoning/cold/fire/force/lightning/necrotic/piercing/poison/psychic/radiant/slashing/thunder</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01eq1mg300fysfzp",
+        "name": "Stonecunning",
+        "description": "<p>As a Bonus Action, you gain &amp;Reference[Tremorsense] with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked. You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p><section class=\"secret\" id=\"secret-7BtT80083mC3Eavg\"><p><strong>Foundry Note</strong></p><p>This feature includes the limited uses and an Active Effect that grants you the 60 feet of Tremorsense. It does not automatically update your Token's vision settings.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "010mcbmn01u4vkup",
+        "name": "Thieves' Cant",
+        "description": "<p>You picked up various languages in the communities where you plied your roguish talents. You know Thieves' Cant and one other language of your choice, which you choose from the language tables in Character Creation.</p><section class=\"secret\" id=\"secret-xG1Y223QZRsrOTCZ\"><p><strong>Foundry Note</strong></p><p>Thieves' Cant will be added to your sheet automatically and you will be prompted to choose the additional language.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ss7n4e01crhsvg",
+        "name": "Weapon Mastery",
+        "description": "<p>Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Daggers and Shortbows.</p><p>Whenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Scimitars and Shortswords.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!012k2uno01ij4rse"
+}

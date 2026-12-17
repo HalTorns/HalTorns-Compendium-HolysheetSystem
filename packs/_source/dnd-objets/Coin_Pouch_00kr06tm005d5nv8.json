@@ -1,0 +1,46 @@
+{
+  "name": "Coin Pouch",
+  "type": "equipment",
+  "_id": "00kr06tm005d5nv8",
+  "img": "icons/containers/bags/coinpouch-simple-leather-brown.webp",
+  "folder": "do0cZuzren68K4Tu",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "backgrounds",
+      "sourceLabel": "Backgrounds (SRD)",
+      "sourceId": "dQaOdm9dbVN0RZYP",
+      "sourceType": "container"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Contenant DnD",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>container</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "0 gp",
+    "prices": {
+      "gp": 0
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Backgrounds (SRD)</td></tr><tr><th>ID source</th><td>dQaOdm9dbVN0RZYP</td></tr><tr><th>Type source</th><td>container</td></tr><tr><th>Identifiant DnD</th><td>coin-pouch</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00kr06tm005d5nv8"
+}

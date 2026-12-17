@@ -1,0 +1,44 @@
+{
+  "name": "Savage Attacker",
+  "type": "equipment",
+  "_id": "00johmcu01byzk6s",
+  "img": "icons/skills/wounds/bone-broken-knee-beam.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 103125,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "feats24",
+      "sourceLabel": "Feats",
+      "sourceId": "phbftSavageAttac",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>You've trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon's damage dice twice and use either roll against the target.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Feats</td></tr><tr><th>ID source</th><td>phbftSavageAttac</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>savage-attacker</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00johmcu01byzk6s"
+}

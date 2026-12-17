@@ -1,0 +1,174 @@
+{
+  "name": "How to Use a Monster",
+  "_id": "00w3p12z00jh17z9",
+  "img": null,
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "content24",
+      "sourceLabel": "Rules",
+      "sourceId": "mmMonsterManual1",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Introduction",
+      "type": "text",
+      "_id": "IJXSi0n0LwKyq6RO",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Every monster is a font of adventure. In this bestiary of Dungeons &amp; Dragons monsters, you'll discover the weird, the whimsical, the majestic, and the macabre. Choose your favorites, and make them part of your D&amp;D play.</p><p>Along with the <em>Player's Handbook</em> (2024) and <em>Dungeon Master's Guide</em> (2024), the <em>Monster Manual</em> is part of D&amp;D's foundation and requires those books. This book is intended for Dungeon Masters (DMs) and provides game statistics for monsters: all sorts of creatures—whether friend or foe—controlled by the DM. Those statistics appear in stat blocks. The book presents the monsters' sections alphabetically, with animals gathered in appendix A. See the index if you need assistance finding a particular monster.</p><p>Official D&amp;D adventures refer to the monsters in this book, and you may use these monsters—along with the rules for monster customization and encounter building in the <em>Dungeon Master's Guide</em>—to build your own adventures. Consult appendix B for monster lists that will help your adventure building.</p><aside class=\"notable\" style=\"width:99%;margin-top:0.7em\"><h4>What’s New in the 2025 Version?</h4><p>This is the 2025 version of the fifth edition Monster Manual. If you’ve read the 2014 version, much of this book will feel familiar, since the fundamental rules and variety of monsters are the same. Much of the book contains new or redesigned elements, and the monsters herein replace versions from older books. Here are highlights:</p><p><strong>More Monsters.</strong> The number of monsters has increased to more than 500 stat blocks.</p><p><strong>New Monsters.</strong> Dozens of new monsters, including more high-level threats, are ready to challenge characters of all levels.</p><p><strong>Refined Rules.</strong> Every stat block has been updated for ease of use and game balance.</p><p><strong>Enhanced Stat Blocks.</strong> New stat block design and language prioritize details vital during play.</p><p><strong>Versatile Groups.</strong> Nonplayer characters now appear alongside other monsters and can represent individuals of any Humanoid species.</p><p><strong>Improved Organization.</strong> Monsters are now organized alphabetically by their name. Variations on the same monster are grouped together.</p><p><strong>Expanded Lists.</strong> Appendix B collects and expands lists of monster details that appeared in the 2014 Dungeon Master’s Guide.</p><p>Every monster in the 2014 Monster Manual appears in this book or has a CR-appropriate replacement detailed in appendix B.</p></aside><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "IJXSi0n0LwKyq6RO",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!00w3p12z00jh17z9.IJXSi0n0LwKyq6RO"
+    },
+    {
+      "sort": 300000,
+      "name": "Monster Entries",
+      "type": "text",
+      "_id": "YcOK2OcfuipNi24h",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Most of the book is composed of monster sections that have the following parts after a section's title.</p><h2>Habitat</h2><p>A monster's habitat entry notes where the monster typically dwells. Lists of monsters organized by habitat appear in appendix B.</p><h2>Treasure</h2><p>A monster's treasure entry specifies whether the monster hoards treasure and the type of treasure it prefers. These preferences are detailed as follows:</p><ul><li><p><strong>Any.</strong> The monster's treasure hoard can include monetary treasure and any kinds of magic items.</p></li><li><p><strong>Individual.</strong> The monster doesn't have a treasure hoard, but it might keep monetary treasure.</p></li><li><p><strong>Treasure Theme (Arcana, Armaments, Implements, or Relics).</strong> The monster's treasure hoard features magic items with the noted theme. The <em>Dungeon Master's Guide</em> details treasure hoards appropriate for each theme.</p></li><li><p><strong>None.</strong> The monster doesn't care about treasure. Any treasure the monster has is incidental.</p></li></ul><p>Any treasure a monster has is in addition to equipment listed in the Gear entry of its stat block.</p><p>The <em>Dungeon Master's Guide</em> provides more information on monster treasure.</p><h2>Narrative Description</h2><p>After a monster's introductory information come details that apply to the monster wherever it might be found in the multiverse. Customize these details however is appropriate to your adventures.</p><h2>Special Lairs</h2><p>Some monsters alter the regions around their lairs. For such a monster, regional effects are detailed in a lair section. The monster's stat block might also include ways in which the monster is more powerful while in its lair.</p><h2>Stat Blocks</h2><p>Each entry includes at least one stat block. Stat blocks are explored in the next section.</p><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "YcOK2OcfuipNi24h",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!00w3p12z00jh17z9.YcOK2OcfuipNi24h"
+    },
+    {
+      "sort": 400000,
+      "name": "Monster Conversions",
+      "type": "text",
+      "_id": "h3BTeEccSFxjFvqd",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p class=\"double-column\">Every monster in 2014 <em>Monster Manual</em> either appears in this book or has a CR-appropriate replacement. If you’re using material published prior to this book and are unable to locate a stat block herein, consult the Stat Block Conversions table to find the equivalent stat block you should use.</p><table><caption><h4>Stat Block Conversions</h4></caption><thead><tr><th scope=\"col\"><p>2014 Stat Block</p></th><th scope=\"col\"><p>2025 Equivalent</p></th></tr></thead><tbody><tr><td><p>Aarakocra</p></td><td><p>Aarakocra Skirmisher</p></td></tr><tr><td><p>Acolyte</p></td><td><p>Priest Acolyte</p></td></tr><tr><td><p>Adult Blue Dracolich</p></td><td><p>Dracolich</p></td></tr><tr><td><p>Androsphinx</p></td><td><p>Sphinx of Valor</p></td></tr><tr><td><p>Azer</p></td><td><p>Azer Sentinel</p></td></tr><tr><td><p>Bugbear</p></td><td><p>Bugbear Warrior</p></td></tr><tr><td><p>Bullywug</p></td><td><p>Bullywug Warrior</p></td></tr><tr><td><p>Centaur</p></td><td><p>Centaur Trooper</p></td></tr><tr><td><p>Cult Fanatic</p></td><td><p>Cultist Fanatic</p></td></tr><tr><td><p>Cyclops</p></td><td><p>Cyclops Sentry</p></td></tr><tr><td><p>Deep Gnome</p></td><td><p>Scout</p></td></tr><tr><td><p>Drow</p></td><td><p>Priest Acolyte</p></td></tr><tr><td><p>Drow Elite Warrior</p></td><td><p>Gladiator</p></td></tr><tr><td><p>Drow Mage</p></td><td><p>Bandit Deceiver</p></td></tr><tr><td><p>Drow Priestess of Lolth</p></td><td><p>Fiend Cultist</p></td></tr><tr><td><p>Duergar</p></td><td><p>Spy</p></td></tr><tr><td><p>Duodrone</p></td><td><p>Modron Duodrone</p></td></tr><tr><td><p>Faerie Dragon (if green, blue, indigo, or violet)</p></td><td><p>Faerie Dragon Adult</p></td></tr><tr><td><p>Faerie Dragon (if red, orange, or yellow)</p></td><td><p>Faerie Dragon Youth</p></td></tr><tr><td><p>Fire Snake</p></td><td><p>Salamander Fire Snake</p></td></tr><tr><td><p>Flying Sword</p></td><td><p>Animated Flying Sword</p></td></tr><tr><td><p>Gas Spore</p></td><td><p>Gas Spore Fungus</p></td></tr><tr><td><p>Giant Poisonous Snake</p></td><td><p>Giant Venomous Snake</p></td></tr><tr><td><p>Gnoll</p></td><td><p>Gnoll Warrior</p></td></tr><tr><td><p>Goblin</p></td><td><p>Goblin Warrior</p></td></tr><tr><td><p>Grick Alpha</p></td><td><p>Grick Ancient</p></td></tr><tr><td><p>Gynosphinx</p></td><td><p>Sphinx of Lore</p></td></tr></tbody></table><table><thead><tr><th scope=\"col\"><p>2014 Stat Block</p></th><th scope=\"col\"><p>2025 Equivalent</p></th></tr></thead><tbody><tr><td><p>Half-Ogre (Ogrillon)</p></td><td><p>Ogrillon Ogre</p></td></tr><tr><td><p>Half-Red Dragon Veteran</p></td><td><p>Half-Dragon</p></td></tr><tr><td><p>Hobgoblin</p></td><td><p>Hobgoblin Warrior</p></td></tr><tr><td><p>Kobold</p></td><td><p>Kobold Warrior</p></td></tr><tr><td><p>Lizardfolk</p></td><td><p>Scout</p></td></tr><tr><td><p>Lizardfolk Shaman</p></td><td><p>Lizardfolk Geomancer</p></td></tr><tr><td><p>Lizard King/Queen</p></td><td><p>Lizardfolk Sovereign</p></td></tr><tr><td><p>Merfolk</p></td><td><p>Merfolk Skirmisher</p></td></tr><tr><td><p>Minotaur</p></td><td><p>Minotaur of Baphomet</p></td></tr><tr><td><p>Monodrone</p></td><td><p>Modron Monodrone</p></td></tr><tr><td><p>Orc</p></td><td><p>Tough</p></td></tr><tr><td><p>Orc Eye of Gruumsh</p></td><td><p>Cultist Fanatic</p></td></tr><tr><td><p>Orc War Chief</p></td><td><p>Tough Boss</p></td></tr><tr><td><p>Orog</p></td><td><p>Berserker</p></td></tr><tr><td><p>Pentadrone</p></td><td><p>Modron Pentadrone</p></td></tr><tr><td><p>Poisonous Snake</p></td><td><p>Venomous Snake</p></td></tr><tr><td><p>Quadrone</p></td><td><p>Modron Quadrone</p></td></tr><tr><td><p>Quaggoth Spore Servant</p></td><td><p>Myconid Spore Servant</p></td></tr><tr><td><p>Quipper</p></td><td><p>Piranha</p></td></tr><tr><td><p>Rug of Smothering</p></td><td><p>Animated Rug of Smothering</p></td></tr><tr><td><p>Sahuagin</p></td><td><p>Sahuagin Warrior</p></td></tr><tr><td><p>Sahuagin Priestess</p></td><td><p>Sahuagin Priest</p></td></tr><tr><td><p>Shrieker</p></td><td><p>Shrieker Fungus</p></td></tr><tr><td><p>Swarm of Poisonous<br>Snakes</p></td><td><p>Swarm of VenomousSnakes</p></td></tr><tr><td><p>Swarm of Quippers</p></td><td><p>Swarm of Piranhas</p></td></tr><tr><td><p>Thri-kreen</p></td><td><p>Thri-kreen Marauder</p></td></tr><tr><td><p>Thug</p></td><td><p>Tough</p></td></tr><tr><td><p>Tribal Warrior</p></td><td><p>Warrior Infantry</p></td></tr><tr><td><p>Tridrone</p></td><td><p>Modron Tridrone</p></td></tr><tr><td><p>Veteran</p></td><td><p>Warrior Veteran</p></td></tr><tr><td><p>Young Red Shadow Dragon</p></td><td><p>Shadow Dragon</p></td></tr><tr><td><p>Yuan-ti Pureblood</p></td><td><p>Yuan-ti Infiltrator</p></td></tr></tbody></table><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "h3BTeEccSFxjFvqd",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!00w3p12z00jh17z9.h3BTeEccSFxjFvqd"
+    }
+  ],
+  "_key": "!journal!00w3p12z00jh17z9"
+}

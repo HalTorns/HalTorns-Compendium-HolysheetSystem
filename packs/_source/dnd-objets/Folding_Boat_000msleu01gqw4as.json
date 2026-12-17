@@ -1,0 +1,46 @@
+{
+  "name": "Folding Boat",
+  "type": "equipment",
+  "_id": "000msleu01gqw4as",
+  "img": "icons/environment/settlement/ship.webp",
+  "folder": "do0cZuzren68K4Tu",
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgFoldingBoat00",
+      "sourceType": "container"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Contenant DnD",
+    "description": "<div><p><em>Wondrous Item, Rare</em></p></div><p>This object appears as a wooden box that measures 12 inches long, 6 inches wide, and 6 inches deep. It weighs 4 pounds and floats. It can be opened to store items inside. This item also has three command words, each requiring a Magic action to use:</p><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>container</td></tr><tr><th>Rareté</th><td>rare</td></tr><tr><th>Poids</th><td>4 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "7000 gp",
+    "prices": {
+      "gp": 7000
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgFoldingBoat00</td></tr><tr><th>Type source</th><td>container</td></tr><tr><th>Identifiant DnD</th><td>folding-boat</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!000msleu01gqw4as"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Weight of Years",
+  "type": "equipment",
+  "_id": "01ns3omn0060pkzl",
+  "img": "icons/magic/death/hand-withered-gray.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 250000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmWeightOfYears0",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC , one  the monster can see within  feet. <em>Failure:</em> The target gains 1 &amp;Reference[Exhaustion apply=false] level. While the target has any Exhaustion levels, it appears 3d10 years older. <em>Failure or Success:</em> The monster can't take this action again until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmWeightOfYears0</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>weight-of-years</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01ns3omn0060pkzl"
+}

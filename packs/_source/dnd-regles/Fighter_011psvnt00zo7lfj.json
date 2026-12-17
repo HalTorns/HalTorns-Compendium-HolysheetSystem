@@ -1,0 +1,144 @@
+{
+  "name": "Fighter",
+  "_id": "011psvnt00zo7lfj",
+  "img": null,
+  "folder": null,
+  "sort": 600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "content24",
+      "sourceLabel": "Rules",
+      "sourceId": "phbFighter000000",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Fighter",
+      "type": "class",
+      "_id": "wDELe3k25FQvYdrq",
+      "system": {
+        "item": "Compendium.dnd5e.classes24.Item.phbftrFighter000",
+        "description": {
+          "value": "<p></p> <h2>Becoming a Fighter …</h2><h3>As a Level 1 Character</h3><ul><li><p>Gain all the traits in the Core Fighter Traits table.</p></li><li><p>Gain the Fighter's level 1 features, which are listed in the Fighter Features table.</p></li></ul><h3>As a Multiclass Character</h3><ul><li><p>Gain the following traits from the Core Fighter Traits table: Hit Point Die, proficiency with Martial weapons, and training with Light and Medium armor and Shields.</p></li><li><p>Gain the Fighter's level 1 features, which are listed in the Fighter Features table.</p></li></ul>",
+          "additionalHitPoints": "",
+          "additionalTraits": "",
+          "additionalEquipment": "",
+          "subclass": "<p>A Fighter subclass is a specialization that grants you features at certain levels, as specified in the subclass. The next page presents the  Champion subclass.</p>"
+        },
+        "subclassItems": [],
+        "subclassHeader": "",
+        "style": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "wDELe3k25FQvYdrq",
+          "sourceType": "class"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!011psvnt00zo7lfj.wDELe3k25FQvYdrq"
+    },
+    {
+      "sort": 300000,
+      "name": "Champion",
+      "type": "subclass",
+      "_id": "oIre3TldjyfnGzQr",
+      "system": {
+        "item": "Compendium.dnd5e.classes24.Item.phbftrChampion00",
+        "description": {
+          "value": "<blockquote><p>Pursue Physical Excellence in Combat</p></blockquote><p>A Champion focuses on the development of martial prowess in a relentless pursuit of victory. Champions combine rigorous training with physical excellence to deal devastating blows, withstand peril, and garner glory. Whether in athletic contests or bloody battle, Champions strive for the crown of the victor.</p>"
+        },
+        "style": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "oIre3TldjyfnGzQr",
+          "sourceType": "subclass"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!011psvnt00zo7lfj.oIre3TldjyfnGzQr"
+    }
+  ],
+  "_key": "!journal!011psvnt00zo7lfj"
+}

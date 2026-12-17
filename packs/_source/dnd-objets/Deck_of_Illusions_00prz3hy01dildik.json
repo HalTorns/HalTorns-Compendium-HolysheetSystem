@@ -1,0 +1,46 @@
+{
+  "name": "Deck of Illusions",
+  "type": "equipment",
+  "_id": "00prz3hy01dildik",
+  "img": "icons/sundries/gaming/playing-cards-brown.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 11300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "Wk7EOYoY3b2tgGoS",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p><em>Wondrous item</em></p>\n<p>This box contains a set of parchment cards. A full deck has 34 cards. A deck found as treasure is usually missing 1d20 − 1 cards.<br />The magic of the deck functions only if cards are drawn at random (you can use an altered deck of playing cards to simulate the deck). You can use an action to draw a card at random from the deck and throw it to the ground at a point within 30 feet of you.</p>\n<p>An illusion of one or more creatures forms over the thrown card and remains until dispelled. An illusory creature appears real, of the appropriate size, and behaves as if it were a real creature except that it can do no harm. While you are within 120 feet of the illusory creature and can see it, you can use an action to move it magically anywhere within 30 feet of its card. Any physical interaction with the illusory creature reveals it to be an illusion, because objects pass through it. Someone who uses an action to visually inspect the creature identifies it as illusory with a successful DC 15 Intelligence (Investigation) check. The creature then appears translucent.</p>\n<p>The illusion lasts until its card is moved or the illusion is dispelled. When the illusion ends, the image on its card disappears, and that card can't be used again.</p>\n<table border=\"1\">\n<tbody>\n<tr>\n<td><strong>Playing Card</strong></td>\n<td><strong>Illusion</strong></td>\n</tr>\n<tr>\n<td>Ace of hearts</td>\n<td>Adult Red Dragon</td>\n</tr>\n<tr>\n<td>King of hearts</td>\n<td>Knight and four Guards</td>\n</tr>\n<tr>\n<td>Queen of hearts</td>\n<td>Succubus or Incubus</td>\n</tr>\n<tr>\n<td>Jack of hearts</td>\n<td>Druid</td>\n</tr>\n<tr>\n<td>Ten of hearts</td>\n<td>Cloud Giant</td>\n</tr>\n<tr>\n<td>Nine of hearts</td>\n<td>Ettin</td>\n</tr>\n<tr>\n<td>Eight of hearts</td>\n<td>Bugbear</td>\n</tr>\n<tr>\n<td>Two of hearts</td>\n<td>Goblin</td>\n</tr>\n<tr>\n<td>Ace of diamonds</td>\n<td>Beholder</td>\n</tr>\n<tr>\n<td>King of diamonds</td>\n<td>Archmage and Mage Apprentice</td>\n</tr>\n<tr>\n<td>Queen of diamonds</td>\n<td>Night Hag</td>\n</tr>\n<tr>\n<td>Jack of Diamonds</td>\n<td>Assassin</td>\n</tr>\n<tr>\n<td>Ten of diamonds</td>\n<td>Fire Giant</td>\n</tr>\n<tr>\n<td>Nine of diamonds</td>\n<td>Ogre Mage</td>\n</tr>\n<tr>\n<td>Eight of diamonds</td>\n<td>Gnoll</td>\n</tr>\n<tr>\n<td>Two of diamonds</td>\n<td>Kobold</td>\n</tr>\n<tr>\n<td>Ace of spades</td>\n<td>Lich</td>\n</tr>\n<tr>\n<td>King of spades</td>\n<td>Priest and two Acolytes</td>\n</tr>\n<tr>\n<td>Jack of spades</td>\n<td>Veteran</td>\n</tr>\n<tr>\n<td>Ten of spades</td>\n<td>Frost Giant</td>\n</tr>\n<tr>\n<td>Nine of spades</td>\n<td>Troll</td>\n</tr>\n<tr>\n<td>Eight of spades</td>\n<td>Hobgoblin</td>\n</tr>\n<tr>\n<td>Two of spades</td>\n<td>Goblin</td>\n</tr>\n<tr>\n<td>Ace of clubs</td>\n<td>Iron Golem</td>\n</tr>\n<tr>\n<td>King of clubs</td>\n<td>Bandit Captain and three Bandits</td>\n</tr>\n<tr>\n<td>Queen of clubs</td>\n<td>Erinyes</td>\n</tr>\n<tr>\n<td>Jack of clubs</td>\n<td>Berserker</td>\n</tr>\n<tr>\n<td>Ten of clubs</td>\n<td>Hill Giant</td>\n</tr>\n<tr>\n<td>Nine of clubs</td>\n<td>Ogre</td>\n</tr>\n<tr>\n<td>Eight of clubs</td>\n<td>Orc</td>\n</tr>\n<tr>\n<td>Two of clubs</td>\n<td>Kobold</td>\n</tr>\n<tr>\n<td>Joker (2)</td>\n<td>You (the deck's owner)</td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Rareté</th><td>uncommon</td></tr><tr><th>Poids</th><td>0.1 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "400 gp",
+    "prices": {
+      "gp": 400
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>Wk7EOYoY3b2tgGoS</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>deck-of-illusions</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00prz3hy01dildik"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Bottle, Glass",
+  "type": "equipment",
+  "_id": "01rtnzof00r267lh",
+  "img": "icons/consumables/potions/bottle-bulb-empty-glass.webp",
+  "folder": "do0cZuzren68K4Tu",
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbagBottleGlass",
+      "sourceType": "container"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Contenant DnD",
+    "description": "<p>A Glass Bottle holds up to 1½ pints.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>container</td></tr><tr><th>Poids</th><td>2 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "2 gp",
+    "prices": {
+      "gp": 2
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbagBottleGlass</td></tr><tr><th>Type source</th><td>container</td></tr><tr><th>Identifiant DnD</th><td>bottle-glass</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01rtnzof00r267lh"
+}

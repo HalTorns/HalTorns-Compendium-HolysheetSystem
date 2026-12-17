@@ -1,0 +1,44 @@
+{
+  "name": "Elemental Restoration",
+  "type": "equipment",
+  "_id": "01hguwyk01ebiphy",
+  "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 4500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmElementalResto",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">If the monster , its body dissolves into dirt, and it gains a new body in 1d4#Days days, reviving with all its Hit Points somewhere on the Plane of Earth.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmElementalResto</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>elemental-restoration</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01hguwyk01ebiphy"
+}

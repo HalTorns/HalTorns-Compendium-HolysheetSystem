@@ -1,0 +1,250 @@
+{
+  "name": "Kraken",
+  "type": "npc",
+  "_id": "00qhh0ch00876j9j",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": "01ksnhz900ziu4xr",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "kVg37NlPcACAzjCT",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Kraken",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 4,
+    "height": 4,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 4
+  },
+  "system": {
+    "archetype": "monstrosity",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>23</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>472</td></tr><tr><th>Mouvement</th><td>swim 60, walk 20</td></tr><tr><th>Caracteristiques</th><td>Force: 30, Dexterite: 11, Constitution: 25, Intelligence: 22, Sagesse: 18, Charisme: 20</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Amphibious</strong> (feat): The kraken can breathe air and water. Donnees DnD converties Type DnD feat</li><li><strong>Bite</strong> (weapon):   If the target is a Large or smaller creature grappled by the kraken, that creature is swallowed, and the grapple ends. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects outside the kraken, and it takes 42 (12d6) acid damage at the start of each of the krak</li><li><strong>Fling</strong> (feat): One Large or smaller object held or creature grappled by the kraken is thrown up to 60 feet in a random direction and knocked prone. If a thrown target strikes a solid surface, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a DC 18 Dexterity saving throw </li><li><strong>Freedom of Movement</strong> (feat): The kraken ignores difficult terrain, and magical effects can&#39;t reduce its speed or cause it to be restrained. It can spend 5 feet of movement to escape from nonmagical restraints or being grappled. Donnees DnD converties Type DnD feat</li><li><strong>Ink Cloud</strong> (feat): While Underwater, the Kraken expels an ink cloud in a 60-foot radius. The cloud spreads around corners, and that area is heavily obscured to creatures other than the Kraken. Each creature other than the Kraken that ends its turn there must succeed on a DC 23 Constitution saving throw, taking 16 (3d10) poison damage on a failed save, or half as much damage on</li><li><strong>Legendary Actions</strong> (feat): The kraken can take 3 legendary actions. Only one legendary action option can be used at a time and only at the end of another creature&#39;s turn. The kraken regains spent legendary actions at the start of its turn. Donnees DnD converties Type DnD feat</li><li><strong>Lightning Storm</strong> (feat): The kraken uses Lightning Storm. Donnees DnD converties Type DnD feat</li><li><strong>Lightning Storm</strong> (feat): The kraken magically creates three bolts of lightning, each of which can strike a target the kraken can see within 120 feet of it. A target must make a DC 23 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one. Donnees DnD converties Type DnD feat Degats Activite: lightning</li><li><strong>Multiattack</strong> (feat): The kraken makes three tentacle attacks, each of which it can replace with one use of Fling. Donnees DnD converties Type DnD feat</li><li><strong>Siege Monster</strong> (feat): The kraken deals double damage to objects and structures. Donnees DnD converties Type DnD feat</li><li><strong>Tentacle</strong> (weapon):   The target is grappled (escape DC 18). Until this grapple ends, the target is restrained. The kraken has ten tentacles, each of which can grapple one target. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes rch</li><li><strong>Tentacle Attack or Fling</strong> (feat): The kraken makes one tentacle attack or uses its Fling. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 23,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 157,
+        "max": 157
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 90,
+      "dexterite": 33,
+      "endurance": 75,
+      "intelligence": 66,
+      "charisme": 60
+    },
+    "commonSkillValues": {
+      "courir-sauter": 80,
+      "discretion": 30,
+      "intimider": 55,
+      "mentir-convaincre": 55,
+      "perception": 50,
+      "psychologie": 50,
+      "reflexes": 30,
+      "soigner": 50,
+      "survie": 50,
+      "artisanat": 60,
+      "combat-rapproche": 95,
+      "combat-distance": 65
+    },
+    "specialSkills": [
+      {
+        "id": "012wr4id010m2iq7",
+        "name": "Amphibious",
+        "description": "<p>The kraken can breathe air and water.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00qzzmvy01dof5a0",
+        "name": "Bite",
+        "description": "<p> </p><p>If the target is a Large or smaller creature grappled by the kraken, that creature is swallowed, and the grapple ends. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects outside the kraken, and it takes 42 (12d6) acid damage at the start of each of the kraken's turns. If the kraken takes 50 damage or more on a single turn from a creature inside it, the kraken must succeed on a DC 25 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in a space within 10 feet of the kraken. If the kraken dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 15 feet of movement, exiting prone.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Swallowed Damage: acid</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "00s52hql00tqr0kn",
+        "name": "Fling",
+        "description": "<p>One Large or smaller object held or creature grappled by the kraken is thrown up to 60 feet in a random direction and knocked prone.</p><p>If a thrown target strikes a solid surface, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a DC 18 Dexterity saving throw or take the same damage and be knocked prone.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: bludgeoning</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00j0k09l01xqgfm7",
+        "name": "Freedom of Movement",
+        "description": "<p>The kraken ignores difficult terrain, and magical effects can't reduce its speed or cause it to be restrained. It can spend 5 feet of movement to escape from nonmagical restraints or being grappled.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00du24ky01e9qz60",
+        "name": "Ink Cloud",
+        "description": "<p>While Underwater, the Kraken expels an ink cloud in a 60-foot radius. The cloud spreads around corners, and that area is heavily obscured to creatures other than the Kraken. Each creature other than the Kraken that ends its turn there must succeed on a DC 23 Constitution saving throw, taking 16 (3d10) poison damage on a failed save, or half as much damage on a successful one. A strong current disperses the cloud, which otherwise disappears at the end of the kraken's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: poison</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01htwtf5002zbwi3",
+        "name": "Legendary Actions",
+        "description": "<p>The kraken can take 3 legendary actions. Only one legendary action option can be used at a time and only at the end of another creature's turn. The kraken regains spent legendary actions at the start of its turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00kl5jdo01j7ntyq",
+        "name": "Lightning Storm",
+        "description": "<p>The kraken uses Lightning Storm.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01keob1900ed2esr",
+        "name": "Lightning Storm",
+        "description": "<p>The kraken magically creates three bolts of lightning, each of which can strike a target the kraken can see within 120 feet of it.</p><p>A target must make a DC 23 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Activite: lightning</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "012ymos2001u3s5g",
+        "name": "Multiattack",
+        "description": "<p>The kraken makes three tentacle attacks, each of which it can replace with one use of Fling.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "008a3kql00m2kzvj",
+        "name": "Siege Monster",
+        "description": "<p>The kraken deals double damage to objects and structures.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00kv1r5701jt8981",
+        "name": "Tentacle",
+        "description": "<p> </p><p>The target is grappled (escape DC 18). Until this grapple ends, the target is restrained. The kraken has ten tentacles, each of which can grapple one target.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "00ci0qgy01ypmwug",
+        "name": "Tentacle Attack or Fling",
+        "description": "<p>The kraken makes one tentacle attack or uses its Fling.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Creatures marines",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00qhh0ch00876j9j"
+}

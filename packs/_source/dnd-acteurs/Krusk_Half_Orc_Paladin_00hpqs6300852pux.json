@@ -1,0 +1,214 @@
+{
+  "name": "Krusk (Half-Orc Paladin)",
+  "type": "character",
+  "_id": "00hpqs6300852pux",
+  "img": "systems/dnd5e/tokens/heroes/PaladinHammer.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "heroes",
+      "sourceLabel": "Starter Heroes",
+      "sourceId": "Dh1AA6w104V17V6w",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "flags": {},
+    "name": "Krusk",
+    "displayName": 30,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": true,
+    "disposition": 1,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "color": null,
+      "attenuation": 0.5,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/tokens/heroes/PaladinHammer.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": true,
+      "range": 60,
+      "brightness": 0,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "k1DGfhs1ZfnWZQaL",
+    "origin": "gfQ9BWSZtm6WJyZr",
+    "description": "<p>Roaming the land brigning justice to all, Krusk has just one goal: the destruction of evil wherever it lies.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>12</td></tr><tr><th>Caracteristiques</th><td>Force: 17, Dexterite: 8, Constitution: 14, Intelligence: 10, Sagesse: 12, Charisme: 14</td></tr><tr><th>Competences</th><td>Dressage: 1, Athletisme: 1, Histoire: 1, Intimidation: 1, Investigation: 1, Perception: 1, Religion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Amulet (Holy Symbol)</strong> (equipment): An amulet depicting a symbol representing a deity through which a true believer can call forth their power and in doing so spread the faith. Spellcasting Focus . A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield. Donnees DnD converties Typ</li><li><strong>Backpack</strong> (container): A backpack can hold one cubic foot or 30 pounds of gear. You can also strap items, such as a bedroll or a coil of rope, to the outside of a backpack. Donnees DnD converties Type DnD container Poids 5 lb</li><li><strong>Bedroll</strong> (loot): Roll of cloth used by traveller to sleep in. Donnees DnD converties Type DnD loot Poids 7 lb</li><li><strong>Chain Mail</strong> (equipment): Made of interlocking metal rings, chain mail includes a layer of quilted fabric worn underneath the mail to prevent chafing and to cushion the impact of blows. The suit includes gauntlets. Donnees DnD converties Type DnD equipment Poids 55 lb Proprietes stealthDisadvantage</li><li><strong>Divine Sense</strong> (feat): The presence of strong evil registers on your senses like a noxious odor, and powerful good rings like heavenly music in your ears. As an action, you can open your awareness to detect such forces. Until the end of your next turn, you know the location of any celestial, fiend, or undead within 60 feet of you that is not behind total cover. You know the type (</li><li><strong>Half-Orc</strong> (race): Your half-orc character has certain traits deriving from your orc ancestry. Ability Score Increase. Your Strength score increases by 2, and your Constitution score increases by 1. Age. Half-­orcs mature a little faster than humans, reaching adulthood around age 14. They age noticeably faster and rarely live longer than 75 years. Alignment. Half-orcs inherit </li><li><strong>Hempen Rope (50 ft.)</strong> (consumable): Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check. Donnees DnD converties Type DnD consumable Poids 10 lb</li><li><strong>Javelin</strong> (weapon): This light and flexible spear is designed for throwing, but is versatile enough to be used in melee combat as well. Donnees DnD converties Type DnD weapon Portee 30 ft Poids 2 lb Proprietes thr</li><li><strong>Lay on Hands</strong> (feat): Your blessed touch can heal wounds. You have a pool of healing power that replenishes when you take a long rest. With that pool, you can restore a total number of hit points equal to your paladin level × 5. As an action, you can touch a creature and draw power from the pool to restore a number of hit points to that creature, up to the maximum amount remainin</li><li><strong>Local Champion</strong> (background): Skill Proficiencies: Animal Handling, Survival Tool Proficiencies: Artisan&#39;s tools, vehicles (land) Equipment: A set of artisan&#39;s tools, common clothes, and a pouch containing 10 gp Donnees DnD converties Type DnD background</li><li><strong>Longsword</strong> (weapon): A lengthy straight blade designed for slashing foes, the longsword is a highly versatile weapon that may also be wielded with two hands for more punishing strikes. Donnees DnD converties Type DnD weapon Portee null ft Poids 3 lb Proprietes ver</li><li><strong>Love Letter</strong> (loot): A love letter sent by an admirer. Donnees DnD converties Type DnD loot Poids 0 lb</li><li><strong>Mess Kit</strong> (loot): This tin box contains a cup and simple cutlery. The box clamps together, and one side can be used as a cooking pan and the other as a plate or shallow bowl. Donnees DnD converties Type DnD loot Poids 1 lb</li><li><strong>Paladin</strong> (class): As a paladin, you gain the following class features. Hit Points Hit Dice: 1d10 per paladin level Hit Points at 1st Level: 10 + your Constitution modifier Hit Points at Higher Levels: 1d10 (or 6) + your Constitution modifier per paladin level after 1st Proficiencies Armor: All armor, shields Weapons: Simple weapons, martial weapons Tools: None Saving Throws: </li><li><strong>Rations</strong> (consumable): Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Relentless Endurance</strong> (feat): When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. You can&#39;t use this feature again until you finish a long rest. Donnees DnD converties Type DnD feat</li><li><strong>Savage Attacks</strong> (feat): When you score a critical hit with a melee weapon attack, you can roll one of the weapon&#39;s damage dice one additional time and add it to the extra damage of the critical hit. Donnees DnD converties Type DnD feat</li><li><strong>Shield</strong> (equipment): A shield is made from wood or metal and is carried in one hand. Wielding a shield increases your Armor Class by 2. You can benefit from only one shield at a time. Donnees DnD converties Type DnD equipment Poids 6 lb</li><li><strong>Smith&#39;s Tools</strong> (tool): These special tools include the items needed to pursue a craft or trade in smithing. Proficiency with a set of artisan&#39;s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan&#39;s tools requires a separate proficiency. Donnees DnD converties Type DnD tool Poids 8 lb</li><li><strong>Tinderbox</strong> (loot): This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch - or anything else with abundant, exposed fuel - takes an action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD loot Poids 1 lb</li><li><strong>Torch</strong> (consumable): A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage. Donnees DnD converties Type DnD consumable Degats Activite: fire Poids 1 lb</li><li><strong>Waterskin</strong> (consumable): A leather hide sewn into an enclosed skin which can contain up to 4 pints of liquid. It weighs 5 pounds when full; a pint of water is approximately 1 pound. Donnees DnD converties Type DnD consumable Poids 5 lb</li></ul>",
+    "history": "<p>Roaming the land brigning justice to all, Krusk has just one goal: the destruction of evil wherever it lies.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 51,
+      "dexterite": 24,
+      "endurance": 42,
+      "intelligence": 36,
+      "charisme": 42
+    },
+    "commonSkillValues": {
+      "courir-sauter": 55,
+      "discretion": 25,
+      "intimider": 50,
+      "mentir-convaincre": 40,
+      "perception": 45,
+      "psychologie": 35,
+      "reflexes": 25,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 30,
+      "combat-rapproche": 55,
+      "combat-distance": 35
+    },
+    "specialSkills": [
+      {
+        "id": "00wq0exk015kvisi",
+        "name": "Divine Sense",
+        "description": "<p>The presence of strong evil registers on your senses like a noxious odor, and powerful good rings like heavenly music in your ears. As an action, you can open your awareness to detect such forces. Until the end of your next turn, you know the location of any celestial, fiend, or undead within 60 feet of you that is not behind total cover. You know the type (celestial, fiend, or undead) of any being whose presence you sense, but not its identity (the vampire Count Strahd von Zarovich, for instance). Within the same radius, you also detect the presence of any place or object that has been consecrated or desecrated, as with the Hallow spell.</p><p>You can use this feature a number of times equal to 1 + your Charisma modifier. When you finish a long rest, you regain all expended uses.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00i02k48000sxhde",
+        "name": "Javelin",
+        "description": "<p>This light and flexible spear is designed for throwing, but is versatile enough to be used in melee combat as well.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>thr</td></tr></table>",
+        "value": 35
+      },
+      {
+        "id": "00gh8npv014zjt0d",
+        "name": "Lay on Hands",
+        "description": "<p>Your blessed touch can heal wounds. You have a pool of healing power that replenishes when you take a long rest. With that pool, you can restore a total number of hit points equal to your paladin level × 5.</p><p>As an action, you can touch a creature and draw power from the pool to restore a number of hit points to that creature, up to the maximum amount remaining in your pool.</p><p>Alternatively, you can expend 5 hit points from your pool of healing to cure the target of one disease or neutralize one poison affecting it. You can cure multiple diseases and neutralize multiple poisons with a single use of Lay on Hands, expending hit points separately for each one.</p><p>This feature has no effect on undead and constructs.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00n1e5ua01j61bmc",
+        "name": "Longsword",
+        "description": "<p>A lengthy straight blade designed for slashing foes, the longsword is a highly versatile weapon that may also be wielded with two hands for more punishing strikes.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>ver</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "00tzwtbz011v4lz9",
+        "name": "Relentless Endurance",
+        "description": "<p>When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. You can't use this feature again until you finish a long rest.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "004eakzz00p3piyx",
+        "name": "Savage Attacks",
+        "description": "<p>When you score a critical hit with a melee weapon attack, you can roll one of the weapon's damage dice one additional time and add it to the extra damage of the critical hit.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "heroes",
+      "dnd5eSourceLabel": "Starter Heroes"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00hpqs6300852pux"
+}

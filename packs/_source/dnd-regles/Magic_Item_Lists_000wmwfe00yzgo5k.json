@@ -1,0 +1,520 @@
+{
+  "name": "Magic Item Lists",
+  "_id": "000wmwfe00yzgo5k",
+  "img": null,
+  "folder": null,
+  "sort": 75000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "content24",
+      "sourceLabel": "Rules",
+      "sourceId": "dmgMagicItemList",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "sort": -300000,
+      "name": "Magic Items A-Z",
+      "type": "text",
+      "_id": "epDAUqo0kTTrTpYR",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Magic items are presented in alphabetical order.</p><p>If a magic item description capitalizes a creature’s name and presents it in <strong>bold</strong> type, that’s a visual cue pointing you to the creature’s stat block. Unless the text states otherwise, the stat block is in “Monsters.” How to read and use a stat block is explained in “Monsters.”</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "epDAUqo0kTTrTpYR",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!000wmwfe00yzgo5k.epDAUqo0kTTrTpYR"
+    },
+    {
+      "sort": -200000,
+      "name": "A-B",
+      "type": "text",
+      "_id": "IT9XH2oNs3kN5fG5",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hide-secrets\"><h3>dmgAdamantineArm</h3><p></p><hr /><h3>dmgAmmunition12o</h3><p></p><hr /><h3>dmgSlayingAmmuni</h3><p></p><hr /><h3>dmgAmuletOfHealt</h3><p></p><hr /><h3>dmgAmuletOfProof</h3><p></p><hr /><h3>dmgAmuletOfThePl</h3><p></p><hr /><h3>dmgAnimatedShiel</h3><p></p><hr /><h3>dmgApparatusOfKw</h3><p></p><hr /><h3>dmgArmor12or3000</h3><p></p><hr /><h3>dmgArmorOfInvuln</h3><p></p><hr /><h3>dmgArmorOfResist</h3><p></p><hr /><h3>dmgArmorOfVulner</h3><p></p><hr /><h3>dmgArrowcatching</h3><p></p><hr /><h3>dmgBagOfBeans000</h3><p></p><hr /><h3>dmgBagOfDevourin</h3><p></p><hr /><h3>dmgBagOfHolding0</h3><p></p><hr /><h3>Bag of Tricks (Tan)</h3><p></p><hr /><h3>Bag of Tricks (Gray)</h3><p></p><hr /><h3>Bag of Tricks (Rust)</h3><p></p><hr /><h3>dmgBeadOfForce00</h3><p></p><hr /><h3>dmgBeadOfNourish</h3><p></p><hr /><h3>dmgBeltOfDwarven</h3><p></p><hr /><h3>dmgBeltOfGiantSt</h3><p></p><hr /><h3>Berserker Axe</h3><p></p><hr /><h3>dmgBootsOfElvenk</h3><p></p><hr /><h3>dmgBootsOfLevita</h3><p></p><hr /><h3>dmgBootsOfSpeed0</h3><p></p><hr /><h3>dmgBootsOfStridi</h3><p></p><hr /><h3>dmgBootsOfTheWin</h3><p></p><hr /><h3>dmgBowlOfCommand</h3><p></p><hr /><h3>dmgBracersOfArch</h3><p></p><hr /><h3>dmgBracersOfDefe</h3><p></p><hr /><h3>dmgBrazierOfComm</h3><p></p><hr /><h3>dmgBroochOfShiel</h3><p></p><hr /><h3>dmgBroomOfFlying</h3><p></p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "IT9XH2oNs3kN5fG5",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!000wmwfe00yzgo5k.IT9XH2oNs3kN5fG5"
+    },
+    {
+      "sort": 100000,
+      "name": "C",
+      "type": "text",
+      "_id": "afXMgkmowwBgHJ5D",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hide-secrets\"><h3>dmgCandleOfInvoc</h3><p></p><hr /><h3>dmgCapeOfTheMoun</h3><p></p><hr /><h3>dmgCarpetOfFlyin</h3><p></p><hr /><h3>dmgCenserOfContr</h3><p></p><hr /><h3>dmgChimeOfOpenin</h3><p></p><hr /><h3>dmgCircletOfBlas</h3><p></p><hr /><h3>dmgCloakOfArachn</h3><p></p><hr /><h3>dmgCloakOfDispla</h3><p></p><hr /><h3>dmgCloakOfElvenk</h3><p></p><hr /><h3>dmgCloakOfInvisi</h3><p></p><hr /><h3>dmgCloakOfProtec</h3><p></p><hr /><h3>dmgCloakOfTheBat</h3><p></p><hr /><h3>dmgCloakOfTheMan</h3><p></p><hr /><h3>dmgCrystalBall00</h3><p></p><hr /><h3>dmgMindReadingCr</h3><p></p><hr /><h3>dmgTelepathyCrys</h3><p></p><hr /><h3>dmgTrueSeeingCry</h3><p></p><hr /><h3>dmgCubeOfForce00</h3><p></p><hr /><h3>dmgCubicGate0000</h3><p></p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "afXMgkmowwBgHJ5D",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!000wmwfe00yzgo5k.afXMgkmowwBgHJ5D"
+    },
+    {
+      "sort": 200000,
+      "name": "D-E",
+      "type": "text",
+      "_id": "i1YfxyzK7FmZLYvf",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hide-secrets\"><h3>Dagger of Venom</h3><p></p><hr /><h3>Dancing Sword</h3><p></p><hr /><h3>dmgDecanterOfEnd</h3><p></p><hr /><h3>dmgDeckOfIllusio</h3><p></p><hr /><h3>dmgDefender00000</h3><p></p><hr /><h3>dmgDemonArmor000</h3><p></p><hr /><h3>dmgDimensionalSh</h3><p></p><hr /><h3>dmgOrbOfDragonki</h3><p></p><hr /><h3>dmgDragonScaleMa</h3><p></p><hr /><h3>dmgDragonSlayer0</h3><p></p><hr /><h3>dmgDustOfDisappe</h3><p></p><hr /><h3>dmgDustOfDryness</h3><p></p><hr /><h3>dmgDustOfSneezin</h3><p></p><hr /><h3>dmgDwarvenPlate0</h3><p></p><hr /><h3>dmgDwarvenThrowe</h3><p></p><hr /><h3>dmgQuiverOfEhlon</h3><p></p><hr /><h3>dmgEfreetiBottle</h3><p></p><hr /><h3>dmgEfreetiChain0</h3><p></p><hr /><h3>dmgElementalGem0</h3><p></p><hr /><h3>dmgElixirOfHealt</h3><p></p><hr /><h3>dmgElvenChain000</h3><p></p><hr /><h3>dmgEnergyBow0000</h3><p></p><hr /><h3>dmgEversmokingBo</h3><p></p><hr /><h3>dmgEyesOfCharmin</h3><p></p><hr /><h3>dmgEyesOfMinuteS</h3><p></p><hr /><h3>dmgEyesOfTheEagl</h3><p></p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "i1YfxyzK7FmZLYvf",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!000wmwfe00yzgo5k.i1YfxyzK7FmZLYvf"
+    },
+    {
+      "sort": 300000,
+      "name": "F-J",
+      "type": "text",
+      "_id": "QkZq96gbQRbKYqaE",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hide-secrets\"><h3>dmgQuaalsFeather</h3><p></p><hr /><h3>dmgFigurineOfWon</h3><p></p><hr /><h3>dmgFlameTongue00</h3><p></p><hr /><h3>dmgFoldingBoat00</h3><p></p><hr /><h3>dmgFrostBrand000</h3><p></p><hr /><h3>dmgGauntletsOfOg</h3><p></p><hr /><h3>dmgGemOfBrightne</h3><p></p><hr /><h3>dmgGemOfSeeing00</h3><p></p><hr /><h3>dmgGiantSlayer00</h3><p></p><hr /><h3>dmgGlamouredStud</h3><p></p><hr /><h3>dmgGlovesOfMissi</h3><p></p><hr /><h3>dmgGlovesOfSwimm</h3><p></p><hr /><h3>dmgGlovesOfThiev</h3><p></p><hr /><h3>dmgGogglesOfNigh</h3><p></p><hr /><h3>dmgHammerOfThund</h3><p></p><hr /><h3>dmgHewardsHandyH</h3><p></p><hr /><h3>dmgHatOfDisguise</h3><p></p><hr /><h3>dmgHatOfManySpel</h3><p></p><hr /><h3>dmgHeadbandOfInt</h3><p></p><hr /><h3>dmgHelmOfBrillia</h3><p></p><hr /><h3>dmgHelmOfCompreh</h3><p></p><hr /><h3>dmgHelmOfTelepat</h3><p></p><hr /><h3>dmgHelmOfTelepor</h3><p></p><hr /><h3>dmgHewardsHandyH</h3><p></p><hr /><h3>dmgHolyAvenger00</h3><p></p><hr /><h3>dmgHornOfBlastin</h3><p></p><hr /><h3>dmgHornofValhall</h3><p></p><hr /><h3>dmgHorseshoesOfA</h3><p></p><hr /><h3>dmgHorseshoesOfS</h3><p></p><hr /><h3>dmgImmovableRod0</h3><p></p><hr /><h3>dmgDaernsInstant</h3><p></p><hr /><h3>dmgIounStone0000</h3><p></p><hr /><h3>dmgIronBandsOfBi</h3><p></p><hr /><h3>dmgIronFlask0000</h3><p></p><hr /><h3>dmgJavelinOfLigh</h3><p></p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "QkZq96gbQRbKYqaE",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!000wmwfe00yzgo5k.QkZq96gbQRbKYqaE"
+    },
+    {
+      "sort": 400000,
+      "name": "K-O",
+      "type": "text",
+      "_id": "72JPQib8zeo3bhZJ",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hide-secrets\"><h3>dmgLanternOfReve</h3><p></p><hr /><h3>dmgLuckBlade0000</h3><p></p><hr /><h3>dmgMaceOfDisrupt</h3><p></p><hr /><h3>dmgMaceOfSmiting</h3><p></p><hr /><h3>dmgMaceOfTerror0</h3><p></p><hr /><h3>dmgMantleOfSpell</h3><p></p><hr /><h3>dmgManualOfBodil</h3><p></p><hr /><h3>dmgManualOfGainf</h3><p></p><hr /><h3>dmgManualOfGolem</h3><p></p><hr /><h3>dmgManualOfQuick</h3><p></p><hr /><h3>dmgNolzursMarvel</h3><p></p><hr /><h3>dmgMedallionOfTh</h3><p></p><hr /><h3>dmgMirrorOfLifeT</h3><p></p><hr /><h3>dmgMithralArmor0</h3><p></p><hr /><h3>dmgDeckOfManyThi</h3><p></p><hr /><h3>dmgNecklaceOfAda</h3><p></p><hr /><h3>dmgNecklaceOfFir</h3><p></p><hr /><h3>dmgNecklaceOfPra</h3><p></p><hr /><h3>dmgNineLivesStea</h3><p></p><hr /><h3>dmgOathbow000000</h3><p></p><hr /><h3>dmgOilOfEthereal</h3><p></p><hr /><h3>dmgOilOfSharpnes</h3><p></p><hr /><h3>dmgOilOfSlipperi</h3><p></p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "72JPQib8zeo3bhZJ",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!000wmwfe00yzgo5k.72JPQib8zeo3bhZJ"
+    },
+    {
+      "sort": 500000,
+      "name": "P-Q",
+      "type": "text",
+      "_id": "cSVasXKNN05bQklo",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hide-secrets\"><h3>dmgPearlOfPower0</h3><p></p><hr /><h3>dmgPeriaptOfHeal</h3><p></p><hr /><h3>dmgPeriaptOfProo</h3><p></p><hr /><h3>dmgPeriaptOfWoun</h3><p></p><hr /><h3>dmgPhilterOfLove</h3><p></p><hr /><h3>dmgPipeOfSmokeMo</h3><p></p><hr /><h3>dmgPipesOfHaunti</h3><p></p><hr /><h3>dmgPipesOfTheSew</h3><p></p><hr /><h3>dmgPlateArmorOfE</h3><p></p><hr /><h3>dmgPortableHole0</h3><p></p><hr /><h3>dmgPotionOfAnima</h3><p></p><hr /><h3>dmgPotionOfClair</h3><p></p><hr /><h3>dmgPotionOfClimb</h3><p></p><hr /><h3>dmgPotionOfDimin</h3><p></p><hr /><h3>dmgPotionOfFlyin</h3><p></p><hr /><h3>dmgPotionOfGaseo</h3><p></p><hr /><h3>dmgPotionofGiant</h3><p></p><hr /><h3>dmgPotionOfGrowt</h3><p></p><hr /><h3>dmgPotionOfHeali</h3><p></p><hr /><h3>dmgGreaterPotion</h3><p></p><hr /><h3>dmgSuperiorPotio</h3><p></p><hr /><h3>dmgSuperiorPotio</h3><p></p><hr /><h3>dmgSupremePotion</h3><p></p><hr /><h3>dmgPotionOfHeroi</h3><p></p><hr /><h3>dmgPotionOfInvis</h3><p></p><hr /><h3>dmgPotionOfInvul</h3><p></p><hr /><h3>dmgPotionOfLonge</h3><p></p><hr /><h3>dmgPotionOfMindR</h3><p></p><hr /><h3>dmgPotionOfPoiso</h3><p></p><hr /><h3>dmgPotionOfResis</h3><p></p><hr /><h3>dmgPotionOfSpeed</h3><p></p><hr /><h3>dmgPotionOfVital</h3><p></p><hr /><h3>dmgPotionOfWater</h3><p></p><hr /><h3>dmgQuarterstaffO</h3><p></p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "cSVasXKNN05bQklo",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!000wmwfe00yzgo5k.cSVasXKNN05bQklo"
+    },
+    {
+      "sort": 600000,
+      "name": "R",
+      "type": "text",
+      "_id": "ekZwZ0nOC3431PY3",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hide-secrets\"><h3>dmgRingOfAnimalI</h3><p></p><hr /><h3>dmgRingOfDjinniS</h3><p></p><hr /><h3>Ring of Elemental Command</h3><p></p><hr /><h3>dmgRingOfEvasion</h3><p></p><hr /><h3>dmgRingOfFeather</h3><p></p><hr /><h3>dmgRingOfFreeAct</h3><p></p><hr /><h3>dmgRingOfInvisib</h3><p></p><hr /><h3>dmgRingOfJumping</h3><p></p><hr /><h3>dmgRingOfMindShi</h3><p></p><hr /><h3>dmgRingOfProtect</h3><p></p><hr /><h3>dmgRingOfRegener</h3><p></p><hr /><h3>dmgRingOfResista</h3><p></p><hr /><h3>dmgRingOfShootin</h3><p></p><hr /><h3>dmgRingOfSpellSt</h3><p></p><hr /><h3>dmgRingOfSpellTu</h3><p></p><hr /><h3>dmgRingOfSwimmin</h3><p></p><hr /><h3>dmgRingOfTelekin</h3><p></p><hr /><h3>dmgRingOfTheRam0</h3><p></p><hr /><h3>dmgRingOfThreeWi</h3><p></p><hr /><h3>dmgRingOfWarmth0</h3><p></p><hr /><h3>dmgRingOfWaterWa</h3><p></p><hr /><h3>dmgRingOfXrayVis</h3><p></p><hr /><h3>dmgRobeOfEyes000</h3><p></p><hr /><h3>dmgRobeOfScintil</h3><p></p><hr /><h3>dmgRobeOfStars00</h3><p></p><hr /><h3>dmgRobeOfTheArch</h3><p></p><hr /><h3>dmgRobeOfUsefulI</h3><p></p><hr /><h3>dmgRodOfAbsorpti</h3><p></p><hr /><h3>dmgRodOfAlertnes</h3><p></p><hr /><h3>dmgRodOfLordlyMi</h3><p></p><hr /><h3>dmgRodOfResurrec</h3><p></p><hr /><h3>dmgRodOfRulershi</h3><p></p><hr /><h3>dmgRodOfSecurity</h3><p></p><hr /><h3>dmgRopeOfClimbin</h3><p></p><hr /><h3>dmgRopeOfEntangl</h3><p></p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "ekZwZ0nOC3431PY3",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!000wmwfe00yzgo5k.ekZwZ0nOC3431PY3"
+    },
+    {
+      "sort": 700000,
+      "name": "S",
+      "type": "text",
+      "_id": "TRq83k2geRVaXrYB",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hide-secrets\"><h3>dmgScarabOfProte</h3><p></p><hr /><h3>dmgScimitarOfSpe</h3><p></p><hr /><h3>dmgSendingStones</h3><p></p><hr /><h3>dmgSentinelShiel</h3><p></p><hr /><h3>Shield, +1, +2, or +3</h3><p></p><hr /><h3>dmgShieldOfMissi</h3><p></p><hr /><h3>dmgShieldOfTheCa</h3><p></p><hr /><h3>dmgSlippersOfSpi</h3><p></p><hr /><h3>dmgSovereignGlue</h3><p></p><hr /><h3>dmgSpellguardShi</h3><p></p><hr /><h3>Spell Scroll</h3><p></p><hr /><h3>dmgSphereOfAnnih</h3><p></p><hr /><h3>dmgStaffOfCharmi</h3><p></p><hr /><h3>dmgStaffOfFire00</h3><p></p><hr /><h3>dmgStaffOfFrost0</h3><p></p><hr /><h3>dmgStaffOfHealin</h3><p></p><hr /><h3>dmgStaffOfPower0</h3><p></p><hr /><h3>dmgStaffOfStriki</h3><p></p><hr /><h3>dmgStaffOfSwarmi</h3><p></p><hr /><h3>dmgStaffOfTheMag</h3><p></p><hr /><h3>dmgStaffOfThePyt</h3><p></p><hr /><h3>dmgStaffOfTheWoo</h3><p></p><hr /><h3>dmgStaffOfThunde</h3><p></p><hr /><h3>dmgStaffOfWither</h3><p></p><hr /><h3>dmgStoneOfContro</h3><p></p><hr /><h3>dmgStoneOfGoodLu</h3><p></p><hr /><h3>dmgSunBlade00000</h3><p></p><hr /><h3>dmgSwordOfLifeSt</h3><p></p><hr /><h3>dmgSwordOfSharpn</h3><p></p><hr /><h3>dmgSwordOfWoundi</h3><p></p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "TRq83k2geRVaXrYB",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!000wmwfe00yzgo5k.TRq83k2geRVaXrYB"
+    },
+    {
+      "sort": 800000,
+      "name": "T-W",
+      "type": "text",
+      "_id": "VOWtRob5c30WnPly",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"hide-secrets\"><h3>dmgTalismanOfPur</h3><p></p><hr /><h3>dmgTalismanOfThe</h3><p></p><hr /><h3>dmgTalismanOfUlt</h3><p></p><hr /><h3>dmgThunderousGre</h3><p></p><hr /><h3>dmgTomeOfClearTh</h3><p></p><hr /><h3>dmgTomeOfLeaders</h3><p></p><hr /><h3>dmgTomeOfUnderst</h3><p></p><hr /><h3>dmgTridentOfFish</h3><p></p><hr /><h3>dmgUniversalSolv</h3><p></p><hr /><h3>dmgViciousWeapon</h3><p></p><hr /><h3>dmgVorpalSword00</h3><p></p><hr /><h3>dmgWandOfBinding</h3><p></p><hr /><h3>dmgWandOfEnemyDe</h3><p></p><hr /><h3>dmgWandOfFear000</h3><p></p><hr /><h3>dmgWandOfFirebal</h3><p></p><hr /><h3>dmgWandOfLightni</h3><p></p><hr /><h3>dmgWandOfMagicDe</h3><p></p><hr /><h3>dmgWandOfMagicMi</h3><p></p><hr /><h3>dmgWandOfParalys</h3><p></p><hr /><h3>dmgWandOfPolymor</h3><p></p><hr /><h3>dmgWandOfSecrets</h3><p></p><hr /><h3>dmg1WandOfTheWar</h3><p></p><hr /><h3>dmgWandOfWeb0000</h3><p></p><hr /><h3>dmgWandOfWonder0</h3><p></p><hr /><h3>dmgWeapon12or300</h3><p></p><hr /><h3>dmgWeaponOfWarni</h3><p></p><hr /><h3>dmgWellOfManyWor</h3><p></p><hr /><h3>dmgWindFan000000</h3><p></p><hr /><h3>dmgWingedBoots00</h3><p></p><hr /><h3>dmgWingsOfFlying</h3><p></p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "VOWtRob5c30WnPly",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!000wmwfe00yzgo5k.VOWtRob5c30WnPly"
+    }
+  ],
+  "_key": "!journal!000wmwfe00yzgo5k"
+}

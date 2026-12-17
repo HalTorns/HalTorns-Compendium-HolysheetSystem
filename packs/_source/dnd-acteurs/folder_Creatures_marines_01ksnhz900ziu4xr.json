@@ -1,0 +1,27 @@
+{
+  "_id": "01ksnhz900ziu4xr",
+  "name": "Creatures marines",
+  "type": "Actor",
+  "sorting": "a",
+  "sort": 600000,
+  "color": "#2f7f9f",
+  "folder": null,
+  "description": "",
+  "flags": {
+    "holysheetDndCompendiums": {
+      "generated": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!01ksnhz900ziu4xr"
+}

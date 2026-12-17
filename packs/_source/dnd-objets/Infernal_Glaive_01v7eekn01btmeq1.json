@@ -1,0 +1,46 @@
+{
+  "name": "Infernal Glaive",
+  "type": "equipment",
+  "_id": "01v7eekn01btmeq1",
+  "img": "icons/weapons/polearms/glaive-hooked-steel.webp",
+  "folder": "jOkYRBMeyyMDHqJ3",
+  "sort": 12400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmInfernalGlaive",
+      "sourceType": "weapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Arme DnD",
+    "description": "<p class=\"feature\">  If the target is a creature and doesn't already have an infernal wound, it is subjected to the following effect. <em>Constitution Saving Throw:</em> DC  <em>Failure:</em> The target receives an infernal wound. While wounded, the target loses  Hit Points at the start of each of its turns. The wound closes after 1 minute, after a spell restores Hit Points to the target, or after the target or a creature within 5 feet of it takes an action to stanch the wound, doing so by succeeding on a </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Damage: Infernal Wound: </td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>hvy, rch, two</td></tr></table>",
+    "quantity": 1,
+    "price": "0 gp",
+    "prices": {
+      "gp": 0
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmInfernalGlaive</td></tr><tr><th>Type source</th><td>weapon</td></tr><tr><th>Identifiant DnD</th><td>infernal-glaive</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01v7eekn01btmeq1"
+}

@@ -1,0 +1,220 @@
+{
+  "name": "Ice Devil",
+  "type": "npc",
+  "_id": "01mde9sb014442jx",
+  "img": "systems/dnd5e/tokens/thumbs/fiend/IceDevil.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "1zzRQps9jZdLZGqI",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Ice Devil",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/tokens/fiend/IceDevil.webp",
+      "tint": "#ffffff",
+      "scaleX": 2,
+      "scaleY": 2,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>14</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>180</td></tr><tr><th>Mouvement</th><td>walk 40</td></tr><tr><th>Caracteristiques</th><td>Force: 21, Dexterite: 14, Constitution: 18, Intelligence: 18, Sagesse: 15, Charisme: 18</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats Activite: cold Poids 0 lb</li><li><strong>Claws</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats Activite: cold Poids 0 lb Proprietes fin</li><li><strong>Devil&#39;s Sight</strong> (feat): Magical darkness doesn&#39;t impede the devil&#39;s darkvision. Donnees DnD converties Type DnD feat</li><li><strong>Magic Resistance</strong> (feat): The devil has advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The devil makes three attacks: one with its bite, one with its claws, and one with its tail. Donnees DnD converties Type DnD feat</li><li><strong>Tail</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats Activite: cold Poids 0 lb Proprietes rch</li><li><strong>Wall of Ice</strong> (feat): The devil magically forms an opaque wall of ice on a solid surface it can see within 60 feet of it. The wall is 1 foot thick and up to 30 feet long and 10 feet high, or it&#39;s a hemispherical dome up to 20 feet in diameter. When the wall appears, each creature in its space is pushed out of it by the shortest route. The creature chooses which side of the wall t</li></ul>",
+    "history": "",
+    "level": 14,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 60,
+        "max": 60
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 63,
+      "dexterite": 42,
+      "endurance": 54,
+      "intelligence": 54,
+      "charisme": 54
+    },
+    "commonSkillValues": {
+      "courir-sauter": 55,
+      "discretion": 40,
+      "intimider": 50,
+      "mentir-convaincre": 50,
+      "perception": 40,
+      "psychologie": 40,
+      "reflexes": 40,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 50,
+      "combat-rapproche": 80,
+      "combat-distance": 65
+    },
+    "specialSkills": [
+      {
+        "id": "007pl8wf005nfjnh",
+        "name": "Bite",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Activite: cold</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 80
+      },
+      {
+        "id": "01xy5pul00ah5dsf",
+        "name": "Claws",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Activite: cold</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>fin</td></tr></table>",
+        "value": 80
+      },
+      {
+        "id": "00ffwkp001vzpmpy",
+        "name": "Devil's Sight",
+        "description": "<p>Magical darkness doesn't impede the devil's darkvision.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0069weia01sugk44",
+        "name": "Magic Resistance",
+        "description": "<p>The devil has advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01n8j4es012w6oc2",
+        "name": "Multiattack",
+        "description": "<p>The devil makes three attacks: one with its bite, one with its claws, and one with its tail.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0197f0ud00ywbbnf",
+        "name": "Tail",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Activite: cold</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 80
+      },
+      {
+        "id": "01jkloc3001ii5v9",
+        "name": "Wall of Ice",
+        "description": "<p>The devil magically forms an opaque wall of ice on a solid surface it can see within 60 feet of it. The wall is 1 foot thick and up to 30 feet long and 10 feet high, or it's a hemispherical dome up to 20 feet in diameter.</p><p>When the wall appears, each creature in its space is pushed out of it by the shortest route. The creature chooses which side of the wall to end up on, unless the creature is incapacitated. The creature then makes a  saving throw, taking  damage on a failed save, or half as much damage on a successful one.</p><p>The wall lasts for 1 minute or until the devil is incapacitated or dies. The wall can be damaged and breached; each 10-foot section has AC 5, 30 hit points, vulnerability to fire damage, and immunity to acid, cold, necrotic, poison, and psychic damage. If a section is destroyed, it leaves behind a sheet of frigid air in the space the wall occupied. Whenever a creature finishes moving through the frigid air on a turn, willingly or otherwise, the creature must make a  saving throw, taking  damage on a failed save, or half as much damage on a successful one. The frigid air dissipates when the rest of the wall vanishes.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Create Wall: cold; Pass Through Wall: cold</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01mde9sb014442jx"
+}

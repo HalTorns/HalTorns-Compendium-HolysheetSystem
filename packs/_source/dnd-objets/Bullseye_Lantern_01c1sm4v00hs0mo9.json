@@ -1,0 +1,46 @@
+{
+  "name": "Bullseye Lantern",
+  "type": "equipment",
+  "_id": "01c1sm4v00hs0mo9",
+  "img": "icons/sundries/lights/lantern-iron-yellow.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 65235,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "KZUoiZrigDbovEu7",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p>A bullseye lantern casts bright light in a 60-foot cone and dim light for an additional 60 feet. Once lit, it burns for 6 hours on a flask (1 pint) of oil.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Poids</th><td>2 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "10 gp",
+    "prices": {
+      "gp": 10
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>KZUoiZrigDbovEu7</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>bullseye-lantern</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01c1sm4v00hs0mo9"
+}

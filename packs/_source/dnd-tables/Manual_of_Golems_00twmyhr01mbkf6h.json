@@ -1,0 +1,177 @@
+{
+  "name": "Manual of Golems",
+  "_id": "00twmyhr01mbkf6h",
+  "img": "icons/sundries/books/book-symbol-triangle-silver-blue.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "htMPUPPABjI6fwck",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        5
+      ],
+      "drawn": false,
+      "_id": "IiSjf0idEypz8cx5",
+      "img": "systems/dnd5e/tokens/construct/ClayGolem.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "IiSjf0idEypz8cx5",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Clay Golem",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.YOqhbf8WsX0jH9Fu",
+      "description": "",
+      "_key": "!tables.results!00twmyhr01mbkf6h.IiSjf0idEypz8cx5"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        17
+      ],
+      "drawn": false,
+      "_id": "QudkKiSsSl9eUJBu",
+      "img": "icons/svg/mystery-man.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "QudkKiSsSl9eUJBu",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Flesh Golem",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.Hm4o2FgPZsdbXjLq",
+      "description": "",
+      "_key": "!tables.results!00twmyhr01mbkf6h.QudkKiSsSl9eUJBu"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "_id": "7uSrcciLe3oXFSui",
+      "img": "systems/dnd5e/tokens/construct/IronGolem.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "7uSrcciLe3oXFSui",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Iron Golem",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.h98AuPfomEPcCibP",
+      "description": "",
+      "_key": "!tables.results!00twmyhr01mbkf6h.7uSrcciLe3oXFSui"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        19,
+        20
+      ],
+      "drawn": false,
+      "_id": "sRgHiHl7d3sxL74G",
+      "img": "systems/dnd5e/tokens/construct/StoneGolem.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "sRgHiHl7d3sxL74G",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Stone Golem",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.z3gSIXHHWYaHjfBT",
+      "description": "",
+      "_key": "!tables.results!00twmyhr01mbkf6h.sRgHiHl7d3sxL74G"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!00twmyhr01mbkf6h"
+}

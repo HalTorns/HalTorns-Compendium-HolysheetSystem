@@ -1,0 +1,46 @@
+{
+  "name": "Ring of Air Elemental Command",
+  "type": "equipment",
+  "_id": "01xtm0ut00ci6qc3",
+  "img": "icons/equipment/finger/ring-cabochon-silver-gold-red.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "XZWHQ20ynJBK6xmU",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>(Requires attunement)</em></p>\n<p>This ring is linked to the Elemental Plane of Air.</p>\n<p>While wearing this ring, you have advantage on attack rolls against Air Elementals, and they have disadvantage on attack rolls against you. In addition, you have access to properties based on the linked plane.</p>\n<p>The ring has 5 charges. It regains 1d4 + 1 expended charges daily at dawn. Spells cast from the ring have a save DC of 17.</p>\n<p><strong>Ring of Air Elemental Command</strong>. You can expend 2 of the ring's charges to cast Dominate Monster on an Air Elemental. In addition, when you fall, you descend 60 feet per round and take no damage from falling. You can also speak and understand Auran.</p>\n<p>If you help slay an Air Elemental while attuned to the ring, you gain access to the following additional properties:</p>\n<ul>\n<li>You have resistance to lightning damage.</li>\n<li>You have a flying speed equal to your walking speed and can hover.</li>\n<li>You can cast the following spells from the ring, expending the necessary number of charges: Chain Lightning (3 charges), Gust of Wind (2 charges), or Wind Wall (1 charge).</li>\n</ul>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>legendary</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "200000 gp",
+    "prices": {
+      "gp": 200000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>XZWHQ20ynJBK6xmU</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>ring-of-air-elemental-command</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01xtm0ut00ci6qc3"
+}

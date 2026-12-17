@@ -1,0 +1,214 @@
+{
+  "name": "Erinyes",
+  "type": "npc",
+  "_id": "00efcw6100a0wzcj",
+  "img": "systems/dnd5e/tokens/thumbs/fiend/Erinyes.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "3o2rQBqpzjIHmrBW",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Erinyes",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/tokens/fiend/Erinyes.webp",
+      "tint": "#ffffff",
+      "scaleX": 1.8,
+      "scaleY": 1.8,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>12</td></tr><tr><th>PV</th><td>153</td></tr><tr><th>Mouvement</th><td>fly 60, walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 16, Constitution: 18, Intelligence: 14, Sagesse: 14, Charisme: 18</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Hellish Weapons</strong> (feat): The erinyes&#39;s weapon attacks are magical and deal an extra 13 (3d8) poison damage on a hit (included in the attacks). Donnees DnD converties Type DnD feat</li><li><strong>Longbow</strong> (weapon):   The target must succeed on a  saving throw or be &amp;amp;Reference[poisoned]. The poison lasts until it is removed by the lesser restoration spell or similar magic. Donnees DnD converties Type DnD weapon Portee 150 ft Degats Activite: poison Poids 2 lb Proprietes amm, hvy, two</li><li><strong>Longsword</strong> (weapon):  , or  damage if used with two hands. Donnees DnD converties Type DnD weapon Portee null ft Degats Activite: poison Poids 0 lb Proprietes ver</li><li><strong>Magic Resistance</strong> (feat): The erinyes has advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The erinyes makes three attacks. Donnees DnD converties Type DnD feat</li><li><strong>Parry</strong> (feat): The erinyes adds 4 to its AC against one melee Attack that would hit it. To do so, the erinyes must see the attacker and be wielding a melee weapon. Donnees DnD converties Type DnD feat</li><li><strong>Plate Armor</strong> (equipment): Plate consists of shaped, interlocking metal plates to cover the entire body. A suit of plate includes gauntlets, heavy leather boots, a visored helmet, and thick layers of padding underneath the armor. Buckles and straps distribute the weight over the body. Donnees DnD converties Type DnD equipment Poids 65 lb Proprietes stealthDisadvantage</li></ul>",
+    "history": "",
+    "level": 12,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 51,
+        "max": 51
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 48,
+      "endurance": 54,
+      "intelligence": 42,
+      "charisme": 54
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 45,
+      "intimider": 50,
+      "mentir-convaincre": 50,
+      "perception": 40,
+      "psychologie": 40,
+      "reflexes": 45,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 40,
+      "combat-rapproche": 70,
+      "combat-distance": 65
+    },
+    "specialSkills": [
+      {
+        "id": "003ray5200afp4o0",
+        "name": "Hellish Weapons",
+        "description": "<p>The erinyes's weapon attacks are magical and deal an extra 13 (3d8) poison damage on a hit (included in the attacks).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01l8ddyb00jx6ggp",
+        "name": "Longbow",
+        "description": "<p> </p><p>The target must succeed on a  saving throw or be &amp;Reference[poisoned]. The poison lasts until it is removed by the lesser restoration spell or similar magic.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Degats</th><td>Activite: poison</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>amm, hvy, two</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "003wo1pe01o42fck",
+        "name": "Longsword",
+        "description": "<p> , or  damage if used with two hands.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Activite: poison</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>ver</td></tr></table>",
+        "value": 70
+      },
+      {
+        "id": "01he2tt400u31gwy",
+        "name": "Magic Resistance",
+        "description": "<p>The erinyes has advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "016t6j1l00hwt3zb",
+        "name": "Multiattack",
+        "description": "<p>The erinyes makes three attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00jzslz501ezydf7",
+        "name": "Parry",
+        "description": "<p>The erinyes adds 4 to its AC against one melee Attack that would hit it. To do so, the erinyes must see the attacker and be wielding a melee weapon.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00efcw6100a0wzcj"
+}

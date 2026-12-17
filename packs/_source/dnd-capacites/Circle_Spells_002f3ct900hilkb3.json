@@ -1,0 +1,44 @@
+{
+  "name": "Circle Spells",
+  "type": "equipment",
+  "_id": "002f3ct900hilkb3",
+  "img": "icons/magic/water/projectile-ice-teardrop.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classfeatures",
+      "sourceLabel": "Class & Subclass Features (SRD)",
+      "sourceId": "YiK59gWSlcQ6Mbdz",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>Your mystical connection to the land infuses you with the ability to cast certain spells. At 3rd, 5th, 7th, and 9th level you gain access to circle spells connected to the land where you became a druid. Choose that land—arctic, coast, desert, forest, grassland, mountain, or swamp—and consult the associated list of spells.</p>\n<p>Once you gain access to a circle spell, you always have it prepared, and it doesn't count against the number of spells you can prepare each day. If you gain access to a spell that doesn't appear on the druid spell list, the spell is nonetheless a druid spell for you.</p>\n<table><caption>Arctic</caption>\n<thead>\n<tr>\n<td><strong>Druid Level</strong></td>\n<td><strong>Circle Spells</strong></td>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3rd</td>\n<td>Hold Person, Spike Growth</td>\n</tr>\n<tr>\n<td>5th</td>\n<td>Sleet Storm, Slow</td>\n</tr>\n<tr>\n<td>7th</td>\n<td>Freedom of Movement, Ice Storm</td>\n</tr>\n<tr>\n<td>9th</td>\n<td>Commune, Cone of Cold</td>\n</tr>\n</tbody>\n</table>\n<table><caption>Coast</caption>\n<thead>\n<tr>\n<td><strong>Druid Level</strong></td>\n<td><strong>Circle Spells</strong></td>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3rd</td>\n<td>Mirror Image, Misty Step</td>\n</tr>\n<tr>\n<td>5th</td>\n<td>Water Breathing, Water Walk</td>\n</tr>\n<tr>\n<td>7th</td>\n<td>Control Water, Freedom of Movement</td>\n</tr>\n<tr>\n<td>9th</td>\n<td>Conjure Elemental, Scrying</td>\n</tr>\n</tbody>\n</table>\n<table><caption>Desert</caption>\n<thead>\n<tr>\n<td><strong>Druid Level</strong></td>\n<td><strong>Circle Spells</strong></td>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3rd</td>\n<td>Blur, Silence</td>\n</tr>\n<tr>\n<td>5th</td>\n<td>Create Food and Water, Protection from Energy</td>\n</tr>\n<tr>\n<td>7th</td>\n<td>Blight, Hallucinatory Terrain</td>\n</tr>\n<tr>\n<td>9th</td>\n<td>Insect Plague, Wall of Stone</td>\n</tr>\n</tbody>\n</table>\n<table><caption>Forest</caption>\n<thead>\n<tr>\n<td><strong>Druid Level</strong></td>\n<td><strong>Circle Spells</strong></td>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3rd</td>\n<td>Barkskin, Spider Climb</td>\n</tr>\n<tr>\n<td>5th</td>\n<td>Call Lightning, Plant Growth</td>\n</tr>\n<tr>\n<td>7th</td>\n<td>Divination, Freedom of Movement</td>\n</tr>\n<tr>\n<td>9th</td>\n<td>Commune with Nature, Tree Stride</td>\n</tr>\n</tbody>\n</table>\n<table><caption>Grassland</caption>\n<thead>\n<tr>\n<td><strong>Druid Level</strong></td>\n<td><strong>Circle Spells</strong></td>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3rd</td>\n<td>Invisibility, Pass without Trace</td>\n</tr>\n<tr>\n<td>5th</td>\n<td>Daylight, Haste</td>\n</tr>\n<tr>\n<td>7th</td>\n<td>Divination, Freedom of Movement</td>\n</tr>\n<tr>\n<td>9th</td>\n<td>Dream, Insect Plague</td>\n</tr>\n</tbody>\n</table>\n<table><caption>Mountain</caption>\n<thead>\n<tr>\n<td><strong>Druid Level</strong></td>\n<td><strong>Circle Spells</strong></td>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3rd</td>\n<td>Spider Climb, Spike Growth</td>\n</tr>\n<tr>\n<td>5th</td>\n<td>Lightning Bolt, Meld into Stone</td>\n</tr>\n<tr>\n<td>7th</td>\n<td>Stone Shape, Stoneskin</td>\n</tr>\n<tr>\n<td>9th</td>\n<td>Passwall, Wall of Stone</td>\n</tr>\n</tbody>\n</table>\n<table><caption>Swamp</caption>\n<thead>\n<tr>\n<td><strong>Druid Level</strong></td>\n<td><strong>Circle Spells</strong></td>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3rd</td>\n<td>Acid Arrow, Darkness</td>\n</tr>\n<tr>\n<td>5th</td>\n<td>Water Walk, Stinking Cloud</td>\n</tr>\n<tr>\n<td>7th</td>\n<td>Freedom of Movement, Locate Creature</td>\n</tr>\n<tr>\n<td>9th</td>\n<td>Insect Plague, Scrying</td>\n</tr>\n</tbody>\n</table>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Class &amp; Subclass Features (SRD)</td></tr><tr><th>ID source</th><td>YiK59gWSlcQ6Mbdz</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>circle-spells</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!002f3ct900hilkb3"
+}

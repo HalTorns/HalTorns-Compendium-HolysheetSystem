@@ -1,0 +1,44 @@
+{
+  "name": "Troll Spawn",
+  "type": "equipment",
+  "_id": "00yhuwiu00as7u98",
+  "img": "icons/magic/unholy/hand-claw-fog-green.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 13400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmTrollSpawn0000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The limb uncannily has the same senses as a whole monster. If the limb isn't destroyed within 24 hours, roll roll 1d12. On a 12, the limb turns into a <strong>Troll</strong>. Otherwise, the limb withers away.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmTrollSpawn0000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>troll-spawn</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00yhuwiu00as7u98"
+}

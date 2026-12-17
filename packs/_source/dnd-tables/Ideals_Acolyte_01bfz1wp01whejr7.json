@@ -1,0 +1,241 @@
+{
+  "name": "Ideals (Acolyte)",
+  "_id": "01bfz1wp01whejr7",
+  "img": "icons/equipment/neck/necklace-runed-white-red.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "W9xqQZy0Ad0CwkN2",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "_id": "WyWLSAsNWUMhFiib",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "WyWLSAsNWUMhFiib",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tradition. The ancient traditions of worship and sacrifice must be preserved and upheld. (Lawful)",
+      "name": "",
+      "_key": "!tables.results!01bfz1wp01whejr7.WyWLSAsNWUMhFiib"
+    },
+    {
+      "_id": "tvbTb6AnoLmeP76p",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "tvbTb6AnoLmeP76p",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Charity. I always try to help those in need, no matter what the personal cost. (Good)",
+      "name": "",
+      "_key": "!tables.results!01bfz1wp01whejr7.tvbTb6AnoLmeP76p"
+    },
+    {
+      "_id": "EYdaisJ90h6GeoAV",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "EYdaisJ90h6GeoAV",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Change. We must help bring about the changes the gods are constantly working in the world. (Chaotic)",
+      "name": "",
+      "_key": "!tables.results!01bfz1wp01whejr7.EYdaisJ90h6GeoAV"
+    },
+    {
+      "_id": "d5jZUvHrdo5RGTke",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "d5jZUvHrdo5RGTke",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Power. I hope to one day rise to the top of my faith’s religious hierarchy. (Lawful)",
+      "name": "",
+      "_key": "!tables.results!01bfz1wp01whejr7.d5jZUvHrdo5RGTke"
+    },
+    {
+      "_id": "AaKKTgr1XV3Un7vO",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "AaKKTgr1XV3Un7vO",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Faith. I trust that my deity will guide my actions. I have faith that if I work hard, things will go well. (Lawful)",
+      "name": "",
+      "_key": "!tables.results!01bfz1wp01whejr7.AaKKTgr1XV3Un7vO"
+    },
+    {
+      "_id": "t7Kip0444UZMqOa1",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "t7Kip0444UZMqOa1",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Aspiration. I seek to prove myself worthy of my god’s favor by matching my actions against his or her teachings. (Any)",
+      "name": "",
+      "_key": "!tables.results!01bfz1wp01whejr7.t7Kip0444UZMqOa1"
+    }
+  ],
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01bfz1wp01whejr7"
+}

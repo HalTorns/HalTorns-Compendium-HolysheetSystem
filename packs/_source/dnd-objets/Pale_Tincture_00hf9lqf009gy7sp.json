@@ -1,0 +1,46 @@
+{
+  "name": "Pale Tincture",
+  "type": "equipment",
+  "_id": "00hf9lqf009gy7sp",
+  "img": "icons/consumables/potions/potion-bottle-corked-white.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgPaleTincture0",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p><em>Ingested Poison</em></p><p>A creature subjected to Pale Tincture must succeed on a DC 16 Constitution saving throw or take 3 (1d6) Poison damage and have the &amp;Reference[Poisoned apply=false] condition. The Poisoned creature repeats the save every 24 hours, taking 3 (1d6) Poison damage on a failed save. The damage the poison deals can't be healed by any means while the creature remains Poisoned. After seven successful saves against the poison, the creature is no longer Poisoned.</p><section class=\"secret\" id=\"secret-tSBe5DSXqLu6xn8u\"><p><strong>Foundry Note</strong></p><p>The <strong>Use Poison</strong> activity includes the save and the <strong>Poisoned and Reduce Max</strong> Active Effect applies the Poisoned condition and can be used for preventing healing as well. Edit the Active Effect on the player, change to the \"Effects\" tab and adjust the \"Effect Value\" to be \"-X\" where X is the total damage they've taken from the poison. This will temporarily reduce their max HP by that value.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Degats</th><td>Use Poison: poison</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "250 gp",
+    "prices": {
+      "gp": 250
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgPaleTincture0</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>pale-tincture</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00hf9lqf009gy7sp"
+}

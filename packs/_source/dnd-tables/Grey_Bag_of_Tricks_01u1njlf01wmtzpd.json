@@ -1,0 +1,317 @@
+{
+  "name": "Grey Bag of Tricks",
+  "_id": "01u1njlf01wmtzpd",
+  "img": "icons/containers/bags/coinpouch-leather-grey.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "VPGP621PW7k03YfB",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "zK3WHv79k3whB5dD",
+      "img": "systems/dnd5e/tokens/beast/Weasel.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "zK3WHv79k3whB5dD",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Weasel",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.WOdeacKCYVhgLDuN",
+      "description": "",
+      "_key": "!tables.results!01u1njlf01wmtzpd.zK3WHv79k3whB5dD"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "LqVprn6dUqFAAW3M",
+      "img": "systems/dnd5e/tokens/beast/GiantRat.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "LqVprn6dUqFAAW3M",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Giant Rat",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.q1YJIeIt6rK8fCKn",
+      "description": "",
+      "_key": "!tables.results!01u1njlf01wmtzpd.LqVprn6dUqFAAW3M"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "VMkWW0P2DNVSdC3x",
+      "img": "systems/dnd5e/tokens/beast/Badger.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "VMkWW0P2DNVSdC3x",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Badger",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.oQvORD924obyPdCc",
+      "description": "",
+      "_key": "!tables.results!01u1njlf01wmtzpd.VMkWW0P2DNVSdC3x"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "jtknIKUrwe6q7BnB",
+      "img": "systems/dnd5e/tokens/beast/Boar.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "jtknIKUrwe6q7BnB",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Boar",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.lZR4lhNmYSf89s4Q",
+      "description": "",
+      "_key": "!tables.results!01u1njlf01wmtzpd.jtknIKUrwe6q7BnB"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "_id": "Hkb7RfaIvycJyD0g",
+      "img": "systems/dnd5e/tokens/beast/Panther.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "Hkb7RfaIvycJyD0g",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Panther",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.AijNdqMurWxDxUSl",
+      "description": "",
+      "_key": "!tables.results!01u1njlf01wmtzpd.Hkb7RfaIvycJyD0g"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "PoSPaGFtAlPIUqYf",
+      "img": "systems/dnd5e/tokens/beast/GiantBadger.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "PoSPaGFtAlPIUqYf",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Giant Badger",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.cJGY1ZywUOo6heNR",
+      "description": "",
+      "_key": "!tables.results!01u1njlf01wmtzpd.PoSPaGFtAlPIUqYf"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "_id": "dawZlC1uojkWsi1y",
+      "img": "systems/dnd5e/tokens/beast/DireWolf.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "dawZlC1uojkWsi1y",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Dire Wolf",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.EYiQZ3rFL25fEJY5",
+      "description": "",
+      "_key": "!tables.results!01u1njlf01wmtzpd.dawZlC1uojkWsi1y"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "_id": "RZAsZIES2TNYBrX4",
+      "img": "systems/dnd5e/tokens/beast/GiantElk.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "RZAsZIES2TNYBrX4",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Giant Elk",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.hQt3qIahnB1Odb40",
+      "description": "",
+      "_key": "!tables.results!01u1njlf01wmtzpd.RZAsZIES2TNYBrX4"
+    }
+  ],
+  "formula": "1d8",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01u1njlf01wmtzpd"
+}

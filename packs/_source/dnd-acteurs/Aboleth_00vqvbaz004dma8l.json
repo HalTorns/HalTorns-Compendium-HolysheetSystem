@@ -1,0 +1,247 @@
+{
+  "name": "Aboleth",
+  "type": "npc",
+  "_id": "00vqvbaz004dma8l",
+  "img": "systems/dnd5e/tokens/thumbs/aberration/Aboleth.webp",
+  "folder": "00e586gs00z2t9sq",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "shhHtE7b92PefCWB",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Aboleth",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": true,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Aboleth/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 2,
+      "scaleY": 2,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "aberration",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>10</td></tr><tr><th>CA</th><td>17</td></tr><tr><th>PV</th><td>135</td></tr><tr><th>Mouvement</th><td>swim 40, walk 10</td></tr><tr><th>Caracteristiques</th><td>Force: 21, Dexterite: 9, Constitution: 15, Intelligence: 18, Sagesse: 15, Charisme: 18</td></tr><tr><th>Competences</th><td>Histoire: 2, Perception: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Amphibious</strong> (feat): The aboleth can breathe air and water. Donnees DnD converties Type DnD feat</li><li><strong>Detect</strong> (feat): The aboleth makes a Wisdom (Perception) check. Donnees DnD converties Type DnD feat</li><li><strong>Enslave</strong> (feat): The aboleth targets one creature it can see within 30 ft. of it. The target must succeed on a  saving throw or be magically &amp;amp;Reference[charmed] by the aboleth until the aboleth dies or until it is on a different plane of existence from the target. The charmed target is under the aboleth&#39;s control and can&#39;t take reactions, and the aboleth and the</li><li><strong>Legendary Actions</strong> (feat):  Donnees DnD converties Type DnD feat</li><li><strong>Mucous Cloud</strong> (feat): While underwater, the aboleth is surrounded by transformative mucus. A creature that touches the aboleth or that hits it with a melee attack while within 5 ft. of it must make a  saving throw. On a failure, the creature is diseased for 1d4 hours. The diseased creature can breathe only underwater. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The aboleth makes three tentacle attacks. Donnees DnD converties Type DnD feat</li><li><strong>Probing Telepathy</strong> (feat): If a creature communicates telepathically with the aboleth, the aboleth learns the creature&#39;s greatest desires if the aboleth can see the creature. Donnees DnD converties Type DnD feat</li><li><strong>Psychic Drain</strong> (feat): One creature charmed by the aboleth takes  damage, and the aboleth regains hit points equal to the damage the creature takes. Donnees DnD converties Type DnD feat Degats Activite: psychic</li><li><strong>Tail</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes rch</li><li><strong>Tail Swipe</strong> (feat): The aboleth makes one tail attack. Donnees DnD converties Type DnD feat</li><li><strong>Tentacle</strong> (weapon):   If the target is a creature, it must succeed on a  saving throw or become diseased. The disease has no effect for 1 minute and can be removed by any magic that cures disease. After 1 minute, the diseased creature&#39;s skin becomes translucent and slimy, the creature can&#39;t regain hit points unless it is underw</li></ul>",
+    "history": "",
+    "level": 10,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 45,
+        "max": 45
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 63,
+      "dexterite": 27,
+      "endurance": 45,
+      "intelligence": 54,
+      "charisme": 54
+    },
+    "commonSkillValues": {
+      "courir-sauter": 55,
+      "discretion": 25,
+      "intimider": 50,
+      "mentir-convaincre": 50,
+      "perception": 80,
+      "psychologie": 40,
+      "reflexes": 25,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 50,
+      "combat-rapproche": 75,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "00x9f7q201cwovss",
+        "name": "Amphibious",
+        "description": "<p>The aboleth can breathe air and water.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "017h4568008fvj3m",
+        "name": "Detect",
+        "description": "<p>The aboleth makes a Wisdom (Perception) check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "001gltwq00h5e97c",
+        "name": "Enslave",
+        "description": "<p>The aboleth targets one creature it can see within 30 ft. of it. The target must succeed on a  saving throw or be magically &amp;Reference[charmed] by the aboleth until the aboleth dies or until it is on a different plane of existence from the target.</p><p>The charmed target is under the aboleth's control and can't take reactions, and the aboleth and the target can communicate telepathically with each other over any distance.Whenever the charmed target takes damage, the target can repeat the saving throw. On a success, the effect ends. No more than once every 24 hours, the target can also repeat the saving throw when it is at least 1 mile away from the aboleth.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00bvsogf0157az49",
+        "name": "Legendary Actions",
+        "description": "<p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00e8qx4g01pwm8ba",
+        "name": "Mucous Cloud",
+        "description": "<p>While underwater, the aboleth is surrounded by transformative mucus. A creature that touches the aboleth or that hits it with a melee attack while within 5 ft. of it must make a  saving throw. On a failure, the creature is diseased for 1d4 hours. The diseased creature can breathe only underwater.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00omckn70161cmal",
+        "name": "Multiattack",
+        "description": "<p>The aboleth makes three tentacle attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00utaxy100ba6v3z",
+        "name": "Probing Telepathy",
+        "description": "<p>If a creature communicates telepathically with the aboleth, the aboleth learns the creature's greatest desires if the aboleth can see the creature.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00spuzyp01fvo75f",
+        "name": "Psychic Drain",
+        "description": "<p>One creature charmed by the aboleth takes  damage, and the aboleth regains hit points equal to the damage the creature takes.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Activite: psychic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ml7qwq01h0bk48",
+        "name": "Tail",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 75
+      },
+      {
+        "id": "014a7sv401vvx3gq",
+        "name": "Tail Swipe",
+        "description": "<p>The aboleth makes one tail attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00cahv4t01m3z72z",
+        "name": "Tentacle",
+        "description": "<p> </p><p>If the target is a creature, it must succeed on a  saving throw or become diseased. The disease has no effect for 1 minute and can be removed by any magic that cures disease. After 1 minute, the diseased creature's skin becomes translucent and slimy, the creature can't regain hit points unless it is underwater, and the disease can be removed only by heal or another disease-curing spell of 6th level or higher. When the creature is outside a body of water, it takes  damage every 10 minutes unless moisture is applied to the skin before 10 minutes have passed.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: acid</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 75
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Aberrations",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00vqvbaz004dma8l"
+}

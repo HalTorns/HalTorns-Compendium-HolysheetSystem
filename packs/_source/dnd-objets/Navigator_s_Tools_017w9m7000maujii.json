@@ -1,0 +1,46 @@
+{
+  "name": "Navigator's Tools",
+  "type": "equipment",
+  "_id": "017w9m7000maujii",
+  "img": "icons/tools/navigation/sextant-brass-brown.webp",
+  "folder": "8aRUhR4IWrXPvhsB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbtulNavigators",
+      "sourceType": "tool"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Outil DnD",
+    "description": "<p class=\"phb-meta\"><strong>Ability:</strong> Wisdom</p><p class=\"phb-meta\"><strong>Utilize:</strong> Plot a course (DC 10), or determine position by stargazing (DC 15)</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>tool</td></tr><tr><th>Poids</th><td>2 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "25 gp",
+    "prices": {
+      "gp": 25
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbtulNavigators</td></tr><tr><th>Type source</th><td>tool</td></tr><tr><th>Identifiant DnD</th><td>navigators-tools</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!017w9m7000maujii"
+}

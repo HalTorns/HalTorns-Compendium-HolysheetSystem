@@ -1,0 +1,44 @@
+{
+  "name": "Draconic Spells",
+  "type": "equipment",
+  "_id": "014sldn300dn068l",
+  "img": "icons/magic/symbols/mask-metal-silver-white.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classes24",
+      "sourceLabel": "Character Classes",
+      "sourceId": "phbscrDraconicSp",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>When you reach a Sorcerer level specified in the Draconic Spells table, you thereafter always have the listed spells prepared.</p><table><caption>Draconic Spells</caption><thead><tr><td>Sorcerer Level</td><td>Spells</td></tr></thead><tbody><tr><td>3</td><td><em>Alter Self, Chromatic Orb, Command, Dragon's Breath</em></td></tr><tr><td>5</td><td><em>Fear, Fly</em></td></tr><tr><td>7</td><td><em>Arcane Eye, Charm Monster</em></td></tr><tr><td>9</td><td><em>Legend Lore, Summon Dragon</em></td></tr></tbody></table><section class=\"secret\" id=\"secret-kL8H0ClyrUNajoht\"><p><strong>Foundry Note</strong></p><p>The spells will be automatically granted as you level up.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Character Classes</td></tr><tr><th>ID source</th><td>phbscrDraconicSp</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>draconic-spells</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!014sldn300dn068l"
+}

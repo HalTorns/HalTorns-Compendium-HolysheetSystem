@@ -1,0 +1,139 @@
+{
+  "name": "Sphere of Annihilation Interaction Results",
+  "_id": "01h3058u00dtlwd0",
+  "img": "icons/magic/unholy/orb-glowing-purple.webp",
+  "folder": null,
+  "sort": 125000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "dmgSphereOfAnnih",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        1,
+        50
+      ],
+      "_id": "jcbSwmojW07pbuSR",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "jcbSwmojW07pbuSR",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The sphere is destroyed.",
+      "name": "",
+      "_key": "!tables.results!01h3058u00dtlwd0.jcbSwmojW07pbuSR"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        51,
+        85
+      ],
+      "_id": "bjcgoj9e1pNuEgoz",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "bjcgoj9e1pNuEgoz",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The sphere moves through the portal or into the extradimensional space.",
+      "name": "",
+      "_key": "!tables.results!01h3058u00dtlwd0.bjcgoj9e1pNuEgoz"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        86,
+        100
+      ],
+      "_id": "Bzi6el4tj31VYJo6",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "Bzi6el4tj31VYJo6",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A spatial rift sends the sphere and each creature and object within 180 feet of the sphere to a random plane of existence.",
+      "name": "",
+      "_key": "!tables.results!01h3058u00dtlwd0.Bzi6el4tj31VYJo6"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01h3058u00dtlwd0"
+}

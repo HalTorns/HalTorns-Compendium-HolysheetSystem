@@ -1,0 +1,44 @@
+{
+  "name": "Engulf",
+  "type": "equipment",
+  "_id": "00pleipx00yn89az",
+  "img": "icons/creatures/slimes/slime-face-skull-green.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 8900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmEngulf00000000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The monster moves up to its Speed and can move through the spaces of Huge or smaller creatures and objects.</p><p class=\"feature\"><em>Strength Saving Throw:</em> DC , each creature or object whose space the monster enters for the first time during this move.</p><p class=\"feature\"><em>Failure:</em> The target is engulfed. While engulfed, a target has &amp;Reference[Total Cover] against attacks and other effects outside the monster, and when the monster moves, the engulfed target moves with it. A nonmagical object is destroyed after spending 1 minute engulfed.</p><p class=\"feature\">While engulfed, a creature takes  damage at the start of each of its turns, is &amp;Reference[Suffocating]{suffocating}, has the &amp;Reference[Restrained apply=long] condition, and repeats the save at the end of each of its turns. An engulfed creature that is reduced to 0 Hit Points dissolves into ash, which is ejected into the Astral Sea.</p><p class=\"feature\"><em>Success:</em> The target escapes and enters the nearest unoccupied space.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Engulfed: Damage: force</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmEngulf00000000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>engulf</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00pleipx00yn89az"
+}

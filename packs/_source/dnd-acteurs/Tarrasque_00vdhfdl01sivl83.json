@@ -1,0 +1,268 @@
+{
+  "name": "Tarrasque",
+  "type": "npc",
+  "_id": "00vdhfdl01sivl83",
+  "img": "systems/dnd5e/tokens/thumbs/monstrosity/Tarrasque.webp",
+  "folder": "01wgr4jj01au3sqp",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "KCvt4FdOVJbuZ3T0",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Tarrasque",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 4,
+    "height": 4,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/tokens/monstrosity/Tarrasque.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 4
+  },
+  "system": {
+    "archetype": "monstrosity",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>30</td></tr><tr><th>CA</th><td>25</td></tr><tr><th>PV</th><td>676</td></tr><tr><th>Mouvement</th><td>walk 40</td></tr><tr><th>Caracteristiques</th><td>Force: 30, Dexterite: 11, Constitution: 30, Intelligence: 3, Sagesse: 11, Charisme: 11</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Attack</strong> (feat): The tarrasque makes one claw attack or tail attack. Donnees DnD converties Type DnD feat</li><li><strong>Bite</strong> (weapon):   If the target is a creature, it is grappled (escape DC 20). Until this grapple ends, the target is restrained, and the tarrasque can&#39;t bite another target. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes rch</li><li><strong>Chomp</strong> (feat): The tarrasque makes one bite attack or uses its Swallow. Donnees DnD converties Type DnD feat</li><li><strong>Claw</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes rch</li><li><strong>Frightful Presence</strong> (feat): Each creature of the tarrasque&#39;s choice within 120 feet of it and aware of it must succeed on a DC 17 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, with disadvantage if the tarrasque is within line of sight, ending the effect on itself on a success. If a creature&#39;s saving throw </li><li><strong>Horns</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes rch</li><li><strong>Legendary Actions</strong> (feat): The tarrasque can take 3 legendary actions. Only one legendary action option can be used at a time and only at the end of another creature&#39;s turn. The tarrasque regains spent legendary actions at the start of its turn. Donnees DnD converties Type DnD feat</li><li><strong>Legendary Resistance</strong> (feat): If the tarrasque fails a saving throw, it can choose to succeed instead. Donnees DnD converties Type DnD feat</li><li><strong>Magic Resistance</strong> (feat): The tarrasque has advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat</li><li><strong>Move</strong> (feat): The tarrasque moves up to half its speed. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The tarrasque can use its Frightful Presence. It then makes five attacks: one with its bite, two with its claws, one with its horns, and one with its tail. It can use its Swallow instead</li><li><strong>Reflective Carapace</strong> (feat): Any time the tarrasque is targeted by a magic missile spell, a line spell, or a spell that requires a ranged attack roll, roll a d6. On a 1 to 5, the tarrasque is unaffected. On a 6, the tarrasque is unaffected, and the effect is reflected back at the caster as though it originated from the tarrasque, turning the caster into the target. Donnees DnD convertie</li><li><strong>Siege Monster</strong> (feat): The tarrasque deals double damage to objects and structures. Donnees DnD converties Type DnD feat</li><li><strong>Swallow</strong> (weapon): The tarrasque makes one bite attack against a Large or smaller creature it is grappling. If the attack hits, the target takes the bite&#39;s damage, the target is swallowed, and the grapple ends. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects outside the tarrasque, and it takes 56 (16d6) acid damage </li><li><strong>Tail</strong> (weapon):   If the target is a creature, it must succeed on a DC 20 Strength saving throw or be knocked prone. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes rch</li></ul>",
+    "history": "",
+    "level": 30,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 225,
+        "max": 225
+      },
+      "armure": {
+        "value": 7
+      }
+    },
+    "aptitudeValues": {
+      "force": 90,
+      "dexterite": 33,
+      "endurance": 90,
+      "intelligence": 33,
+      "charisme": 33
+    },
+    "commonSkillValues": {
+      "courir-sauter": 80,
+      "discretion": 30,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 30,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 10,
+      "combat-rapproche": 95,
+      "combat-distance": 75
+    },
+    "specialSkills": [
+      {
+        "id": "00hk8eer01o2ym6t",
+        "name": "Attack",
+        "description": "<p>The tarrasque makes one claw attack or tail attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00tczrzj00w5x1dl",
+        "name": "Bite",
+        "description": "<p>  </p><p>If the target is a creature, it is grappled (escape DC 20). Until this grapple ends, the target is restrained, and the tarrasque can't bite another target.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "01ogfdcf00gau8qd",
+        "name": "Chomp",
+        "description": "<p>The tarrasque makes one bite attack or uses its Swallow.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00jnqhgc01g6qdva",
+        "name": "Claw",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "01ivtyrp01a36dl3",
+        "name": "Frightful Presence",
+        "description": "<p>Each creature of the tarrasque's choice within 120 feet of it and aware of it must succeed on a DC 17 Wisdom saving throw or become frightened for 1 minute.</p><p>A creature can repeat the saving throw at the end of each of its turns, with disadvantage if the tarrasque is within line of sight, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the tarrasque's Frightful Presence for the next 24 hours.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01cqqkai00l1c83c",
+        "name": "Horns",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "01h52jwz009j78jt",
+        "name": "Legendary Actions",
+        "description": "<p>The tarrasque can take 3 legendary actions. Only one legendary action option can be used at a time and only at the end of another creature's turn. The tarrasque regains spent legendary actions at the start of its turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00z99i0001egltre",
+        "name": "Legendary Resistance",
+        "description": "<p>If the tarrasque fails a saving throw, it can choose to succeed instead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01di7bgl00f6pwon",
+        "name": "Magic Resistance",
+        "description": "<p>The tarrasque has advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01blbnqy008565fg",
+        "name": "Move",
+        "description": "<p>The tarrasque moves up to half its speed.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "012zmpr400wprn6q",
+        "name": "Multiattack",
+        "description": "<p>The tarrasque can use its Frightful Presence. It then makes five attacks: one with its bite, two with its claws, one with its horns, and one with its tail. It can use its Swallow instead of its bite.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00bzzwv100ybugwb",
+        "name": "Reflective Carapace",
+        "description": "<p>Any time the tarrasque is targeted by a magic missile spell, a line spell, or a spell that requires a ranged attack roll, roll a d6. On a 1 to 5, the tarrasque is unaffected.</p><p>On a 6, the tarrasque is unaffected, and the effect is reflected back at the caster as though it originated from the tarrasque, turning the caster into the target.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00tvp5f800jg6zhu",
+        "name": "Siege Monster",
+        "description": "<p>The tarrasque deals double damage to objects and structures.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "009jtyw901tixb1b",
+        "name": "Swallow",
+        "description": "<p>The tarrasque makes one bite attack against a Large or smaller creature it is grappling. If the attack hits, the target takes the bite's damage, the target is swallowed, and the grapple ends. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects outside the tarrasque, and it takes 56 (16d6) acid damage at the start of each of the tarrasque's turns.</p><p>If the tarrasque takes 60 damage or more on a single turn from a creature inside it, the tarrasque must succeed on a DC 20 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in a space within 10 feet of the tarrasque. If the tarrasque dies, a swallowed creature is no longer restrained by it and can escape from the corpse by using 30 feet of movement, exiting prone.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null</td></tr><tr><th>Degats</th><td>: acid</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "003cy59j003z3k7d",
+        "name": "Tail",
+        "description": "<p> </p><p>If the target is a creature, it must succeed on a DC 20 Strength saving throw or be knocked prone.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 95
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Monstruosites",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00vdhfdl01sivl83"
+}

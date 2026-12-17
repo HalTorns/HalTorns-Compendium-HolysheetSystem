@@ -1,0 +1,46 @@
+{
+  "name": "Herbalism Kit",
+  "type": "equipment",
+  "_id": "01o9okq4000nfl4i",
+  "img": "icons/containers/bags/pouch-leather-green.webp",
+  "folder": "8aRUhR4IWrXPvhsB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbtulHerbalismK",
+      "sourceType": "tool"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Outil DnD",
+    "description": "<p class=\"phb-meta\"><strong>Ability:</strong> Intelligence</p><p class=\"phb-meta\"><strong>Utilize:</strong> Identify a plant (DC 10)</p><p class=\"phb-meta\"><strong>Craft:</strong> Antitoxin, Candle, Healer's Kit, Potion of Healing</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>tool</td></tr><tr><th>Poids</th><td>8 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "5 gp",
+    "prices": {
+      "gp": 5
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbtulHerbalismK</td></tr><tr><th>Type source</th><td>tool</td></tr><tr><th>Identifiant DnD</th><td>herbalism-kit</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01o9okq4000nfl4i"
+}

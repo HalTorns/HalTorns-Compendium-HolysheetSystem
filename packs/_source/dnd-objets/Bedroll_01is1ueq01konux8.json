@@ -1,0 +1,46 @@
+{
+  "name": "Bedroll",
+  "type": "equipment",
+  "_id": "01is1ueq01konux8",
+  "img": "icons/sundries/survival/bedroll-grey.webp",
+  "folder": "xkxwnQrS7RPeMOkI",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "DxfCBU7uBoRNAnDm",
+      "sourceType": "loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Butin DnD",
+    "description": "<p>Roll of cloth used by traveller to sleep in.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>loot</td></tr><tr><th>Poids</th><td>7 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "1 gp",
+    "prices": {
+      "gp": 1
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>DxfCBU7uBoRNAnDm</td></tr><tr><th>Type source</th><td>loot</td></tr><tr><th>Identifiant DnD</th><td>bedroll</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01is1ueq01konux8"
+}

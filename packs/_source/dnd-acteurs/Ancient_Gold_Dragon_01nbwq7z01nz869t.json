@@ -1,0 +1,256 @@
+{
+  "name": "Ancient Gold Dragon",
+  "type": "npc",
+  "_id": "01nbwq7z01nz869t",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "018rkh6w00d9k2qa",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "ckOF3vQrnjFnZIDU",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Ancient Gold Dragon",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 4,
+    "height": 4,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "resources.legact"
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 4
+  },
+  "system": {
+    "archetype": "dragon",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>24</td></tr><tr><th>CA</th><td>22</td></tr><tr><th>PV</th><td>546</td></tr><tr><th>Mouvement</th><td>fly 80, swim 40, walk 40</td></tr><tr><th>Caracteristiques</th><td>Force: 30, Dexterite: 14, Constitution: 29, Intelligence: 18, Sagesse: 17, Charisme: 28</td></tr><tr><th>Competences</th><td>Perspicacite: 1, Perception: 2, Persuasion: 1, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Amphibious</strong> (feat): The dragon can breathe air and water. Donnees DnD converties Type DnD feat</li><li><strong>Bite</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Breath Weapons</strong> (feat): The dragon uses one of the following breath weapons. Fire Breath. The dragon exhales fire in a 90-foot cone. Each creature in that area must make a  saving throw, taking  damage on a failed save, or half as much damage on a successful one. Weakening Breath. The dragon exhales gas</li><li><strong>Change Shape</strong> (feat): The dragon magically polymorphs into a humanoid or beast that has a challenge rating no higher than its own, or back into its true form. It reverts to its true form if it dies. Any equipment it is wearing or carrying is absorbed or borne by the new form (the dragon&#39;s choice). In a new form, the dragon retains its alignment, hit points, Hit Dice, ability to s</li><li><strong>Claw</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Detect</strong> (feat): The dragon makes a Wisdom (Perception) check. Donnees DnD converties Type DnD feat</li><li><strong>Frightful Presence</strong> (feat): Each creature of the dragon&#39;s choice that is within 120 feet of the dragon and aware of it must succeed on a  saving throw or become &amp;amp;Reference[frightened] for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature&#39;s saving throw is successful or the effect ends f</li><li><strong>Legendary Actions</strong> (feat):  Donnees DnD converties Type DnD feat</li><li><strong>Legendary Resistance</strong> (feat): If the dragon fails a saving throw, it can choose to succeed instead. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws. Donnees DnD converties Type DnD feat</li><li><strong>Tail</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Tail Attack</strong> (weapon): The dragon makes a tail attack. Donnees DnD converties Type DnD weapon Portee null Poids 0 lb</li><li><strong>Wing Attack</strong> (weapon): The dragon beats its wings. Each creature within 15 feet of the dragon must succeed on a  saving throw or take  damage and be knocked &amp;amp;Reference[prone]. The dragon can then fly up to half its flying speed. Donnees DnD converties Type DnD weapon Portee null ft Degats : bludgeoning Poids 0 lb</li></ul>",
+    "history": "",
+    "level": 24,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 182,
+        "max": 182
+      },
+      "armure": {
+        "value": 6
+      }
+    },
+    "aptitudeValues": {
+      "force": 90,
+      "dexterite": 42,
+      "endurance": 87,
+      "intelligence": 54,
+      "charisme": 84
+    },
+    "commonSkillValues": {
+      "courir-sauter": 80,
+      "discretion": 75,
+      "intimider": 75,
+      "mentir-convaincre": 95,
+      "perception": 95,
+      "psychologie": 80,
+      "reflexes": 40,
+      "soigner": 45,
+      "survie": 45,
+      "artisanat": 50,
+      "combat-rapproche": 95,
+      "combat-distance": 75
+    },
+    "specialSkills": [
+      {
+        "id": "00ke2mbn01kx65bd",
+        "name": "Amphibious",
+        "description": "<p>The dragon can breathe air and water.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00rft0mn00pnmqx1",
+        "name": "Bite",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "00t6dncz00yn21s9",
+        "name": "Breath Weapons",
+        "description": "<p>The dragon uses one of the following breath weapons.</p><p><strong>Fire Breath.</strong> The dragon exhales fire in a 90-foot cone. Each creature in that area must make a  saving throw, taking  damage on a failed save, or half as much damage on a successful one.</p><p><strong>Weakening Breath.</strong> The dragon exhales gas in a 90-foot cone. Each creature in that area must succeed on a  saving throw or have disadvantage on Strength-based attack rolls, Strength checks, and Strength saving throws for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Fire Breath: fire</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01jh07va010l6j5k",
+        "name": "Change Shape",
+        "description": "<p>The dragon magically polymorphs into a humanoid or beast that has a challenge rating no higher than its own, or back into its true form. It reverts to its true form if it dies. Any equipment it is wearing or carrying is absorbed or borne by the new form (the dragon's choice).</p><p>In a new form, the dragon retains its alignment, hit points, Hit Dice, ability to speak, proficiencies, Legendary Resistance, lair actions, and Intelligence, Wisdom, and Charisma scores, as well as this action. Its statistics and capabilities are otherwise replaced by those of the new form, except any class features or legendary actions of that form.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00vvjvb401xdqxii",
+        "name": "Claw",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "0095qj5m01uzgpuk",
+        "name": "Detect",
+        "description": "<p>The dragon makes a Wisdom (Perception) check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "012esvh901af91j7",
+        "name": "Frightful Presence",
+        "description": "<p>Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a  saving throw or become &amp;Reference[frightened] for 1 minute.</p><p>A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the dragon's Frightful Presence for the next 24 hours.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00utfxot01yk87u3",
+        "name": "Legendary Actions",
+        "description": "<p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00i0iafb00oqalbh",
+        "name": "Legendary Resistance",
+        "description": "<p>If the dragon fails a saving throw, it can choose to succeed instead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01k1jc9r00rkobdh",
+        "name": "Multiattack",
+        "description": "<p>The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "006jd1960074rtn0",
+        "name": "Tail",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "01k778op01668v3z",
+        "name": "Tail Attack",
+        "description": "<p>The dragon makes a tail attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "01d2hsz6009hacko",
+        "name": "Wing Attack",
+        "description": "<p>The dragon beats its wings. Each creature within 15 feet of the dragon must succeed on a  saving throw or take  damage and be knocked &amp;Reference[prone]. The dragon can then fly up to half its flying speed.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: bludgeoning</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Dragons",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01nbwq7z01nz869t"
+}

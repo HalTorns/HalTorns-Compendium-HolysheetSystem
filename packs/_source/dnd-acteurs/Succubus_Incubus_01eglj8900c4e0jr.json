@@ -1,0 +1,214 @@
+{
+  "name": "Succubus/Incubus",
+  "type": "npc",
+  "_id": "01eglj8900c4e0jr",
+  "img": "systems/dnd5e/tokens/thumbs/fiend/Succubus.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "VmdyZDjqAc8vdncY",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Succubus/Incubus",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "color": null,
+      "attenuation": 0.5,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/tokens/fiend/Succubus.webp",
+      "tint": "#ffffff",
+      "scaleX": 3,
+      "scaleY": 3,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 60,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>4</td></tr><tr><th>CA</th><td>15</td></tr><tr><th>PV</th><td>66</td></tr><tr><th>Mouvement</th><td>fly 60, walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 8, Dexterite: 17, Constitution: 13, Intelligence: 15, Sagesse: 12, Charisme: 20</td></tr><tr><th>Competences</th><td>Tromperie: 2, Perspicacite: 2, Perception: 2, Persuasion: 2, Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Charm</strong> (feat): One humanoid the fiend can see within 30 feet of it must make a  saving throw or be magically charmed for 1 day. The charmed target obeys the fiend&#39;s verbal or telepathic commands. If the target suffers any harm or receives a suicidal command, it can repeat the saving throw, ending the effect on a success. If the target successfully saves against th</li><li><strong>Claw (Fiend Form Only)</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes fin</li><li><strong>Draining Kiss</strong> (feat): The fiend kisses a creature charmed by it or a willing creature. The target must make a  saving throw against this magic, taking  damage on a failed save, or half as much damage on a successful one. The target&#39;s hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest.</li><li><strong>Etherealness</strong> (feat): The fiend magically enters the Ethereal Plane from the Material Plane, or vice versa. Donnees DnD converties Type DnD feat Proprietes mgc</li><li><strong>Shapechanger</strong> (feat): The fiend can use its action to polymorph into a Small or Medium humanoid, or back into its true form. Without wings, the fiend loses its flying speed. Other than its size and speed, its statistics are the same in each form. Any equipment it is wearing or carrying isn&#39;t transformed. It reverts to its true form if it dies. Donnees DnD converties Type DnD feat</li><li><strong>Telepathic Bond</strong> (feat): The fiend ignores the range restriction on its telepathy when communicating with a creature it has charmed. The two don&#39;t even need to be on the same plane of existence. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "",
+    "level": 4,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 22,
+        "max": 22
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 24,
+      "dexterite": 51,
+      "endurance": 39,
+      "intelligence": 45,
+      "charisme": 60
+    },
+    "commonSkillValues": {
+      "courir-sauter": 25,
+      "discretion": 65,
+      "intimider": 55,
+      "mentir-convaincre": 75,
+      "perception": 55,
+      "psychologie": 55,
+      "reflexes": 45,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 40,
+      "combat-rapproche": 55,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "01fgppwz01f56n6l",
+        "name": "Charm",
+        "description": "<p>One humanoid the fiend can see within 30 feet of it must make a  saving throw or be magically charmed for 1 day. The charmed target obeys the fiend's verbal or telepathic commands.</p><p>If the target suffers any harm or receives a suicidal command, it can repeat the saving throw, ending the effect on a success. If the target successfully saves against the effect, or if the effect on it ends, the target is immune to this fiend's Charm for the next 24 hours.The fiend can have only one target charmed at a time. If it charms another, the effect on the previous target ends.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "002jh54t00ekygjv",
+        "name": "Claw (Fiend Form Only)",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>fin</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "01p84sy601o69ono",
+        "name": "Draining Kiss",
+        "description": "<p>The fiend kisses a creature charmed by it or a willing creature. The target must make a  saving throw against this magic, taking  damage on a failed save, or half as much damage on a successful one.</p><p>The target's hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: psychic</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01vt0tfb01i6hdht",
+        "name": "Etherealness",
+        "description": "<p>The fiend magically enters the Ethereal Plane from the Material Plane, or vice versa.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00h79tl70124xdtp",
+        "name": "Shapechanger",
+        "description": "<p>The fiend can use its action to polymorph into a Small or Medium humanoid, or back into its true form. Without wings, the fiend loses its flying speed. Other than its size and speed, its statistics are the same in each form.</p><p>Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00azb06q012oy9bw",
+        "name": "Telepathic Bond",
+        "description": "<p>The fiend ignores the range restriction on its telepathy when communicating with a creature it has charmed. The two don't even need to be on the same plane of existence.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01eglj8900c4e0jr"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Banish",
+  "type": "equipment",
+  "_id": "00capt7z00i1jst9",
+  "img": "icons/magic/unholy/beam-impact-purple.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 2800000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmBanish00000000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p><em>Charisma Saving Throw:</em> DC , one creature the monster can see within  feet.</p><p><em>Failure:</em>  damage, and the target has the &amp;Reference[Incapacitated apply=false] condition and is transported to a harmless demiplane until the start of the monster's next turn, at which point it re­appears in an unoccupied space of the monster's choice within  feet of the monster.</p><p><em>Failure or Success:</em> The monster can't take this action again </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: force</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmBanish00000000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>banish</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00capt7z00i1jst9"
+}

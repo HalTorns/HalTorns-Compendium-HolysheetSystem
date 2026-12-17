@@ -1,0 +1,44 @@
+{
+  "name": "Path of the Berserker",
+  "type": "equipment",
+  "_id": "01f7m217007osl29",
+  "img": "icons/skills/melee/strike-flail-destructive-yellow.webp",
+  "folder": "t1OGMmjxWkI9X7H6",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "subclasses",
+      "sourceLabel": "Subclasses (SRD)",
+      "sourceId": "uGuDQX9Mz3oHNHkU",
+      "sourceType": "subclass"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sous-classe DnD",
+    "description": "<p>For some barbarians, rage is a means to an end—that end being violence. The Path of the Berserker is a path of untrammeled fury, slick with blood. As you enter the berserker's rage, you thrill in the chaos of battle, heedless of your own health or well-being.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>subclass</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Subclasses (SRD)</td></tr><tr><th>ID source</th><td>uGuDQX9Mz3oHNHkU</td></tr><tr><th>Type source</th><td>subclass</td></tr><tr><th>Identifiant DnD</th><td>path-of-the-berserker</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01f7m217007osl29"
+}

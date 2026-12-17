@@ -1,0 +1,44 @@
+{
+  "name": "Hallow",
+  "type": "equipment",
+  "_id": "00zhnncc01myou06",
+  "img": "icons/magic/symbols/star-inverted-yellow.webp",
+  "folder": "UpkDyr7OSJoRu1XX",
+  "sort": 1700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "spells24",
+      "sourceLabel": "Spells",
+      "sourceId": "phbsplHallow0000",
+      "sourceType": "spell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sort DnD",
+    "description": "<p>You touch a point and infuse an area around it with holy or unholy power. The area can have a radius up to 60 feet, and the spell fails if the radius includes an area already under the effect of <em>Hallow</em>. The affected area has the following effects.</p><p><strong>Hallowed Ward.</strong> Choose any of these creature types: Aberration, Celestial, Elemental, Fey, Fiend, or Undead. Creatures of the chosen types can't willingly enter the area, and any creature that is possessed by or that has the Charmed or Frightened condition from such creatures isn't possessed, Charmed, or Frightened by them while in the area.</p><p><strong>Extra Effect.</strong> You bind an extra effect to the area from the list below:</p><p><strong>Courage.</strong> Creatures of any types you choose can't gain the &amp;Reference[Frightened] condition while in the area.</p><p><strong>Darkness.</strong> Darkness fills the area. Normal light, as well as magical light created by spells of a level lower than this spell, can't illuminate the area.</p><p><strong>Daylight.</strong> Bright light fills the area. Magical Darkness created by spells of a level lower than this spell can't extinguish the light.</p><p><strong>Peaceful Rest</strong>. Dead bodies interred in the area can't be turned into Undead.</p><p><strong>Extradimensional Interference.</strong> Creatures of any types you choose can't enter or exit the area using teleportation or interplanar travel.</p><p><strong>Fear.</strong> Creatures of any types you choose have the &amp;Reference[Frightened] condition while in the area.</p><p><strong>Resistance.</strong> Creatures of any types you choose have &amp;Reference[damageresistance]{Resistance} to one damage type of your choice while in the area.</p><p><strong>Silence.</strong> No sound can emanate from within the area, and no sound can reach into it.</p><p><strong>Tongues.</strong> Creatures of any types you choose can communicate with any other creature in the area even if they don't share a common language.</p><p><strong>Vulnerability.</strong> Creatures of any types you choose have &amp;Reference[damagevulnerability]{Vulnerability} to one damage type of your choice while in the area.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>5</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>hour</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>disp</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Spells</td></tr><tr><th>ID source</th><td>phbsplHallow0000</td></tr><tr><th>Type source</th><td>spell</td></tr><tr><th>Identifiant DnD</th><td>hallow</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00zhnncc01myou06"
+}

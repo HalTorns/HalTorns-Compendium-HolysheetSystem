@@ -1,0 +1,44 @@
+{
+  "name": "Children of the Night",
+  "type": "equipment",
+  "_id": "00hl04an01570zk5",
+  "img": "icons/magic/death/skull-trio-badge-purple.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "dm2G9HupHZbZRvNm",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\"><p>the monster magically calls 2d4 swarms of bats or rats, provided that the sun isn't up. While outdoors, the monster can call 3d6 wolves instead. </p><p>The called creatures arrive in 1d4 rounds, acting as allies of the monster and obeying its spoken commands. The beasts remain for 1 hour, until the monster dies, or until the monster dismisses them as a bonus action.</p></section><p>the monster magically calls swarms of bats or rats. While outdoors, the monster can call wolves instead. </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>dm2G9HupHZbZRvNm</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>children-of-the-night</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00hl04an01570zk5"
+}

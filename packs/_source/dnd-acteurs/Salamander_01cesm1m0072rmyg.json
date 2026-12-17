@@ -1,0 +1,211 @@
+{
+  "name": "Salamander",
+  "type": "npc",
+  "_id": "01cesm1m0072rmyg",
+  "img": "systems/dnd5e/tokens/thumbs/elemental/Salamander.webp",
+  "folder": "01a857co01dkcbbq",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "yVNPVJIBpQ2Mp3Xa",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Salamander",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Salamander/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1.5,
+      "scaleY": 1.5,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 60,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "elemental",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>5</td></tr><tr><th>CA</th><td>15</td></tr><tr><th>PV</th><td>90</td></tr><tr><th>Mouvement</th><td>walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 14, Constitution: 15, Intelligence: 11, Sagesse: 10, Charisme: 12</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Heated Body</strong> (feat): A creature that touches the salamander or hits it with a melee attack while within 5 ft. of it takes  damage. Donnees DnD converties Type DnD feat Degats Activite: fire</li><li><strong>Heated Weapons</strong> (feat): Any metal melee weapon the salamander wields deals an extra 3 (1d6) fire damage on a hit (included in the attack). Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The salamander makes two attacks: one with its spear and one with its tail. Donnees DnD converties Type DnD feat</li><li><strong>Spear</strong> (weapon):   or  if used with two hands to make a melee attack. Donnees DnD converties Type DnD weapon Portee 20 ft Degats : fire Poids 3 lb Proprietes thr, ver</li><li><strong>Tail</strong> (weapon):   The target is grappled (escape DC 14). Until this grapple ends, the target is restrained, the salamander can automatically hit the target with its tail, and the salamander can&#39;t make tail attacks against other targets. Donnees DnD converties Type DnD weapon Portee null ft Degats Activite: fire Poids 0 lb Proprietes</li></ul>",
+    "history": "",
+    "level": 5,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 30,
+        "max": 30
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 42,
+      "endurance": 45,
+      "intelligence": 33,
+      "charisme": 36
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 40,
+      "intimider": 35,
+      "mentir-convaincre": 35,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 40,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 30,
+      "combat-rapproche": 65,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "01v40y3z014tj99h",
+        "name": "Heated Body",
+        "description": "<p>A creature that touches the salamander or hits it with a melee attack while within 5 ft. of it takes  damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01vp1sti00or80yc",
+        "name": "Heated Weapons",
+        "description": "<p>Any metal melee weapon the salamander wields deals an extra 3 (1d6) fire damage on a hit (included in the attack).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "001noqpo00m43byy",
+        "name": "Multiattack",
+        "description": "<p>The salamander makes two attacks: one with its spear and one with its tail.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00q0osqs00jarjki",
+        "name": "Spear",
+        "description": "<p>  or  if used with two hands to make a melee attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>thr, ver</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "001vtoay00uwjiik",
+        "name": "Tail",
+        "description": "<p> </p><p>The target is grappled (escape DC 14). Until this grapple ends, the target is restrained, the salamander can automatically hit the target with its tail, and the salamander can't make tail attacks against other targets.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 65
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Elementaires",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01cesm1m0072rmyg"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Barrel",
+  "type": "equipment",
+  "_id": "00wuj76j00pei2ep",
+  "img": "icons/containers/barrels/barrel-oak-banded-tan.webp",
+  "folder": "do0cZuzren68K4Tu",
+  "sort": 7400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbagBarrel00000",
+      "sourceType": "container"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Contenant DnD",
+    "description": "<p>A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>container</td></tr><tr><th>Poids</th><td>70 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "2 gp",
+    "prices": {
+      "gp": 2
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbagBarrel00000</td></tr><tr><th>Type source</th><td>container</td></tr><tr><th>Identifiant DnD</th><td>barrel</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00wuj76j00pei2ep"
+}

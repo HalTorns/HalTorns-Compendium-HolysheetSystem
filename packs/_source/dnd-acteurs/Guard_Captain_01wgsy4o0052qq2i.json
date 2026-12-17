@@ -1,0 +1,196 @@
+{
+  "name": "Guard Captain",
+  "type": "npc",
+  "_id": "01wgsy4o0052qq2i",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmGuardCaptain00",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Guard Captain",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Actors",
+    "description": "<h1>Guards</h1><p></p><h2>Guard Captain</h2><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>4</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>75</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 14, Constitution: 16, Intelligence: 12, Sagesse: 14, Charisme: 13</td></tr><tr><th>Competences</th><td>Athletisme: 1, Perception: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Breastplate</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 20 lb Proprietes gear</li><li><strong>Javelin</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 30 ft Poids 2 lb Proprietes thr, gear</li><li><strong>Longsword</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 3 lb Proprietes gear</li><li><strong>Multiattack</strong> (feat): The monster makes two attacks, using  or  in any combination. Donnees DnD converties Type DnD feat</li><li><strong>Shield</strong> (equipment): You gain the Armor Class benefit of a Shield only if you have training with it. Donnees DnD converties Type DnD equipment Poids 6 lb Proprietes gear</li></ul>",
+    "history": "<h1>Guards</h1><p></p><h2>Guard Captain</h2><p></p>",
+    "level": 4,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 25,
+        "max": 25
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 42,
+      "endurance": 48,
+      "intelligence": 42,
+      "charisme": 39
+    },
+    "commonSkillValues": {
+      "courir-sauter": 60,
+      "discretion": 40,
+      "intimider": 35,
+      "mentir-convaincre": 35,
+      "perception": 50,
+      "psychologie": 40,
+      "reflexes": 40,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 35,
+      "combat-rapproche": 60,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "0099f940016oeyc6",
+        "name": "Javelin",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>thr, gear</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "010h8uu801xupfsq",
+        "name": "Longsword",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>gear</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two attacks, using  or  in any combination.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01wgsy4o0052qq2i"
+}

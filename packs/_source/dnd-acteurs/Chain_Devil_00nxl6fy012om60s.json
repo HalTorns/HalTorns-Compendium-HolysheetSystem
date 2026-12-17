@@ -1,0 +1,217 @@
+{
+  "name": "Chain Devil",
+  "type": "npc",
+  "_id": "00nxl6fy012om60s",
+  "img": "systems/dnd5e/tokens/thumbs/fiend/ChainDevil.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 225000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmChainDevil0000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Chain Devil",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Chain Devil/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 3,
+      "scaleY": 3,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Actors",
+    "description": "<h1>Chain Devil</h1><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>8</td></tr><tr><th>CA</th><td>15</td></tr><tr><th>PV</th><td>85</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 15, Constitution: 18, Intelligence: 11, Sagesse: 12, Charisme: 14</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Chain</strong> (weapon):   If the target is a Large or smaller creature, it has the &amp;amp;Reference[Grappled apply=false] condition (escape DC ) from one of two chains, and it has the &amp;amp;Reference[Restrained apply=false] condition until the grapple ends. Donnees DnD converties Type DnD weapon Portee nul</li><li><strong>Conjure Infernal Chain</strong> (feat): The devil conjures a fiery chain to bind a creature. Dexterity Saving Throw: DC ,  the monster can see within  feet. Failure:  damage, and the t</li><li><strong>Diabolical Restoration</strong> (feat): If the monster dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells. Donnees DnD converties Type DnD feat</li><li><strong>Magic Resistance</strong> (feat): The monster has Advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes two  attacks and uses  Donnees DnD converties Type DnD feat</li><li><strong>Unnerving Gaze</strong> (feat): Trigger: A  the monster can see starts its turn within  feet of the monster and can see the monster. Response—Wisdom Saving Throw: DC ",
+    "history": "<h1>Chain Devil</h1><p></p>",
+    "level": 8,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 28,
+        "max": 28
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 45,
+      "endurance": 54,
+      "intelligence": 36,
+      "charisme": 42
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 40,
+      "intimider": 40,
+      "mentir-convaincre": 40,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 40,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 30,
+      "combat-rapproche": 65,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "01ui4or100cr6jdz",
+        "name": "Chain",
+        "description": "<p class=\"feature\">  If the target is a Large or smaller creature, it has the &amp;Reference[Grappled apply=false] condition (escape DC ) from one of two chains, and it has the &amp;Reference[Restrained apply=false] condition until the grapple ends.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01d31r7301d6twsl",
+        "name": "Conjure Infernal Chain",
+        "description": "<p class=\"feature\">The devil conjures a fiery chain to bind a creature.</p><p class=\"feature\"><em>Dexterity Saving Throw:</em> DC ,  the monster can see within  feet.</p><p class=\"feature\"><em>Failure:</em>  damage, and the target has the &amp;Reference[Restrained apply=false] condition until the end of the monster's next turn, at which point the chain disappears. If the target is Large or smaller, the devil moves the target up to 30 feet straight toward itself.</p><p class=\"feature\"><em>Success:</em> The chain disappears.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: fire</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "018mn35q01jfd4kk",
+        "name": "Diabolical Restoration",
+        "description": "<p>If the monster dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01uczlix00y8ehp3",
+        "name": "Magic Resistance",
+        "description": "<p>The monster has Advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two  attacks and uses </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00jokc4f01s30eap",
+        "name": "Unnerving Gaze",
+        "description": "<p class=\"feature\"><em>Trigger:</em> A  the monster can see starts its turn within  feet of the monster and can see the monster.</p><p class=\"feature\"><em>Response—Wisdom Saving Throw:</em> DC , the triggering </p><p class=\"feature\"><em>Failure:</em> The target has the &amp;Reference[Frightened apply=false] condition until the end of its turn.</p><p class=\"feature\"><em>Success:</em> The target is immune to this monster's Unnerving Gaze for 24 hours.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00nxl6fy012om60s"
+}

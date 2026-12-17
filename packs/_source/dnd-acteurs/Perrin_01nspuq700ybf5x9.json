@@ -1,0 +1,376 @@
+{
+  "name": "Perrin",
+  "type": "character",
+  "_id": "01nspuq700ybf5x9",
+  "img": "systems/dnd5e/tokens/heroes/MonkStaff.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "PerrinLv17000000",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Perrin",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75,
+      "src": "systems/dnd5e/tokens/heroes/MonkStaff.webp",
+      "scaleX": 0.8,
+      "scaleY": 0.8
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": ".Item.Uvv9h5AlYPlE9o3Y"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 60,
+      "angle": 360,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0,
+      "brightness": 0,
+      "saturation": -1,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "ER14IzcXYpPQASGF",
+    "origin": "sD185Jmjcgcc4WFa",
+    "description": "<p>A devoted student of his local monastery, Perrin has been tasked with bringing balance to the surrounding lands.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>122</td></tr><tr><th>Caracteristiques</th><td>Force: 8, Dexterite: 20, Constitution: 14, Intelligence: 12, Sagesse: 18, Charisme: 10</td></tr><tr><th>Competences</th><td>Acrobaties: 1, Athletisme: 1, Perspicacite: 1, Religion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Acrobatic Movement</strong> (feat): While you aren&#39;t wearing armor or wielding a Shield, you gain the ability to move along vertical surfaces and across liquids on your turn without falling during the movement. Donnees DnD converties Type DnD feat</li><li><strong>Bag of Holding</strong> (container): This bag has an interior space considerably larger than its outside dimensions—roughly 2 feet square and 4 feet deep on the inside. The bag can hold up to 500 pounds, not exceeding a volume of 64 cubic feet. The bag weighs 5 pounds, regardless of its contents. Retrieving an item from the bag requires a Utilize action. If the bag is overloaded, pierced, or to</li><li><strong>Bedroll</strong> (loot): A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see Gameplay Toolbox). Donnees DnD converties Type DnD loot Poids 7 lb</li><li><strong>Bless</strong> (spell): You bless up to three creatures within range. Whenever a target makes an attack roll or a saving throw before the spell ends, the target adds 1d4 to the attack roll or save. Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1. Donnees DnD converties Type DnD spell Niveau 1 Ecole enc Activation action Port</li><li><strong>Book (prayers)</strong> (loot): A Book contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic. Donnees DnD converties Type DnD loot Poids 5 lb</li><li><strong>Bowl of Commanding Water Elementals</strong> (equipment): Wondrous Item, Rare While this bowl is filled with water and you are within 5 feet of it, you can take a Magic action to summon a Water Elemental . The elemental appears in an unoccupied space as close to the bowl as possible, understands your languages, obeys your commands, and takes its turn immediat</li><li><strong>Bracers of Defense</strong> (equipment): Wondrous Item, Rare (Requires Attunement) While wearing these bracers, you gain a +2 bonus to Armor Class if you are wearing no armor and using no Shield. Donnees DnD converties Type DnD equipment Rareté rare Poids 1 lb Proprietes mgc</li><li><strong>Brave</strong> (feat): You have Advantage on saving throws you make to avoid or end the &amp;amp;Reference[Frightened] condition. Donnees DnD converties Type DnD feat</li><li><strong>Brewer&#39;s Supplies</strong> (tool): Ability: Intelligence Utilize: Detect poisoned drink (DC 15), or identify alcohol (DC 10) Craft: Antitoxin Donnees DnD converties Type DnD tool Poids 9 lb</li><li><strong>Calligrapher&#39;s Supplies</strong> (tool): Ability: Dexterity Utilize: Write text with impressive flourishes that guard against forgery (DC 15) Craft: Ink, Spell Scroll Donnees DnD converties Type DnD tool Poids 5 lb</li><li><strong>Deflect Attacks</strong> (feat): When an attack roll hits you and its damage includes Bludgeoning, Piercing, or Slashing damage, you can take a Reaction to reduce the attack&#39;s total damage against you. The reduction equals 1d10 plus your Dexterity modifier and Monk level. If you reduce the damage to 0, you can expend 1 Focus Point to redirect some of the attack&#39;s force. If you do so, choose</li><li><strong>Deflect Energy</strong> (feat): You can now use your Deflect Attacks feature against attacks that deal any damage type, not just Bludgeoning, Piercing, or Slashing. The Reduce activity can be used to heal yourself to reduce the total damage if it&#39;s not enough to reduce it to 0. The Redirect activity can be used to roll damage and consume a use of your Focus Points if you can reduce it to 0</li><li><strong>Disciplined Survivor</strong> (feat): Your physical and mental discipline grant you proficiency in all saving throws. Additionally, whenever you make a saving throw and fail, you can expend 1 Focus Point to reroll it, and you must use the new roll. Foundry Note You will automatically be granted the additional Saving Throw proficiencies as you level up. Use this feature to expend 1 Focus Point. D</li><li><strong>Efficient Quiver</strong> (container): Wondrous Item, Uncommon Each of the quiver&#39;s three compartments connects to an extradimensional space that allows the quiver to hold numerous items while never weighing more than 2 pounds. The shortest compartment can hold up to 60 Arrows, Bolts, or similar objects. The midsize compartment holds up to 18 Javelins or similar objects. The longest compartment h</li><li><strong>Empowered Strikes</strong> (feat): Whenever you deal damage with your Unarmed Strike, it can deal your choice of Force damage or its normal damage type. Foundry Note The Empowered Strike activity on this feature can allows you to choose between Force and Bludgeoning damage in the roll dialog. It will remember your choice going forward. It uses your Martial Arts Die (currently   Donnees DnD converties Type DnD weapon Portee 30 ft Poids 2 lb Proprietes thr</li><li><strong>Long Compartment</strong> (container): The longest compartment holds up to 6 long objects, such as bows, Quarterstaffs, or Spears. Donnees DnD converties Type DnD container Poids 0 lb</li><li><strong>Luck</strong> (feat): When you roll a 1 on the d20 of a D20 Test, you can reroll the die, and you must use the new roll. Donnees DnD converties Type DnD feat</li><li><strong>Magic Initiate</strong> (feat): You gain the following benefits. Two Cantrips. You learn two cantrips of your choice from the Cleric, Druid, or  You start knowing three</li><li><strong>Naturally Stealthy</strong> (feat): You can take the &amp;amp;Reference[Hide action even when you are obscured only by a creature that is at least one size larger than you. Donnees DnD converties Type DnD feat</li><li><strong>Necklace of Fireballs</strong> (equipment): Wondrous Item, Rare This necklace has 1d6 + 3 beads hanging from it. You can take a Magic action to detach a bead and throw it up to 60 feet away. When it reaches the end of its trajectory, the bead detonates as a level 3 Fireball (save DC 15). You can hurl multiple beads, or even the whole necklace, at</li><li><strong>Oil</strong> (consumable): You can douse a creature, object, or space with Oil or use it as fuel, as detailed below. Dousing a Creature or an Object. When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modi</li><li><strong>Open Hand Technique</strong> (feat): Whenever you hit a creature with an attack granted by your Flurry of Blows, you can impose one of the following effects on that target. Addle. The target can&#39;t make Opportunity Attacks until the start of its next turn. Push. The target must succeed on a Strength saving throw or be pushed up to 15 feet away from you. Topple. The target must succeed on a Dexte</li><li><strong>Parchment</strong> (loot): One sheet of Parchment can hold about 250 handwritten words. Donnees DnD converties Type DnD loot Poids 0 lb</li><li><strong>Perfect Focus</strong> (feat): When you roll Initiative and don&#39;t use Uncanny Metabolism, you regain expended Focus Points until you have 4 if you have 3 or fewer. Foundry Note This feature does not automatically regain the expended Focus Points. Donnees DnD converties Type DnD feat</li><li><strong>Potion of Giant Strength (Fire)</strong> (consumable): Potion, Rare When you drink this potion, your Strength score changes for 1 hour to 25. The type of giant determines the score. The potion has no effect on you if your Strength is equal to or greater than that score. This potion&#39;s transparent liquid has floating in it a sliver of light resembling a giant&#39;s fingernail. Donnees DnD converties Type DnD consumabl</li><li><strong>Potion of Healing</strong> (consumable): Potion, Common You regain 2d4 + 2 Hit Points when you drink this potion. Whatever its potency, the potion&#39;s red liquid glimmers when agitated. Donnees DnD converties Type DnD consumable Rareté common Poids 0.5 lb Proprietes mgc</li><li><strong>Potion of Healing (Greater)</strong> (consumable): Potion, Uncommon You regain 4d4 + 4 Hit Points when you drink this potion. Whatever its potency, the potion&#39;s red liquid glimmers when agitated. Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0.5 lb Proprietes mgc</li><li><strong>Potion of Healing (Superior)</strong> (consumable): Potion, Rare You regain 8d4 + 8 Hit Points when you drink this potion. Whatever its potency, the potion&#39;s red liquid glimmers when agitated. Donnees DnD converties Type DnD consumable Rareté rare Poids 0.5 lb Proprietes mgc</li><li><strong>Priest</strong> (background): Ability Scores: Dexterity, Intelligence, Wisdom Feat: Magic Initiate (Cleric) Skill Proficiencies: Insight, Religion Tool Proficiency: Calligrapher&#39;s Supplies Equipment: Choose A or B: (A) phbagHolySymbolV, phbagBook0000000, Quarterstaff), Very Rare (Requires Attunement) You have a +2 bonus to attack rolls and damage rolls made with this magic weapon. While holding this weapon, you can cause it to emit green Dim Light out to 10 feet, either as a Bonus Action or after you roll Initiative, or you can extinguish the</li><li><strong>Quivering Palm</strong> (feat): You gain the ability to set up lethal vibrations in someone&#39;s body. When you hit a creature with an Unarmed Strike, you can expend 4 Focus Points to start these imperceptible vibrations, which last for a number of days equal to your Monk level. The vibrations are harmless unless you take an action to end them. Alternatively, when you take the Attack action o</li><li><strong>Rations</strong> (consumable): Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See &amp;amp;Reference[Malnutrition] in the rules glossary for the risks of not eating. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Ring</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 0 lb</li><li><strong>Ring</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 0 lb</li><li><strong>Rope</strong> (consumable): As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check. You can bind an unwilling creature with the Rope only if the creature has the &amp;amp;Reference[Grappled], &amp;amp;Reference[Incapacitated], or &amp;amp;Reference[Restrained] condition.</li><li><strong>Sacred Flame</strong> (spell): Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 Radiant damage. The target gains no benefit from Half Cover or Three-Quarters Cover for this save. Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8). Donnees DnD converties </li><li><strong>Short Compartment</strong> (container): The shortest compartment can hold up to 60 Arrows, Bolts, or similar objects. Donnees DnD converties Type DnD container Poids 0 lb</li><li><strong>Silver Horn of Valhalla</strong> (equipment): See: Horn of Valhalla Requirement: None Spirits: 2 You can take a Magic action to blow this horn. In response, warrior spirits from the plane of Ysgard appear in unoccupied spaces within 60 feet of you. Each spirit uses the Berserker stat block</li><li><strong>Slow Fall</strong> (feat): You can take a Reaction when you fall to reduce any damage you take from the fall by an amount equal to five times your Monk level. Foundry Note This feature includes a Reduce activity which can be used to restore lost Hit Points equal to five times your Monk level. Donnees DnD converties Type DnD feat</li><li><strong>Stunning Strike</strong> (feat): Once per turn when you hit a creature with a Monk weapon or an Unarmed Strike, you can expend 1 Focus Point to attempt a stunning strike. The target must make a Constitution saving throw. On a failed save, the target has the Stunned condition until the start of your next turn. On a successful save, the target&#39;s Speed is halved until the start of your next tu</li><li><strong>Tinderbox</strong> (equipment): A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Torch</strong> (consumable): A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage. Donnees DnD converties Type DnD consumable Degats : fire Poids 1 lb</li><li><strong>Unarmed Strike</strong> (weapon): See: Martial Arts (Monk) Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes fin</li><li><strong>Unarmored Defense</strong> (feat): While you aren&#39;t wearing armor or wielding a Shield, your base Armor Class equals 10 plus your Dexterity and Wisdom modifiers. Foundry Note This feature includes an Active Effect which updates your Armor Class. Donnees DnD converties Type DnD feat</li><li><strong>Unarmored Movement</strong> (feat): Your speed increases by 10 feet while you aren&#39;t wearing armor or wielding a Shield. This bonus increases when you reach certain Monk levels, as shown on the Monk Features table. Current Increase:  Donnees DnD converties Type DnD feat</li><li><strong>Uncanny Metabolism</strong> (feat): When you roll Initiative, you can regain all expended Focus Points. When you do so, roll your Martial Arts die, and regain a number of Hit Points equal to your Monk level plus the number rolled. Once you use this feature, you can&#39;t use it again until you finish a Long Rest. Foundry Note Using this feature will restore all expended Focus Points and offers a H</li><li><strong>Warrior of the Open Hand</strong> (subclass): Master Unarmed Combat Techniques Warriors of the Open Hand are masters of unarmed combat. They learn techniques to push and trip their opponents and manipulate their own energy to protect themselves from harm. Donnees DnD converties Type DnD subclass</li><li><strong>Water (Pint)</strong> (consumable): If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD consumable Poids 1 lb</li><li><strong>Waterskin</strong> (container): A Waterskin holds up to 4 pints. If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Wholeness of Body</strong> (feat): You gain the ability to heal yourself. As a Bonus Action, you can roll your Martial Arts die. You regain a number of Hit Points equal to the number rolled plus your Wisdom modifier (minimum of 1 Hit Point regained). You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a L</li><li><strong>Winged Boots</strong> (equipment): Wondrous Item, Uncommon (Requires Attunement) These boots have 4 charges and regain 1d4 expended charges daily at dawn. While wearing the boots, you can take a Magic action to expend 1 charge, gaining a Fly Speed of 30 feet for 1 hour. If you are flying when the duration expires, you descend at a rate of 30 feet per round until you land. Donnees DnD converti</li></ul>",
+    "history": "<p>A devoted student of his local monastery, Perrin has been tasked with bringing balance to the surrounding lands.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 24,
+      "dexterite": 60,
+      "endurance": 42,
+      "intelligence": 54,
+      "charisme": 30
+    },
+    "commonSkillValues": {
+      "courir-sauter": 35,
+      "discretion": 55,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 50,
+      "psychologie": 60,
+      "reflexes": 65,
+      "soigner": 50,
+      "survie": 50,
+      "artisanat": 35,
+      "combat-rapproche": 65,
+      "combat-distance": 65
+    },
+    "specialSkills": [
+      {
+        "id": "00qdacv800c0e8cm",
+        "name": "Acrobatic Movement",
+        "description": "<p>While you aren't wearing armor or wielding a Shield, you gain the ability to move along vertical surfaces and across liquids on your turn without falling during the movement.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ubahmj003tf9el",
+        "name": "Bless",
+        "description": "<p>You bless up to three creatures within range. Whenever a target makes an attack roll or a saving throw before the spell ends, the target adds 1d4 to the attack roll or save.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 1.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>enc</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01dy9jue01983hg4",
+        "name": "Brave",
+        "description": "<p>You have Advantage on saving throws you make to avoid or end the &amp;Reference[Frightened] condition.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "017yxm4501asq01f",
+        "name": "Deflect Attacks",
+        "description": "<p>When an attack roll hits you and its damage includes Bludgeoning, Piercing, or Slashing damage, you can take a Reaction to reduce the attack's total damage against you. The reduction equals 1d10 plus your Dexterity modifier and Monk level.</p><p>If you reduce the damage to 0, you can expend 1 Focus Point to redirect some of the attack's force. If you do so, choose a creature you can see within 5 feet of yourself if the attack was a melee attack or a creature you can see within 60 feet of yourself that isn't behind Total Cover if the attack was a ranged attack. That creature must succeed on a Dexterity saving throw or take damage equal to two rolls of your Martial Arts die plus your Dexterity modifier. The damage is the same type dealt by the attack.</p><section class=\"secret\" id=\"secret-zWGu1AEB09UqQ21D\"><p><strong>Foundry Note</strong></p><p>The <strong>Reduce</strong> activity can be used to heal yourself to reduce the total damage if it's not enough to reduce it to 0.</p><p>The <strong>Redirect</strong> activity can be used to roll damage and consume a use of your Focus Points if you can reduce it to 0. You can select the type of damage in the roll dialog. The dice increase automatically as you level up.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Redirect: bludgeoning/piercing/slashing</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01afd3ql015ydqdn",
+        "name": "Deflect Energy",
+        "description": "<p>You can now use your Deflect Attacks feature against attacks that deal any damage type, not just Bludgeoning, Piercing, or Slashing.</p><section class=\"secret\" id=\"secret-XAQmFmc4TpSF2Oh1\"><p>The <strong>Reduce</strong> activity can be used to heal yourself to reduce the total damage if it's not enough to reduce it to 0.</p><p>The <strong>Redirect</strong> activity can be used to roll damage and consume a use of your Focus Points if you can reduce it to 0. You can select the type of damage in the roll dialog. The dice increase automatically as you level up.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Redirect: acid/bludgeoning/cold/fire/force/lightning/necrotic/piercing/poison/psychic/radiant/slashing/thunder</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "004b4jgy01r9h6do",
+        "name": "Disciplined Survivor",
+        "description": "<p>Your physical and mental discipline grant you proficiency in all saving throws.</p><p>Additionally, whenever you make a saving throw and fail, you can expend 1 Focus Point to reroll it, and you must use the new roll.</p><section class=\"secret\" id=\"secret-VLGTfBDBcfExjSXG\"><p><strong>Foundry Note</strong></p><p>You will automatically be granted the additional Saving Throw proficiencies as you level up.</p><p>Use this feature to expend 1 Focus Point.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "018nbus500qzhxrj",
+        "name": "Empowered Strikes",
+        "description": "<p>Whenever you deal damage with your Unarmed Strike, it can deal your choice of Force damage or its normal damage type.</p><section class=\"secret\" id=\"secret-Hg8UeaCyLgncM7iJ\"><p><strong>Foundry Note</strong></p><p>The <strong>Empowered Strike</strong> activity on this feature can allows you to choose between Force and Bludgeoning damage in the roll dialog. It will remember your choice going forward.</p><p>It uses your Martial Arts Die (currently  for damage and will automatically update as you level up.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Empowered Strike: bludgeoning/force</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "019ypj5801iymaxe",
+        "name": "Evasion",
+        "description": "<p>When you're subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail.</p><p>You don't benefit from this feature if you have the Incapacitated condition.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "016aq4t801k5fcpa",
+        "name": "Extra Attack",
+        "description": "<p>You can attack twice instead of once whenever you take the Attack action on your turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00dsx1ep01ufwizj",
+        "name": "Fireball",
+        "description": "<p>A bright streak flashes from you to a point you choose within range and then blossoms with a low roar into a fiery explosion. Each creature in a 20-foot-radius Sphere centered on that point makes a Dexterity saving throw, taking 8d6 Fire damage on a failed save or half as much damage on a successful one.</p><p>Flammable objects in the area that aren't being worn or carried start burning.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The damage increases by 1d6 for each spell slot level above 3.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "018lg33h00t7racb",
+        "name": "Fleet Step",
+        "description": "<p>When you take a Bonus Action other than Step of the Wind, you can also use Step of the Wind immediately after that Bonus Action.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "007ym3n000oju6am",
+        "name": "Grappler",
+        "description": "<p>You gain the following benefits.</p><p><strong>Ability Score Increase.</strong> Increase your Strength or Dexterity score by 1, to a maximum of 20.</p><p><strong>Punch and Grab.</strong> When you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can use both the Damage and the Grapple option. You can use this benefit only once per turn.</p><p><strong>Attack Advantage.</strong> You have Advantage on attack rolls against a creature &amp;Reference[Grappled] by you.</p><p><strong>Fast Wrestler.</strong> You don't have to spend extra movement to move a creature by you if the creature is your size or smaller.</p><section class=\"secret\" id=\"secret-LAjjGo55LPacAy8v\"><p><strong>Foundry Note</strong></p><p>The Advantage is not automated.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "010gdcr201g2kxbg",
+        "name": "Guidance",
+        "description": "<p>You touch a willing creature and choose a skill. Until the spell ends, the creature adds 1d4 to any ability check using the chosen skill.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>div</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, concentration</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01sa7uex00uzhpin",
+        "name": "Halfling Nimbleness",
+        "description": "<p>You can move through the space of any creature that is a size larger than you, but you can't stop in the same space.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01mhzqzr00gbftrp",
+        "name": "Heightened Focus",
+        "description": "<p>Your Flurry of Blows, Patient Defense, and Step of the Wind gain the following benefits.</p><p><strong>Flurry of Blows.</strong> You can expend 1 Focus Point to use Flurry of Blows and make three Unarmed Strikes with it instead of two.</p><p><strong>Patient Defense.</strong> When you expend a Focus Point to use Patient Defense, you gain a number of Temporary Hit Points equal to two rolls of your Martial Arts die.</p><p><strong>Step of the Wind.</strong> When you expend a Focus Point to use Step of the Wind, you can choose a willing creature within 5 feet of yourself that is Large or smaller. You move the creature with you until the end of your turn. The creature's movement doesn't provoke Opportunity Attacks.</p><section class=\"secret\" id=\"secret-OnZBuksoGlTtaJJC\"><p><strong>Foundry Note</strong></p><p>The <strong>Flurry of Blows</strong> activity will expend 1 Focus Point and you can then make three Unarmed Strikes.</p><p>The <strong>Patient Defense</strong> activity will roll the Temporary Hit Points for you.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00cg7kgl01gvsr07",
+        "name": "Javelin",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>thr</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "00kmmv4000rkhsdq",
+        "name": "Luck",
+        "description": "<p>When you roll a 1 on the d20 of a D20 Test, you can reroll the die, and you must use the new roll.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01n3yemb01fnthe9",
+        "name": "Magic Initiate",
+        "description": "<p>You gain the following benefits.</p><p><strong>Two Cantrips.</strong> You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat).</p><p><strong>Level 1 Spell.</strong> Choose a level 1 spell from the same list you selected for this feat's cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have.</p><p><strong>Spell Change.</strong> Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list.</p><p><strong>Repeatable.</strong> You can take this feat more than once, but you must choose a different spell list each time.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01b7hgh60035kupg",
+        "name": "Martial Arts",
+        "description": "<p>Your practice of martial arts gives you mastery of combat styles that use your Unarmed Strike and Monk weapons, which are the following:</p><ul><li>Simple Melee weapons</li><li>Martial Melee weapons that have the Light property</li></ul><p>You gain the following benefits while you are unarmed or wielding only Monk weapons and you aren't wearing armor or wielding a Shield.</p><p><strong>Bonus Unarmed Strike.</strong> You can make an Unarmed Strike as a Bonus Action.</p><p><strong>Martial Arts Die.</strong> You can roll 1d6 in place of the normal damage of your Unarmed Strike or Monk weapons. This die changes as you gain Monk levels, as shown in the Martial Arts column of the Monk Features table.</p><p><strong>Current Martial Arts Die:</strong> </p><p><strong>Dexterous Attacks.</strong>You can use your Dexterity modifier instead of your Strength modifier for the attack and damage rolls of your Unarmed Strikes and Monk weapons. In addition, when you use the Grapple or Shove option of your Unarmed Strike, you can use your Dexterity modifier instead of your Strength modifier to determine the save DC.</p><section class=\"secret\" id=\"secret-krbGYn2lplFe7kOG\"><p><strong>Foundry Note</strong></p><p>This feature includes activities for enchanting a weapon which adds a <strong>Monk Attack</strong> activity to it that integrates the changes mentioned above.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0056qkoa01e8s4ks",
+        "name": "Monk's Focus",
+        "description": "<p>Your focus and martial training allow you to harness a well of extraordinary energy within yourself. This energy is represented by Focus Points. Your Monk level determines the number of points you have, as shown in the Focus Points column of the Monk Features table.</p><p>You can expend these points to enhance or fuel certain Monk features. You start knowing three such features: Flurry of Blows, Patient Defense, and Step of the Wind, each of which is detailed below.</p><p>When you expend a Focus Point, it is unavailable until you finish a Short or Long Rest, at the end of which you regain all your expended points.</p><p>Some features that use Focus Points require your target to make a saving throw. The save DC equals 8 plus your Wisdom modifier and Proficiency Bonus.</p><p><strong>Flurry of Blows.</strong> You can expend 1 Focus Point to make two Unarmed Strikes as a Bonus Action.</p><p><strong>Patient Defense.</strong> You can take the Disengage action as a Bonus Action. Alternatively, you can expend 1 Focus Point to take both the Disengage and the Dodge actions as a Bonus Action.</p><p><strong>Step of the Wind.</strong> You can take the Dash action as a Bonus Action. Alternatively, you can expend 1 Focus Point to take both the Disengage and Dash actions as a Bonus Action, and your jump distance is doubled for the turn.</p><section class=\"secret\" id=\"secret-Kb8gEVefEUz6IHer\"><p><strong>Foundry Note</strong></p><p>The <strong>Flurry of Blows</strong> activity is a Bonus Action which expends a Focus Point and includes the Attack Roll and Damage for an Unarmored Strike using your Martial Arts Die which automatically scales as you level up.</p><p>The <strong>Patient Defense</strong> Bonus Action activity includes an Active Effect for tracking that you're Disengaged. The <strong>Patient Defense (Focus Point)</strong> activity expends a Focus Point and includes an Active Effect that adds the Dodging status.</p><p>The <strong>Step of the Wind</strong> Bonus Action activity expends 1 Focus Point and includes an Active Effect for tracking that you're Disengaged.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00cpiw3401qfc4oq",
+        "name": "Naturally Stealthy",
+        "description": "<p>You can take the &amp;Reference[Hide] action even when you are obscured only by a creature that is at least one size larger than you.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00gwncwl01r63sen",
+        "name": "Open Hand Technique",
+        "description": "<p>Whenever you hit a creature with an attack granted by your Flurry of Blows, you can impose one of the following effects on that target.</p><p><strong>Addle.</strong> The target can't make Opportunity Attacks until the start of its next turn.</p><p><strong>Push.</strong> The target must succeed on a Strength saving throw or be pushed up to 15 feet away from you.</p><p><strong>Topple.</strong> The target must succeed on a Dexterity saving throw or have the Prone condition.</p><section id=\"secret-4BkgU26V2trst09S\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>The <strong>Addle</strong> activity includes an Active Effect for tracking the addled target.</p><p>The <strong>Topple</strong> activity includes an Active Effect that applies the Prone status.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00s3tw3n00vkl58t",
+        "name": "Perfect Focus",
+        "description": "<p>When you roll Initiative and don't use Uncanny Metabolism, you regain expended Focus Points until you have 4 if you have 3 or fewer.</p><section id=\"secret-BCqdmLkKRacPf9tr\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature does not automatically regain the expended Focus Points.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "011vg1f400mckzyy",
+        "name": "Quarterstaff of the Acrobat",
+        "description": "<p><em>Weapon (Quarterstaff), Very Rare (Requires Attunement)</em></p><p>You have a +2 bonus to attack rolls and damage rolls made with this magic weapon.</p><p>While holding this weapon, you can cause it to emit green Dim Light out to 10 feet, either as a Bonus Action or after you roll Initiative, or you can extinguish the light as a Bonus Action.</p><p>While holding this weapon, you can take a Bonus Action to alter its form, turning it into a 6-inch rod (for ease of storage) or a 10-foot pole, or reverting it a Quarterstaff; the weapon will elongate only as far as the surrounding space allows.</p><p>In certain forms, the weapon has the following additional properties.</p><p><em><strong>Acrobatic Assist (Quarterstaff or 10-Foot Pole Forms Only).</strong></em> While holding this weapon, you have Advantage on Dexterity (Acrobatics) checks.</p><p><em><strong>Attack Deflection (Quarterstaff Form Only).</strong></em> When you are hit by an attack while holding the weapon, you can take a Reaction to twirl the weapon around you, gaining a +5 bonus to your Armor Class against the triggering attack, potentially causing the attack to miss you. You can't use this property again until you finish a Short or Long Rest.</p><p><em><strong>Ranged Weapon (Quarterstaff Form Only).</strong></em> This weapon has the Thrown property with a normal range of 30 feet and a long range of 120 feet. Immediately after you make a ranged attack with the weapon, it flies back to your hand.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>4 lb</td></tr><tr><th>Proprietes</th><td>mgc, ret, thr, ver</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01hqvykp009k3w63",
+        "name": "Quivering Palm",
+        "description": "<p>You gain the ability to set up lethal vibrations in someone's body. When you hit a creature with an Unarmed Strike, you can expend 4 Focus Points to start these imperceptible vibrations, which last for a number of days equal to your Monk level. The vibrations are harmless unless you take an action to end them. Alternatively, when you take the Attack action on your turn, you can forgo one of the attacks to end the vibrations. To end them, you and the target must be on the same plane of existence. When you end them, the target must make a Constitution saving throw, taking 10d12 Force damage on a failed save or half as much damage on a successful one.</p><p>You can have only one creature under the effect of this feature at a time. You can end the vibrations harmlessly (no action required).</p><section id=\"secret-BSTexn4tHp20evAQ\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>The <strong>Instill Vibrations</strong> activity expends 4 Focus Points and includes an Active Effect which can be used to track the target you have set up lethal vibrations in.</p><p>The <strong>End Vibrations</strong> activity includes the Saving Throw and Damage rolls.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>End Vibrations: force</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0169scum01dml9cc",
+        "name": "Sacred Flame",
+        "description": "<p>Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 Radiant damage. The target gains no benefit from Half Cover or Three-Quarters Cover for this save.</p><p><strong>Cantrip Upgrade.</strong> The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>0</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: radiant</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01unavek018na03u",
+        "name": "Slow Fall",
+        "description": "<p>You can take a Reaction when you fall to reduce any damage you take from the fall by an amount equal to five times your Monk level.</p><section id=\"secret-VRAItEYXrZxp3s8Z\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes a <strong>Reduce</strong> activity which can be used to restore lost Hit Points equal to five times your Monk level.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pkd82t00oz2gmv",
+        "name": "Stunning Strike",
+        "description": "<p>Once per turn when you hit a creature with a Monk weapon or an Unarmed Strike, you can expend 1 Focus Point to attempt a stunning strike. The target must make a Constitution saving throw. On a failed save, the target has the Stunned condition until the start of your next turn. On a successful save, the target's Speed is halved until the start of your next turn, and the next attack roll made against the target before then has Advantage.</p><section class=\"secret\" id=\"secret-bfJBOqZfcoIiBtoP\"><p><strong>Foundry Note</strong></p><p>This feature includes the Saving Throw and a Stunned Active Effect which applies the Stunned status if they fail and a Slowed Active Effect for tracking that their Speed is halved and that the next attack roll made against them has Advantage if they succeed.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00dydqwu003dnuzg",
+        "name": "Unarmed Strike",
+        "description": "<p><em>See: Martial Arts (Monk)</em></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>fin</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "002fnrii00xbsg4o",
+        "name": "Unarmored Defense",
+        "description": "<p>While you aren't wearing armor or wielding a Shield, your base Armor Class equals 10 plus your Dexterity and Wisdom modifiers.</p><section class=\"secret\" id=\"secret-yjsIRRlbUz035Dnj\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which updates your Armor Class.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00nynrye01b2oi8g",
+        "name": "Unarmored Movement",
+        "description": "<p>Your speed increases by 10 feet while you aren't wearing armor or wielding a Shield. This bonus increases when you reach certain Monk levels, as shown on the Monk Features table.</p><p><strong>Current Increase:</strong> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "008ingig01gk9aee",
+        "name": "Uncanny Metabolism",
+        "description": "<p>When you roll Initiative, you can regain all expended Focus Points. When you do so, roll your Martial Arts die, and regain a number of Hit Points equal to your Monk level plus the number rolled.</p><p>Once you use this feature, you can't use it again until you finish a Long Rest.</p><section id=\"secret-KTgTyrtJJBs1nIDS\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>Using this feature will restore all expended Focus Points and offers a Healing roll for restoring your Hit Points. It includes a single free use per Long Rest.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "005dky9k00bqh5ue",
+        "name": "Wholeness of Body",
+        "description": "<p>You gain the ability to heal yourself. As a Bonus Action, you can roll your Martial Arts die. You regain a number of Hit Points equal to the number rolled plus your Wisdom modifier (minimum of 1 Hit Point regained).</p><p>You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01nspuq700ybf5x9"
+}

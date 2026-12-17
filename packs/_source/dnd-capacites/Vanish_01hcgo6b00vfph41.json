@@ -1,0 +1,44 @@
+{
+  "name": "Vanish",
+  "type": "equipment",
+  "_id": "01hcgo6b00vfph41",
+  "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 23200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmVanish00000000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The monster and its light have the &amp;Reference[Invisible apply=false] condition until the monster's &amp;Reference[Concentration] ends on this effect, which ends early immediately after the monster makes an attack roll or uses Consume Life.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmVanish00000000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>vanish</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01hcgo6b00vfph41"
+}

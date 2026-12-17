@@ -1,0 +1,210 @@
+{
+  "name": "Giant Centipede",
+  "type": "npc",
+  "_id": "00rwvmi3013lgy0x",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "003plx2101vbww9n",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "phbginGiantCenti",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Giant Insect",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Giant Centipede/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 60,
+      "angle": 360,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {
+      "basicSight": {
+        "range": 60,
+        "enabled": true
+      }
+    },
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "beast",
+    "origin": "Actors",
+    "description": "<p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CA</th><td>11</td></tr><tr><th>PV</th><td>30</td></tr><tr><th>Caracteristiques</th><td>Force: 17, Dexterite: 13, Constitution: 15, Intelligence: 4, Sagesse: 14, Charisme: 3</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Multiattack</strong> (feat): The insect makes a number of attacks equal to half this spell&#39;s level (round down). Number of attacks Donnees DnD converties Type DnD feat</li><li><strong>Poison Jab</strong> (feat): Melee Attack Roll: Bonus equals your spell attack modifier, reach 10 ft. Hit: 1d6 + 3 plus the spell&#39;s level Piercing damage plus 1d4 Poison damage. Donnees DnD converties Type DnD feat Degats : piercing, poison</li><li><strong>Spider Climb</strong> (feat): The insect can climb difficult surfaces, including along ceilings, without needing to make an ability check. Donnees DnD converties Type DnD feat</li><li><strong>Venomous Spew</strong> (feat): Constitution Saving Throw: Your spell save DC, one creature the insect can see within 10 feet. Failure: The target has the &amp;amp;Reference[Poisoned apply=false] condition until the start of the insect&#39;s next turn. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "<p></p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 10,
+        "max": 10
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 51,
+      "dexterite": 39,
+      "endurance": 45,
+      "intelligence": 42,
+      "charisme": 9
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 35,
+      "intimider": 10,
+      "mentir-convaincre": 10,
+      "perception": 40,
+      "psychologie": 40,
+      "reflexes": 35,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 15,
+      "combat-rapproche": 55,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "01d4rqs501qbaom3",
+        "name": "Multiattack",
+        "description": "<p>The insect makes a number of attacks equal to half this spell's level (round down).</p><p>Number of attacks</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "010vfy6m01xfwv60",
+        "name": "Poison Jab",
+        "description": "<p> <em>Melee Attack Roll:</em> Bonus equals your spell attack modifier, reach 10 ft. <em>Hit:</em> 1d6 + 3 plus the spell's level Piercing damage plus 1d4 Poison damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: piercing, poison</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00km2vo9015127b3",
+        "name": "Spider Climb",
+        "description": "<p> The insect can climb difficult surfaces, including along ceilings, without needing to make an ability check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01chl53401svgjai",
+        "name": "Venomous Spew",
+        "description": "<p><em>Constitution Saving Throw:</em> Your spell save DC, one creature the insect can see within 10 feet. <em>Failure:</em> The target has the &amp;Reference[Poisoned apply=false] condition until the start of the insect's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Animaux",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00rwvmi3013lgy0x"
+}

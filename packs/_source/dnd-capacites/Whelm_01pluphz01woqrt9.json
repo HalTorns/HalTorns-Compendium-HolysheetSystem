@@ -1,0 +1,44 @@
+{
+  "name": "Whelm",
+  "type": "equipment",
+  "_id": "01pluphz01woqrt9",
+  "img": "icons/magic/water/bubbles-air-water-light.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 24600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmWhelm000000000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\"><em>Strength Saving Throw:</em> DC , each  in the monster's space.</p><p class=\"feature\"><em>Failure:</em>  damage. If the target is a Large or smaller creature, it has the &amp;Reference[Grappled apply=false] condition (escape DC ). Until the grapple ends, the target has the &amp;Reference[Restrained apply=false] condition, is &amp;Reference[suffocating]{suffocating} unless it can breathe water, and takes  damage at the start of each of the monster's turns. The monster can grapple one Large creature or up to two Medium or smaller creatures at a time with Whelm.</p><p class=\"feature\">As an action, a creature within 5 feet of the monster can pull a creature out of it by succeeding on a </p><p class=\"feature\"><em>Success:</em> Half damage only.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: bludgeoning; Damage: Start of Turn: bludgeoning</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmWhelm000000000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>whelm</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01pluphz01woqrt9"
+}

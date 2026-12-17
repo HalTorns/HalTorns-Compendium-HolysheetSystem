@@ -1,0 +1,144 @@
+{
+  "name": "Cleric",
+  "_id": "005r6hzw00m5ab0i",
+  "img": null,
+  "folder": null,
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "content24",
+      "sourceLabel": "Rules",
+      "sourceId": "phbCleric0000000",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Cleric",
+      "type": "class",
+      "_id": "acPyA6A4DQBSnuZB",
+      "system": {
+        "item": "Compendium.dnd5e.classes24.Item.phbclcCleric0000",
+        "description": {
+          "value": "<p></p> <h2>Becoming a Cleric …</h2><h3>As a Level 1 Character</h3><p>Gain all the traits in the Core Cleric Traits table.</p><ul><li><p>Gain the Cleric's level 1 features, which are listed in the Cleric Features table.</p></li></ul><h3>As a Multiclass Character</h3><ul><li><p>Gain the following traits from the Core Cleric Traits table: Hit Point Die and training with Light and Medium armor and Shields.</p></li><li><p>Gain the Cleric's level 1 features, which are listed in the Cleric Features table. See the multiclassing rules in chapter 2 to determine your available spell slots.</p></li></ul>",
+          "additionalHitPoints": "",
+          "additionalTraits": "",
+          "additionalEquipment": "",
+          "subclass": "<p>A Cleric subclass is a specialization that grants you features at certain levels, as specified in the subclass. The next page presents the Life Domain subclass.</p>"
+        },
+        "subclassItems": [],
+        "subclassHeader": "",
+        "style": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "acPyA6A4DQBSnuZB",
+          "sourceType": "class"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!005r6hzw00m5ab0i.acPyA6A4DQBSnuZB"
+    },
+    {
+      "sort": 200000,
+      "name": "Life Domain",
+      "type": "subclass",
+      "_id": "aGYpgynZ3nkBCPaT",
+      "system": {
+        "item": "Compendium.dnd5e.classes24.Item.phbclcLifeDomain",
+        "description": {
+          "value": "<blockquote><p>Soothe the Hurts of the World</p></blockquote><p>The Life Domain focuses on the positive energy that helps sustain all life in the multiverse. Clerics who tap into this domain are masters of healing, using that life force to cure many hurts.</p><p>Existence itself relies on the positive energy associated with this domain, so a Cleric of almost any religious tradition might choose it. This domain is particularly associated with agricultural deities, gods of healing or endurance, and gods of home and community. Religious orders of healing also seek the magic of this domain.</p>"
+        },
+        "style": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "aGYpgynZ3nkBCPaT",
+          "sourceType": "subclass"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!005r6hzw00m5ab0i.aGYpgynZ3nkBCPaT"
+    }
+  ],
+  "_key": "!journal!005r6hzw00m5ab0i"
+}

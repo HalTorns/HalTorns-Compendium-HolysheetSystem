@@ -1,0 +1,46 @@
+{
+  "name": "Smother",
+  "type": "equipment",
+  "_id": "01io3ysm01rpxmx0",
+  "img": "icons/commodities/cloth/cloth-bolt-embroidered-pink.webp",
+  "folder": "jOkYRBMeyyMDHqJ3",
+  "sort": 18500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmSmother0000000",
+      "sourceType": "weapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Arme DnD",
+    "description": "<p class=\"feature\">  If the target is a Medium or smaller creature, the monster can give it the &amp;Reference[Grappled apply=false] condition (escape DC ) instead of dealing damage. Until the grapple ends, the target has the &amp;Reference[Blinded apply=false] and &amp;Reference[Restrained apply=false] conditions, is &amp;Reference[Suffocating]{suffocating}, and takes  damage at the start of each of its turns. monster rug can smother only one creature at a time.</p><p class=\"feature\">While grappling the target, the monster can't take this action, the monster halves the damage it takes (round down), and the target takes the same amount of damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Grappled: Damage: </td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "0 gp",
+    "prices": {
+      "gp": 0
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmSmother0000000</td></tr><tr><th>Type source</th><td>weapon</td></tr><tr><th>Identifiant DnD</th><td>smother</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01io3ysm01rpxmx0"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Cold Gale",
+  "type": "equipment",
+  "_id": "0014aa8x01pevjdz",
+  "img": "icons/magic/water/projectile-icecicle-glowing.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 450000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmColdGale000000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p><em>Dexterity Saving Throw:</em> DC , each creature in a -foot-long, -foot-wide Line.</p><p><em>Failure:</em>  damage, and the target is pushed up to 30 feet straight away from the monster.</p><p><em>Success:</em> Half damage only.</p><p><em>Failure or Success:</em> The monster can't take this action again until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: cold</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmColdGale000000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>cold-gale</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!0014aa8x01pevjdz"
+}

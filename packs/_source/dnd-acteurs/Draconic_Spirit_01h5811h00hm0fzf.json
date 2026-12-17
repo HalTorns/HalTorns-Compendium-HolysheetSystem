@@ -1,0 +1,211 @@
+{
+  "name": "Draconic Spirit",
+  "type": "npc",
+  "_id": "01h5811h00hm0fzf",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": "018rkh6w00d9k2qa",
+  "sort": 200782,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "phbmobDraconicSp",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Draconic Spirit",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 60,
+      "angle": 360,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {
+      "basicSight": {
+        "range": 60,
+        "enabled": true
+      },
+      "blindsight": {
+        "range": 30,
+        "enabled": true
+      }
+    },
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "dragon",
+    "origin": "Actors",
+    "description": "<p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CA</th><td>14</td></tr><tr><th>PV</th><td>50</td></tr><tr><th>Caracteristiques</th><td>Force: 19, Dexterite: 14, Constitution: 17, Intelligence: 10, Sagesse: 14, Charisme: 14</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Breath Weapon</strong> (feat): Dexterity Saving Throw: DC equals your spell save DC, each creature in a 30-foot Cone. Failure: 2d6 damage of a type this spirit has Resistance to (your choice when you cast the spell). Success: Half damage. Donnees DnD converties Type DnD feat Degats : acid/cold/fire/lightning/poison</li><li><strong>Multiattack</strong> (feat): The spirit makes a number of  attacks equal to half the spell&#39;s level (round down), and it uses  Number of attacks Donnees DnD converties Type DnD feat</li><li><strong>Rend</strong> (feat): Melee Attack: Bonus equals your spell attack modifier, reach 10 feet. Hit: 1d6 + 4 + the spell&#39;s level Piercing damage. Donnees DnD converties Type DnD feat Degats : piercing</li><li><strong>Shared Resistances</strong> (feat): When you summon the spirit, choose one of its Resistances. You have &amp;amp;Reference[damageresistance]{Resistance} to the chosen damage type until the spell ends. Foundry Note Active effects and activities applying those effects on this item are provided for optional application of the chosen resistance. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "<p></p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 17,
+        "max": 17
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 57,
+      "dexterite": 42,
+      "endurance": 51,
+      "intelligence": 42,
+      "charisme": 42
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 40,
+      "intimider": 40,
+      "mentir-convaincre": 40,
+      "perception": 40,
+      "psychologie": 40,
+      "reflexes": 40,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 30,
+      "combat-rapproche": 60,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "01a5b7g200o7zf6w",
+        "name": "Breath Weapon",
+        "description": "<p><em>Dexterity Saving Throw: </em>DC equals your spell save DC, each creature in a 30-foot Cone. <em>Failure: </em>2d6 damage of a type this spirit has Resistance to (your choice when you cast the spell). <em>Success: </em>Half damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: acid/cold/fire/lightning/poison</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01d4rqs501qbaom3",
+        "name": "Multiattack",
+        "description": "<p>The spirit makes a number of  attacks equal to half the spell's level (round down), and it uses </p><p class=\"hide-in-embed\">Number of attacks</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ddrlc600t4gy68",
+        "name": "Rend",
+        "description": "<p><em>Melee Attack: </em>Bonus equals your spell attack modifier, reach 10 feet. <em>Hit: </em>1d6 + 4 + the spell's level Piercing damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: piercing</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00jplsvx01fe1guf",
+        "name": "Shared Resistances",
+        "description": "<p>When you summon the spirit, choose one of its Resistances. You have &amp;Reference[damageresistance]{Resistance} to the chosen damage type until the spell ends.</p><section id=\"secret-FlNLM1mGXlBLAFfA\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>Active effects and activities applying those effects on this item are provided for optional application of the chosen resistance.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Dragons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01h5811h00hm0fzf"
+}

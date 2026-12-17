@@ -1,0 +1,44 @@
+{
+  "name": "Coven Magic",
+  "type": "equipment",
+  "_id": "01xkc9k6003tk7hs",
+  "img": "icons/skills/toxins/cauldron-bubbles-overflow-green.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 3200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmCovenMagic0000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">While within 30 feet of at least two hag allies, the monster can cast one of the following spells, requiring no Material components, using the spell's normal casting time, and using Intelligence as the spellcasting ability (spell save DC ): <em>Augury</em>, <em>Find Familiar</em>, <em>Identify</em>, <em>Locate Object</em>, <em>Scrying</em>, or <em>Unseen Servant</em>. The monster must finish a Long Rest before using this trait to cast that spell again.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmCovenMagic0000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>coven-magic</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01xkc9k6003tk7hs"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Attach",
+  "type": "equipment",
+  "_id": "00ep520h00l9faqn",
+  "img": "icons/magic/control/orb-web-hold.webp",
+  "folder": "jOkYRBMeyyMDHqJ3",
+  "sort": 2900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmAttach00000000",
+      "sourceType": "weapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Arme DnD",
+    "description": "<p>  If the target is a Large or smaller creature, the monster attaches to it. While the monster is attached, the target has the &amp;Reference[Blinded apply=false] condition, and the monster can't make Bite attacks against other targets. In addition, the monster halves the damage it takes (round down), and the target takes the same amount of damage.</p><p>The monster can detach itself by spending 5 feet of movement. The target or a creature within  feet of it can take an action to try to detach the monster, doing so by succeeding on a DC  Strength (Athletics) check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "0 gp",
+    "prices": {
+      "gp": 0
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmAttach00000000</td></tr><tr><th>Type source</th><td>weapon</td></tr><tr><th>Identifiant DnD</th><td>attach</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00ep520h00l9faqn"
+}

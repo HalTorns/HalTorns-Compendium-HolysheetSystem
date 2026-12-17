@@ -1,0 +1,46 @@
+{
+  "name": "Crystal Ball of True Seeing",
+  "type": "equipment",
+  "_id": "010fcb9e01dlrw40",
+  "img": "icons/tools/laboratory/alembic-glass-ball-blue.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 37600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgTrueSeeingCry",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<div><p><em>Wondrous Item, Legendary (Requires Attunement)</em></p></div><p>While touching this crystal orb, you can cast <em>Scrying</em> (save DC 17) with it. In addition, you have Truesight with a range of 120 feet centered on the spell's sensor.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>legendary</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "200000 gp",
+    "prices": {
+      "gp": 200000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgTrueSeeingCry</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>true-seeing-crystal-ball-of</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!010fcb9e01dlrw40"
+}

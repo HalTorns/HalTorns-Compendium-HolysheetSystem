@@ -1,0 +1,208 @@
+{
+  "name": "Half-Dragon",
+  "type": "npc",
+  "_id": "00tfhkf9019j019n",
+  "img": "systems/dnd5e/tokens/humanoid/HalfRedDragonVeteran.webp",
+  "folder": "018rkh6w00d9k2qa",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmHalfdragon0000",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Half-Dragon",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/tokens/humanoid/HalfRedDragonVeteran.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "dragon",
+    "origin": "Actors",
+    "description": "<h1></h1>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>5</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>105</td></tr><tr><th>Caracteristiques</th><td>Force: 19, Dexterite: 14, Constitution: 16, Intelligence: 10, Sagesse: 15, Charisme: 14</td></tr><tr><th>Competences</th><td>Athletisme: 1, Perception: 1, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Claw</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : acid/cold/fire/lightning/poison Poids 0 lb</li><li><strong>Draconic Origin</strong> (feat): The monster is related to a type of dragon associated with one of the following damage types (DM&#39;s choice): Acid, Cold, Fire, Lightning, or Poison. This choice affects other aspects of the stat block. Foundry Note This feature provides an Active Effect to manage Damage Resistances in the character sheet&#39;s Effects tab. The resistan</li><li><strong>Dragon&#39;s Breath</strong> (feat): Dexterity Saving Throw: DC , each  in a -foot Cone. Failure:  damage of the type chosen for the Draconic Origin trait. Success: Half damage. Donnees DnD converties Type DnD fe</li><li><strong>Leap</strong> (feat): The monster jumps up to  feet by  Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The monster makes two  attacks. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "<h1></h1>",
+    "level": 5,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 35,
+        "max": 35
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 57,
+      "dexterite": 42,
+      "endurance": 48,
+      "intelligence": 45,
+      "charisme": 42
+    },
+    "commonSkillValues": {
+      "courir-sauter": 65,
+      "discretion": 55,
+      "intimider": 40,
+      "mentir-convaincre": 40,
+      "perception": 55,
+      "psychologie": 40,
+      "reflexes": 40,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 30,
+      "combat-rapproche": 65,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "01uahpgh01g7enwj",
+        "name": "Claw",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: acid/cold/fire/lightning/poison</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "00fea3l700bna4oh",
+        "name": "Draconic Origin",
+        "description": "<p class=\"feature\">The monster is related to a type of dragon associated with one of the following damage types (DM's choice): Acid, Cold, Fire, Lightning, or Poison. This choice affects other aspects of the stat block.</p><section class=\"secret\" id=\"secret-9qS4XvlccQjIsypM\"><p><strong>Foundry Note</strong></p><p>This feature provides an Active Effect to manage <strong>Damage Resistances</strong> in the character sheet's Effects tab. The resistances outlined will need to be manually enabled/disabled.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00il6ygc00ydnpxm",
+        "name": "Dragon's Breath",
+        "description": "<p class=\"feature\"><em>Dexterity Saving Throw:</em> DC , each  in a -foot Cone.</p><p class=\"feature\"><em>Failure:</em>  damage of the type chosen for the Draconic Origin trait.</p><p class=\"feature\"><em>Success:</em> Half damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: acid/cold/fire/lightning/poison</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "002ca2m400fkun1y",
+        "name": "Leap",
+        "description": "<p>The monster jumps up to  feet by </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two  attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Dragons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00tfhkf9019j019n"
+}

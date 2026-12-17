@@ -1,0 +1,44 @@
+{
+  "name": "Unnerving Gaze",
+  "type": "equipment",
+  "_id": "00zmm9o1015v5wur",
+  "img": "icons/magic/perception/eye-slit-red-orange.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 23000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmUnnervingGaze0",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\"><em>Trigger:</em> A  the monster can see starts its turn within  feet of the monster and can see the monster.</p><p class=\"feature\"><em>Response—Wisdom Saving Throw:</em> DC , the triggering </p><p class=\"feature\"><em>Failure:</em> The target has the &amp;Reference[Frightened apply=false] condition until the end of its turn.</p><p class=\"feature\"><em>Success:</em> The target is immune to this monster's Unnerving Gaze for 24 hours.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmUnnervingGaze0</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>unnerving-gaze</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00zmm9o1015v5wur"
+}

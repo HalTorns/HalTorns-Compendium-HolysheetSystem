@@ -1,0 +1,217 @@
+{
+  "name": "Phase Spider",
+  "type": "npc",
+  "_id": "013473kx01plilrb",
+  "img": "systems/dnd5e/tokens/monstrosity/PhaseSpider.webp",
+  "folder": "01wgr4jj01au3sqp",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmPhaseSpider000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Phase Spider",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Phase Spider/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "monstrosity",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>3</td></tr><tr><th>CA</th><td>14</td></tr><tr><th>PV</th><td>45</td></tr><tr><th>Caracteristiques</th><td>Force: 15, Dexterite: 16, Constitution: 12, Intelligence: 6, Sagesse: 10, Charisme: 6</td></tr><tr><th>Competences</th><td>Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite</strong> (weapon):   If this damage reduces the target to 0 Hit Points, the target becomes Stable, and it has the &amp;amp;Reference[Poisoned apply=false] condition for 1 hour. While Poisoned, the target also has the &amp;amp;Reference[Paralyzed apply=false] condition. Donnees DnD converties Type DnD weapon Portee null ft Degats : pois</li><li><strong>Ethereal Jaunt</strong> (feat): The monster teleports from the Material Plane to the Ethereal Plane or vice versa. Donnees DnD converties Type DnD feat</li><li><strong>Ethereal Sight</strong> (feat): The monster can see 60 feet into the Ethereal Plane when it is on the Material Plane. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes two  attacks. Donnees DnD converties Type DnD feat</li><li><strong>Spider Climb</strong> (feat): The monster can climb difficult surfaces, including along ceilings, without needing to make an ability check. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Web Walker</strong> (feat): The monster ignores movement restrictions caused by webs, and the monster knows the location of any other creature in contact with the same web. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "",
+    "level": 3,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 15,
+        "max": 15
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 45,
+      "dexterite": 48,
+      "endurance": 36,
+      "intelligence": 30,
+      "charisme": 18
+    },
+    "commonSkillValues": {
+      "courir-sauter": 40,
+      "discretion": 65,
+      "intimider": 20,
+      "mentir-convaincre": 20,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 45,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 20,
+      "combat-rapproche": 55,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "00x4tnxk00fjrjfq",
+        "name": "Bite",
+        "description": "<p>  If this damage reduces the target to 0 Hit Points, the target becomes Stable, and it has the &amp;Reference[Poisoned apply=false] condition for 1 hour. While Poisoned, the target also has the &amp;Reference[Paralyzed apply=false] condition.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: poison</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "009b8xj2006jms50",
+        "name": "Ethereal Jaunt",
+        "description": "<p class=\"feature\">The monster teleports from the Material Plane to the Ethereal Plane or vice versa.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01tt8mo301dmv9fd",
+        "name": "Ethereal Sight",
+        "description": "<p class=\"feature\">The monster can see 60 feet into the Ethereal Plane when it is on the Material Plane.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p><span style=\"font-family:'Roboto Condensed', sans-serif\">The </span>monster<span style=\"font-family:'Roboto Condensed', sans-serif\"> makes two </span><span style=\"font-family:'Roboto Condensed', sans-serif\"> attacks.</span></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "015412gk01tcuh4e",
+        "name": "Spider Climb",
+        "description": "<p>The monster can climb difficult surfaces, including along ceilings, without needing to make an ability check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00exoole01lrt8d4",
+        "name": "Web Walker",
+        "description": "<p class=\"feature\">The monster ignores movement restrictions caused by webs, and the monster knows the location of any other creature in contact with the same web.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Monstruosites",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!013473kx01plilrb"
+}

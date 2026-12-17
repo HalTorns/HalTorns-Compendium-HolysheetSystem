@@ -1,0 +1,211 @@
+{
+  "name": "Young Gold Dragon",
+  "type": "npc",
+  "_id": "012mos4t019zjlcz",
+  "img": "systems/dnd5e/tokens/thumbs/dragon/YoungGoldDragon.webp",
+  "folder": "018rkh6w00d9k2qa",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "QSytPah5WKoFJ1zt",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Young Gold Dragon",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Young Gold Dragon/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 2,
+      "scaleY": 2,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "dragon",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>10</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>178</td></tr><tr><th>Mouvement</th><td>fly 80, swim 40, walk 40</td></tr><tr><th>Caracteristiques</th><td>Force: 23, Dexterite: 14, Constitution: 21, Intelligence: 16, Sagesse: 13, Charisme: 20</td></tr><tr><th>Competences</th><td>Perspicacite: 1, Perception: 2, Persuasion: 1, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Amphibious</strong> (feat): The dragon can breathe air and water. Donnees DnD converties Type DnD feat</li><li><strong>Bite</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Breath Weapons</strong> (feat): The dragon uses one of the following breath weapons. Fire Breath. The dragon exhales fire in a 90-foot cone. Each creature in that area must make a  saving throw, taking  damage on a failed save, or half as much damage on a successful one. Weakening Breath. The dragon exhales gas</li><li><strong>Claw</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null Poids 0 lb</li><li><strong>Multiattack</strong> (feat): The dragon makes three attacks: one with its bite and two with its claws. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 10,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 59,
+        "max": 59
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 69,
+      "dexterite": 42,
+      "endurance": 63,
+      "intelligence": 48,
+      "charisme": 60
+    },
+    "commonSkillValues": {
+      "courir-sauter": 60,
+      "discretion": 60,
+      "intimider": 55,
+      "mentir-convaincre": 75,
+      "perception": 75,
+      "psychologie": 55,
+      "reflexes": 40,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 45,
+      "combat-rapproche": 80,
+      "combat-distance": 60
+    },
+    "specialSkills": [
+      {
+        "id": "01dt2iw6019ig6vg",
+        "name": "Amphibious",
+        "description": "<p>The dragon can breathe air and water.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0107vkr000huc0qm",
+        "name": "Bite",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 80
+      },
+      {
+        "id": "01tau73k01t8ppiy",
+        "name": "Breath Weapons",
+        "description": "<p>The dragon uses one of the following breath weapons.</p><p><strong>Fire Breath.</strong> The dragon exhales fire in a 90-foot cone. Each creature in that area must make a  saving throw, taking  damage on a failed save, or half as much damage on a successful one.</p><p><strong>Weakening Breath.</strong> The dragon exhales gas in a 90-foot cone. Each creature in that area must succeed on a  saving throw or have disadvantage on Strength-based attack rolls, Strength checks, and Strength saving throws for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Fire Breath: fire</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00a9tquq0116nje8",
+        "name": "Claw",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 80
+      },
+      {
+        "id": "0185iudp01kvp983",
+        "name": "Multiattack",
+        "description": "<p>The dragon makes three attacks: one with its bite and two with its claws.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Dragons",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!012mos4t019zjlcz"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Cloak of Displacement",
+  "type": "equipment",
+  "_id": "01edkg4n00h9n12d",
+  "img": "icons/equipment/back/cloak-brown-accent-brown-layered-collared-fur.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 7700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgCloakOfDispla",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<div><p><em>Wondrous Item, Rare (Requires Attunement)</em></p></div><p>While you wear this cloak, it magically projects an illusion that makes you appear to be standing in a place near your actual location, causing any creature to have Disadvantage on attack rolls against you. If you take damage, the property ceases to function until the start of your next turn. This property is suppressed while your Speed is 0.</p><section class=\"secret\" id=\"secret-KZyJxkDneNgXCh7U\"><p><strong>Foundry Note</strong></p><p>The <strong>Displacement Suppressed</strong> effect is optionally provided to toggle as an indicator of the cloak's temporarily ceased functionality.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>rare</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "4000 gp",
+    "prices": {
+      "gp": 4000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgCloakOfDispla</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>cloak-of-displacement</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01edkg4n00h9n12d"
+}

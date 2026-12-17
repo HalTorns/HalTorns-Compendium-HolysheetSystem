@@ -1,0 +1,211 @@
+{
+  "name": "Gibbering Mouther",
+  "type": "npc",
+  "_id": "01c50agi00qlto6k",
+  "img": "systems/dnd5e/tokens/aberration/GibberingMouther.webp",
+  "folder": "00e586gs00z2t9sq",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "8pX2JhWUpTNNRBVx",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Gibbering Mouther",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Gibbering Mouther/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 60,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "aberration",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>2</td></tr><tr><th>CA</th><td>9</td></tr><tr><th>PV</th><td>67</td></tr><tr><th>Mouvement</th><td>swim 10, walk 10</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 8, Constitution: 16, Intelligence: 3, Sagesse: 10, Charisme: 6</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Aberrant Ground</strong> (feat): The ground in a 10-foot radius around the mouther is doughlike difficult terrain. Each creature that starts its turn in that area must succeed on a  saving throw or have its speed reduced to 0 until the start of its next turn. Donnees DnD converties Type DnD feat</li><li><strong>Bites</strong> (weapon):   If the target is Medium or smaller, it must succeed on a  saving throw or be knocked prone. If the target is killed by this damage, it is absorbed into the mouther. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Blinding Spittle</strong> (feat): The mouther spits a chemical glob at a point it can see within 15 feet of it. The glob explodes in a blinding flash of light on impact. Each creature within 5 feet of the flash must succeed on a  saving throw or be blinded until the end of the mouther&#39;s next turn. Donnees DnD converties Type DnD feat</li><li><strong>Gibbering</strong> (feat): The mouther babbles incoherently while it can see any creature and isn&#39;t incapacitated. Each creature that starts its turn within 20 feet of the mouther and can hear the gibbering must succeed on a  saving throw. On a failure, the creature can&#39;t take reactions until the start of its next turn and rolls a d8 to determine what it does during it</li><li><strong>Multiattack</strong> (feat): The gibbering mouther makes one bite attack and, if it can, uses its Blinding Spittle. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 2,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 22,
+        "max": 22
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 24,
+      "endurance": 48,
+      "intelligence": 30,
+      "charisme": 18
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 25,
+      "intimider": 20,
+      "mentir-convaincre": 20,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 25,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 10,
+      "combat-rapproche": 40,
+      "combat-distance": 35
+    },
+    "specialSkills": [
+      {
+        "id": "00finz7k00ebj03a",
+        "name": "Aberrant Ground",
+        "description": "<p>The ground in a 10-foot radius around the mouther is doughlike difficult terrain. Each creature that starts its turn in that area must succeed on a  saving throw or have its speed reduced to 0 until the start of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00fxq94q013nnsg8",
+        "name": "Bites",
+        "description": "<p> </p><p>If the target is Medium or smaller, it must succeed on a  saving throw or be knocked prone. If the target is killed by this damage, it is absorbed into the mouther.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 40
+      },
+      {
+        "id": "003wzekj000thb0p",
+        "name": "Blinding Spittle",
+        "description": "<p>The mouther spits a chemical glob at a point it can see within 15 feet of it. The glob explodes in a blinding flash of light on impact. Each creature within 5 feet of the flash must succeed on a  saving throw or be blinded until the end of the mouther's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01267rbt012z5e8b",
+        "name": "Gibbering",
+        "description": "<p>The mouther babbles incoherently while it can see any creature and isn't incapacitated. Each creature that starts its turn within 20 feet of the mouther and can hear the gibbering must succeed on a  saving throw. On a failure, the creature can't take reactions until the start of its next turn and rolls a d8 to determine what it does during its turn.</p><p>On a 1 to 4, the creature does nothing. On a 5 or 6, the creature takes no action or bonus action and uses all its movement to move in a randomly determined direction. On a 7 or 8, the creature makes a melee attack against a randomly determined creature within its reach or does nothing if it can't make such an attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ajfw7s01qnxamq",
+        "name": "Multiattack",
+        "description": "<p>The gibbering mouther makes one bite attack and, if it can, uses its Blinding Spittle.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Aberrations",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01c50agi00qlto6k"
+}

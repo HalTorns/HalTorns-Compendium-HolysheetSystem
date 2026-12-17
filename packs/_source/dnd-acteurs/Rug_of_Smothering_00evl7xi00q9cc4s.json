@@ -1,0 +1,205 @@
+{
+  "name": "Rug of Smothering",
+  "type": "npc",
+  "_id": "00evl7xi00q9cc4s",
+  "img": "systems/dnd5e/tokens/construct/RugOfSmothering.webp",
+  "folder": "01gaaemq0117aztc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "f6HaKROPIcBRmSd1",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Rug of Smothering",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "color": null,
+      "attenuation": 0.5,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Rug of Smothering/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 60,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "construct",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>2</td></tr><tr><th>CA</th><td>12</td></tr><tr><th>PV</th><td>33</td></tr><tr><th>Mouvement</th><td>walk 10</td></tr><tr><th>Caracteristiques</th><td>Force: 17, Dexterite: 14, Constitution: 10, Intelligence: 1, Sagesse: 3, Charisme: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Antimagic Susceptibility</strong> (feat): The rug is incapacitated while in the area of an antimagic field . If targeted by dispel magic , the rug must succeed on a Constitution saving throw against the caster&#39;s spell save DC or fall unconscious for 1 minute. Donnees DnD converties Type DnD feat</li><li><strong>Damage Transfer</strong> (feat): While it is grappling a creature, the rug takes only half the damage dealt to it, and the creature grappled by the rug takes the other half. Donnees DnD converties Type DnD feat</li><li><strong>False Appearance</strong> (feat): While the rug remains motionless, it is indistinguishable from a normal rug. Donnees DnD converties Type DnD feat</li><li><strong>Smother</strong> (weapon): Melee Weapon Attack: , reach 5 ft., one Medium or smaller creature. Hit: The creature is &amp;amp;Reference[grappled] (escape DC 13). Until this grapple ends, the target is restrained, blinded, and at risk of suffocating, and the rug can&#39;t smother another target. In addition, at the start of each of the target&#39;s turns, the target takes ",
+    "history": "",
+    "level": 2,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 11,
+        "max": 11
+      },
+      "armure": {
+        "value": 1
+      }
+    },
+    "aptitudeValues": {
+      "force": 51,
+      "dexterite": 42,
+      "endurance": 30,
+      "intelligence": 9,
+      "charisme": 5
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 40,
+      "intimider": 5,
+      "mentir-convaincre": 5,
+      "perception": 10,
+      "psychologie": 10,
+      "reflexes": 40,
+      "soigner": 10,
+      "survie": 10,
+      "artisanat": 5,
+      "combat-rapproche": 55,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "00sfshly01q10fq0",
+        "name": "Antimagic Susceptibility",
+        "description": "<p>The rug is incapacitated while in the area of an <em>antimagic field</em>.</p><p>If targeted by <em>dispel magic</em>, the rug must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "019ss3n701iz8q91",
+        "name": "Damage Transfer",
+        "description": "<p>While it is grappling a creature, the rug takes only half the damage dealt to it, and the creature grappled by the rug takes the other half.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ilclid00zejrhb",
+        "name": "False Appearance",
+        "description": "<p>While the rug remains motionless, it is indistinguishable from a normal rug.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00254ibg01txbn8y",
+        "name": "Smother",
+        "description": "<p><em>Melee Weapon Attack:</em> , reach 5 ft., one Medium or smaller creature.</p><p><em>Hit: </em>The creature is &amp;Reference[grappled] (escape DC 13). Until this grapple ends, the target is restrained, blinded, and at risk of suffocating, and the rug can't smother another target. In addition, at the start of each of the target's turns, the target takes  damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 55
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Constructs",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00evl7xi00q9cc4s"
+}

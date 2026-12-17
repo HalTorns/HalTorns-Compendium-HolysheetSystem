@@ -1,0 +1,268 @@
+{
+  "name": "Vampire",
+  "type": "npc",
+  "_id": "00eudawf00qj6npd",
+  "img": "systems/dnd5e/tokens/undead/Vampire.webp",
+  "folder": "01n1mmg101bzrk1n",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "DDO9lDCDtNHkfShP",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Vampire",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/tokens/undead/Vampire.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "undead",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>13</td></tr><tr><th>CA</th><td>16</td></tr><tr><th>PV</th><td>144</td></tr><tr><th>Mouvement</th><td>walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 18, Constitution: 18, Intelligence: 17, Sagesse: 15, Charisme: 18</td></tr><tr><th>Competences</th><td>Perception: 1, Discretion: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite</strong> (feat): The vampire makes a bite attack. Donnees DnD converties Type DnD feat</li><li><strong>Bite (Bat or Vampire Form Only)</strong> (weapon): Melee Weapon Attack: , reach 5 ft., one willing creature, or a creature that is grappled by the vampire, incapacitated, or restrained.  The target&#39;s hit point maximum is reduced by an amount equal to the necrotic damage taken, and the vampire regains hit points equal to that amount. The reduction lasts until the target finishe</li><li><strong>Charm</strong> (feat): The vampire targets one humanoid it can see within 30 ft. of it. If the target can see the vampire, the target must succeed on a DC 17 Wisdom saving throw against this magic or be charmed by the vampire. The charmed target regards the vampire as a trusted friend to be heeded and protected. Although the target isn&#39;t under the vampire&#39;s control, it takes the v</li><li><strong>Children of the Night</strong> (feat): The vampire magically calls 2d4 swarms of bats or rats, provided that the sun isn&#39;t up. While outdoors, the vampire can call 3d6 wolves instead. The called creatures arrive in 1d4 rounds, acting as allies of the vampire and obeying its spoken commands. The beasts remain for 1 hour, until the vampire dies, or until the vampire dismisses them as a bonus action</li><li><strong>Legendary Actions</strong> (feat): The vampire can take 3 legendary actions. Only one legendary action option can be used at a time and only at the end of another creature&#39;s turn. The vampire regains spent legendary actions at the start of its turn. Donnees DnD converties Type DnD feat</li><li><strong>Legendary Resistance</strong> (feat): If the vampire fails a saving throw, it can choose to succeed instead. Donnees DnD converties Type DnD feat</li><li><strong>Misty Escape</strong> (feat): When it drops to 0 hit points outside its resting place, the vampire transforms into a cloud of mist (as in the Shapechanger trait) instead of falling unconscious, provided that it isn&#39;t in sunlight or running water. If it can&#39;t transform, it is destroyed. While it has 0 hit points in mist form, it can&#39;t revert to its vampire form, and it must reach its rest</li><li><strong>Move</strong> (feat): The vampire moves up to its speed without provoking opportunity attacks. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack (Vampire Form Only)</strong> (feat): The vampire makes two attacks, only one of which can be a bite attack. Donnees DnD converties Type DnD feat</li><li><strong>Regeneration</strong> (feat): The vampire regains 20 hit points at the start of its turn if it has at least 1 hit point and isn&#39;t in sunlight or running water. If the vampire takes radiant damage or damage from holy water, this trait doesn&#39;t function at the start of the vampire&#39;s next turn. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Shapechanger</strong> (feat): If the vampire isn&#39;t in sun light or running water, it can use its action to polymorph into a Tiny bat or a Medium cloud of mist, or back into its true form. While in bat form, the vampire can&#39;t speak, its walking speed is 5 feet, and it has a flying speed of 30 feet. Its statistics, other than its size and speed, are unchanged. Anything it is wearing transf</li><li><strong>Spider Climb</strong> (feat): The vampire can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check. Donnees DnD converties Type DnD feat</li><li><strong>Unarmed Strike</strong> (feat): The vampire makes one unarmed strike. Donnees DnD converties Type DnD feat</li><li><strong>Unarmed Strike (Vampire Form Only)</strong> (weapon):   Instead of dealing damage, the vampire can grapple the target (escape DC 18). Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Vampire Weaknesses</strong> (feat): The vampire has the following flaws: Forbiddance . The vampire can&#39;t enter a residence without an invitation from one of the occupants. Harmed by Running Water . The vampire takes 20 acid damage if it ends its turn in running water. Stake to the Heart . If a piercing weapon made of wood is driven into the vampire&#39;s heart while the vampire is incapacitated in</li></ul>",
+    "history": "",
+    "level": 13,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 48,
+        "max": 48
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 54,
+      "endurance": 54,
+      "intelligence": 51,
+      "charisme": 54
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 75,
+      "intimider": 50,
+      "mentir-convaincre": 50,
+      "perception": 65,
+      "psychologie": 40,
+      "reflexes": 50,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 45,
+      "combat-rapproche": 75,
+      "combat-distance": 75
+    },
+    "specialSkills": [
+      {
+        "id": "017knibv00jduk8x",
+        "name": "Bite",
+        "description": "<p>The vampire makes a bite attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ar73jl005xsw53",
+        "name": "Bite (Bat or Vampire Form Only)",
+        "description": "<p><em>Melee Weapon Attack: </em>, reach 5 ft., one willing creature, or a creature that is grappled by the vampire, incapacitated, or restrained. </p><p>The target's hit point maximum is reduced by an amount equal to the <em>necrotic damage</em> taken, and the vampire regains hit points equal to that amount. The reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0. A humanoid slain in this way and then buried in the ground rises the following night as a vampire spawn under the vampire's control.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: necrotic</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 75
+      },
+      {
+        "id": "01dyre8i01123ljo",
+        "name": "Charm",
+        "description": "<p>The vampire targets one humanoid it can see within 30 ft. of it. If the target can see the vampire, the target must succeed on a DC 17 Wisdom saving throw against this magic or be charmed by the vampire. The charmed target regards the vampire as a trusted friend to be heeded and protected. Although the target isn't under the vampire's control, it takes the vampire's requests or actions in the most favorable way it can, and it is a willing target for the vampire's bite attack.</p><p>Each time the vampire or the vampire's companions do anything harmful to the target, it can repeat the saving throw, ending the effect on itself on a success. Otherwise, the effect lasts 24 hours or until the vampire is destroyed, is on a different plane of existence than the target, or takes a bonus action to end the effect.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "005k779d01gvhy4v",
+        "name": "Children of the Night",
+        "description": "<p>The vampire magically calls 2d4 swarms of bats or rats, provided that the sun isn't up. While outdoors, the vampire can call 3d6 wolves instead. </p><p>The called creatures arrive in 1d4 rounds, acting as allies of the vampire and obeying its spoken commands. The beasts remain for 1 hour, until the vampire dies, or until the vampire dismisses them as a bonus action.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00f2ua4q00zprsgc",
+        "name": "Legendary Actions",
+        "description": "<p>The vampire can take 3 legendary actions. Only one legendary action option can be used at a time and only at the end of another creature's turn. The vampire regains spent legendary actions at the start of its turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00u7fvvn00osybnp",
+        "name": "Legendary Resistance",
+        "description": "<p>If the vampire fails a saving throw, it can choose to succeed instead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01orxgzp01fqjnyf",
+        "name": "Misty Escape",
+        "description": "<p>When it drops to 0 hit points outside its resting place, the vampire transforms into a cloud of mist (as in the Shapechanger trait) instead of falling unconscious, provided that it isn't in sunlight or running water. If it can't transform, it is destroyed.</p><p>While it has 0 hit points in mist form, it can't revert to its vampire form, and it must reach its resting place within 2 hours or be destroyed. Once in its resting place, it reverts to its vampire form. It is then paralyzed until it regains at least 1 hit point. After spending 1 hour in its resting place with 0 hit points, it regains 1 hit point.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00qy4jp8002980rm",
+        "name": "Move",
+        "description": "<p>The vampire moves up to its speed without provoking opportunity attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ygdjyy004yo28w",
+        "name": "Multiattack (Vampire Form Only)",
+        "description": "<p>The vampire makes two attacks, only one of which can be a bite attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00gnk59g01vhyrwa",
+        "name": "Regeneration",
+        "description": "<p>The vampire regains 20 hit points at the start of its turn if it has at least 1 hit point and isn't in sunlight or running water. If the vampire takes radiant damage or damage from holy water, this trait doesn't function at the start of the vampire's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00nqyz9q01dgzd8s",
+        "name": "Shapechanger",
+        "description": "<p>If the vampire isn't in sun light or running water, it can use its action to polymorph into a Tiny bat or a Medium cloud of mist, or back into its true form.</p><p>While in bat form, the vampire can't speak, its walking speed is 5 feet, and it has a flying speed of 30 feet. Its statistics, other than its size and speed, are unchanged. Anything it is wearing transforms with it, but nothing it is carrying does. It reverts to its true form if it dies.</p><p>While in mist form, the vampire can't take any actions, speak, or manipulate objects. It is weightless, has a flying speed of 20 feet, can hover, and can enter a hostile creature's space and stop there. In addition, if air can pass through a space, the mist can do so without squeezing, and it can't pass through water. It has advantage on Strength, Dexterity, and Constitution saving throws, and it is immune to all nonmagical damage, except the damage it takes from sunlight.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "011114wi000cjcy8",
+        "name": "Spider Climb",
+        "description": "<p>The vampire can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01hp8ogq00xn2oyg",
+        "name": "Unarmed Strike",
+        "description": "<p>The vampire makes one unarmed strike.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00610xpe0128hhuo",
+        "name": "Unarmed Strike (Vampire Form Only)",
+        "description": "<p>  </p><p>Instead of dealing damage, the vampire can grapple the target (escape DC 18).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 75
+      },
+      {
+        "id": "00jcq4nm00amtsrk",
+        "name": "Vampire Weaknesses",
+        "description": "<p>The vampire has the following flaws:</p><p><em>Forbiddance</em>. The vampire can't enter a residence without an invitation from one of the occupants.</p><p><em>Harmed by Running Water</em>. The vampire takes 20 acid damage if it ends its turn in running water.</p><p><em>Stake to the Heart</em>. If a piercing weapon made of wood is driven into the vampire's heart while the vampire is incapacitated in its resting place, the vampire is paralyzed until the stake is removed.</p><p><em>Sunlight Hypersensitivity</em>. The vampire takes 20 <em>radiant damage</em> when it starts its turn in sunlight. While in sunlight, it has disadvantage on attack rolls and ability checks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Morts-vivants",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00eudawf00qj6npd"
+}

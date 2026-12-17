@@ -1,0 +1,196 @@
+{
+  "name": "Celestial Steed",
+  "type": "npc",
+  "_id": "00ogggpr00dqfzk5",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": "003mkl7000k42wfe",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "phbostCelestial0",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Otherworldly Steed",
+    "displayName": 20,
+    "actorLink": true,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "celestial",
+    "origin": "Actors",
+    "description": "<p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CA</th><td>10</td></tr><tr><th>PV</th><td>5</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 12, Constitution: 14, Intelligence: 6, Sagesse: 12, Charisme: 8</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Healing Touch</strong> (feat): One creature within 5 feet of the steed regains a number of Hit Points equal to 2d8 plus the spell&#39;s level. Donnees DnD converties Type DnD feat</li><li><strong>Life Bond</strong> (feat): When you regain Hit Points from a level 1+ spell, the steed regains the same number of Hit Points if you&#39;re within 5 feet of it. Donnees DnD converties Type DnD feat</li><li><strong>Otherworldly Slam</strong> (feat): Melee Attack Roll: Bonus equals your spell attack modifier, reach 5 ft. Hit: 1d8 plus the spell&#39;s level of Radiant damage. Donnees DnD converties Type DnD feat Degats Activite: radiant</li></ul>",
+    "history": "<p></p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 36,
+      "endurance": 42,
+      "intelligence": 36,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 35,
+      "intimider": 25,
+      "mentir-convaincre": 25,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 35,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 20,
+      "combat-rapproche": 60,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "0120o61301t2w1xh",
+        "name": "Healing Touch",
+        "description": "<p> One creature within 5 feet of the steed regains a number of Hit Points equal to 2d8 plus the spell's level.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "009b8tqe00mk1vkg",
+        "name": "Life Bond",
+        "description": "<p> When you regain Hit Points from a level 1+ spell, the steed regains the same number of Hit Points if you're within 5 feet of it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01nl6w7j004vcvlx",
+        "name": "Otherworldly Slam",
+        "description": "<p><em>Melee Attack Roll:</em> Bonus equals your spell attack modifier, reach 5 ft. <em>Hit:</em> 1d8 plus the spell's level of Radiant damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Activite: radiant</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Celestes",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00ogggpr00dqfzk5"
+}

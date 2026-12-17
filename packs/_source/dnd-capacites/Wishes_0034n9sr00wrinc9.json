@@ -1,0 +1,44 @@
+{
+  "name": "Wishes",
+  "type": "equipment",
+  "_id": "0034n9sr00wrinc9",
+  "img": "icons/magic/symbols/star-solid-gold.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 14600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmWishes00000000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The monster has a 30 percent chance of knowing the <em>Wish</em> spell. If the monster knows it, the monster can cast it only on behalf of a non-genie creature who communicates a wish in a way the monster can understand. If the monster casts the spell for the creature, the monster suffers none of the spell's stress. Once the monster has cast it three times, the monster can't do so again for 365 days.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmWishes00000000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>wishes</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!0034n9sr00wrinc9"
+}

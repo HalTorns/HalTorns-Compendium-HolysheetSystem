@@ -1,0 +1,46 @@
+{
+  "name": "Circlet of Blasting",
+  "type": "equipment",
+  "_id": "0154w2ju01wdq0s4",
+  "img": "icons/equipment/finger/ring-cabochon-notched-gold-green.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 7400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgCircletOfBlas",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<div><p><em>Wondrous Item, Uncommon</em></p></div><p>While wearing this circlet, you can cast <em>Scorching Ray</em> with it (+5 to hit). The circlet can't cast this spell again until the next dawn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>uncommon</td></tr><tr><th>Poids</th><td>0.2 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "400 gp",
+    "prices": {
+      "gp": 400
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgCircletOfBlas</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>circlet-of-blasting</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!0154w2ju01wdq0s4"
+}

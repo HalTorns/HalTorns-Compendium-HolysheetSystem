@@ -1,0 +1,44 @@
+{
+  "name": "Draconic Bloodline",
+  "type": "equipment",
+  "_id": "01kzpkff01exx66x",
+  "img": "icons/creatures/reptiles/dragon-horned-blue.webp",
+  "folder": "t1OGMmjxWkI9X7H6",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "subclasses",
+      "sourceLabel": "Subclasses (SRD)",
+      "sourceId": "2nadB2MBSHTQ0kcl",
+      "sourceType": "subclass"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Sous-classe DnD",
+    "description": "<p>Your innate magic comes from draconic magic that was mingled with your blood or that of your ancestors. Most often, sorcerers with this origin trace their descent back to a mighty sorcerer of ancient times who made a bargain with a dragon or who might even have claimed a dragon parent. Some of these bloodlines are well established in the world, but most are obscure. Any given sorcerer could be the first of a new bloodline, as a result of a pact or some other exceptional circumstance.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>subclass</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Subclasses (SRD)</td></tr><tr><th>ID source</th><td>2nadB2MBSHTQ0kcl</td></tr><tr><th>Type source</th><td>subclass</td></tr><tr><th>Identifiant DnD</th><td>draconic-bloodline</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01kzpkff01exx66x"
+}

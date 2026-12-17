@@ -1,0 +1,208 @@
+{
+  "name": "Purple Worm",
+  "type": "npc",
+  "_id": "005zbh1u0077ztf8",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "01wgr4jj01au3sqp",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmPurpleWorm0000",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Purple Worm",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 4,
+    "height": 4,
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 4
+  },
+  "system": {
+    "archetype": "monstrosity",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>15</td></tr><tr><th>CA</th><td>18</td></tr><tr><th>PV</th><td>247</td></tr><tr><th>Caracteristiques</th><td>Force: 28, Dexterite: 7, Constitution: 22, Intelligence: 1, Sagesse: 8, Charisme: 4</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite</strong> (weapon):   If the target is a  creature, it has the &amp;amp;Reference[Grappled apply=false] condition (escape DC ), and it has the &amp;amp;Reference[Restrained apply=false] condition until the grapple ends. Donnees DnD converties Type </li><li><strong>Multiattack</strong> (feat): The monster makes one  attack and one  attack. Donnees DnD converties Type DnD feat</li><li><strong>Swallow</strong> (feat): Strength Saving Throw: DC ,  by the monster (it can have up to three creatures swallowed at a time). Failure: The target is swallowed by the monster, and the Grappled conditions end. A swallowe</li><li><strong>Tail Stinger</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : poison Poids 0 lb</li><li><strong>Tunneler</strong> (feat): The monster can burrow through solid rock at half its Burrow Speed and leaves a 10-foot-diameter tunnel in its wake. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "",
+    "level": 15,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 82,
+        "max": 82
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 84,
+      "dexterite": 21,
+      "endurance": 66,
+      "intelligence": 24,
+      "charisme": 12
+    },
+    "commonSkillValues": {
+      "courir-sauter": 75,
+      "discretion": 20,
+      "intimider": 15,
+      "mentir-convaincre": 15,
+      "perception": 25,
+      "psychologie": 25,
+      "reflexes": 20,
+      "soigner": 25,
+      "survie": 25,
+      "artisanat": 5,
+      "combat-rapproche": 95,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "00x4tnxk00fjrjfq",
+        "name": "Bite",
+        "description": "<p>  If the target is a  creature, it has the &amp;Reference[Grappled apply=false] condition (escape DC ), and it has the &amp;Reference[Restrained apply=false] condition until the grapple ends.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes one  attack and one  attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0187palr01xmkk8h",
+        "name": "Swallow",
+        "description": "<p class=\"feature\"><em>Strength Saving Throw:</em> DC ,  by the monster (it can have up to three creatures swallowed at a time).</p><p class=\"feature\"><em>Failure:</em> The target is swallowed by the monster, and the Grappled conditions end. A swallowed creature has the &amp;Reference[Blinded apply=false] and &amp;Reference[Restrained apply=false] conditions, has &amp;Reference[Total Cover] against attacks and other effects outside the monster, and takes  damage at the start of each of the monster's turns.</p><p class=\"feature\">If the monster takes 30 damage or more on a single turn from a creature inside it, the monster must succeed on a  at the end of that turn or regurgitate all swallowed creatures, each of which falls in a space within  feet of the monster and has the &amp;Reference[Prone apply=false] condition. If the monster dies, any swallowed creature no longer has the Restrained and can escape from the corpse by using 20 feet of movement, exiting Prone.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Damage: Swallowed: acid</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "002ewndu006erwg4",
+        "name": "Tail Stinger",
+        "description": "<p class=\"feature\"> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: poison</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "00evbafn00hafkpt",
+        "name": "Tunneler",
+        "description": "<p class=\"feature\">The monster can burrow through solid rock at half its Burrow Speed and leaves a 10-foot-diameter tunnel in its wake.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Monstruosites",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!005zbh1u0077ztf8"
+}

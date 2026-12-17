@@ -1,0 +1,207 @@
+{
+  "name": "Level 11-16",
+  "_id": "00fnxw2x01npwar7",
+  "img": "icons/svg/d20-grey.svg",
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "dmg1116RandomMag",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        11
+      ],
+      "drawn": false,
+      "_id": "61n4jrBVj6TnA0jy",
+      "img": "systems/dnd5e/icons/spell-tiers/spell1.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "61n4jrBVj6TnA0jy",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Common",
+      "name": "",
+      "_key": "!tables.results!00fnxw2x01npwar7.61n4jrBVj6TnA0jy"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        12,
+        34
+      ],
+      "drawn": false,
+      "_id": "hAbp3qGIHSaiOHKt",
+      "img": "systems/dnd5e/icons/spell-tiers/spell2.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "hAbp3qGIHSaiOHKt",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Uncommon",
+      "name": "",
+      "_key": "!tables.results!00fnxw2x01npwar7.hAbp3qGIHSaiOHKt"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        35,
+        70
+      ],
+      "drawn": false,
+      "_id": "TP7sKSXl0vmTmsmz",
+      "img": "systems/dnd5e/icons/spell-tiers/spell3.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "TP7sKSXl0vmTmsmz",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rare",
+      "name": "",
+      "_key": "!tables.results!00fnxw2x01npwar7.TP7sKSXl0vmTmsmz"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        71,
+        93
+      ],
+      "drawn": false,
+      "_id": "FI2rkXDgk1wOpIXY",
+      "img": "systems/dnd5e/icons/spell-tiers/spell4.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "FI2rkXDgk1wOpIXY",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Very Rare",
+      "name": "",
+      "_key": "!tables.results!00fnxw2x01npwar7.FI2rkXDgk1wOpIXY"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        94,
+        100
+      ],
+      "drawn": false,
+      "_id": "hG3yZoeUz7ey3Nbz",
+      "img": "systems/dnd5e/icons/spell-tiers/spell5.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "hG3yZoeUz7ey3Nbz",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Legendary",
+      "name": "",
+      "_key": "!tables.results!00fnxw2x01npwar7.hG3yZoeUz7ey3Nbz"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!00fnxw2x01npwar7"
+}

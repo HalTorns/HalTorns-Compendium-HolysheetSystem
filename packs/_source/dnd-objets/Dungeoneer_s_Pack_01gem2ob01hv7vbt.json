@@ -1,0 +1,46 @@
+{
+  "name": "Dungeoneer's Pack",
+  "type": "equipment",
+  "_id": "01gem2ob01hv7vbt",
+  "img": "icons/containers/bags/pack-leather-tan.webp",
+  "folder": "do0cZuzren68K4Tu",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "XY8b594Dn7plACLL",
+      "sourceType": "container"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Contenant DnD",
+    "description": "<p>A backpack can hold one cubic foot or 30 pounds of gear. You can also strap items, such as a bedroll or a coil of rope, to the outside of a backpack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>container</td></tr><tr><th>Poids</th><td>5 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "12 gp",
+    "prices": {
+      "gp": 12
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>XY8b594Dn7plACLL</td></tr><tr><th>Type source</th><td>container</td></tr><tr><th>Identifiant DnD</th><td>dungeoneers-pack</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01gem2ob01hv7vbt"
+}

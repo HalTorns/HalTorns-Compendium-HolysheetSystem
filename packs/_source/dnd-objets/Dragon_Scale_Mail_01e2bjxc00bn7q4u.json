@@ -1,0 +1,46 @@
+{
+  "name": "Dragon Scale Mail",
+  "type": "equipment",
+  "_id": "01e2bjxc00bn7q4u",
+  "img": "icons/equipment/chest/breastplate-banded-steel.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgDragonScaleMa",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>Armor (Scale Mail), Very Rare (Requires Attunement)</em></p><p><em>Dragon Scale Mail</em> is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, <em>Dragon Scale Mail</em> is highly valued.</p><p>While wearing this armor, you gain a +1 bonus to Armor Class, you have Advantage on saving throws against the breath weapons of Dragons, and you have Resistance to one damage type determined by the kind of dragon that provided the scales (see the accompanying table).</p><p>Additionally, you can focus your senses as a Magic action to discern the distance and direction to the closest dragon within 30 miles of yourself that is of the same type as the armor. This action can't be used again until the next dawn.</p><details><summary>Resistance Table</summary><table><thead><tr><th><p>Dragon</p></th><th><p>Resistance</p></th></tr></thead><tbody><tr><td><p>Black</p></td><td><p>Acid</p></td></tr><tr><td><p>Gold</p></td><td><p>Fire</p></td></tr><tr><td><p>Blue</p></td><td><p>Lightning</p></td></tr><tr><td><p>Green</p></td><td><p>Poison</p></td></tr><tr><td><p>Brass</p></td><td><p>Fire</p></td></tr><tr><td><p>Red</p></td><td><p>Fire</p></td></tr><tr><td><p>Bronze</p></td><td><p>Lightning</p></td></tr><tr><td><p>Silver</p></td><td><p>Cold</p></td></tr><tr><td><p>Copper</p></td><td><p>Acid</p></td></tr><tr><td><p>White</p></td><td><p>Cold</p></td></tr></tbody></table></details><section class=\"secret\" id=\"secret-maFaWTt3fehLniiP\"><p><strong>Foundry Note</strong></p><p>The <strong>Select Dragon Type</strong> activity can be used to select the type of dragon for this armor. It includes the +1 bonus and an Active Effect that provides the Resistance.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>45 lb</td></tr><tr><th>Proprietes</th><td>mgc, stealthDisadvantage</td></tr></table>",
+    "quantity": 1,
+    "price": "40050 gp",
+    "prices": {
+      "gp": 40050
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 14,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgDragonScaleMa</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>dragon-scale-mail</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01e2bjxc00bn7q4u"
+}

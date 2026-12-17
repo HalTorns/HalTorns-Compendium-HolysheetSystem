@@ -1,0 +1,217 @@
+{
+  "name": "Hydra",
+  "type": "npc",
+  "_id": "01gsgudz01fb33hd",
+  "img": "systems/dnd5e/tokens/thumbs/monstrosity/Hydra.webp",
+  "folder": "01wgr4jj01au3sqp",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "K4vsSlHqbBAHUDHY",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Hydra",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 3,
+    "height": 3,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Hydra/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1.6,
+      "scaleY": 1.6,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 60,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 3
+  },
+  "system": {
+    "archetype": "monstrosity",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>8</td></tr><tr><th>CA</th><td>15</td></tr><tr><th>PV</th><td>172</td></tr><tr><th>Mouvement</th><td>swim 30, walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 20, Dexterite: 12, Constitution: 20, Intelligence: 2, Sagesse: 10, Charisme: 7</td></tr><tr><th>Competences</th><td>Perception: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bite</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes rch</li><li><strong>Hold Breath</strong> (feat): The hydra can hold its breath for 1 hour. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The hydra makes as many bite attacks as it has heads. Donnees DnD converties Type DnD feat</li><li><strong>Multiple Heads</strong> (feat): The hydra has five heads. While it has more than one head, the hydra has advantage on saving throws against being blinded, charmed, deafened, frightened, stunned, and knocked unconscious. Whenever the hydra takes 25 or more damage in a single turn, one of its heads dies. If all its heads die, the hydra dies. At the end of its turn, it grows two heads for eac</li><li><strong>Reactive Heads</strong> (feat): For each head the hydra has beyond one, it gets an extra reaction that can be used only for opportunity attacks. Donnees DnD converties Type DnD feat</li><li><strong>Wakeful</strong> (feat): While the hydra sleeps, at least one of its heads is awake. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 8,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 57,
+        "max": 57
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 60,
+      "dexterite": 36,
+      "endurance": 60,
+      "intelligence": 30,
+      "charisme": 21
+    },
+    "commonSkillValues": {
+      "courir-sauter": 55,
+      "discretion": 35,
+      "intimider": 20,
+      "mentir-convaincre": 20,
+      "perception": 60,
+      "psychologie": 30,
+      "reflexes": 35,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 10,
+      "combat-rapproche": 70,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "00e1630w00ksdwqy",
+        "name": "Bite",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>rch</td></tr></table>",
+        "value": 70
+      },
+      {
+        "id": "017ykkzl01w0d6dv",
+        "name": "Hold Breath",
+        "description": "<p>The hydra can hold its breath for 1 hour.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00zpjoja010xkk7c",
+        "name": "Multiattack",
+        "description": "<p>The hydra makes as many bite attacks as it has heads.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ci26kj01u8mygl",
+        "name": "Multiple Heads",
+        "description": "<p>The hydra has five heads. While it has more than one head, the hydra has advantage on saving throws against being blinded, charmed, deafened, frightened, stunned, and knocked unconscious.</p><p>Whenever the hydra takes 25 or more damage in a single turn, one of its heads dies. If all its heads die, the hydra dies.</p><p>At the end of its turn, it grows two heads for each of its heads that died since its last turn, unless it has taken <em>fire damage</em> since its last turn. The hydra regains 10 hit points for each head regrown in this way.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01bjrfde005kbgo0",
+        "name": "Reactive Heads",
+        "description": "<p>For each head the hydra has beyond one, it gets an extra reaction that can be used only for opportunity attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ivkfln001ha2kp",
+        "name": "Wakeful",
+        "description": "<p>While the hydra sleeps, at least one of its heads is awake.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Monstruosites",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01gsgudz01fb33hd"
+}

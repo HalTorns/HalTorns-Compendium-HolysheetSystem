@@ -1,0 +1,247 @@
+{
+  "name": "Feather Token",
+  "_id": "01k80kcg00y9j0xy",
+  "img": "icons/commodities/materials/feather-black-blue.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "OEdr086W61t1DRJo",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "This tiny object looks like a feather. Different types of feather tokens exist, each with a different single-use effect.",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        20
+      ],
+      "drawn": false,
+      "_id": "jsYDDFTOubEvuCtS",
+      "img": "icons/commodities/materials/feather-blue.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "jsYDDFTOubEvuCtS",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Feather Token Anchor",
+      "documentUuid": "Compendium.dnd5e.items.Item.DnlQkH6Bpwkd5n5Y",
+      "description": "",
+      "_key": "!tables.results!01k80kcg00y9j0xy.jsYDDFTOubEvuCtS"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        21,
+        35
+      ],
+      "drawn": false,
+      "_id": "Vp4nAXa7C7DPlXgl",
+      "img": "icons/commodities/materials/feather-yellow.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "Vp4nAXa7C7DPlXgl",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Feather Token Bird",
+      "documentUuid": "Compendium.dnd5e.items.Item.hWqImieUaLo08l9l",
+      "description": "",
+      "_key": "!tables.results!01k80kcg00y9j0xy.Vp4nAXa7C7DPlXgl"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        36,
+        50
+      ],
+      "drawn": false,
+      "_id": "X8dN3QxCYSHZ0N4P",
+      "img": "icons/commodities/materials/feather-colored-red.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "X8dN3QxCYSHZ0N4P",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Feather Token Fan",
+      "documentUuid": "Compendium.dnd5e.items.Item.e98hfROZjztt7ccO",
+      "description": "",
+      "_key": "!tables.results!01k80kcg00y9j0xy.X8dN3QxCYSHZ0N4P"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        51,
+        65
+      ],
+      "drawn": false,
+      "_id": "o6r3K6XPZlTu0YS4",
+      "img": "icons/commodities/materials/feather-blue-grey.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "o6r3K6XPZlTu0YS4",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Feather Token Swan Boat",
+      "documentUuid": "Compendium.dnd5e.items.Item.UgnUJhu0tW1tLt7g",
+      "description": "",
+      "_key": "!tables.results!01k80kcg00y9j0xy.o6r3K6XPZlTu0YS4"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        66,
+        90
+      ],
+      "drawn": false,
+      "_id": "s04A4UK1mru0AasT",
+      "img": "icons/commodities/materials/feather-colored-green.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "s04A4UK1mru0AasT",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Feather Token Tree",
+      "documentUuid": "Compendium.dnd5e.items.Item.NjTgPn2o0M1TGk93",
+      "description": "",
+      "_key": "!tables.results!01k80kcg00y9j0xy.s04A4UK1mru0AasT"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        91,
+        100
+      ],
+      "drawn": false,
+      "_id": "yMjCpwgQ9iUdVbLU",
+      "img": "icons/commodities/materials/feather-colored-blue.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "yMjCpwgQ9iUdVbLU",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Feather Token Whip",
+      "documentUuid": "Compendium.dnd5e.items.Item.Fgkj11diTJJ7H3JC",
+      "description": "",
+      "_key": "!tables.results!01k80kcg00y9j0xy.yMjCpwgQ9iUdVbLU"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01k80kcg00y9j0xy"
+}

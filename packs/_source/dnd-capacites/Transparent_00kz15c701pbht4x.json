@@ -1,0 +1,44 @@
+{
+  "name": "Transparent",
+  "type": "equipment",
+  "_id": "00kz15c701pbht4x",
+  "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "cueeLXQ3W8gKHiLq",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\">\n<p>Even when the monster is in plain sight, it takes a successful <strong>DC 15 Wisdom (Perception) check</strong> to spot a monster that has neither moved nor attacked. A creature that tries to enter the monster's space while unaware of the monster is surprised by the monster.</p>\n</section>\n<p>Even when the monster is in plain sight, it takes a successful Wisdom (Perception) check to spot a monster that has neither moved nor attacked. A creature that tries to enter the monster's space while unaware of the cube is surprised by the monster.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>cueeLXQ3W8gKHiLq</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>transparent</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00kz15c701pbht4x"
+}

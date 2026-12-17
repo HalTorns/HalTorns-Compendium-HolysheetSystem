@@ -1,0 +1,217 @@
+{
+  "name": "Bearded Devil",
+  "type": "npc",
+  "_id": "00mkear700q8ycop",
+  "img": "systems/dnd5e/tokens/fiend/BeardedDevil.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "9ggQBmAKXraOtz7S",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Bearded Devil",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Bearded Devil/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>3</td></tr><tr><th>CA</th><td>13</td></tr><tr><th>PV</th><td>52</td></tr><tr><th>Mouvement</th><td>walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 16, Dexterite: 15, Constitution: 15, Intelligence: 9, Sagesse: 11, Charisme: 11</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Beard</strong> (weapon):   The target must succeed on a  saving throw or be &amp;amp;Reference[poisoned] for 1 minute. While poisoned in this way, the target can&#39;t regain hit points. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. Donnees DnD converties Type DnD weapon Po</li><li><strong>Devil&#39;s Sight</strong> (feat): Magical darkness doesn&#39;t impede the devil&#39;s Darkvision. Donnees DnD converties Type DnD feat</li><li><strong>Glaive</strong> (weapon):   If the target is a creature other than an undead or a construct, it must succeed on a  saving throw or lose 5 (1d10) hit points at the start of each of its turns due to an infernal wound. Each time the devil hits the wounded target with this attack, the damage dealt by the wound increases by 5 (1d10). Any </li><li><strong>Magic Resistance</strong> (feat): The devil has advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The devil makes two attacks: one with its beard and one with its glaive. Donnees DnD converties Type DnD feat</li><li><strong>Steadfast</strong> (feat): The devil can&#39;t be frightened while it can see an allied creature within 30 feet of it. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 3,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 17,
+        "max": 17
+      },
+      "armure": {
+        "value": 1
+      }
+    },
+    "aptitudeValues": {
+      "force": 48,
+      "dexterite": 45,
+      "endurance": 45,
+      "intelligence": 33,
+      "charisme": 33
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 40,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 40,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 25,
+      "combat-rapproche": 55,
+      "combat-distance": 50
+    },
+    "specialSkills": [
+      {
+        "id": "00h46njp01yq0spv",
+        "name": "Beard",
+        "description": "<p> </p><p>The target must succeed on a  saving throw or be &amp;Reference[poisoned] for 1 minute. While poisoned in this way, the target can't regain hit points. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "00k2y6fd00sa1o37",
+        "name": "Devil's Sight",
+        "description": "<p>Magical darkness doesn't impede the devil's Darkvision.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00p1qq8e01sqb824",
+        "name": "Glaive",
+        "description": "<p> </p><p>If the target is a creature other than an undead or a construct, it must succeed on a  saving throw or lose 5 (1d10) hit points at the start of each of its turns due to an infernal wound.</p><p>Each time the devil hits the wounded target with this attack, the damage dealt by the wound increases by 5 (1d10). Any creature can take an action to stanch the wound with a successful DC 12 Wisdom (Medicine) check. The wound also closes if the target receives magical healing.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>6 lb</td></tr><tr><th>Proprietes</th><td>hvy, rch, two</td></tr></table>",
+        "value": 55
+      },
+      {
+        "id": "011qb7um00wiwim8",
+        "name": "Magic Resistance",
+        "description": "<p>The devil has advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00mebezc00csonbi",
+        "name": "Multiattack",
+        "description": "<p>The devil makes two attacks: one with its beard and one with its glaive.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01uq5dpb01dgfmbt",
+        "name": "Steadfast",
+        "description": "<p>The devil can't be frightened while it can see an allied creature within 30 feet of it.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00mkear700q8ycop"
+}

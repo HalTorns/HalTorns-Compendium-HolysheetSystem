@@ -1,0 +1,377 @@
+{
+  "name": "Armor of Resistance Type",
+  "_id": "00osw8sc00dr08my",
+  "img": "icons/equipment/chest/breastplate-layered-gold.webp",
+  "folder": null,
+  "sort": 1900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "dmgArmorOfResist",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "range": [
+        1,
+        1
+      ],
+      "_id": "whhI1ElflkCbBJ3U",
+      "img": "systems/dnd5e/icons/svg/damage/acid.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "whhI1ElflkCbBJ3U",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "YreDFSu9z9mGCWt1",
+      "name": "",
+      "_key": "!tables.results!00osw8sc00dr08my.whhI1ElflkCbBJ3U"
+    },
+    {
+      "type": "text",
+      "range": [
+        2,
+        2
+      ],
+      "_id": "MWsbp9Vjx5ZFyydf",
+      "img": "systems/dnd5e/icons/svg/damage/cold.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "MWsbp9Vjx5ZFyydf",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "LTByr2rsRPBLLOA0",
+      "name": "",
+      "_key": "!tables.results!00osw8sc00dr08my.MWsbp9Vjx5ZFyydf"
+    },
+    {
+      "type": "text",
+      "range": [
+        3,
+        3
+      ],
+      "_id": "eJkcua7kOtectwDX",
+      "img": "systems/dnd5e/icons/svg/damage/fire.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "eJkcua7kOtectwDX",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "MqubvD3XEwB7DRST",
+      "name": "",
+      "_key": "!tables.results!00osw8sc00dr08my.eJkcua7kOtectwDX"
+    },
+    {
+      "type": "text",
+      "range": [
+        4,
+        4
+      ],
+      "_id": "MQVpjSCnzqIKWNu2",
+      "img": "systems/dnd5e/icons/svg/damage/force.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "MQVpjSCnzqIKWNu2",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "lsPKUk288Jkvahsp",
+      "name": "",
+      "_key": "!tables.results!00osw8sc00dr08my.MQVpjSCnzqIKWNu2"
+    },
+    {
+      "type": "text",
+      "range": [
+        5,
+        5
+      ],
+      "_id": "tJKURr8q9I73BV2y",
+      "img": "systems/dnd5e/icons/svg/damage/lightning.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "tJKURr8q9I73BV2y",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "18IZ8X8zpDXyN33T",
+      "name": "",
+      "_key": "!tables.results!00osw8sc00dr08my.tJKURr8q9I73BV2y"
+    },
+    {
+      "type": "text",
+      "range": [
+        6,
+        6
+      ],
+      "_id": "HJhUoa9dRFWS20cE",
+      "img": "systems/dnd5e/icons/svg/damage/necrotic.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "HJhUoa9dRFWS20cE",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "CfxFdUSiXkOUXym6",
+      "name": "",
+      "_key": "!tables.results!00osw8sc00dr08my.HJhUoa9dRFWS20cE"
+    },
+    {
+      "type": "text",
+      "range": [
+        7,
+        7
+      ],
+      "_id": "En1vnLK0ysLhxisl",
+      "img": "systems/dnd5e/icons/svg/damage/poison.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "En1vnLK0ysLhxisl",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "VST1qNRu1dHDzkD2",
+      "name": "",
+      "_key": "!tables.results!00osw8sc00dr08my.En1vnLK0ysLhxisl"
+    },
+    {
+      "type": "text",
+      "range": [
+        8,
+        8
+      ],
+      "_id": "LrupslmEYeqxfFWP",
+      "img": "systems/dnd5e/icons/svg/damage/psychic.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "LrupslmEYeqxfFWP",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "mmp5O2pZOxJUc2vq",
+      "name": "",
+      "_key": "!tables.results!00osw8sc00dr08my.LrupslmEYeqxfFWP"
+    },
+    {
+      "type": "text",
+      "range": [
+        9,
+        9
+      ],
+      "_id": "vhvfqW7O1Gzc4xnK",
+      "img": "systems/dnd5e/icons/svg/damage/radiant.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "vhvfqW7O1Gzc4xnK",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "jyWNVNHLYdxvCOQz",
+      "name": "",
+      "_key": "!tables.results!00osw8sc00dr08my.vhvfqW7O1Gzc4xnK"
+    },
+    {
+      "type": "text",
+      "range": [
+        10,
+        10
+      ],
+      "_id": "ZdsE9Cp3Pt2i84xf",
+      "img": "systems/dnd5e/icons/svg/damage/thunder.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "ZdsE9Cp3Pt2i84xf",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "cbsuJ2tdbBuT5e8U",
+      "name": "",
+      "_key": "!tables.results!00osw8sc00dr08my.ZdsE9Cp3Pt2i84xf"
+    }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!00osw8sc00dr08my"
+}

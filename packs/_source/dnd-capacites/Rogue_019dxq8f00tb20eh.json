@@ -1,0 +1,44 @@
+{
+  "name": "Rogue",
+  "type": "equipment",
+  "_id": "019dxq8f00tb20eh",
+  "img": "icons/skills/melee/strike-sword-stabbed-brown.webp",
+  "folder": "kDa9U4UqGWlG6g3O",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classes",
+      "sourceLabel": "Classes (SRD)",
+      "sourceId": "xEb8jmA5HlNs7xTF",
+      "sourceType": "class"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Classe DnD",
+    "description": "<p>As a rogue, you have the following class features.</p><h3>Hit Points</h3><p><strong>Hit Dice:</strong> 1d8 per rogue level<br /><strong>Hit Points at 1st Level:</strong> 8 + your Constitution modifier<br /><strong>Hit Points at Higher Levels:</strong> 1d8 (or 5) + your Constitution modifier per rogue level after 1st</p><h3>Proficiencies</h3><p><strong>Armor:</strong> Light armor<br /><strong>Weapons:</strong> Simple weapons, hand crossbows, longswords, rapiers, shortswords<br /><strong>Tools:</strong> Thieves' tools<br /><strong>Saving Throws:</strong> Dexterity, Intelligence<br /><strong>Skills:</strong> Choose four from Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Performance, Persuasion, Sleight of Hand, and Stealth</p><h1>Rogue Advancement</h1><table><thead><tr><td>Level</td><td>Proficiency Bonus</td><td>Sneak Attack</td><td>Features</td></tr></thead><tbody><tr><td>1st</td><td>+2</td><td>1d6</td><td>Expertise, Sneak Attack, Thieves' Cant</td></tr><tr><td>2nd</td><td>+2</td><td>1d6</td><td>Cunning Action</td></tr><tr><td>3rd</td><td>+2</td><td>2d6</td><td>Roguish Archetype</td></tr><tr><td>4th</td><td>+2</td><td>2d6</td><td>Ability Score Improvement</td></tr><tr><td>5th</td><td>+3</td><td>3d6</td><td>Uncanny Dodge</td></tr><tr><td>6th</td><td>+3</td><td>3d6</td><td>Expertise improvement</td></tr><tr><td>7th</td><td>+3</td><td>4d6</td><td>Evasion</td></tr><tr><td>8th</td><td>+3</td><td>4d6</td><td>Ability Score Improvement</td></tr><tr><td>9th</td><td>+4</td><td>5d6</td><td>Roguish Archetype feature</td></tr><tr><td>10th</td><td>+4</td><td>5d6</td><td>Ability Score Improvement</td></tr><tr><td>11th</td><td>+4</td><td>6d6</td><td>Reliable Talent</td></tr><tr><td>12th</td><td>+4</td><td>6d6</td><td>Ability Score Improvement</td></tr><tr><td>13th</td><td>+5</td><td>7d6</td><td>Roguish Archetype feature</td></tr><tr><td>14th</td><td>+5</td><td>7d6</td><td>Blindsense</td></tr><tr><td>15th</td><td>+5</td><td>8d6</td><td>Slippery Mind</td></tr><tr><td>16th</td><td>+5</td><td>8d6</td><td>Ability Score Improvement</td></tr><tr><td>17th</td><td>+6</td><td>9d6</td><td>Roguish Archetype feature</td></tr><tr><td>18th</td><td>+6</td><td>9d6</td><td>Elusive</td></tr><tr><td>19th</td><td>+6</td><td>10d6</td><td>Ability Score Improvement</td></tr><tr><td>20th</td><td>+6</td><td>10d6</td><td>Stroke of Luck</td></tr></tbody></table><h1>Roguish Archetypes</h1><p>Rogues have many features in common, including their emphasis on perfecting their skills, their precise and deadly approach to combat, and their increasingly quick reflexes. But different rogues steer those talents in varying directions, embodied by the rogue archetypes. Your choice of archetype is a reflection of your focus—not necessarily an indication of your chosen profession, but a description of your preferred techniques.</p><p>Thief</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>class</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Classes (SRD)</td></tr><tr><th>ID source</th><td>xEb8jmA5HlNs7xTF</td></tr><tr><th>Type source</th><td>class</td></tr><tr><th>Identifiant DnD</th><td>rogue</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!019dxq8f00tb20eh"
+}

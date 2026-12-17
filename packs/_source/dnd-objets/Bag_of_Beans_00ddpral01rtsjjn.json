@@ -1,0 +1,46 @@
+{
+  "name": "Bag of Beans",
+  "type": "equipment",
+  "_id": "00ddpral01rtsjjn",
+  "img": "icons/containers/bags/coinpouch-simple-leather-tan.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 3100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "F8QpasPjLrw2POzE",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p>Inside this heavy cloth bag are 3d4 #Bag of Beans contents dry beans. The bag weighs 1/2 pound plus 1/4 pound for each bean it contains.</p><p>If you dump the bag's contents out on the ground, they explode in a 10-foot radius, extending from the beans. Each creature in the area, including you, must make a DC 15 Dexterity saving throw, taking 5d4 fire damage on a failed save, or half as much damage on a successful one. The fire ignites flammable objects in the area that aren't being worn or carried.</p><p>If you remove a bean from the bag, plant it in dirt or sand, and then water it, the bean produces an effect 1 minute later from the ground where it was planted. The GM can choose an effect from the Bag of Beans table, determine it randomly, or create an effect.</p><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Degats</th><td>: fire</td></tr><tr><th>Rareté</th><td>rare</td></tr><tr><th>Poids</th><td>3.5 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "4000 gp",
+    "prices": {
+      "gp": 4000
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>F8QpasPjLrw2POzE</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>bag-of-beans</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00ddpral01rtsjjn"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Berserk",
+  "type": "equipment",
+  "_id": "01ece38601wifhj0",
+  "img": "icons/magic/movement/abstract-ribbons-red-orange.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 1900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmBerserk0000000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>Whenever the monster starts its turn &amp;Reference[Bloodied], roll 1d6. On a 6, the monster goes berserk. On each of its turns while berserk, the monster attacks the nearest creature it can see. If no creature is near enough to move to and attack, the monster attacks an object. Once the monster goes berserk, it remains so until it is destroyed or it is no longer Bloodied.</p><p>The monster's creator, if within  feet of the berserk monster, can try to calm it by taking an action to make a  DC 15 Charisma (Persuasion) check; the golem must be able to hear its creator. If this check succeeds, the golem ceases being berserk until the start of its next turn, at which point it resumes rolling for the Berserk trait again if it is still Bloodied.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmBerserk0000000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>berserk</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01ece38601wifhj0"
+}

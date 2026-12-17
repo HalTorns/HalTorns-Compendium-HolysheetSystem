@@ -1,0 +1,46 @@
+{
+  "name": "Belt of Giant Strength",
+  "type": "equipment",
+  "_id": "017nh2ef014r8sm5",
+  "img": "icons/equipment/waist/belt-coiled-leather-steel.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 1750000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgBeltOfGiantSt",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>Wondrous Item, Rarity Varies (Requires Attunement)</em></p><p>While wearing this belt, your Strength changes to a score granted by the belt. The type of giant determines the score (see the table below). The item has no effect on you if your Strength without the belt is equal to or greater than the belt's score.</p><table><thead><tr><td>Belt</td><td>Str.</td><td>Rarity</td></tr></thead><tbody><tr><td><em>Belt of Giant Strength</em> (hill)</td><td>21</td><td>Rare</td></tr><tr><td><em>Belt of Giant Strength</em> (frost or stone)</td><td>23</td><td>Very Rare</td></tr><tr><td><em>Belt of Giant Strength</em> (fire)</td><td>25</td><td>Very Rare</td></tr><tr><td><em>Belt of Giant Strength</em> (cloud)</td><td>27</td><td>Legendary</td></tr><tr><td><em>Belt of Giant Strength</em> (storm)</td><td>29</td><td>Legendary</td></tr></tbody></table>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "0 gp",
+    "prices": {
+      "gp": 0
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgBeltOfGiantSt</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>belt-of-giant-strength</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!017nh2ef014r8sm5"
+}

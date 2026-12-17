@@ -1,0 +1,317 @@
+{
+  "name": "Prismatic Rays",
+  "_id": "017zo25v00xfyff9",
+  "img": "icons/magic/light/projectiles-pink-purple.webp",
+  "folder": null,
+  "sort": 75000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "phbPrismaticRays",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "_id": "Yh9bG6idhWWwUmdS",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "Yh9bG6idhWWwUmdS",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p><em>Failed Save:</em>  damage.</p><p><em>Successful Save:</em> Half as much damage.</p>",
+      "name": "Red",
+      "documentUuid": null,
+      "_key": "!tables.results!017zo25v00xfyff9.Yh9bG6idhWWwUmdS"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "_id": "WtYqe4zm1DJyXmI5",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "WtYqe4zm1DJyXmI5",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p><em>Failed Save:</em>  acid damage.</p><p><em>Successful Save:</em> Half as much damage.</p>",
+      "name": "Orange",
+      "documentUuid": null,
+      "_key": "!tables.results!017zo25v00xfyff9.WtYqe4zm1DJyXmI5"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "_id": "DYdvoPQwjzkQAmOz",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "DYdvoPQwjzkQAmOz",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p><em>Failed Save:</em>  damage.</p><p><em>Successful Save:</em> Half as much damage.</p>",
+      "name": "Yellow",
+      "documentUuid": null,
+      "_key": "!tables.results!017zo25v00xfyff9.DYdvoPQwjzkQAmOz"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "_id": "VJ0WNUsuWtNqlr7M",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "VJ0WNUsuWtNqlr7M",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p><em>Failed Save:</em>  damage.</p><p><em>Successful Save:</em> Half as much damage.</p>",
+      "name": "Green",
+      "documentUuid": null,
+      "_key": "!tables.results!017zo25v00xfyff9.VJ0WNUsuWtNqlr7M"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "_id": "xZgEE34Oi8lV3z8S",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "xZgEE34Oi8lV3z8S",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p><em>Failed Save:</em>  damage.</p><p><em>Successful Save:</em> Half as much damage.</p>",
+      "name": "Blue",
+      "documentUuid": null,
+      "_key": "!tables.results!017zo25v00xfyff9.xZgEE34Oi8lV3z8S"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "_id": "9roEeqKHIauLWYsP",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "9roEeqKHIauLWYsP",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Restrained] condition and makes a  saving throw at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>Greater Restoration</em> spell. The successes and failures needn’t be consecutive; keep track of both until the target collects three of a kind.</p>",
+      "name": "Indigo",
+      "documentUuid": null,
+      "_key": "!tables.results!017zo25v00xfyff9.9roEeqKHIauLWYsP"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "_id": "YRy23VFeS34ZU0kN",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "YRy23VFeS34ZU0kN",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p><em>Failed Save:</em> The target has the &amp;Reference[Blinded] condition and makes a  saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM’s choice).</p>",
+      "name": "Violet",
+      "documentUuid": null,
+      "_key": "!tables.results!017zo25v00xfyff9.YRy23VFeS34ZU0kN"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "_id": "w7WNMlR1c0Bmsj1l",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "w7WNMlR1c0Bmsj1l",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>The target is struck by two rays. Roll twice, rerolling any 8.</p>",
+      "name": "Special",
+      "documentUuid": null,
+      "_key": "!tables.results!017zo25v00xfyff9.w7WNMlR1c0Bmsj1l"
+    }
+  ],
+  "formula": "1d8",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!017zo25v00xfyff9"
+}

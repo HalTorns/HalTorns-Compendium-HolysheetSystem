@@ -1,0 +1,46 @@
+{
+  "name": "Plate Armor",
+  "type": "equipment",
+  "_id": "00477hs201php620",
+  "img": "icons/equipment/chest/breastplate-collared-steel.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "OjkIqlW2UpgFcjZa",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p>Plate consists of shaped, interlocking metal plates to cover the entire body. A suit of plate includes gauntlets, heavy leather boots, a visored helmet, and thick layers of padding underneath the armor. Buckles and straps distribute the weight over the body.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Poids</th><td>65 lb</td></tr><tr><th>Proprietes</th><td>stealthDisadvantage</td></tr></table>",
+    "quantity": 1,
+    "price": "1500 gp",
+    "prices": {
+      "gp": 1500
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 18,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>OjkIqlW2UpgFcjZa</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>plate-armor</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00477hs201php620"
+}

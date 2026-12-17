@@ -1,0 +1,199 @@
+{
+  "name": "Mummy",
+  "type": "npc",
+  "_id": "01gassei01n9wk2k",
+  "img": "systems/dnd5e/tokens/undead/Mummy.webp",
+  "folder": "01n1mmg101bzrk1n",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmMummy000000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Mummy",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Mummy/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "undead",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>3</td></tr><tr><th>CA</th><td>11</td></tr><tr><th>PV</th><td>58</td></tr><tr><th>Caracteristiques</th><td>Force: 16, Dexterite: 8, Constitution: 15, Intelligence: 6, Sagesse: 12, Charisme: 12</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Dreadful Glare</strong> (feat): Wisdom Saving Throw: DC , one  the monster can see within  feet. Failure: The target has the &amp;amp;Reference[Frightened apply=false] condition until the end of the  attacks and uses  Donnees DnD converties Type DnD feat</li><li><strong>Rotting Fist</strong> (weapon):   If the target is a creature, it is cursed. While cursed, the target can&#39;t regain Hit Points, its Hit Point maximum doesn&#39;t return to normal when finishing a Long Rest, and its Hit Point maximum decreases by 10 (3d6) every 24 hours that elapse. A creature dies and turns to dust if</li></ul>",
+    "history": "",
+    "level": 3,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 19,
+        "max": 19
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 48,
+      "dexterite": 24,
+      "endurance": 45,
+      "intelligence": 36,
+      "charisme": 36
+    },
+    "commonSkillValues": {
+      "courir-sauter": 45,
+      "discretion": 25,
+      "intimider": 35,
+      "mentir-convaincre": 35,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 25,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 20,
+      "combat-rapproche": 55,
+      "combat-distance": 35
+    },
+    "specialSkills": [
+      {
+        "id": "00716v7k01y643ru",
+        "name": "Dreadful Glare",
+        "description": "<p class=\"feature\"><em>Wisdom Saving Throw:</em> DC , one  the monster can see within  feet.</p><p><em>Failure:</em> The target has the &amp;Reference[Frightened apply=false] condition until the end of the monster's next turn.</p><p><em>Success:</em> The target is immune to this monster's Dreadful Glare for 24 hours.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The mummy makes two  attacks and uses </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01dkmhnr01i1unfd",
+        "name": "Rotting Fist",
+        "description": "<p class=\"feature\">  If the target is a creature, it is cursed. While cursed, the target can't regain Hit Points, its Hit Point maximum doesn't return to normal when finishing a Long Rest, and its Hit Point maximum decreases by 10 (3d6) every 24 hours that elapse. A creature dies and turns to dust if reduced to 0 Hit Points by this attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: necrotic</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 55
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Morts-vivants",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01gassei01n9wk2k"
+}

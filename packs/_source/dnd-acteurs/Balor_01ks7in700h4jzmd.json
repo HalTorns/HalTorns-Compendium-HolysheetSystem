@@ -1,0 +1,226 @@
+{
+  "name": "Balor",
+  "type": "npc",
+  "_id": "01ks7in700h4jzmd",
+  "img": "systems/dnd5e/tokens/thumbs/fiend/Balor.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "uZ8NrRenwYZ4qNf6",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Balor",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 3,
+    "height": 3,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/tokens/fiend/Balor.webp",
+      "tint": "#ffffff",
+      "scaleX": 2.3,
+      "scaleY": 2.3,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 3
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>19</td></tr><tr><th>CA</th><td>19</td></tr><tr><th>PV</th><td>262</td></tr><tr><th>Mouvement</th><td>fly 80, walk 40</td></tr><tr><th>Caracteristiques</th><td>Force: 26, Dexterite: 15, Constitution: 22, Intelligence: 20, Sagesse: 16, Charisme: 22</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Death Throes</strong> (feat): When the balor dies, it explodes, and each creature within 30 feet of it must make a  saving throw, taking  damage on a failed save, or half as much damage on a successful one. The explosion ignites flammable objects in that area that aren&#39;t being worn or carried, and it destroys the balor&#39;s weapons. Donnees DnD converties Type Dn</li><li><strong>Fire Aura</strong> (feat): At the start of each of the balor&#39;s turns, each creature within 5 feet of it takes  damage, and flammable objects in the aura that aren&#39;t being worn or carried ignite. A creature that touches the balor or hits it with a melee attack while within 5 feet of it takes  damage. Donnees DnD converties Type DnD feat Degats : fi</li><li><strong>Longsword</strong> (weapon):   If the balor scores a critical hit, it rolls damage dice three times, instead of twice. Donnees DnD converties Type DnD weapon Portee null ft Degats Activite: lightning Poids 3 lb Proprietes mgc, rch, ver</li><li><strong>Magic Resistance</strong> (feat): The balor has advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat</li><li><strong>Magic Weapons</strong> (feat): The balor&#39;s weapon attacks are magical. Donnees DnD converties Type DnD feat</li><li><strong>Multiattack</strong> (feat): The balor makes two attacks: one with its longsword and one with its whip. Donnees DnD converties Type DnD feat</li><li><strong>Teleport</strong> (feat): The balor magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see. Donnees DnD converties Type DnD feat</li><li><strong>Whip</strong> (weapon):   The target must succeed on a  saving throw or be pulled up to 25 feet toward the balor. Donnees DnD converties Type DnD weapon Portee null ft Degats Activite: fire Poids 3 lb Proprietes fin, mgc, rch</li></ul>",
+    "history": "",
+    "level": 19,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 87,
+        "max": 87
+      },
+      "armure": {
+        "value": 4
+      }
+    },
+    "aptitudeValues": {
+      "force": 78,
+      "dexterite": 45,
+      "endurance": 66,
+      "intelligence": 60,
+      "charisme": 66
+    },
+    "commonSkillValues": {
+      "courir-sauter": 70,
+      "discretion": 40,
+      "intimider": 60,
+      "mentir-convaincre": 60,
+      "perception": 45,
+      "psychologie": 45,
+      "reflexes": 40,
+      "soigner": 45,
+      "survie": 45,
+      "artisanat": 55,
+      "combat-rapproche": 95,
+      "combat-distance": 70
+    },
+    "specialSkills": [
+      {
+        "id": "005zmi3q0121ejqo",
+        "name": "Death Throes",
+        "description": "<p>When the balor dies, it explodes, and each creature within 30 feet of it must make a  saving throw, taking  damage on a failed save, or half as much damage on a successful one.</p><p>The explosion ignites flammable objects in that area that aren't being worn or carried, and it destroys the balor's weapons.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: fire</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01d6tuch0167qnzj",
+        "name": "Fire Aura",
+        "description": "<p>At the start of each of the balor's turns, each creature within 5 feet of it takes  damage, and flammable objects in the aura that aren't being worn or carried ignite.</p><p>A creature that touches the balor or hits it with a melee attack while within 5 feet of it takes  damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: fire</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01i0ntpu01ralzhw",
+        "name": "Longsword",
+        "description": "<p> </p><p>If the balor scores a critical hit, it rolls damage dice three times, instead of twice.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Activite: lightning</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>mgc, rch, ver</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "0127heo600t9x4vw",
+        "name": "Magic Resistance",
+        "description": "<p>The balor has advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01hzewc201ml35n8",
+        "name": "Magic Weapons",
+        "description": "<p>The balor's weapon attacks are magical.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01eh2dsl0029wabj",
+        "name": "Multiattack",
+        "description": "<p>The balor makes two attacks: one with its longsword and one with its whip.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00wm19lv01u14ro5",
+        "name": "Teleport",
+        "description": "<p>The balor magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ws0vea01571ev0",
+        "name": "Whip",
+        "description": "<p>  The target must succeed on a  saving throw or be pulled up to 25 feet toward the balor.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>fin, mgc, rch</td></tr></table>",
+        "value": 95
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01ks7in700h4jzmd"
+}

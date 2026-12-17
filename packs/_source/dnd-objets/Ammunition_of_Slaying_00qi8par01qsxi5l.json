@@ -1,0 +1,46 @@
+{
+  "name": "Ammunition of Slaying",
+  "type": "equipment",
+  "_id": "00qi8par01qsxi5l",
+  "img": "icons/weapons/ammunition/arrow-broadhead-glowing-orange.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgSlayingAmmuni",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p>This magic ammunition is meant to slay creatures of a particular type, which the GM chooses or determines randomly by rolling on the table below. If a creature of that type takes damage from the ammunition, the creature makes a DC 17 Constitution saving throw, taking an extra 6d10 Force damage on a failed save or half as much extra damage on a successful one.</p><p>After dealing its extra damage to a creature, the ammunition becomes nonmagical.</p><details><summary>Creature Type Table (click to expand)</summary><p></p></details><p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Degats</th><td>Slaying Save: force</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>0.02 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "0 gp",
+    "prices": {
+      "gp": 0
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgSlayingAmmuni</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>ammunition-of-slaying</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00qi8par01qsxi5l"
+}

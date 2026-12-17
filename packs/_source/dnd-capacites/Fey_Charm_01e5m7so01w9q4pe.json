@@ -1,0 +1,44 @@
+{
+  "name": "Fey Charm",
+  "type": "equipment",
+  "_id": "01e5m7so01w9q4pe",
+  "img": "icons/consumables/plants/leaf-veins-glowing-green.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "SGgVxdZbmsStfeGB",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\">\n<p>the monster targets one humanoid or beast that she can see within 30 feet of her. If the target can see the monster, it must succeed on a <strong>DC 14 Wisdom</strong> saving throw or be magically charmed.</p><p>The charmed creature regards the monster as a trusted friend to be heeded and protected. Although the target isn't under the monster's control, it takes the monster's requests or actions in the most favorable way it can.Each time the monster or its allies do anything harmful to the target, it can repeat the saving throw, ending the effect on itself on a success. Otherwise, the effect lasts 24 hours or until the monster dies, is on a different plane of existence from the target, or ends the effect as a bonus action. If a target's saving throw is successful, the target is immune to the monster's Fey Charm for the next 24 hours. the monster can have no more than one humanoid and up to three beasts charmed at a time.</p>\n</section>\n<p>the monster targets one humanoid or beast that she can see within 30 feet of her. If the target can see the monster, it must make a <strong>Wisdom</strong> saving throw. Each time the monster or its allies do anything harmful to the target, it can repeat the saving throw.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>SGgVxdZbmsStfeGB</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>fey-charm</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01e5m7so01w9q4pe"
+}

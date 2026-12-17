@@ -1,0 +1,292 @@
+{
+  "name": "Randal",
+  "type": "character",
+  "_id": "00kjojl601fkqq9c",
+  "img": "systems/dnd5e/tokens/heroes/FighterShield.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "RandalLv05000000",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Randal",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75,
+      "src": "systems/dnd5e/tokens/heroes/FighterShield.webp",
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": ".Item.oWaVsnk5p6pPAqtg"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "xDeqi8Udgyksm0Ut",
+    "origin": "WtW4C15JW74zrx7Y",
+    "description": "<p>Randal worked his way through the ranks of his hometown's guard, ultimately growing restless with city life and wandering off in search of adventure.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>49</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 8, Constitution: 16, Intelligence: 10, Sagesse: 13, Charisme: 12</td></tr><tr><th>Competences</th><td>Acrobaties: 1, Athletisme: 1, Perspicacite: 1, Intimidation: 1, Medecine: 1, Perception: 1, Persuasion: 1, Survie: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Action Surge</strong> (feat): You can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action, except the Magic action. Once you use this feature, you can&#39;t do so again until you finish a Short or Long Rest. Starting at level 17, you can use it twice before a rest but only once on a turn. Foundry Note This feature includes a limited use that</li><li><strong>Caltrops</strong> (consumable): As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its Speed reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrop</li><li><strong>Champion</strong> (subclass): Pursue Physical Excellence in Combat A Champion focuses on the development of martial prowess in a relentless pursuit of victory. Champions combine rigorous training with physical excellence to deal devastating blows, withstand peril, and garner glory. Whether in athletic contests or bloody battle, Champions strive for the crown of the victor. Donnees DnD co</li><li><strong>Clothes, Traveler&#39;s</strong> (equipment): Traveler&#39;s Clothes are resilient garments designed for travel in various environments. Donnees DnD converties Type DnD equipment Poids 4 lb</li><li><strong>Crowbar</strong> (loot): Using a Crowbar gives you Advantage on Strength checks where the Crowbar&#39;s leverage can be applied. Donnees DnD converties Type DnD loot Poids 5 lb</li><li><strong>Defense</strong> (feat): (Prerequisite: Fighting Style Feature) While you&#39;re wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class. Foundry Note This feature includes an Active Effect which provides the Armor Class bonus. Disable it when you are not wearing armor. Donnees DnD converties Type DnD feat</li><li><strong>Dice</strong> (tool): Ability: Wisdom Utilize: Discern whether someone is cheating (DC 10), or win the game (DC 20) Donnees DnD converties Type DnD tool Poids 0 lb</li><li><strong>Dungeoneer&#39;s Pack</strong> (container): A Dungeoneer&#39;s Pack contains the following items: Backpack, Caltrops, Crowbar, 2 flasks of Oil, 10 days of Fighting Style feat of your choice. Defense is recommended. Whenever you gain a Fighter level, you can replace the feat you chose with a different Fighting Sty</li><li><strong>Greatsword</strong> (weapon): Donnees DnD converties Type DnD weapon Portee null ft Poids 6 lb Proprietes hvy, two</li><li><strong>Halberd</strong> (weapon): Donnees DnD converties Type DnD weapon Portee null ft Poids 6 lb Proprietes hvy, rch, two</li><li><strong>Healer&#39;s Kit</strong> (consumable): A Healer&#39;s Kit has ten uses. As a Utilize action, you can expend one of its uses to stabilize an Unconscious creature that has 0 Hit Points without needing to make a Wisdom (Medicine) check. Donnees DnD converties Type DnD consumable Poids 3 lb</li><li><strong>Human</strong> (race):  Human Traits Creature Type: Humanoid Size: Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species Speed: 30 feet As a Human, you have these special traits. Resourceful. You gain Heroic </li><li><strong>Improved Critical</strong> (feat): Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a roll of 19 or 20 on the d20. Foundry Note This feature automatically increases the Critical Hit threshold to 19. Donnees DnD converties Type DnD feat</li><li><strong>Javelin</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 30 ft Poids 2 lb Proprietes thr</li><li><strong>Oil</strong> (consumable): You can douse a creature, object, or space with Oil or use it as fuel, as detailed below. Dousing a Creature or an Object. When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modi</li><li><strong>Pike</strong> (weapon): Donnees DnD converties Type DnD weapon Portee null ft Poids 18 lb Proprietes hvy, rch, two</li><li><strong>Potion of Healing</strong> (consumable): Potion, Common You regain 2d4 + 2 Hit Points when you drink this potion. Whatever its potency, the potion&#39;s red liquid glimmers when agitated. Donnees DnD converties Type DnD consumable Rareté common Poids 0.5 lb Proprietes mgc</li><li><strong>Rations</strong> (consumable): Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See &amp;amp;Reference[Malnutrition] in the rules glossary for the risks of not eating. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Remarkable Athlete</strong> (feat): Thanks to your athleticism, you have Advantage on Initiative rolls and Strength (Athletics) checks. In addition, immediately after you score a Critical Hit, you can move up to half your Speed without provoking Opportunity Attacks. Foundry Note This feature automatically grants Advantage on Initiative rolls. Donnees DnD converties Type DnD feat</li><li><strong>Resourceful</strong> (feat): You gain Heroic Inspiration whenever you finish a Long Rest. Donnees DnD converties Type DnD feat</li><li><strong>Rope</strong> (consumable): As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check. You can bind an unwilling creature with the Rope only if the creature has the &amp;amp;Reference[Grappled], &amp;amp;Reference[Incapacitated], or &amp;amp;Reference[Restrained] condition.</li><li><strong>Savage Attacker</strong> (feat): You&#39;ve trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon&#39;s damage dice twice and use either roll against the target. Donnees DnD converties Type DnD feat</li><li><strong>Second Wind</strong> (feat): You have a limited well of physical and mental stamina that you can draw on. As a Bonus Action, you can use it to regain Hit Points equal to 1d10 plus your Fighter level. You can use this feature twice. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest. When you reach certain Fighter levels</li><li><strong>Skilled</strong> (feat): You gain proficiency in any combination of three skills or tools of your choice. Repeatable. You can take this feat more than once. Donnees DnD converties Type DnD feat</li><li><strong>Skillful</strong> (feat): You gain proficiency in one skill of your choice. Foundry Note You will be prompted for this choice when you select this Species. Donnees DnD converties Type DnD feat</li><li><strong>Soldier</strong> (background): Ability Scores: Strength, Dexterity, Constitution Feat: Savage Attacker Skill Proficiencies: Athletics and Intimidation Tool Proficiency: Choose one kind of Gaming Set (see chapter 6) Eq</li><li><strong>Splint Armor</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 60 lb Proprietes stealthDisadvantage</li><li><strong>Tactical Mind</strong> (feat): You have a mind for tactics on and off the battlefield. When you fail an ability check, you can expend a use of your Second Wind to push yourself toward success. Rather than regaining Hit Points, you roll 1d10 and add the number rolled to the ability check, potentially turning it into a success. If the check still fails, this use of Second Wind isn&#39;t expende</li><li><strong>Tactical Shift</strong> (feat): Whenever you activate your Second Wind with a Bonus Action, you can move up to half your Speed without provoking Opportunity Attacks. Donnees DnD converties Type DnD feat</li><li><strong>Tinderbox</strong> (equipment): A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Torch</strong> (consumable): A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage. Donnees DnD converties Type DnD consumable Degats : fire Poids 1 lb</li><li><strong>Versatile</strong> (feat): You gain an Origin feat of your choice. Skilled is recommended. Foundry Note You will be prompted for your choice when you select this Species. Donnees DnD converties Type DnD feat</li><li><strong>Water (Pint)</strong> (consumable): If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD consumable Poids 1 lb</li><li><strong>Waterskin</strong> (container): A Waterskin holds up to 4 pints. If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Weapon Mastery</strong> (feat): Your training with weapons allows you to use the mastery properties of three kinds of Simple or Martial weapons of your choice. Whenever you finish a Long Rest, you can practice weapon drills and change one of those weapon choices. When you reach certain Fighter levels, you gain the ability to use the mastery properties of more kinds of weapons, as shown in </li><li><strong>Winged Boots</strong> (equipment): Wondrous Item, Uncommon (Requires Attunement) These boots have 4 charges and regain 1d4 expended charges daily at dawn. While wearing the boots, you can take a Magic action to expend 1 charge, gaining a Fly Speed of 30 feet for 1 hour. If you are flying when the duration expires, you descend at a rate of 30 feet per round until you land. Donnees DnD converti</li></ul>",
+    "history": "<p>Randal worked his way through the ranks of his hometown's guard, ultimately growing restless with city life and wandering off in search of adventure.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 24,
+      "endurance": 48,
+      "intelligence": 39,
+      "charisme": 36
+    },
+    "commonSkillValues": {
+      "courir-sauter": 60,
+      "discretion": 25,
+      "intimider": 45,
+      "mentir-convaincre": 45,
+      "perception": 45,
+      "psychologie": 45,
+      "reflexes": 35,
+      "soigner": 45,
+      "survie": 45,
+      "artisanat": 30,
+      "combat-rapproche": 60,
+      "combat-distance": 35
+    },
+    "specialSkills": [
+      {
+        "id": "015vpg2e00sdm99w",
+        "name": "Action Surge",
+        "description": "<p>You can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action, except the Magic action.</p><p>Once you use this feature, you can't do so again until you finish a Short or Long Rest. Starting at level 17, you can use it twice before a rest but only once on a turn.</p><section id=\"secret-nYOY8k3V38g8mZIS\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes a limited use that increases automatically at level 17.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00vjlm8900kx4llz",
+        "name": "Defense",
+        "description": "<p><em>(Prerequisite: Fighting Style Feature)</em></p><p>While you're wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class.</p><section id=\"secret-y8skH0HHunT4I5NR\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which provides the Armor Class bonus. Disable it when you are not wearing armor.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00jyih4401t1r0hi",
+        "name": "Extra Attack",
+        "description": "<p>You can attack twice instead of once whenever you take the Attack action on your turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01u6lsyc01xyvknm",
+        "name": "Fighting Style",
+        "description": "<p>You have honed your martial prowess and gain a Fighting Style feat of your choice. Defense is recommended.</p><p>Whenever you gain a Fighter level, you can replace the feat you chose with a different Fighting Style feat.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00re3z4d01mxj50z",
+        "name": "Greatsword",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>6 lb</td></tr><tr><th>Proprietes</th><td>hvy, two</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "00psivmc01ctbrom",
+        "name": "Halberd",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>6 lb</td></tr><tr><th>Proprietes</th><td>hvy, rch, two</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "01hu5vom013jixnk",
+        "name": "Improved Critical",
+        "description": "<p>Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a roll of 19 or 20 on the d20.</p><section class=\"secret\" id=\"secret-dBJx5qqxTcKzMys8\"><p><strong>Foundry Note</strong></p><p>This feature automatically increases the Critical Hit threshold to 19.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01xkvnlu007ki97o",
+        "name": "Javelin",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>thr</td></tr></table>",
+        "value": 35
+      },
+      {
+        "id": "01ff1ond0023juc3",
+        "name": "Pike",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>18 lb</td></tr><tr><th>Proprietes</th><td>hvy, rch, two</td></tr></table>",
+        "value": 60
+      },
+      {
+        "id": "005pasay01e74i6k",
+        "name": "Remarkable Athlete",
+        "description": "<p>Thanks to your athleticism, you have Advantage on Initiative rolls and Strength (Athletics) checks.</p><p>In addition, immediately after you score a Critical Hit, you can move up to half your Speed without provoking Opportunity Attacks.</p><section class=\"secret\" id=\"secret-uyi38uA0t76MZ3Ae\"><p><strong>Foundry Note</strong></p><p>This feature automatically grants Advantage on Initiative rolls.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00vnhef600hgambw",
+        "name": "Resourceful",
+        "description": "<p>You gain Heroic Inspiration whenever you finish a Long Rest.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01cve2fu00p7psqw",
+        "name": "Savage Attacker",
+        "description": "<p>You've trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon's damage dice twice and use either roll against the target.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ew1vi101rs6ce3",
+        "name": "Second Wind",
+        "description": "<p>You have a limited well of physical and mental stamina that you can draw on. As a Bonus Action, you can use it to regain Hit Points equal to 1d10 plus your Fighter level.</p><p>You can use this feature twice. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.</p><p>When you reach certain Fighter levels, you gain more uses of this feature, as shown in the Second Wind column of the Fighter Features table.</p><section class=\"secret\" id=\"secret-GEvXAMpxWEFigqSc\"><p><strong>Foundry Note</strong></p><p>This feature automatically scales in usage and recovers the correct number of uses on a Short and Long Rest.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01fc7qky012zyeig",
+        "name": "Skilled",
+        "description": "<p>You gain proficiency in any combination of three skills or tools of your choice.</p><p><strong>Repeatable.</strong> You can take this feat more than once.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00863qly013fkewk",
+        "name": "Skillful",
+        "description": "<p>You gain proficiency in one skill of your choice.</p><section id=\"secret-lvP62g2xTxkz2VN3\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted for this choice when you select this Species.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01qoip6001suevgm",
+        "name": "Tactical Mind",
+        "description": "<p>You have a mind for tactics on and off the battlefield. When you fail an ability check, you can expend a use of your Second Wind to push yourself toward success. Rather than regaining Hit Points, you roll 1d10 and add the number rolled to the ability check, potentially turning it into a success. If the check still fails, this use of Second Wind isn't expended.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00uddepe01nee9ag",
+        "name": "Tactical Shift",
+        "description": "<p>Whenever you activate your Second Wind with a Bonus Action, you can move up to half your Speed without provoking Opportunity Attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01jcepn701t2oyyp",
+        "name": "Versatile",
+        "description": "<p>You gain an Origin feat of your choice. Skilled is recommended.</p><section id=\"secret-9E1yve6WHohyBage\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted for your choice when you select this Species.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00bqqwtv00s6kh35",
+        "name": "Weapon Mastery",
+        "description": "<p>Your training with weapons allows you to use the mastery properties of three kinds of Simple or Martial weapons of your choice. Whenever you finish a Long Rest, you can practice weapon drills and change one of those weapon choices.</p><p>When you reach certain Fighter levels, you gain the ability to use the mastery properties of more kinds of weapons, as shown in the Weapon Mastery column of the Fighter Features table.</p><section class=\"secret\" id=\"secret-Qfoze6XoZUYIlAnw\"><p><strong>Foundry Note</strong></p><p>To change your masteries toggle on the \"Edit\" mode of your sheet. On the \"Details\" tab click on the cog icon next to \"Weapons\" in the bottom right. You can place a check in the mastery column of your chosen weapons.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00kjojl601fkqq9c"
+}

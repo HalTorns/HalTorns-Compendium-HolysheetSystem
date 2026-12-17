@@ -1,0 +1,44 @@
+{
+  "name": "Vampire Weaknesses",
+  "type": "equipment",
+  "_id": "019116n7017q4t8x",
+  "img": "icons/magic/control/encase-creature-monster-hold.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "Ervkb8H99e2Beiae",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>the monster has the following flaws:</p><p><em>Forbiddance</em>. the monster can't enter a residence without an invitation from one of the occupants<strong>. </strong></p><p><em>Harmed by Running Water</em>. the monster takes 20 <em>acid damage</em> if it ends its turn in running water<strong>. </strong></p><p><em>Stake to the Heart</em>. If a piercing weapon made of wood is driven into the monster's heart while the monster is incapacitated in its resting place, the monster is paralyzed until the stake is removed.</p><p><em>Sunlight Hypersensitivity</em>. the monster takes 20 <em>radiant damage</em> when it starts its turn in sunlight. While in sunlight, it has<strong> disadvantage </strong>on attack rolls and ability checks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>Ervkb8H99e2Beiae</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>vampire-weaknesses</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!019116n7017q4t8x"
+}

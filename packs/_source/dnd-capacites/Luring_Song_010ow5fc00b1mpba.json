@@ -1,0 +1,44 @@
+{
+  "name": "Luring Song",
+  "type": "equipment",
+  "_id": "010ow5fc00b1mpba",
+  "img": "icons/skills/trades/music-singing-voice-blue.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 13800000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmLuringSong0000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The monster sings a magical melody, which lasts until the monster's Concentration ends on it.</p><p class=\"feature\"><em>Wisdom Saving Throw:</em> DC , each  in a -foot Emanation originating from the monster when the song starts.</p><p class=\"feature\"><em>Failure:</em> The target has the &amp;Reference[Charmed apply=false] condition until the song ends and repeats the save at the end of each of its turns. While Charmed, the target has the &amp;Reference[Incapacitated apply=false] condition and ignores the Luring Song of other harpies.</p><p class=\"feature\">If the target is more than 5 feet from the monster, the target moves on its turn toward the monster by the most direct route, trying to get within 5 feet of the monster. It doesn't avoid &amp;Reference[OpportunityAttacks]; however, before moving into damaging terrain (such as lava or a pit) and whenever it takes damage from a source other than the monster, the target repeats the save.</p><p class=\"feature\"><em>Success:</em> The target is immune to this monster's Luring Song for 24 hours.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmLuringSong0000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>luring-song</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!010ow5fc00b1mpba"
+}

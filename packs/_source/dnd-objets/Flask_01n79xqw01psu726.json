@@ -1,0 +1,46 @@
+{
+  "name": "Flask",
+  "type": "equipment",
+  "_id": "01n79xqw01psu726",
+  "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+  "folder": "do0cZuzren68K4Tu",
+  "sort": 2200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbagFlask000000",
+      "sourceType": "container"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Contenant DnD",
+    "description": "<p>A Flask holds up to 1 pint.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>container</td></tr><tr><th>Poids</th><td>1 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "2 cp",
+    "prices": {
+      "cp": 2
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbagFlask000000</td></tr><tr><th>Type source</th><td>container</td></tr><tr><th>Identifiant DnD</th><td>flask</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01n79xqw01psu726"
+}

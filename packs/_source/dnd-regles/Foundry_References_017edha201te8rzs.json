@@ -1,0 +1,79 @@
+{
+  "name": "Foundry References",
+  "_id": "017edha201te8rzs",
+  "img": null,
+  "folder": null,
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "content24",
+      "sourceLabel": "Rules",
+      "sourceId": "dmgFoundryRefere",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "How to Use Template Items",
+      "type": "text",
+      "_id": "Ok4iCgD25ENgoRxE",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<section class=\"fvtt advice\"><figure class=\"icon\"><img src=\"systems/dnd5e/icons/spell-tiers/spell3.webp\" class=\"round\" /></figure><article><h3>Make Magical Items with Templates</h3><p>Magical items can often come with a lot of variants. For example, +1 armor can exist on Light, Medium, or Heavy Armor. For +1-3 armor alone that's <span style=\"text-decoration:underline\"><em><span style=\"text-decoration:underline\">36 items</span></em></span>! To keep your Compendia light and speedy we've created <strong>Template</strong> items which can be used to enchant any item. Now, the <strong>Armor, +1, +2, or +3</strong> item and your chosen armor type is all you need! Here's how you can use them:</p><p>Open an item like the Armor, +1, +2, or +3, change to the <strong>Effects</strong> tab, and drag your effect onto your item. This will automatically apply the enchantment, bring over any helpful Activities and Active Effects, and update the item's description with everything you need to know.</p><p>To remove an enchantment simply open the enchanted item, change to the <strong>Effects</strong> tab and right click on the enchantment where you can disable or delete it.</p></article></section>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "Ok4iCgD25ENgoRxE",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!017edha201te8rzs.Ok4iCgD25ENgoRxE"
+    }
+  ],
+  "_key": "!journal!017edha201te8rzs"
+}

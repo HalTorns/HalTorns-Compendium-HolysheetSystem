@@ -1,0 +1,44 @@
+{
+  "name": "Blasphemous Word",
+  "type": "equipment",
+  "_id": "01a3dqqj006wofil",
+  "img": "icons/magic/air/wind-vortex-swirl-purple.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "Xwj2GPqTxngS0j2L",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\">\n<p>the monster utters a blasphemous word. Each non-monster creature within 10 feet of the monster that can hear the magical utterance must succeed on a  <strong>DC 16 Constitution</strong> saving throw or be stunned until the end of the monster's next turn.</p>\n</section>\n<p>the monster utters a blasphemous word. Each non-monster creature within 10 feet of the monster that can hear the magical utterance must make a <strong>Constitution</strong> saving throw.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>Xwj2GPqTxngS0j2L</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>blasphemous-word</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01a3dqqj006wofil"
+}

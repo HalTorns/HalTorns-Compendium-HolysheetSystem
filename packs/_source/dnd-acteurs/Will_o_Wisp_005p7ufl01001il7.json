@@ -1,0 +1,217 @@
+{
+  "name": "Will-o'-Wisp",
+  "type": "npc",
+  "_id": "005p7ufl01001il7",
+  "img": "systems/dnd5e/tokens/undead/WilloWisp.webp",
+  "folder": "01n1mmg101bzrk1n",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmWillowisp00000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Will-o'-Wisp",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 0.5,
+    "height": 0.5,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Will-o'-Wisp/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 0.5
+  },
+  "system": {
+    "archetype": "undead",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>2</td></tr><tr><th>PV</th><td>27</td></tr><tr><th>Caracteristiques</th><td>Force: 1, Dexterite: 28, Constitution: 10, Intelligence: 13, Sagesse: 14, Charisme: 11</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Consume Life</strong> (feat): Constitution Saving Throw: DC ,  the monster can see within  feet. that has 0 Hit Points. Failure: The target dies, and the monster regains monster can&#39;t wear or carry anything. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Illumination</strong> (feat): The monster sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Incorporeal Movement</strong> (feat): The monster can move through other creatures and objects as if they were &amp;amp;Reference[Difficult Terrain]. It takes  damage if it ends its turn inside an object. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Shock</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Vanish</strong> (feat): The monster and its light have the &amp;amp;Reference[Invisible apply=false] condition until the monster&#39;s &amp;amp;Reference[Concentration] ends on this effect, which ends early immediately after the monster makes an attack roll or uses Consume Life. Donnees DnD converties Type DnD </li></ul>",
+    "history": "",
+    "level": 2,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 9,
+        "max": 9
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 5,
+      "dexterite": 84,
+      "endurance": 30,
+      "intelligence": 42,
+      "charisme": 33
+    },
+    "commonSkillValues": {
+      "courir-sauter": 5,
+      "discretion": 75,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 40,
+      "psychologie": 40,
+      "reflexes": 75,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 35,
+      "combat-rapproche": 85,
+      "combat-distance": 85
+    },
+    "specialSkills": [
+      {
+        "id": "00ea8k3j001geflx",
+        "name": "Consume Life",
+        "description": "<p class=\"feature\"><em>Constitution Saving Throw:</em> DC ,  the monster can see within  feet. that has 0 Hit Points.</p><p><em>Failure:</em> The target dies, and the monster regains </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "013km4yr01ys1vzt",
+        "name": "Ephemeral",
+        "description": "<p class=\"feature\">The monster can't wear or carry anything.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00qxnq2t00qxfrpv",
+        "name": "Illumination",
+        "description": "<p>The monster sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01p51f1o003q4wme",
+        "name": "Incorporeal Movement",
+        "description": "<p>The monster can move through other creatures and objects as if they were &amp;Reference[Difficult Terrain]. It takes  damage if it ends its turn inside an object.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "008wz7kr005g8121",
+        "name": "Shock",
+        "description": "<p class=\"feature\"> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 85
+      },
+      {
+        "id": "00vtse4500mbcyo3",
+        "name": "Vanish",
+        "description": "<p class=\"feature\">The monster and its light have the &amp;Reference[Invisible apply=false] condition until the monster's &amp;Reference[Concentration] ends on this effect, which ends early immediately after the monster makes an attack roll or uses Consume Life.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Morts-vivants",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!005p7ufl01001il7"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Sling Bullet of Slaying",
+  "type": "equipment",
+  "_id": "00kvsp18018dmebm",
+  "img": "icons/weapons/ammunition/bullet-ice-blue.webp",
+  "folder": "OhbVrpoiVgRV5IfL",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "Mj8fTo5VZKJJ7uMv",
+      "sourceType": "consumable"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Consommable DnD",
+    "description": "<p>A Bullet of Slaying is a magic weapon meant to slay a particular kind of creature. Some are more focused than others; for example, there are both Bullets of Dragon Slaying and Bullets of Blue Dragon Slaying. If a creature belonging to the type, race, or group associated with a Bullet of Slaying takes damage from the bullet, the creature must make a DC 17 Constitution saving throw, taking an extra 6d10 bludgeoning damage on a failed save, or half as much extra damage on a successful one.</p>\n<p>Once a Bullet of Slaying deals its extra damage to a creature, it becomes a nonmagical bullet.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>consumable</td></tr><tr><th>Degats</th><td>: bludgeoning</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>0.075 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "20000 gp",
+    "prices": {
+      "gp": 20000
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>Mj8fTo5VZKJJ7uMv</td></tr><tr><th>Type source</th><td>consumable</td></tr><tr><th>Identifiant DnD</th><td>sling-bullet-of-slaying</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00kvsp18018dmebm"
+}

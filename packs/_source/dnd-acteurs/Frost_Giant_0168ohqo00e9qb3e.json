@@ -1,0 +1,205 @@
+{
+  "name": "Frost Giant",
+  "type": "npc",
+  "_id": "0168ohqo00e9qb3e",
+  "img": "systems/dnd5e/tokens/thumbs/giant/FrostGiant.webp",
+  "folder": "01a3qqoe01bssebo",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmFrostGiant0000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Frost Giant",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 3,
+    "height": 3,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Frost Giant/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 3
+  },
+  "system": {
+    "archetype": "giant",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>8</td></tr><tr><th>CA</th><td>15</td></tr><tr><th>PV</th><td>149</td></tr><tr><th>Caracteristiques</th><td>Force: 23, Dexterite: 9, Constitution: 21, Intelligence: 9, Sagesse: 10, Charisme: 12</td></tr><tr><th>Competences</th><td>Athletisme: 1, Perception: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Frost Axe</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : cold Poids 0 lb Proprietes hvy, two</li><li><strong>Great Bow</strong> (weapon):  , and the target&#39;s Speed decreases by 10 feet until the end of its next turn. Donnees DnD converties Type DnD weapon Portee 150 ft Degats : cold Poids 0 lb Proprietes amm, two</li><li><strong>Multiattack</strong> (feat): The monster makes two attacks, using  or  in any combination. Donnees DnD converties Type DnD feat</li><li><strong>War Cry</strong> (feat): The monster or one  of its choice that can see or hear it gains  and has Advantage on attack rolls until the start of the monster&#39;s next turn. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 8,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 50,
+        "max": 50
+      },
+      "armure": {
+        "value": 2
+      }
+    },
+    "aptitudeValues": {
+      "force": 69,
+      "dexterite": 27,
+      "endurance": 63,
+      "intelligence": 30,
+      "charisme": 36
+    },
+    "commonSkillValues": {
+      "courir-sauter": 75,
+      "discretion": 25,
+      "intimider": 35,
+      "mentir-convaincre": 35,
+      "perception": 45,
+      "psychologie": 30,
+      "reflexes": 25,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 25,
+      "combat-rapproche": 75,
+      "combat-distance": 40
+    },
+    "specialSkills": [
+      {
+        "id": "01bkrop801ie4lq6",
+        "name": "Frost Axe",
+        "description": "<p class=\"feature\"> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: cold</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>hvy, two</td></tr></table>",
+        "value": 75
+      },
+      {
+        "id": "01dluu8h00imf0yv",
+        "name": "Great Bow",
+        "description": "<p class=\"feature\"> , and the target's Speed decreases by 10 feet until the end of its next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Degats</th><td>: cold</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>amm, two</td></tr></table>",
+        "value": 40
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p class=\"feature\">The monster makes two attacks, using  or  in any combination.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00ph44eo01uw6lzm",
+        "name": "War Cry",
+        "description": "<p class=\"feature\">The monster or one  of its choice that can see or hear it gains  and has Advantage on attack rolls until the start of the monster's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Geants",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!0168ohqo00e9qb3e"
+}

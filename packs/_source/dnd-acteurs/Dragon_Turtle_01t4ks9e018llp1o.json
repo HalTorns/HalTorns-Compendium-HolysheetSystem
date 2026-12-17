@@ -1,0 +1,214 @@
+{
+  "name": "Dragon Turtle",
+  "type": "npc",
+  "_id": "01t4ks9e018llp1o",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "01ksnhz900ziu4xr",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "ijsfYEDqSuwQXwNN",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Dragon Turtle",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 4,
+    "height": 4,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 4
+  },
+  "system": {
+    "archetype": "dragon",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>17</td></tr><tr><th>CA</th><td>20</td></tr><tr><th>PV</th><td>341</td></tr><tr><th>Mouvement</th><td>swim 40, walk 20</td></tr><tr><th>Caracteristiques</th><td>Force: 25, Dexterite: 10, Constitution: 20, Intelligence: 10, Sagesse: 12, Charisme: 12</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Amphibious</strong> (feat): The dragon turtle can breathe air and water. Donnees DnD converties Type DnD feat</li><li><strong>Bite</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Claw</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Multiattack</strong> (feat): The dragon turtle makes three attacks: one with its bite and two with its claws. It can make one tail attack in place of its two claw attacks. Donnees DnD converties Type DnD feat</li><li><strong>Steam Breath</strong> (feat): The dragon turtle exhales scalding steam in a 60-foot cone. Each creature in that area must make a  saving throw, taking  damage on a failed save, or half as much damage on a successful one. Being underwater doesn&#39;t grant resistance against this damage. Donnees DnD converties Type DnD feat Degats Activite: fire</li><li><strong>Tail</strong> (weapon):   If the target is a creature, it must succeed on a  saving throw or be pushed up to 10 feet away from the dragon turtle and knocked &amp;amp;Reference[prone]. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li></ul>",
+    "history": "",
+    "level": 17,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 114,
+        "max": 114
+      },
+      "armure": {
+        "value": 5
+      }
+    },
+    "aptitudeValues": {
+      "force": 75,
+      "dexterite": 30,
+      "endurance": 60,
+      "intelligence": 36,
+      "charisme": 36
+    },
+    "commonSkillValues": {
+      "courir-sauter": 65,
+      "discretion": 30,
+      "intimider": 35,
+      "mentir-convaincre": 35,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 30,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 30,
+      "combat-rapproche": 95,
+      "combat-distance": 60
+    },
+    "specialSkills": [
+      {
+        "id": "00zhawo400y1l3mi",
+        "name": "Amphibious",
+        "description": "<p>The dragon turtle can breathe air and water.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00nw9gks016mb4ky",
+        "name": "Bite",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "001dsu9m00inncvc",
+        "name": "Claw",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      },
+      {
+        "id": "01tnvwy1010qp71f",
+        "name": "Multiattack",
+        "description": "<p>The dragon turtle makes three attacks: one with its bite and two with its claws. It can make one tail attack in place of its two claw attacks.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01t99nkq00h9nh5g",
+        "name": "Steam Breath",
+        "description": "<p>The dragon turtle exhales scalding steam in a 60-foot cone. Each creature in that area must make a  saving throw, taking  damage on a failed save, or half as much damage on a successful one.</p><p>Being underwater doesn't grant resistance against this damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01lgjylv00gcxij5",
+        "name": "Tail",
+        "description": "<p> </p><p>If the target is a creature, it must succeed on a  saving throw or be pushed up to 10 feet away from the dragon turtle and knocked &amp;Reference[prone].</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 95
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Creatures marines",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01t4ks9e018llp1o"
+}

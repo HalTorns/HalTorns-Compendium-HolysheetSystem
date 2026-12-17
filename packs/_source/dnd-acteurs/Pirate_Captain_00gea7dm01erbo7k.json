@@ -1,0 +1,208 @@
+{
+  "name": "Pirate Captain",
+  "type": "npc",
+  "_id": "00gea7dm01erbo7k",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmPirateCaptain0",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Pirate Captain",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Actors",
+    "description": "<h1>Pirates</h1><p></p><h2>Pirate Captain</h2><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>6</td></tr><tr><th>CA</th><td>17</td></tr><tr><th>PV</th><td>84</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 18, Constitution: 14, Intelligence: 10, Sagesse: 14, Charisme: 17</td></tr><tr><th>Competences</th><td>Acrobaties: 1, Perception: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Captain&#39;s Charm</strong> (feat): Wisdom Saving Throw: DC , one creature the monster can see within  feet. Failure: The target has the &amp;amp;Reference[Charmed apply=false] condition until the start of the monster&#39;s next turn. Donnees DnD c</li><li><strong>Multiattack</strong> (feat): The monster makes three attacks, using  or  in any combination. Donnees DnD converties Type DnD feat</li><li><strong>Pistol</strong> (weapon): Ranged Attack Roll: +7, range 30/90 ft. Hit: 15 (2d10 + 4) Piercing damage. Donnees DnD converties Type DnD weapon Portee 30 ft Poids 3 lb Proprietes amm, lod, gear</li><li><strong>Rapier</strong> (weapon):  , and the monster has Advantage on the next attack roll it makes before the end of this turn. Donnees DnD converties Type DnD weapon Portee null ft Poids 2 lb Proprietes fin, gear</li><li><strong>Riposte</strong> (feat): Trigger: The monster is hit by a melee attack roll while holding a weapon. Response: The monster adds 3 to its AC against that attack, possibly causing it to miss. On a miss, the monster makes one Rapier attack against the triggering creature if within range. Foundry Note Thi</li></ul>",
+    "history": "<h1>Pirates</h1><p></p><h2>Pirate Captain</h2><p></p>",
+    "level": 6,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 28,
+        "max": 28
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 54,
+      "endurance": 42,
+      "intelligence": 42,
+      "charisme": 51
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 50,
+      "intimider": 45,
+      "mentir-convaincre": 45,
+      "perception": 55,
+      "psychologie": 40,
+      "reflexes": 65,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 30,
+      "combat-rapproche": 65,
+      "combat-distance": 65
+    },
+    "specialSkills": [
+      {
+        "id": "00fcmn0u00gauc64",
+        "name": "Captain's Charm",
+        "description": "<p><em>Wisdom Saving Throw:</em> DC , one creature the monster can see within  feet.</p><p><em>Failure:</em> The target has the &amp;Reference[Charmed apply=false] condition until the start of the monster's next turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes three attacks, using  or  in any combination.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "018u4nvg01iu1q46",
+        "name": "Pistol",
+        "description": "<p><em>Ranged Attack Roll:</em> +7, range 30/90 ft. <em>Hit:</em> 15 (2d10 + 4) Piercing damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>30 ft</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>amm, lod, gear</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "00bgjfdl00lbjr8b",
+        "name": "Rapier",
+        "description": "<p> , and the monster has Advantage on the next attack roll it makes before the end of this turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>fin, gear</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01k5sbjc01ky4u5a",
+        "name": "Riposte",
+        "description": "<p class=\"feature\"><em>Trigger:</em> The monster is hit by a melee attack roll while holding a weapon.</p><p class=\"feature\"><em>Response:</em> The monster adds 3 to its AC against that attack, possibly causing it to miss. On a miss, the monster makes one Rapier attack against the triggering creature if within range.</p><section class=\"secret\" id=\"secret-VqXu1b39RjadyOE4\"><p><strong>Foundry Note</strong></p><p>This feature also provides an <strong>Active Effect (AE)</strong> that will modify this creature's <strong>Armor Class</strong> when you utilize the reaction. You can enable the AE in the effects tab of the character sheet.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00gea7dm01erbo7k"
+}

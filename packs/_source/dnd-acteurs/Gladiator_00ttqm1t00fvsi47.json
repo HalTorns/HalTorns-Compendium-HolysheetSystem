@@ -1,0 +1,217 @@
+{
+  "name": "Gladiator",
+  "type": "npc",
+  "_id": "00ttqm1t00fvsi47",
+  "img": "systems/dnd5e/tokens/thumbs/humanoid/Gladiator.webp",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "fsPruAIDOg4tVrgb",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Gladiator",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Gladiator/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 3,
+      "scaleY": 3,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>5</td></tr><tr><th>PV</th><td>112</td></tr><tr><th>Mouvement</th><td>walk 30</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 15, Constitution: 16, Intelligence: 10, Sagesse: 12, Charisme: 15</td></tr><tr><th>Competences</th><td>Athletisme: 2, Intimidation: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Brave</strong> (feat): The gladiator has advantage on saving throws against being Frightened. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Brute</strong> (feat): A melee weapon deals one extra die of its damage when the gladiator hits with it (included in the attack). Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The gladiator makes three melee attacks or two ranged attacks. Melee: ,  Ranged:  Donnees DnD converties Type DnD feat</li><li><strong>Parry</strong> (feat): The gladiator adds 3 to its AC against one melee Attack that would hit it. To do so, the gladiator must see the attacker and be wielding a melee weapon. Donnees DnD converties Type DnD feat</li><li><strong>Shield</strong> (equipment): A shield is made from wood or metal and is carried in one hand. Wielding a shield increases your Armor Class by 2. You can benefit from only one shield at a time. Donnees DnD converties Type DnD equipment Poids 6 lb</li><li><strong>Shield Bash</strong> (weapon):   If the target is a Medium or smaller creature, it must succeed on a  saving throw or be knocked &amp;amp;Reference[prone]. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li><li><strong>Spear</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 20 ft Poids 3 lb Proprietes thr, ver</li><li><strong>Studded Leather Armor</strong> (equipment): Made from tough but flexible leather, studded leather is reinforced with close-set rivets or spikes. Donnees DnD converties Type DnD equipment Poids 13 lb</li></ul>",
+    "history": "",
+    "level": 5,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 37,
+        "max": 37
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 45,
+      "endurance": 48,
+      "intelligence": 36,
+      "charisme": 45
+    },
+    "commonSkillValues": {
+      "courir-sauter": 80,
+      "discretion": 40,
+      "intimider": 55,
+      "mentir-convaincre": 40,
+      "perception": 35,
+      "psychologie": 35,
+      "reflexes": 40,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 30,
+      "combat-rapproche": 65,
+      "combat-distance": 55
+    },
+    "specialSkills": [
+      {
+        "id": "013nbmez00umb26p",
+        "name": "Brave",
+        "description": "<p>The gladiator has advantage on saving throws against being Frightened.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00hx7vyb00ga3zy1",
+        "name": "Brute",
+        "description": "<p>A melee weapon deals one extra die of its damage when the gladiator hits with it (included in the attack).</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00hab5eg01pgqyj2",
+        "name": "Multiattack",
+        "description": "<p>The gladiator makes three melee attacks or two ranged attacks.</p><p>Melee: , </p><p>Ranged: </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "001acyye005q6svw",
+        "name": "Parry",
+        "description": "<p>The gladiator adds 3 to its AC against one melee Attack that would hit it. To do so, the gladiator must see the attacker and be wielding a melee weapon.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ttnb4z00k74st9",
+        "name": "Shield Bash",
+        "description": "<p> </p><p>If the target is a Medium or smaller creature, it must succeed on a  saving throw or be knocked &amp;Reference[prone].</p><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "00475e3s0071wo4a",
+        "name": "Spear",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>3 lb</td></tr><tr><th>Proprietes</th><td>thr, ver</td></tr></table>",
+        "value": 55
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00ttqm1t00fvsi47"
+}

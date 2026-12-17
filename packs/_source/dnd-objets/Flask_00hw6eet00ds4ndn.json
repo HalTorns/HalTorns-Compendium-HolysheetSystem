@@ -1,0 +1,46 @@
+{
+  "name": "Flask",
+  "type": "equipment",
+  "_id": "00hw6eet00ds4ndn",
+  "img": "icons/consumables/drinks/alcohol-jar-spirits-gray.webp",
+  "folder": "do0cZuzren68K4Tu",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "lHS63sC6bypENNlR",
+      "sourceType": "container"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Contenant DnD",
+    "description": "<p>A flask holds 1 pint of liquid.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>container</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>weightlessContents</td></tr></table>",
+    "quantity": 1,
+    "price": "2 cp",
+    "prices": {
+      "cp": 2
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>lHS63sC6bypENNlR</td></tr><tr><th>Type source</th><td>container</td></tr><tr><th>Identifiant DnD</th><td>flask</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00hw6eet00ds4ndn"
+}

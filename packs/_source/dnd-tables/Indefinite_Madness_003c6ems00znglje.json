@@ -1,0 +1,445 @@
+{
+  "name": "Indefinite Madness",
+  "_id": "003c6ems00znglje",
+  "img": "icons/creatures/abilities/mouth-teeth-human.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "MAL5r8ZKx7BVsE9R",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "The character is afflicted with indefinite madness.",
+  "results": [
+    {
+      "_id": "a7weVuxwPrapMTRu",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        15
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "a7weVuxwPrapMTRu",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "\"Being drunk keeps me sane.\"",
+      "name": "",
+      "_key": "!tables.results!003c6ems00znglje.a7weVuxwPrapMTRu"
+    },
+    {
+      "_id": "YAvACG7W3U5I8dG4",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        16,
+        25
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "YAvACG7W3U5I8dG4",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "\"I keep whatever I find.\"",
+      "name": "",
+      "_key": "!tables.results!003c6ems00znglje.YAvACG7W3U5I8dG4"
+    },
+    {
+      "_id": "aj1Da3ZN4Qfexmrt",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        26,
+        30
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "aj1Da3ZN4Qfexmrt",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "\"I try to become more like someone else I know—adopting his or her style of dress, mannerisms, and name.\"",
+      "name": "",
+      "_key": "!tables.results!003c6ems00znglje.aj1Da3ZN4Qfexmrt"
+    },
+    {
+      "_id": "iAxfOp1T2fPLcQZC",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        31,
+        35
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "iAxfOp1T2fPLcQZC",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "\"I must bend the truth, exaggerate, or outright lie to be interesting to other people.\"",
+      "name": "",
+      "_key": "!tables.results!003c6ems00znglje.iAxfOp1T2fPLcQZC"
+    },
+    {
+      "_id": "dM2zwwm0Wt9BpNjS",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        36,
+        45
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "dM2zwwm0Wt9BpNjS",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "\"Achieving my goal is the only thing of interest to me, and I’ll ignore everything else to pursue it.\"",
+      "name": "",
+      "_key": "!tables.results!003c6ems00znglje.dM2zwwm0Wt9BpNjS"
+    },
+    {
+      "_id": "BN91xHqDgJBIbxcN",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        46,
+        50
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "BN91xHqDgJBIbxcN",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "\"I find it hard to care about anything that goes on around me.\"",
+      "name": "",
+      "_key": "!tables.results!003c6ems00znglje.BN91xHqDgJBIbxcN"
+    },
+    {
+      "_id": "5C13RfAcDF8GL2yO",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        51,
+        55
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "5C13RfAcDF8GL2yO",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "\"I don't like the way people judge me all the time.\"",
+      "name": "",
+      "_key": "!tables.results!003c6ems00znglje.5C13RfAcDF8GL2yO"
+    },
+    {
+      "_id": "FIP9xpBtUtEYFz71",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        56,
+        70
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "FIP9xpBtUtEYFz71",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "\"I am the smartest, wisest, strongest, fastest, and most beautiful person I know.\"",
+      "name": "",
+      "_key": "!tables.results!003c6ems00znglje.FIP9xpBtUtEYFz71"
+    },
+    {
+      "_id": "72Ax2IFlTse766bf",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        71,
+        80
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "72Ax2IFlTse766bf",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "\"I am convinced that powerful enemies are hunting me, and their agents are everywhere I go. I am sure they’re watching me all the time.\"",
+      "name": "",
+      "_key": "!tables.results!003c6ems00znglje.72Ax2IFlTse766bf"
+    },
+    {
+      "_id": "HiWtyz93C3JavT6e",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        81,
+        85
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "HiWtyz93C3JavT6e",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "\"There's only one person I can trust. And only I can see this special friend.\"",
+      "name": "",
+      "_key": "!tables.results!003c6ems00znglje.HiWtyz93C3JavT6e"
+    },
+    {
+      "_id": "tttREMw0gGZvoejS",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        86,
+        95
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "tttREMw0gGZvoejS",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "\"I can't take anything seriously. The more serious the situation, the funnier I find it.\"",
+      "name": "",
+      "_key": "!tables.results!003c6ems00znglje.tttREMw0gGZvoejS"
+    },
+    {
+      "_id": "hHlWALP9dClSwbVk",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        96,
+        100
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "hHlWALP9dClSwbVk",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "\"I've discovered that I really like killing people.\"",
+      "name": "",
+      "_key": "!tables.results!003c6ems00znglje.hHlWALP9dClSwbVk"
+    }
+  ],
+  "formula": "d100",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!003c6ems00znglje"
+}

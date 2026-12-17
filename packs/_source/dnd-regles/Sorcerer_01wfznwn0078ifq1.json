@@ -1,0 +1,190 @@
+{
+  "name": "Sorcerer",
+  "_id": "01wfznwn0078ifq1",
+  "img": null,
+  "folder": null,
+  "sort": 1100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "content24",
+      "sourceLabel": "Rules",
+      "sourceId": "phbSorcerer00000",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Sorcerer",
+      "type": "class",
+      "_id": "fsqRUA4acVXH4I3O",
+      "system": {
+        "item": "Compendium.dnd5e.classes24.Item.phbscrSorcerer00",
+        "description": {
+          "value": "<p></p> <h2>Becoming a Sorcerer …</h2><h3>As a Level 1 Character</h3><ul><li><p>Gain all the traits in the Core Sorcerer Traits table.</p></li><li><p>Gain the Sorcerer's level 1 features, which are listed in the Sorcerer Features table.</p></li></ul><h3>As a Multiclass Character</h3><ul><li><p>Gain the Hit Point Die from the Core Sorcerer Traits table.</p></li><li><p>Gain the Sorcerer's level 1 features, which are listed in the Sorcerer Features table. See the multiclassing rules in chapter 2 to determine your available spell slots.</p></li></ul>",
+          "additionalHitPoints": "",
+          "additionalTraits": "",
+          "additionalEquipment": "",
+          "subclass": "<p>A Sorcerer subclass is a specialization that grants you features at certain levels, as specified in the subclass. The next page presents the Draconic Sorcery subclass.</p>"
+        },
+        "subclassItems": [],
+        "subclassHeader": "",
+        "style": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "fsqRUA4acVXH4I3O",
+          "sourceType": "class"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01wfznwn0078ifq1.fsqRUA4acVXH4I3O"
+    },
+    {
+      "sort": 400000,
+      "name": "Draconic Sorcery",
+      "type": "subclass",
+      "_id": "h9Qhn4HyJyAnK5b9",
+      "system": {
+        "item": "Compendium.dnd5e.classes24.Item.phbscrDraconicSo",
+        "description": {
+          "value": "<blockquote><p>Breathe the Magic of Dragons</p></blockquote><p>Your innate magic comes from the gift of a dragon. Perhaps an ancient dragon facing death bequeathed some of its magical power to you or your ancestor. You might have absorbed magic from a site infused with dragons' power. Or perhaps you handled a treasure taken from a dragon's hoard that was steeped in draconic power. Or you might have a dragon for an ancestor (Draconic Sorcery subclass).</p>"
+        },
+        "style": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "h9Qhn4HyJyAnK5b9",
+          "sourceType": "subclass"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01wfznwn0078ifq1.h9Qhn4HyJyAnK5b9"
+    },
+    {
+      "sort": 600000,
+      "name": "Metamagic Options",
+      "type": "text",
+      "_id": "XSkwrMRz9FDvovd1",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>The following options are available to your Metamagic feature. The options are presented in alphabetical order.</p><hr /><h3>Careful Spell</h3><p></p><hr /><h3>Distant Spell</h3><p></p><hr /><h3>Empowered Spell</h3><p></p><hr /><h3>Extended Spell</h3><p></p><hr /><h3>Heightened Spell</h3><p></p><hr /><h3>Quickened Spell</h3><p></p><hr /><h3>Seeking Spell</h3><p></p><hr /><h3>Subtle Spell</h3><p></p><hr /><h3>Transmuted Spell</h3><p></p><hr /><h3>Twinned Spell</h3><p></p><hr />"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "XSkwrMRz9FDvovd1",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01wfznwn0078ifq1.XSkwrMRz9FDvovd1"
+    }
+  ],
+  "_key": "!journal!01wfznwn0078ifq1"
+}

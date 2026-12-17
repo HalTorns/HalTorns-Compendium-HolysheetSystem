@@ -1,0 +1,309 @@
+{
+  "name": "Personality Traits (Acolyte)",
+  "_id": "00v80vmf01m4ra05",
+  "img": "icons/equipment/neck/necklace-runed-white-red.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "HDzErjwy3TseLOZX",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "_id": "cDKHG7CGTZTp6p9H",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "cDKHG7CGTZTp6p9H",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I idolize a particular hero of my faith, and constantly refer to that person’s deeds and example.",
+      "name": "",
+      "_key": "!tables.results!00v80vmf01m4ra05.cDKHG7CGTZTp6p9H"
+    },
+    {
+      "_id": "obotHmmCsn6EC6et",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "obotHmmCsn6EC6et",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I can find common ground between the fiercest enemies, empathizing with them and always working toward peace.",
+      "name": "",
+      "_key": "!tables.results!00v80vmf01m4ra05.obotHmmCsn6EC6et"
+    },
+    {
+      "_id": "ed4fuSbKlaJhkPnJ",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "ed4fuSbKlaJhkPnJ",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I see omens in every event and action. The gods try to speak to us, we just need to listen.",
+      "name": "",
+      "_key": "!tables.results!00v80vmf01m4ra05.ed4fuSbKlaJhkPnJ"
+    },
+    {
+      "_id": "uW593Ns1x0veCtuU",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "uW593Ns1x0veCtuU",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Nothing can shake my optimistic attitude.",
+      "name": "",
+      "_key": "!tables.results!00v80vmf01m4ra05.uW593Ns1x0veCtuU"
+    },
+    {
+      "_id": "lCHMGDzFr7N77YVH",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "lCHMGDzFr7N77YVH",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I quote (or misquote) sacred texts and proverbs in almost every situation.",
+      "name": "",
+      "_key": "!tables.results!00v80vmf01m4ra05.lCHMGDzFr7N77YVH"
+    },
+    {
+      "_id": "QHjkENRMfvffAfdt",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "QHjkENRMfvffAfdt",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I am tolerant (or intolerant) of other faiths and respect (or condemn) the worship of other gods.",
+      "name": "",
+      "_key": "!tables.results!00v80vmf01m4ra05.QHjkENRMfvffAfdt"
+    },
+    {
+      "_id": "muJ0Jnhypw6VbWIQ",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "muJ0Jnhypw6VbWIQ",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I’ve enjoyed fine food, drink, and high society among my temple’s elite. Rough living grates on me.",
+      "name": "",
+      "_key": "!tables.results!00v80vmf01m4ra05.muJ0Jnhypw6VbWIQ"
+    },
+    {
+      "_id": "1u946i3phQQ2QzTq",
+      "type": "text",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "1u946i3phQQ2QzTq",
+          "sourceType": "text"
+        }
+      },
+      "img": "icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "I’ve spent so long in the temple that I have little practical experience dealing with people in the outside world.",
+      "name": "",
+      "_key": "!tables.results!00v80vmf01m4ra05.1u946i3phQQ2QzTq"
+    }
+  ],
+  "formula": "1d8",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!00v80vmf01m4ra05"
+}

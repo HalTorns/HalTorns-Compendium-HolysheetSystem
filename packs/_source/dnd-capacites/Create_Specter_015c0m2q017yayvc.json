@@ -1,0 +1,44 @@
+{
+  "name": "Create Specter",
+  "type": "equipment",
+  "_id": "015c0m2q017yayvc",
+  "img": "icons/magic/death/undead-skeleton-lich-armor.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 6900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmCreateSpecter0",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The monster targets a Humanoid corpse within  feet of itself that has been dead for no longer than 1 minute. The target's spirit rises as a <strong>Specter</strong> in the space of its corpse or in the nearest unoccupied space. The specter is under the monster's control. The monster can have no more than seven specters under its control at a time.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmCreateSpecter0</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>create-specter</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!015c0m2q017yayvc"
+}

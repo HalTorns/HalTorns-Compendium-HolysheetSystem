@@ -1,0 +1,492 @@
+{
+  "name": "Mysterious Deck: 13 Cards",
+  "_id": "00df5nu9007s5dpf",
+  "img": "icons/sundries/gaming/playing-cards-black.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "dmg13CardDeckOfM",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        8
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "v5WZsl3D7AcVp8kv",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "v5WZsl3D7AcVp8kv",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Euryale",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtEuryale000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.v5WZsl3D7AcVp8kv"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        9,
+        16
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "imEKznlZEE0rSsLx",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "imEKznlZEE0rSsLx",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Flames",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtFlames0000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.imEKznlZEE0rSsLx"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        17,
+        24
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "Tzf8H1DJyFsmBqaN",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "Tzf8H1DJyFsmBqaN",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Jester",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtJester0000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.Tzf8H1DJyFsmBqaN"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        25,
+        32
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "AEVEm8pwZd8HZEaf",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "AEVEm8pwZd8HZEaf",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Key",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtKey0000000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.AEVEm8pwZd8HZEaf"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        33,
+        40
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "H6PRkRifUyITp5Ph",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "H6PRkRifUyITp5Ph",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Knight",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtKnight0000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.H6PRkRifUyITp5Ph"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        41,
+        48
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "q7k0kww4KOcCQh8Z",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "q7k0kww4KOcCQh8Z",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Moon",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtMoon000000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.q7k0kww4KOcCQh8Z"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        49,
+        56
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "7h9jMXFIxBKzjivk",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "7h9jMXFIxBKzjivk",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Rogue",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtRogue00000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.7h9jMXFIxBKzjivk"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        57,
+        64
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "EiuOGVBwrd5dzY1O",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "EiuOGVBwrd5dzY1O",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Ruin",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtRuin000000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.EiuOGVBwrd5dzY1O"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        65,
+        72
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "sT9ULq3ZPnBuh0AY",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "sT9ULq3ZPnBuh0AY",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Skull",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtSkull00000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.sT9ULq3ZPnBuh0AY"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        73,
+        80
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "ckQqX5zhGyji2SBo",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "ckQqX5zhGyji2SBo",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Star",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtStar000000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.ckQqX5zhGyji2SBo"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        81,
+        88
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "XoGa3OMCvqVJ1iUS",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "XoGa3OMCvqVJ1iUS",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Sun",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtSun0000000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.XoGa3OMCvqVJ1iUS"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        89,
+        96
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "oRpNqb5LQrTBwcdV",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "oRpNqb5LQrTBwcdV",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Throne",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtThrone0000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.oRpNqb5LQrTBwcdV"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        97,
+        100
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+      "_id": "xzCuVY29JwIHHgbB",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "xzCuVY29JwIHHgbB",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Void",
+      "documentUuid": "Compendium.dnd5e.equipment24.Item.dmgDmtVoid000000",
+      "description": "",
+      "_key": "!tables.results!00df5nu9007s5dpf.xzCuVY29JwIHHgbB"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!00df5nu9007s5dpf"
+}

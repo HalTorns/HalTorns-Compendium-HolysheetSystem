@@ -1,0 +1,46 @@
+{
+  "name": "Crystal Ball of Mind Reading",
+  "type": "equipment",
+  "_id": "00s7zf8s01m04ro2",
+  "img": "icons/commodities/materials/glass-orb-blue-gold.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 22000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgMindReadingCr",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<div><p><em>Wondrous Item, Legendary (Requires Attunement)</em></p></div><p>While touching this crystal orb, you can cast <em>Scrying</em> (save DC 17) with it. In addition, you can cast <em>Detect Thoughts</em> (save DC 17) targeting creatures you can see within 30 feet of the spell's sensor. You don't need to concentrate on this <em>Detect Thoughts</em> spell to maintain it during its duration, but it ends if the <em>Scrying</em> spell ends.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>legendary</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "200000 gp",
+    "prices": {
+      "gp": 200000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgMindReadingCr</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>mind-reading-crystal-ball-of</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00s7zf8s01m04ro2"
+}

@@ -1,0 +1,312 @@
+{
+  "name": "The Basics",
+  "_id": "01pdj09601gksk10",
+  "img": null,
+  "folder": null,
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "content24",
+      "sourceLabel": "Rules",
+      "sourceId": "dmgTheBasics0000",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "sort": 0,
+      "name": "The Basics",
+      "type": "text",
+      "_id": "ErMux8IckCUdaQeU",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Dungeons &amp; Dragons is a game in which you and your friends take on roles and tell a shared story. While the <a href=\"https://foundryvtt.com/packages/dnd-players-handbook\"><em>Player’s Handbook</em></a> teaches you how to play the game and how to create characters who are the heroes of the story, the <em>Dungeon Master’s Guide</em> is written for the player who presides over the game and makes sure everyone is having fun. This player is the Dungeon Master, or DM. Being a Dungeon Master is a fun, empowering, and rewarding experience, and this chapter walks you through the basics.</p><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dnd5e": {
+          "tocHidden": true
+        },
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "ErMux8IckCUdaQeU",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01pdj09601gksk10.ErMux8IckCUdaQeU"
+    },
+    {
+      "sort": 100000,
+      "name": "What Does a DM Do?",
+      "type": "text",
+      "_id": "iO8aSj3dYKzVEMhF",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>The DM gets to play many fun roles:</p><p><strong>Actor.</strong> The DM plays the monsters, choosing their actions and rolling dice for their attacks. The DM also plays all the people the characters meet.</p><p><strong>Director.</strong> Like the director of a movie, the DM decides (and describes) what the players’ characters encounter in the course of an adventure. The DM is also responsible for the pace of a play session and for creating situations that facilitate fun.</p><p><strong>Improviser.</strong> A big part of being the DM is deciding how to apply the rules as you go and imagining the consequences of the characters’ actions in a way that will make the game fun for everyone.</p><p><strong>Referee.</strong> When it’s not clear what ought to happen next, the DM decides how to apply the rules.</p><p><strong>Storyteller.</strong> The DM crafts adventures, setting situations in front of the characters that entice them to explore and interact with the game world.</p><p><strong>Teacher.</strong> It’s often the DM’s job to teach new players how to play the game.</p><p><strong>Worldbuilder.</strong> The DM creates the world where the game’s adventures take place. Even if you’re using a published setting, you get to make it yours.</p><h2>DM Tips</h2><p>The most important part of being a good DM is facilitating the fun of everyone at the table. Keep these tips in mind to help things go smoothly.</p><p><strong>Embrace the Shared Story.</strong> D&amp;D is about telling a story as a group, so let the other players contribute through the words and deeds of their characters. Encourage players to engage by asking them what their characters are doing.</p><p><strong>It’s Not a Competition.</strong> The DM isn’t competing against the other players. It’s your job to provide fun challenges and keep the story moving.</p><p><strong>Be Fair and Flexible.</strong> Treat your players in a fair, impartial manner. The rules help you do this, but when you need to act as referee, try to make decisions that ensure everyone is having fun.</p><p><strong>Communicate with Your Players.</strong> Open communication is essential to a successful D&amp;D game. Many problems can be solved or even prevented with honest conversation. Ask questions and solicit feedback after or between sessions.</p><p><strong>It’s OK to Make Mistakes.</strong> If you overlook or misrepresent something, correct yourself and move on. No one expects you to memorize every rule or detail. Even if you don’t realize your mistake until after a game session is over, it’s OK to acknowledge the mistake at the start of the next session and make adjustments moving forward.</p><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "iO8aSj3dYKzVEMhF",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01pdj09601gksk10.iO8aSj3dYKzVEMhF"
+    },
+    {
+      "sort": 200000,
+      "name": "Things You Need",
+      "type": "text",
+      "_id": "6TMM8zFvQhhlHNJ6",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>What you need to play hasn’t changed much since the game’s first publication in 1974.</p><h2>Rulebooks</h2><p>As the Dungeon Master, you need this book plus the <a href=\"https://foundryvtt.com/packages/dnd-players-handbook\"><em>Player’s Handbook</em></a> (which contains most of the rules of the game) and the <a href=\"https://foundryvtt.com/packages/dnd-monster-manual\"><em>Monster Manual</em></a>. Your players need access to the <em>Player’s Handbook</em>, too, but they can share as needed.</p><section class=\"fvtt advice\"><figure class=\"icon\"><img src=\"icons/vtt-512.png\"></figure><article><h3>Share Content in Foundry Virtual Tabletop</h3><p>If you have the <em>Player's Handbook</em> module active in your world your players will all be able to access the relevant journal entries.</p></article></section><p>Let players know beforehand what books (other than the <em>Player’s Handbook</em>) they can reference during a playing session. For example, it’s not appropriate for players to look up a monster in the <em>Monster Manual</em> (or the equivalent digital tool) while fighting that monster. If you’re running a published adventure, players should avoid reading that adventure so they don’t spoil any surprises.</p><section class=\"fvtt advice\"><figure class=\"icon\"><img src=\"icons/vtt-512.png\"></figure><article><h3>Monsters Coming Soon and Equipment/Spell Links</h3><p>Since the <em>Monster Manual</em> has not been released there are many creatures that do not currently have stat blocks but are summonable using the items throughout this module. We have configured them to summon from the 2014 SRD where possible and they will be updated to use the Monster Manual versions of the creatures when it releases.</p><p>The <em>Dungeon Master's Guide</em> links to equipment and spells from the <em>2024 Player's Handbook</em> which is required for full functionality.</p></article></section><h2>A Dungeon Master</h2><p>One player has the special role of Dungeon Master.</p><p>Some people love being the DM all the time, while others can end up feeling trapped as the “forever DM” for their gaming group. Group Size section discusses possibilities for sharing the role of Dungeon Master among multiple players in a group.</p><h2>Players</h2><p>Players who aren’t the Dungeon Master take on the roles of the heroes, also known as the characters or the adventurers.</p><p>D&amp;D plays best with four to six players in addition to the DM, but it’s possible to run a game with fewer or more adventurers. See the Group Size section for advice on doing so.</p><h3>Finding Players</h3><p>Where do you find players? Here are a handful of suggestions:</p><ul><li class=\"Core-Styles_Core-Bulleted\">Game or hobby stores (the Store Locator on the Wizards of the Coast website can help you find stores near you that host D&amp;D events)</li><li class=\"Core-Styles_Core-Bulleted\">Friends, family, community members, and work colleagues who enjoy gaming or fantasy</li><li class=\"Core-Styles_Core-Bulleted\">Gaming clubs at schools</li><li class=\"Core-Styles_Core-Bulleted\">Social media and online messaging sites</li><li class=\"Core-Styles_Core-Bulleted\">Gaming conventions</li></ul><h2>A Place to Play</h2><p>The bare minimum of space you need to play D&amp;D is room for everyone in your group to gather and participate.</p><p>When choosing the space you’ll be playing in, enlist your players’ help. Think about any accessibility needs you or they might have. Some players might have difficulty with low light, background music, strong odors, cramped spaces, or specific allergens. Accommodate what you can; communicate what you can’t as early as possible.</p><p>If possible, play in an area with minimal visual or auditory distractions. Favor surroundings that reinforce your desired atmosphere and have little non-player traffic. If space is shared, reserve the space in advance.</p><p>You can also play D&amp;D anywhere you might come together in an online space, from a group video call to a sophisticated virtual tabletop.</p><h2>Dice</h2><p>You need a full set of polyhedral dice: d4, d6, d8, d10, d12, and d20. It’s helpful to have at least two of each kind. Ideally, each player should also have their own set of polyhedral dice.</p><p>Lots of digital dice rollers exist. Simple, browser ­based dice rollers are easily found on the internet. Specialized dice apps can be found in app stores, and virtual tabletops typically have dice-rolling functionality built in.</p><section class=\"fvtt advice\"><figure class=\"icon\"><img src=\"icons/vtt-512.png\"></figure><article><h3>Rolling Dice in Foundry VTT</h3><p>Foundry includes an advanced dice rolling system. Most things will be rolled automatically from character sheets, items, or roll tables but journal entries may also contain inline rolls (e.g. 1d4) which can be clicked on to get a result.</p><p>Check out our <a href=\"https://foundryvtt.com/article/dice/\">Dice Rolling</a> article to learn the rolling syntax which can be used in Macros or in the chat log.</p></article></section><h2>Note-Taking Materials</h2><p>Everyone needs some way to take notes. During every round of combat, someone needs to keep track of Initiative, Hit Points, conditions, and other information. Players often like to take notes about what happens in the adventure, and at least one of them should record any clues and treasure the characters collect.</p><section class=\"fvtt advice\"><figure class=\"icon\"><img src=\"icons/vtt-512.png\"></figure><article><h3>Solo or Shared Journal Entries</h3><p>You can create journals for each of your players to take notes in or create a shared journal which all of them can edit at the same time using Foundry's built-in collaborative editing feature.</p></article></section><h3>Character Sheets</h3><p>Players need some way to record important information about their characters. Plain paper works fine, but players might find official or fan-made character sheets more helpful in organizing the information. A variety of digital character sheets are also available if you’re playing online or using digital devices at the table.</p><aside class=\"notable\"><h3>Scheduling Games</h3><p>Sometimes the hardest thing about running a game is finding a time when everyone can play. Some groups play for a few hours every week, while others set aside a whole day once a month. Create a schedule that works best for your group.</p><p>For new groups, it often helps to schedule a single-session game (often called a “one-shot”) as a way for people to try it out. If everyone has a great time at that one session, it can be easier to get them to make a long-term commitment.</p><p>Scheduling conflicts are sometimes inescapable. The Group Size section in chapter 2 offers some advice on what to do when a player has to miss a session.</p></aside><h3>Campaign Journal</h3><p>Throughout this book you’ll find tracking sheets you can use to make your work as a DM easier. They range from sheets you can use to track NPCs or settlements in your game to trackers you can use to make sure you’re giving the adventurers a good number of magic items. These tracking sheets can form the basis of a campaign journal, and they’ll help you plan your adventures and build your world. You can scan or photocopy these sheets for your personal use, and you’ll find downloadable versions on DnDBeyond.com.</p><h2>Useful Additions</h2><p>Various resources can enrich your game and make it more fun. Many of these resources might have digital versions, making computers, tablets, and smartphones essential elements in some D&amp;D games and for some players.</p><h3>DM Screen</h3><p>A DM screen shields your books, notes, and die rolls from your players. (See the Ensuring Fun for All section later in this chapter for more about when and why you might want to hide die rolls.) Most DM screens have art on the outward-facing panels and handy rules information on the inside-facing panels. Others might be made of fancy wood or sculpted to help set the mood for your game.</p><p>You don’t need a physical screen to hide things if you’re playing online, but it can be helpful to have ready access to important information like condition definitions, common actions, and other key rules. Some DMs set up a physical DM screen near their computer screen. A virtual tabletop might have reference information like this built in.</p><h3>Adventures and Sourcebooks</h3><p>Beyond the three core rulebooks, a plethora of additional content is available from Wizards of the Coast and other publishers. Adventures provide hooks, plots, maps, and encounters you can use in your game. Sourcebooks include things like new character options, new monsters, and inspiration for building your own adventures and campaigns. You can play D&amp;D without any of these additional products, but many DMs (and players) find them to be exciting additions to the game.</p><h3>Battle Grid and Miniatures</h3><p>Some DMs use a battle grid and miniatures to run combat encounters, which helps players visualize scenes when playing in person. A vinyl wet-erase mat with a printed grid, a gridded whiteboard, a cutting mat, a large sheet of gridded paper, or a printed poster map—any of these can serve as a battle grid. The grid should be marked in 1-inch squares.</p><p>You also need plastic or metal miniatures to represent characters and monsters in the game, but you can use coins, extra dice, paper counters, or even pieces of candy if miniatures are unavailable.</p><p>Many software tools designed to facilitate online D&amp;D play provide a battle grid. Even without such tools, though, many online D&amp;D games use screen sharing in combination with drawing programs, shared whiteboards, or similar tools as simple battle grids. Some DMs are comfortable with software that allows them to control lighting and show the players exactly what they can see; others find that complex software gets in the way of the game. Use whatever works for you and your group.</p><h3>Card Accessories</h3><p>Some players and DMs find it helpful to have information available in the form of cards. You can buy (or make) cards with individual spells, magic items, monster stat blocks, rules reference, and similar information for easy reference.</p><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "6TMM8zFvQhhlHNJ6",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01pdj09601gksk10.6TMM8zFvQhhlHNJ6"
+    },
+    {
+      "sort": 300000,
+      "name": "Preparing a Session",
+      "type": "text",
+      "_id": "5EAxqsbHGxNrxEA7",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>The more you prepare before your game, the more smoothly the game will go—to a certain point. To avoid being either under- or overprepared, use the one-hour guideline below and prioritize what to prepare depending on the time you have available.</p><h2>The One-Hour Guideline</h2><p>A D&amp;D game session usually starts with some out-of-game chatter as everyone settles down to play. Once the session gets underway, most groups can accomplish at least three things during one hour of play, where each “thing” might be any of the following:</p><ul><li>Explore a location such as a chamber in a castle or a cave</li><li>Converse with an intelligent creature</li><li>Reach consensus on a divisive issue</li><li>Solve a tricky riddle or puzzle</li><li>Survive a deadly trap</li><li>Fight a low-difficulty combat encounter</li></ul><p>A more difficult combat encounter might count as two or three things, and a tense negotiation can use most or all of an hour of play on its own.</p><h2>Preparation Time</h2><p>The following guidelines can help you prepare for a session of play using a published adventure.</p><h3>One-Hour Preparation</h3><p>If you spend one hour each week preparing for your game, follow these steps:</p><p><strong>Step 1. </strong>Focus on the story of the adventure. Read or reread the adventure’s introduction and background information. Create a bulleted list of key plot points to make sure a coherent story unfolds.</p><p><strong>Step 2.</strong> Identify the encounters you want to run, then figure out how likely it is each encounter will get played, categorizing each one as “definite,” “possible,” or “unlikely.”</p><p><strong>Step 3.</strong> Gather any maps you’ll need for the definite and possible encounters, then focus the remainder of your prep time on the definite encounters, as outlined below.</p><p>For combat encounters, review the monsters’ tactics and stat blocks. Note any special rules that apply to the setting of the encounter.</p><p>For social interaction encounters, make notes about the nonplayer characters (NPCs) in the encounter—their personalities, goals, and tactics.</p><p>For exploration encounters, record any clues or other information the characters should learn, and review any special rules that might come into play in the encounter.</p><p><strong>Step 4.</strong> Consider how each definite encounter relates to the players’ motivations (see Know Your Players). Think about elements you can add to interest them. For example, a combat encounter could open with a tense negotiation designed to appeal to players who enjoy social interaction.</p><p><strong>Step 5.</strong> Skim the encounters you flagged as possible.</p><h3>Two-Hour Preparation</h3><p>With another hour to prepare, add these steps:</p><p><strong>Step 6.</strong> Carefully review each “possible” encounter.</p><p><strong>Step 7.</strong> Devote any time you have left to creating improvisational aids (see Improvising Answers).</p><h3>Three-Hour Preparation</h3><p>If you have three hours to prepare, add these steps:</p><p><strong>Step 8.</strong> Skim each “unlikely” encounter.</p><p><strong>Step 9.</strong> Create a new encounter designed to appeal specifically to one player, or alter an existing encounter to relate to the goals and motivations of that player’s character. Over the course of several sessions, do this for all your players and their characters.</p><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "5EAxqsbHGxNrxEA7",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01pdj09601gksk10.5EAxqsbHGxNrxEA7"
+    },
+    {
+      "sort": 400000,
+      "name": "How to Run a Session",
+      "type": "text",
+      "_id": "a7JosG8Vd7Q98yD0",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>This section explains how to run a game session; later on, chapters 4 and 5 detail how to combine sessions into adventures and adventures into campaigns.</p><h2>Recap</h2><p>Start each game session after the first with a recap of what happened in the previous session. A recap helps players get back into the story. It also provides important information to players who missed the previous session. You can provide this recap, or you can invite one or more players to deliver the recap instead. Each approach has benefits:</p><p><strong>DM Recap.</strong> Provide the recap yourself if you have specific information you need to impart or if you want the recap to be concise and focused on what’s relevant.</p><p><strong>Player Recap.</strong> Let the players provide the recap if you want to gauge what they think is important or learn more about what they’re getting out of the game. If the players miss any important details in their recap, you can interject a reminder.</p><h2>Encounters</h2><p>The bulk of a typical D&amp;D session consists of a series of encounters, similar to how a movie is a series of scenes. In each encounter, there are chances for the DM to describe creatures and places and for characters to make choices. Encounters can involve exploration (interacting with the environment, including puzzles), social interaction with creatures, or combat. The <em>Player’s Handbook</em> outlines the general rhythm of play in an encounter. The following sections offer more detailed information on how an encounter typically unfolds, in three steps.</p><h3>Step 1: Describe the Situation</h3><p>As the DM, you decide how much to tell the players and when. All the information the players need to make choices comes from you. Within the rules of the game and the limits of the characters’ knowledge and senses, tell players everything they need to know.</p><section class=\"fvtt narrative\"><p>Published adventures often include text in a box like this, which is meant to be read aloud to the players when their characters first arrive at a location or under a specific circumstance, as described in the text. It usually describes locations so the players know what's happening and have a sense of what their characters' options are.</p></section><p>Whether you’re running a published adventure or one of your own creation, your initial description of a room or situation should focus on what the characters can perceive. You don’t have to reveal every detail at once. Most players begin to lose focus after about three sentences of descriptive text. As characters search rooms, open drawers and chests, and examine things more closely, give players more details about what their characters find.</p><p>The Narration section in chapter 2 offers more extensive advice and examples of narration.</p><h3>Step 2: Let the Players Talk</h3><p>Once you’re done describing the situation, ask the players what their characters want to do. Note what the players say, and identify how to resolve their actions. Ask them for more information if you need it.</p><p>Sometimes the players might give you a group answer: “We go through the door.” Other times, individual players might want to do specific things—one might search a chest while another examines a bookshelf. Outside combat, the characters don’t need to take turns, but you need to give each player a chance to tell you what their character is doing so you can decide how to resolve everyone’s actions. In combat, everyone takes turns in Initiative order.</p><h3>Step 3: Describe What Happens</h3><p>After the players describe their characters’ actions, it’s the DM’s job to resolve those actions, guided by the rules and the adventure you’ve prepared. So how do you decide? Think through these possibilities:</p><p><strong>No Rules Required.</strong> Sometimes, resolving a situation is easy. If an adventurer wants to cross an empty room and open a door, you can just say that the door opens and describe what lies beyond (perhaps referencing your map or notes).</p><p><strong>Obstacles to Success.</strong> A lock, a guard, or some other obstacle might hinder a character’s ability to complete a task. In those cases, you typically call for a &amp;Reference[D20 Test], usually an ability check. For example, a successful Dexterity (Sleight of Hand) check might be needed to pick the lock, while a successful Charisma (Persuasion) check and some coins might be needed to bribe the guard. The Resolving Outcomes section in chapter 2 gives more guidance on how to use D20 Tests and other tools to determine the results of characters’ actions.</p><p><strong>Roleplaying.</strong> When the players interact with other creatures, roleplay those creatures based on whether they are Friendly, Indifferent, or Hostile. Improvise based on what you know about the creatures, their knowledge, and their motivations. Then bring these creatures to life as you describe what happens. (See Running Social Interaction in chapter 2 for more advice.)</p><p><strong>One Action at a Time.</strong> The rules about actions in the <em>Player’s Handbook</em> limit how many things a character can do at once. Keeping those rules in mind can help you adjudicate situations.</p><p><strong>Combat.</strong> In combat, many situations involve attack rolls or saving throws. The rules of combat can help you determine the effectiveness of a character’s actions. The Running Combat section in chapter 2 offers advice on combat.</p><p><strong>Spellcasting.</strong> If a character casts a spell, you can usually let the player tell you what the spell does and how to resolve it. If questions arise, read the text of the spell yourself—how a spell is supposed to work is usually pretty clear. The general rules of spellcasting in the <em>Player’s Handbook</em> are also essential for resolving a spell’s effects.</p><p><strong>Exceptions Supersede General Rules.</strong> General rules govern each part of the game, but the game also includes class features, spells, magic items, monster abilities, and other elements that can contradict a general rule. When an exception and a general rule disagree, the exception wins. For example, it’s a general rule that melee weapon attacks use the attacking character’s Strength modifier. But if a feature says that a character can make melee weapon attacks using Charisma, that exception supersedes the general rule.</p><p>When narrating results, try to give a flavorful description while clearly communicating what’s happening in the language of the game. See the Narration in Combat section in chapter 2 for more advice and examples.</p><p>Describing results often leads to another decision point, which returns the flow of the game to step 1.</p><h2>Passing Time</h2><p>The game has a rhythm and flow that includes periods of action and excitement interspersed with lulls. Think of how movies show time passing between scenes. When an encounter ends, you can move on to the next one. You can often gloss over hours of travel with a quick narrative summary (see the Travel section in chapter 2 for more advice). Similarly, if a rest period passes uneventfully, tell the players that and move on. Don’t make the players spend time discussing which character cooks what for dinner unless they enjoy such descriptions. It’s OK to gloss over mundane details and return to the action as quickly as possible.</p><aside class=\"notable\"><h3>Taking Breaks</h3><p>When you finish a lengthy combat encounter or a tension-filled scene, or if you need time to think, take a quick break. Give your brain a few moments to refocus, relax, or prepare for the next encounter. It’s OK to leave the players in suspense during a break while you figure out the consequences of their actions.</p></aside><p>Expect players to discuss the events of the game, spend time planning, and engage in long conversations in character. You don’t need to be involved in those discussions unless they have questions for you. Learn to recognize the times when you can take a break as the DM, and then resume the action as soon as everyone’s ready.</p><h2>Ending a Session</h2><p>Try not to end a game session in the middle of an encounter. It’s difficult to keep track of information such as Initiative order and other round-by-round details between sessions. An exception to this guideline is when you purposely end a session with a cliffhanger, where the story pauses just as something monumental happens or some surprising turn of events occurs. A cliffhanger can keep players intrigued and excited until the next session.</p><p>If a player missed a session and you had that player’s character leave the party for a while, make sure that there’s a way to bring the character back when the player returns. Sometimes a cliffhanger can serve this purpose: the character charges in to help their beleaguered companions.</p><p>Allow a few minutes at the end of play for everyone to discuss the events of the session. Ask your players what parts of the session they liked and what they would have liked to see more. Take notes on what happened and the situation at the end of the session so you can refer back to those notes as you prepare the next session.</p><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "a7JosG8Vd7Q98yD0",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01pdj09601gksk10.a7JosG8Vd7Q98yD0"
+    },
+    {
+      "sort": 450000,
+      "name": "Every DM is Unique",
+      "type": "text",
+      "_id": "di6PPvo499vRq1NT",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>The preceding example of play shows how one Dungeon Master might run an encounter, but no two DMs run the game in exactly the same way—and that’s how it should be! You’ll be most successful as a DM if you choose a play style that works best for you and your players.</p><h2>Play Style</h2><p>Here are some questions that can help you define your unique style as a DM and the kind of game you want to run:</p><p><strong>Hack and Slash or Immersive Roleplaying?</strong> Does the game focus on combat and action or on a rich story with detailed NPCs?</p><p><strong>All Ages or Mature Themes? </strong>Is the game for all ages, or does it involve mature themes?</p><p><strong>Gritty or Cinematic?</strong> Do you prefer gritty realism, or are you more focused on making the game feel cinematic and superheroic?</p><p><strong>Serious or Silly? </strong>Do you want to maintain a serious tone, or is humor your goal?</p><p><strong>Preplanned or Improvised? </strong>Do you like to plan thoroughly, or do you prefer to improvise?</p><p><strong>General or Thematic? </strong>Is the game a mixture of themes and genres, or does it center on a particular theme or a genre such as horror?</p><p><strong>Morally Ambiguous or Heroic? </strong>Are you comfortable with moral ambiguity, such as allowing the characters to explore whether the end justifies the means? Or are you happier with straightforward heroic principles, such as justice, sacrifice, and helping the downtrodden?</p><h2>House Rules</h2><p>House rules are new or modified rules you add to your game to make it your own and to enhance the style you have in mind for your game. Before you establish a house rule, ask yourself two questions:</p><ul><li>Will the rule or change improve the game?</li><li>Will my players like it?</li></ul><p>If you’re confident that the answer to both questions is yes, give the new rule a try. Present house rules as experiments, and ask your players to provide feedback on them. If you introduce a house rule that isn’t fun, remove or revise the rule.</p><h4>Recording Rules Interpretations</h4><p>If a question about the interpretation of a rule comes up in your game, record how you decide to interpret it. Add that to your collection of house rules so you and the players can reference it when the rule comes up again later.</p><h2>Atmosphere</h2><p>Some DMs use music to create an appropriate atmosphere for their game sessions. They might use soundtracks from adventure movies or video games, although classical, ambient, or other music styles can also work well.</p><p>Some DMs adjust lighting or use sound effects. Miniatures and dioramas can contribute to the game’s atmosphere and help players visualize events. Check with your players, though: some might find music, lighting, or sound effects distracting; might prefer not to be startled by loud noises; or might need to avoid certain lighting effects.</p><h2>Delegation</h2><p>If there are parts of the game you prefer not to handle yourself, assign them to players who enjoy them. If you don’t want to break your narrative stride by looking up a rule, designate another player to be the rulebook reference expert. If you don’t like tracking Initiative, ask another player to do so.</p><h2>Learning by Observing</h2><p>One of the best ways to learn how to run a D&amp;D game is to observe other DMs in action. Another DM can give you a solid foundation for understanding the role—as well as inspire you with cool things you can do in your games.</p><p>You can use these questions to help you reflect on a game you observe:</p><p><strong>Beginning the Session.</strong> How did the DM start the session? Was there a recap?</p><p><strong>Body Language.</strong> What gestures did the DM use when describing a scene? How did the DM’s body language change when playing different NPCs?</p><p><strong>DM Voice.</strong> Did the DM use different voices or mannerisms for NPCs? Did the DM change the pitch or tempo of narration in different situations?</p><p><strong>Player Participation.</strong> Did the players participate in the world-building or make decisions that seemed to send the adventure in an unexpected direction? How did the DM handle it?</p><p><strong>Rules Adjudication.</strong> To what extent did the DM lean on the rules to adjudicate outcomes? Did the DM adjudicate situations wisely or in ways that made the game fun to watch?</p><p><strong>Three Pillars.</strong> How much of the session was taken up by combat, exploration, or social interaction?</p><p><strong>Tone and Mood.</strong> How would you describe the tone and mood of the game? Did it change over the course of the session?</p><p><strong>Turns of Phrase.</strong> Were there any words or bits of narration you really liked? (If so, jot them down.)</p><p><strong>World-Building.</strong> What elements of the DM’s world or the adventure grabbed your attention?</p><div class=\"fvtt advice hide-in-embed\"><figure class=\"icon\"><img src=\"icons/svg/door-locked-outline.svg\" class=\"round\"></figure><p>This is Free Rules content that isn't covered under the Creative Commons license and may not be re-distributed outside of the game system.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "content24",
+          "sourceLabel": "Rules",
+          "sourceId": "di6PPvo499vRq1NT",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!01pdj09601gksk10.di6PPvo499vRq1NT"
+    }
+  ],
+  "_key": "!journal!01pdj09601gksk10"
+}

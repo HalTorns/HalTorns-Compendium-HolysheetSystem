@@ -1,0 +1,46 @@
+{
+  "name": "Belt of Dwarvenkind",
+  "type": "equipment",
+  "_id": "015d189w00yxb5n2",
+  "img": "icons/equipment/waist/belt-armored-steel.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "items",
+      "sourceLabel": "Items (SRD)",
+      "sourceId": "j2ZGEwx8MhHZXds4",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>Wondrous item (requires attunement)</em></p><p>While wearing this belt, you gain the following benefits:</p><ul><li>Your Constitution score increases by 2, to a maximum of 20.</li><li>You have advantage on Charisma (Persuasion) checks made to interact with dwarves.</li></ul><p>In addition, while attuned to the belt, you have a 50 percent chance each day at dawn of growing a full beard if you're capable of growing one, or a visibly thicker beard if you already have one.<br />If you aren't a dwarf, you gain the following additional benefits while wearing the belt:</p><ul><li>You have advantage on saving throws against poison, and you have resistance against poison damage.</li><li>You have darkvision out to a range of 60 feet.</li><li>You can speak, read, and write Dwarvish.</li></ul>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>rare</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "4000 gp",
+    "prices": {
+      "gp": 4000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Items (SRD)</td></tr><tr><th>ID source</th><td>j2ZGEwx8MhHZXds4</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>belt-of-dwarvenkind</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!015d189w00yxb5n2"
+}

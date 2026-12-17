@@ -1,0 +1,226 @@
+{
+  "name": "Marilith",
+  "type": "npc",
+  "_id": "00fb0hi701ktho2d",
+  "img": "systems/dnd5e/tokens/thumbs/fiend/Marilith.webp",
+  "folder": "00c8wazy008bjlro",
+  "sort": 128125,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmMarilith000000",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Marilith",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "systems/dnd5e/tokens/fiend/Marilith.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "fiend",
+    "origin": "Actors",
+    "description": "<h1>Marilith</h1><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>16</td></tr><tr><th>CA</th><td>16</td></tr><tr><th>PV</th><td>220</td></tr><tr><th>Caracteristiques</th><td>Force: 18, Dexterite: 20, Constitution: 20, Intelligence: 18, Sagesse: 16, Charisme: 20</td></tr><tr><th>Competences</th><td>Perception: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Constrict</strong> (feat): Strength Saving Throw: DC , one  creature the monster can see within  feet. Failure:  damage. The target has the &amp;amp;Reference[Grappled apply=false] con</li><li><strong>Demonic Restoration</strong> (feat): If the monster dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss. Donnees DnD converties Type DnD feat</li><li><strong>Magic Resistance</strong> (feat): The monster has Advantage on saving throws against spells and other magical effects. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Multiattack</strong> (feat): The monster makes six  attacks and uses  Donnees DnD converties Type DnD feat</li><li><strong>Pact Blade</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Degats : necrotic Poids 0 lb Proprietes ver</li><li><strong>Parry</strong> (feat): Trigger: The monster is  Response: The monster adds  to its AC against that attack, possibly causing it to miss. Donnees DnD converties Type DnD feat</li><li><strong>Reactive</strong> (feat): The monster can take one &amp;amp;Reference[Reaction] on every turn of combat. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Teleport</strong> (feat): The monster teleports up to  feet to an unoccupied space it can see. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "<h1>Marilith</h1><p></p>",
+    "level": 16,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 73,
+        "max": 73
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 54,
+      "dexterite": 60,
+      "endurance": 60,
+      "intelligence": 54,
+      "charisme": 60
+    },
+    "commonSkillValues": {
+      "courir-sauter": 50,
+      "discretion": 55,
+      "intimider": 55,
+      "mentir-convaincre": 55,
+      "perception": 70,
+      "psychologie": 45,
+      "reflexes": 55,
+      "soigner": 45,
+      "survie": 45,
+      "artisanat": 50,
+      "combat-rapproche": 80,
+      "combat-distance": 80
+    },
+    "specialSkills": [
+      {
+        "id": "01ubq7al01n8lsnj",
+        "name": "Constrict",
+        "description": "<p><em>Strength Saving Throw:</em><span class=\"Heading-4\"> </span>DC , one  creature the monster can see within  feet.</p><p><em>Failure:</em>  damage. The target has the &amp;Reference[Grappled apply=false] condition (escape DC ), and it has the &amp;Reference[Restrained apply=false] condition until the grapple ends.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: bludgeoning</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "001hho9501i5lfon",
+        "name": "Demonic Restoration",
+        "description": "<p>If the monster dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01uczlix00y8ehp3",
+        "name": "Magic Resistance",
+        "description": "<p>The monster has Advantage on saving throws against spells and other magical effects.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes six  attacks and uses </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01tauj8k01h0hcp2",
+        "name": "Pact Blade",
+        "description": "<p class=\"feature\"> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Degats</th><td>: necrotic</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>ver</td></tr></table>",
+        "value": 80
+      },
+      {
+        "id": "00ml5bf000qahzpq",
+        "name": "Parry",
+        "description": "<p><em>Trigger:</em> The monster is  <em>Response:</em> The monster adds  to its AC against that attack, possibly causing it to miss.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01ui0lvd00xvnuj3",
+        "name": "Reactive",
+        "description": "<p class=\"feature\">The monster can take one &amp;Reference[Reaction] on every turn of combat.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01m6f6x900fzdrfr",
+        "name": "Teleport",
+        "description": "<p class=\"feature\">The monster teleports up to  feet to an unoccupied space it can see.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Fielons",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00fb0hi701ktho2d"
+}

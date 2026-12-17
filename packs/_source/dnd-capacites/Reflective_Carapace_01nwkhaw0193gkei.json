@@ -1,0 +1,44 @@
+{
+  "name": "Reflective Carapace",
+  "type": "equipment",
+  "_id": "01nwkhaw0193gkei",
+  "img": "icons/commodities/biological/shell-tan.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 9900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmReflectiveCara",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">If the monster is targeted by a <em>Magic Missile</em> spell or a spell that requires a ranged attack roll, roll 1d6.</p><p class=\"feature\">On a <strong>1–5</strong>, the monster is unaffected.</p><p class=\"feature\">On a <strong>6</strong>, the monster is unaffected and reflects the spell, turning the caster into the target.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmReflectiveCara</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>reflective-carapace</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01nwkhaw0193gkei"
+}

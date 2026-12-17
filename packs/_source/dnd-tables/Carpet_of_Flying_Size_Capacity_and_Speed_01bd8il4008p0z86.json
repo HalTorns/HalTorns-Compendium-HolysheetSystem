@@ -1,0 +1,173 @@
+{
+  "name": "Carpet of Flying: Size, Capacity, and Speed",
+  "_id": "01bd8il4008p0z86",
+  "img": "icons/commodities/cloth/cloth-bolt-gold-pink.webp",
+  "folder": null,
+  "sort": 1600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "dmgCarpetOfFlyin",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "range": [
+        1,
+        20
+      ],
+      "_id": "NcFzEzCwypsVMRNM",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "NcFzEzCwypsVMRNM",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "3 × 5 ft. | 200 lb. capacity | 80 ft. Fly speed",
+      "name": "",
+      "_key": "!tables.results!01bd8il4008p0z86.NcFzEzCwypsVMRNM"
+    },
+    {
+      "type": "text",
+      "range": [
+        21,
+        55
+      ],
+      "_id": "SeuSATVRfn9PNk5i",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "SeuSATVRfn9PNk5i",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "4 × 6 ft. | 400 lb. capacity | 60 ft. Fly speed",
+      "name": "",
+      "_key": "!tables.results!01bd8il4008p0z86.SeuSATVRfn9PNk5i"
+    },
+    {
+      "type": "text",
+      "range": [
+        56,
+        80
+      ],
+      "_id": "jmCslHbnZ20wlGo7",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "jmCslHbnZ20wlGo7",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "5 × 7 ft. | 600 lb. capacity | 40 ft. Fly speed",
+      "name": "",
+      "_key": "!tables.results!01bd8il4008p0z86.jmCslHbnZ20wlGo7"
+    },
+    {
+      "type": "text",
+      "range": [
+        81,
+        100
+      ],
+      "_id": "uhPivfkjbQ5TGQE5",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "uhPivfkjbQ5TGQE5",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "6 × 9 ft. | 800 lb. capacity | 30 ft. Fly speed",
+      "name": "",
+      "_key": "!tables.results!01bd8il4008p0z86.uhPivfkjbQ5TGQE5"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01bd8il4008p0z86"
+}

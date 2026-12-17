@@ -1,0 +1,317 @@
+{
+  "name": "Tan Bag of Tricks",
+  "_id": "01lxpbb100ydlctv",
+  "img": "icons/containers/bags/sack-twisted-leather-red.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "5PTePCTxrk2fIrll",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "gyRjMuaMG9dstA5N",
+      "img": "systems/dnd5e/tokens/beast/Jackal.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "gyRjMuaMG9dstA5N",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Jackal",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.MZYCPIVoBs918qGZ",
+      "description": "",
+      "_key": "!tables.results!01lxpbb100ydlctv.gyRjMuaMG9dstA5N"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "AzjFIjtyw4PdbXxb",
+      "img": "systems/dnd5e/tokens/beast/Ape.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "AzjFIjtyw4PdbXxb",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Ape",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.K5cKmPoFkpuOotis",
+      "description": "",
+      "_key": "!tables.results!01lxpbb100ydlctv.AzjFIjtyw4PdbXxb"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "rw5fz13gHv4smVis",
+      "img": "systems/dnd5e/tokens/beast/Baboon.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "rw5fz13gHv4smVis",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Baboon",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.JW8bXggOMBx1S6tF",
+      "description": "",
+      "_key": "!tables.results!01lxpbb100ydlctv.rw5fz13gHv4smVis"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "D8wPQit1a8G7GfEQ",
+      "img": "systems/dnd5e/tokens/beast/AxeBeak.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "D8wPQit1a8G7GfEQ",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Axe Beak",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.SXXvwaLBNuzBymp3",
+      "description": "",
+      "_key": "!tables.results!01lxpbb100ydlctv.D8wPQit1a8G7GfEQ"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "_id": "ApddzBElcaPOO3Pl",
+      "img": "systems/dnd5e/tokens/beast/BlackBear.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "ApddzBElcaPOO3Pl",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Black Bear",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.D5WjGwKskeUT8HXa",
+      "description": "",
+      "_key": "!tables.results!01lxpbb100ydlctv.ApddzBElcaPOO3Pl"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "RqwIM4OrzSFB4WnC",
+      "img": "systems/dnd5e/tokens/beast/GiantWeasel.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "RqwIM4OrzSFB4WnC",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Giant Weasel",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.8VXxqeBvN54rPh81",
+      "description": "",
+      "_key": "!tables.results!01lxpbb100ydlctv.RqwIM4OrzSFB4WnC"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "_id": "o5YeoXAtmHmEMCNg",
+      "img": "systems/dnd5e/tokens/beast/GiantHyena.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "o5YeoXAtmHmEMCNg",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Giant Hyena",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.aAqfEHPiVbhMwZ6j",
+      "description": "",
+      "_key": "!tables.results!01lxpbb100ydlctv.o5YeoXAtmHmEMCNg"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "_id": "IlmvAl876Yed56f2",
+      "img": "systems/dnd5e/tokens/beast/Tiger.webp",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "IlmvAl876Yed56f2",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Tiger",
+      "documentUuid": "Compendium.dnd5e.monsters.Actor.FayqbnjBMszO6Pat",
+      "description": "",
+      "_key": "!tables.results!01lxpbb100ydlctv.IlmvAl876Yed56f2"
+    }
+  ],
+  "formula": "1d8",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01lxpbb100ydlctv"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Bag of Beans",
+  "type": "equipment",
+  "_id": "00pzzob701ti75dp",
+  "img": "icons/containers/bags/coinpouch-simple-leather-tan.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 350000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgBagOfBeans000",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>Wondrous Item, Rare</em></p><p>This heavy cloth bag contains 3d4 dry beans when found. The bag weighs half a pound regardless of how many beans it contains and becomes a nonmagical item when it no longer contains any beans.</p><p>If you dump one or more beans out of the bag, they explode in a 10-foot-radius Sphere centered on them. All the dumped beans are destroyed in the explosion, and each creature in the Sphere, including you, makes a DC 15 Dexterity saving throw, taking 5d4 Force damage on a failed save or half as much damage on a successful one.</p><p>If you remove a bean from the bag, plant it in dirt or sand, and then water it, the bean disappears as it produces an effect 1 minute later from the ground where it was planted. The GM can choose an effect from the following table or determine it randomly.</p><details><summary>Bag of Beans Effect (click to expand)</summary><p></p></details><p></p><section class=\"secret\" id=\"secret-Ksf2KyYXOK1HhLmm\"><p><strong>Foundry Note</strong></p><p>Upon obtaining this item, the <strong>Count Beans</strong> activity can be used to determine the number of dry beans contained within and set this item's number of uses accordingly.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Degats</th><td>Dump Beans: force</td></tr><tr><th>Rareté</th><td>rare</td></tr><tr><th>Poids</th><td>0.5 lb</td></tr><tr><th>Proprietes</th><td>mgc, weightlessContents</td></tr></table>",
+    "quantity": 1,
+    "price": "2000 gp",
+    "prices": {
+      "gp": 2000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgBagOfBeans000</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>bag-of-beans</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00pzzob701ti75dp"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Boots of Speed",
+  "type": "equipment",
+  "_id": "01hxkx0g00glevsa",
+  "img": "icons/equipment/feet/boots-leather-green.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 4000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgBootsOfSpeed0",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<div><p><em>Wondrous Item, Rare (Requires Attunement)</em></p></div><p>While you wear these boots, you can take a Bonus Action to click the boots' heels together. If you do, the boots double your Speed, and any creature that makes an Opportunity Attack against you has Disadvantage on the attack roll. If you click your heels together again, you end the effect.</p><p>When you've used the boots' property for a total of 10 minutes, the magic ceases to function for you until you finish a Long Rest.</p><section class=\"secret\" id=\"secret-KMziCIYbAAst6X5k\"><p><strong>Foundry Note</strong></p><p>This item's Limited Uses are provided to manually track the number of <em>seconds</em> the item has been in use.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>rare</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "4000 gp",
+    "prices": {
+      "gp": 4000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgBootsOfSpeed0</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>boots-of-speed</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01hxkx0g00glevsa"
+}

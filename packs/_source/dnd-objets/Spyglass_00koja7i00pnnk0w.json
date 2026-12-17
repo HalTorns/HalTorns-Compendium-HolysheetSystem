@@ -1,0 +1,46 @@
+{
+  "name": "Spyglass",
+  "type": "equipment",
+  "_id": "00koja7i00pnnk0w",
+  "img": "icons/tools/navigation/spyglass-telescope-brass.webp",
+  "folder": "xkxwnQrS7RPeMOkI",
+  "sort": 6200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "phbagSpyglass100",
+      "sourceType": "loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Butin DnD",
+    "description": "<p>Objects viewed through a Spyglass are magnified to twice their size.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>loot</td></tr><tr><th>Poids</th><td>1 lb</td></tr></table>",
+    "quantity": 1,
+    "price": "1000 gp",
+    "prices": {
+      "gp": 1000
+    },
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>phbagSpyglass100</td></tr><tr><th>Type source</th><td>loot</td></tr><tr><th>Identifiant DnD</th><td>spyglass</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00koja7i00pnnk0w"
+}

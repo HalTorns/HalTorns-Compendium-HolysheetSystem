@@ -1,0 +1,479 @@
+{
+  "name": "Robe of Useful Items",
+  "_id": "01v4326b0172dmkp",
+  "img": "icons/equipment/back/mantle-collared-black.webp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables",
+      "sourceLabel": "Tables (SRD)",
+      "sourceId": "CTGxcd51szehUGBn",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        8
+      ],
+      "drawn": false,
+      "_id": "OSKn1nYTdGogvqPV",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "OSKn1nYTdGogvqPV",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Bag of 100 gp",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.OSKn1nYTdGogvqPV"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        9,
+        15
+      ],
+      "drawn": false,
+      "_id": "hk5yFM7fP2LQmQjb",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "hk5yFM7fP2LQmQjb",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Silver coffer (1 foot long, 6 inches wide and deep) worth 500 gp",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.hk5yFM7fP2LQmQjb"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        16,
+        22
+      ],
+      "drawn": false,
+      "_id": "YnqZneyfDEJQhdQZ",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "YnqZneyfDEJQhdQZ",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Iron door (up to 10 feet wide and 10 feet high, barred on one side of your choice), which you can place in an opening you can reach; it conforms to fit the opening, attaching and hinging itself",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.YnqZneyfDEJQhdQZ"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        23,
+        30
+      ],
+      "drawn": false,
+      "_id": "Im1fQwlV87faWYDZ",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "Im1fQwlV87faWYDZ",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "10 gems worth 100 gp each",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.Im1fQwlV87faWYDZ"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        31,
+        44
+      ],
+      "drawn": false,
+      "_id": "je5Ic9cYvaDqwtoZ",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "je5Ic9cYvaDqwtoZ",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Wooden ladder (24 feet long)",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.je5Ic9cYvaDqwtoZ"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        45,
+        51
+      ],
+      "drawn": false,
+      "_id": "n9sTNVJMhuAXJTkS",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "n9sTNVJMhuAXJTkS",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A riding horse with saddle bags",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.n9sTNVJMhuAXJTkS"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        52,
+        59
+      ],
+      "drawn": false,
+      "_id": "rQOCI18WAo22AMkJ",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "rQOCI18WAo22AMkJ",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Pit (a cube 10 feet on a side), which you can place on the ground within 10 feet of you",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.rQOCI18WAo22AMkJ"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        60,
+        68
+      ],
+      "drawn": false,
+      "_id": "c6yqUyZ9HErSMqvL",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "c6yqUyZ9HErSMqvL",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "4 potions of healing",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.c6yqUyZ9HErSMqvL"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        69,
+        75
+      ],
+      "drawn": false,
+      "_id": "7FsfvPYncVNd81sy",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "7FsfvPYncVNd81sy",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rowboat (12 feet long)",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.7FsfvPYncVNd81sy"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        76,
+        83
+      ],
+      "drawn": false,
+      "_id": "Al2W8Tl2ipg4fON2",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "Al2W8Tl2ipg4fON2",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Spell scroll containing one spell of 1st to 3rd level",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.Al2W8Tl2ipg4fON2"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        84,
+        90
+      ],
+      "drawn": false,
+      "_id": "ukl5u9Yv8rVMviO3",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "ukl5u9Yv8rVMviO3",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "2 mastiffs",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.ukl5u9Yv8rVMviO3"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        91,
+        96
+      ],
+      "drawn": false,
+      "_id": "Ugc05f6EIta394uB",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "Ugc05f6EIta394uB",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Window (2 feet by 4 feet, up to 2 feet deep), which you can place on a vertical surface you can reach",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.Ugc05f6EIta394uB"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        97,
+        100
+      ],
+      "drawn": false,
+      "_id": "4fugpygUhBV3mB8Q",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables",
+          "sourceLabel": "Tables (SRD)",
+          "sourceId": "4fugpygUhBV3mB8Q",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Portable ram",
+      "name": "",
+      "_key": "!tables.results!01v4326b0172dmkp.4fugpygUhBV3mB8Q"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01v4326b0172dmkp"
+}

@@ -1,0 +1,328 @@
+{
+  "name": "Riswynn",
+  "type": "character",
+  "_id": "001hwkjv01pmtvb1",
+  "img": "systems/dnd5e/tokens/heroes/RogueHalfling.webp",
+  "folder": "00xmioex002ci8tf",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "RiswynnLv1100000",
+      "sourceType": "character"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Riswynn",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75,
+      "src": "systems/dnd5e/tokens/heroes/RogueHalfling.webp",
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 120,
+      "angle": 360,
+      "visionMode": "darkvision",
+      "color": null,
+      "attenuation": 0,
+      "brightness": 0,
+      "saturation": -1,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "8pH6fGe86boFgbnP",
+    "origin": "U9zW5tZLNMSn6vTJ",
+    "description": "<p>Once a well-respected bureaucrat at the dwarven halls, Riswynn dabbled in intrigue, picked up a few tricks, and ran intro trouble with some nobles. She looks to make a name for herself and regain her social status.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>character</td></tr><tr><th>PV</th><td>91</td></tr><tr><th>Caracteristiques</th><td>Force: 10, Dexterite: 20, Constitution: 14, Intelligence: 17, Sagesse: 12, Charisme: 8</td></tr><tr><th>Competences</th><td>Acrobaties: 1, Arcanes: 1, Tromperie: 2, Perspicacite: 1, Investigation: 1, Perception: 2, Persuasion: 1, Escamotage: 2, Discretion: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Arrows</strong> (consumable): Storage: Quiver Ammunition is required by a weapon that has the Ammunition property. A weapon&#39;s description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you bu</li><li><strong>Bag of Holding</strong> (container): This bag has an interior space considerably larger than its outside dimensions—roughly 2 feet square and 4 feet deep on the inside. The bag can hold up to 500 pounds, not exceeding a volume of 64 cubic feet. The bag weighs 5 pounds, regardless of its contents. Retrieving an item from the bag requires a Utilize action. If the bag is overloaded, pierced, or to</li><li><strong>Ball Bearings</strong> (consumable): As a Utilize action, you can spill Ball Bearings from their pouch. They spread to cover a level, 10-foot-square area within 10 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 10 Dexterity saving throw or have the &amp;amp;Reference[Prone] condition. It takes 10 minutes to recover the Ball Bearings. Foundry Not</li><li><strong>Bell</strong> (equipment): When rung as a Utilize action, a Bell produces a sound that can be heard up to 60 feet away. Donnees DnD converties Type DnD equipment Poids 0 lb</li><li><strong>Bureaucrat</strong> (background): Ability Scores: Dexterity, Intelligence, Wisdom Feat: Skilled Skill Proficiencies: Insight, Persuasion Tool Proficiency: Calligrapher&#39;s Supplies Equipment: Choose A or B: (A) phbtulCalligraph, phbagClothesFine,  or (B)  Donnees DnD converties Type </li><li><strong>Burglar&#39;s Pack</strong> (container): A Burglar&#39;s Pack contains the following items: Backpack, Ball Bearings, Bell, 10 Candles, Ink, Spell Scroll Donnees DnD converties Type DnD tool Poids 5 lb</li><li><strong>Candle</strong> (consumable): For 1 hour, a lit Candle sheds Bright Light in a 5-foot radius and Dim Light for an additional 5 feet. Donnees DnD converties Type DnD consumable Poids 0 lb</li><li><strong>Clothes, Fine</strong> (equipment): Fine Clothes are made of expensive fabrics and adorned with expertly crafted details. Some events and locations admit only people wearing these clothes. Donnees DnD converties Type DnD equipment Poids 6 lb</li><li><strong>Crowbar</strong> (loot): Using a Crowbar gives you Advantage on Strength checks where the Crowbar&#39;s leverage can be applied. Donnees DnD converties Type DnD loot Poids 5 lb</li><li><strong>Cunning Action</strong> (feat): Your quick thinking and agility allow you to move and act quickly. On your turn, you can take one of the following actions as a Bonus Action: &amp;amp;Reference[Dash], &amp;amp;Reference[Disengage], or &amp;amp;Reference[Hide]. Donnees DnD converties Type DnD feat</li><li><strong>Cunning Strike</strong> (feat): You&#39;ve developed cunning ways to use your Sneak Attack. When you deal Sneak Attack damage, you can add one of the following Cunning Strike effects. Each effect has a die cost, which is the number of Sneak Attack damage dice you must forgo to add the effect. You remove the die before rolling, and the effect occurs immediately after the attack&#39;s damage is deal</li><li><strong>Dagger</strong> (weapon): Donnees DnD converties Type DnD weapon Portee 20 ft Poids 1 lb Proprietes fin, lgt, thr</li><li><strong>Dwarf</strong> (race):  Dwarf Traits Creature Type: Humanoid Size: Medium (about 4–5 feet tall) Speed: 30 feet As a Dwarf, you have these special traits. Darkvision. You have Darkvision with a range of 120 feet. Dwarven Resilience. You have Resistance</li><li><strong>Dwarven Resilience</strong> (feat): You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition. Foundry Note You will automatically be granted Resistance to Poison damage but not Advantage on saving throws to avoid/end the Poisoned condition. Donnees DnD converties Type DnD feat</li><li><strong>Dwarven Toughness</strong> (feat): Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level. Foundry Note The Hit Point maximum increase is handled automatically each level. Donnees DnD converties Type DnD feat</li><li><strong>Efficient Quiver</strong> (container): Wondrous Item, Uncommon Each of the quiver&#39;s three compartments connects to an extradimensional space that allows the quiver to hold numerous items while never weighing more than 2 pounds. The shortest compartment can hold up to 60 Arrows, Bolts, or similar objects. The midsize compartment holds up to 18 Javelins or similar objects. The longest compartment h</li><li><strong>Evasion</strong> (feat): You can nimbly dodge out of the way of certain dangers. When you&#39;re subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail. You can&#39;t use this feature if you have the Incapacitated condition. Foundry Note With your token s</li><li><strong>Expertise</strong> (feat): You gain Expertise in two of your skill proficiencies of your choice. Sleight of Hand and Stealth are recommended if you have proficiency in them. At Rogue level 6, you gain Expertise in two more of your skill proficiencies of your choice. Foundry Note You will be prompted for your expertise choices as you level up. Donnees DnD converties Type DnD feat</li><li><strong>Fast Hands</strong> (feat): As a Bonus Action, you can do one of the following. Sleight of Hand. Make a Dexterity (Sleight of Hand) check to pick a lock or disarm a trap with Thieves&#39; Tools or to pick a pocket. Use an Object. Take the Utilize action, or take the Magic action to use a magic item that requires that action. Foundry Note The Sleight of Hand and Thieves&#39; Tools activities in</li><li><strong>Fireball</strong> (spell): A bright streak flashes from you to a point you choose within range and then blossoms with a low roar into a fiery explosion. Each creature in a 20-foot-radius Sphere centered on that point makes a Dexterity saving throw, taking 8d6 Fire damage on a failed save or half as much damage on a successful one. Flammable objects in the area that aren&#39;t being worn o</li><li><strong>Freedom of Movement</strong> (spell): You touch a willing creature. For the duration, the target&#39;s movement is unaffected by &amp;amp;Reference[DifficultTerrain], and spells and other magical effects can neither reduce the target&#39;s Speed nor cause the target to have the &amp;amp;Reference[Paralyzed apply=false] or &amp;amp;Reference[Restrained apply=false] conditions. The target also has a Swim Speed equal </li><li><strong>Gem of Brightness</strong> (equipment): Wondrous Item, Uncommon This prism has 50 charges. While you are holding it, you can take a Magic action and use one of three command words to cause one of the following effects: First Command Word. The gem sheds Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. This effect doesn&#39;t expend a charge. It lasts until you take a Bonus Acti</li><li><strong>Grease</strong> (spell): Nonflammable grease covers the ground in a 10-foot square centered on a point within range and turns it into &amp;amp;Reference[difficultterrain] for the duration. When the grease appears, each creature standing in its area must succeed on a Dexterity saving throw or have the &amp;amp;Reference[prone] condition. A creature that enters the area or ends its turn there</li><li><strong>Improved Cunning Strike</strong> (feat): You can use up to two Cunning Strike effects when you deal Sneak Attack damage, paying the die cost for each effect. Foundry Note After using Cunning Strike effects use the Cunning Sneak Attack activity. It will prompt you to select how many dice you expended on effects and deduct them from your Sneak A</li><li><strong>Lantern, Hooded</strong> (equipment): A Hooded Lantern burns Oil as fuel to cast Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. As a Bonus Action, you can lower the hood, reducing the light to Dim Light in a 5-foot radius, or raise it again. Donnees DnD converties Type DnD equipment Poids 2 lb</li><li><strong>Long Compartment</strong> (container): The longest compartment holds up to 6 long objects, such as bows, Quarterstaffs, or Spears. Donnees DnD converties Type DnD container Poids 0 lb</li><li><strong>Magic Missile</strong> (spell): You create three glowing darts of magical force. Each dart strikes a creature of your choice that you can see within range. A dart deals 1d4 + 1 Force damage to its target. The darts all strike simultaneously, and you can direct them to hit one creature or several. Using a Higher-Level Spell Slot. The spell creates one more dart for each spell slot level abo</li><li><strong>Midsize Compartment</strong> (container): The midsize compartment holds up to 18 Javelins or similar objects. Donnees DnD converties Type DnD container Poids 0 lb</li><li><strong>Oil</strong> (consumable): You can douse a creature, object, or space with Oil or use it as fuel, as detailed below. Dousing a Creature or an Object. When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modi</li><li><strong>Oil of Slipperiness</strong> (consumable): Potion, Uncommon One vial of this oil can cover one Medium or smaller creature, along with the equipment it&#39;s wearing and carrying (one additional vial is required for each size category above Medium). Applying the oil takes 10 minutes. The affected creature then gains the effect of the Freedom of Moveme</li><li><strong>Pipes of Haunting</strong> (equipment): Wondrous Item, Uncommon These pipes have 3 charges and regain 1d3 expended charges daily at dawn. You can take a Magic action to play them and expend 1 charge to create an eerie, spellbinding tune. Each creature of your choice within 30 feet of you must succeed on a DC 15 Wisdom saving throw or have the &amp;amp;Reference[Frightened apply=false] condition for 1 </li><li><strong>Potion of Healing</strong> (consumable): Potion, Common You regain 2d4 + 2 Hit Points when you drink this potion. Whatever its potency, the potion&#39;s red liquid glimmers when agitated. Donnees DnD converties Type DnD consumable Rareté common Poids 0.5 lb Proprietes mgc</li><li><strong>Potion of Water Breathing</strong> (consumable): Potion, Uncommon You can breathe underwater for 24 hours after drinking this potion. This potion&#39;s cloudy green fluid smells of the sea and has a jellyfish-like bubble floating in it. Foundry Note The Water Breather Active Effect can be used for tracking. Donnees DnD converties Type DnD consumable Rareté uncommon Poids 0.5 lb Proprietes mgc</li><li><strong>Rations</strong> (consumable): Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See &amp;amp;Reference[Malnutrition] in the rules glossary for the risks of not eating. Donnees DnD converties Type DnD consumable Poids 2 lb</li><li><strong>Reliable Talent</strong> (feat): Whenever you make an ability check that uses one of your skill or tool proficiencies, you can treat a d20 roll of 9 or lower as a 10. Foundry Note This feature includes an Active Effect which automates the minimum roll of 10 on your skill and tool proficiencies. Donnees DnD converties Type DnD feat</li><li><strong>Ring of Mind Shielding</strong> (equipment): Ring, Uncommon (Requires Attunement) While wearing this ring, you are immune to magic that allows other creatures to read your thoughts, determine whether you are lying, know your alignment, or know your creature type. Creatures can telepathically communicate with you only if you allow it. You can take a Magic action to cause the ring to become imperceptible</li><li><strong>Rogue</strong> (class): Core Rogue Traits Primary Ability Dexterity Hit Point Die D8 per Rogue level Saving Throw Proficiencies Dexterity and Intelligence Skill Proficiencies Choose 4: Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Persuasion, Sleight of Hand, or Stealth Weapon Proficiencies Simple weapons and Martial weapons that have the Fines</li><li><strong>Rope</strong> (consumable): As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check. You can bind an unwilling creature with the Rope only if the creature has the &amp;amp;Reference[Grappled], &amp;amp;Reference[Incapacitated], or &amp;amp;Reference[Restrained] condition.</li><li><strong>Second-Story Work</strong> (feat): You&#39;ve trained to get into especially hard-to-reach places, granting you these benefits. Climber. You gain a Climb Speed equal to your Speed. Jumper. You can determine your &amp;amp;Reference[Jumping]{jump distance using your Dexterity rather than your Strength. Donnees DnD converties Type DnD feat</li><li><strong>Short Compartment</strong> (container): The shortest compartment can hold up to 60 Arrows, Bolts, or similar objects. Donnees DnD converties Type DnD container Poids 0 lb</li><li><strong>Shortbow</strong> (weapon): Donnees DnD converties Type DnD weapon Portee 80 ft Poids 2 lb Proprietes amm, two</li><li><strong>Shortsword</strong> (weapon): Donnees DnD converties Type DnD weapon Portee null ft Poids 2 lb Proprietes fin, lgt</li><li><strong>Skilled</strong> (feat): You gain proficiency in any combination of three skills or tools of your choice. Repeatable. You can take this feat more than once. Donnees DnD converties Type DnD feat</li><li><strong>Sneak Attack</strong> (feat): You know how to strike subtly and exploit a foe&#39;s distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack roll if you have Advantage on the roll and the attack uses a Finesse or a Ranged weapon. The extra damage&#39;s type is the same as the weapon&#39;s type. You don&#39;t need Advantage on the attack roll if at least one of </li><li><strong>Steady Aim</strong> (feat): As a Bonus Action, you give yourself Advantage on your next attack roll on the current turn. You can use this feature only if you haven&#39;t moved during this turn, and after you use it, your Speed is 0 until the end of the current turn. Donnees DnD converties Type DnD feat</li><li><strong>Stonecunning</strong> (feat): As a Bonus Action, you gain &amp;amp;Reference[Tremorsense] with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked. You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest. F</li><li><strong>Studded Leather Armor</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 13 lb</li><li><strong>Supreme Sneak</strong> (feat): You gain the following Cunning Strike option. Stealth Attack (Cost: 1d6). If you have the &amp;amp;Reference[Hide] action&#39;s Invisible condition, this attack doesn&#39;t end that condition on you if you end the turn behind &amp;amp;Reference[Three-Quarters Cover] or &amp;amp;Reference[Total Cover]. Donnees DnD converties Type DnD feat</li><li><strong>Thief</strong> (subclass): Hunt for Treasure as a Classic Adventurer A mix of burglar, treasure hunter, and explorer, you are the epitome of an adventurer. In addition to improving your agility and stealth, you gain abilities useful for delving into ruins and getting maximum benefit from the magic items you find there. Donnees DnD converties Type DnD subclass</li><li><strong>Thieves&#39; Cant</strong> (feat): You picked up various languages in the communities where you plied your roguish talents. You know Thieves&#39; Cant and one other language of your choice, which you choose from the language tables in Character Creation. Foundry Note Thieves&#39; Cant w</li><li><strong>Thieves&#39; Tools</strong> (tool): Ability: Dexterity Utilize: Pick a lock (DC 15), or disarm a trap (DC 15) Donnees DnD converties Type DnD tool Poids 1 lb</li><li><strong>Tinderbox</strong> (equipment): A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute. Donnees DnD converties Type DnD equipment Poids 1 lb</li><li><strong>Uncanny Dodge</strong> (feat): When an attacker that you can see hits you with an attack roll, you can take a Reaction to halve the attack&#39;s damage against you (round down). Foundry Note With your token selected you can either right click on the damage roll&#39;s chat card and select Apply Half Damage or click the &quot;1/2&quot; button and then the Apply button. Donnees DnD converties Type DnD feat</li><li><strong>Wand of Fireballs</strong> (equipment): Wand, Rare (Requires Attunement by a Spellcaster) This wand has 7 charges. While holding it, you can expend no more than 3 charges to cast Fireball (save DC 15) from it. For 1 charge, you cast the level 3 version of the spell. You can increase the spell&#39;s level by 1 for each additional charge you expend</li><li><strong>Wand of Magic Missiles</strong> (equipment): Wand, Uncommon This wand has 7 charges. While holding it, you can expend no more than 3 charges to cast Magic Missile from it. For 1 charge, you cast the level 1 version of the spell. You can increase the spell&#39;s level by 1 for each additional charge you expend. Regaining Charges. The wand regains 1d6 +</li><li><strong>Water (Pint)</strong> (consumable): If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD consumable Poids 1 lb</li><li><strong>Waterskin</strong> (container): A Waterskin holds up to 4 pints. If you don&#39;t drink sufficient water, you risk &amp;amp;Reference[dehydration]. Donnees DnD converties Type DnD container Poids 1 lb</li><li><strong>Weapon Mastery</strong> (feat): Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Daggers and Shortbows. Whenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Scimitars and Shortswords. Donnees DnD conve</li></ul>",
+    "history": "<p>Once a well-respected bureaucrat at the dwarven halls, Riswynn dabbled in intrigue, picked up a few tricks, and ran intro trouble with some nobles. She looks to make a name for herself and regain her social status.</p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 4,
+        "max": 4
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 30,
+      "dexterite": 60,
+      "endurance": 42,
+      "intelligence": 51,
+      "charisme": 24
+    },
+    "commonSkillValues": {
+      "courir-sauter": 30,
+      "discretion": 75,
+      "intimider": 25,
+      "mentir-convaincre": 45,
+      "perception": 55,
+      "psychologie": 45,
+      "reflexes": 65,
+      "soigner": 35,
+      "survie": 35,
+      "artisanat": 45,
+      "combat-rapproche": 65,
+      "combat-distance": 65
+    },
+    "specialSkills": [
+      {
+        "id": "002vllip00ia4zij",
+        "name": "Cunning Action",
+        "description": "<p>Your quick thinking and agility allow you to move and act quickly. On your turn, you can take one of the following actions as a Bonus Action: &amp;Reference[Dash], &amp;Reference[Disengage], or &amp;Reference[Hide].</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01meez0900s94d8z",
+        "name": "Cunning Strike",
+        "description": "<p>You've developed cunning ways to use your Sneak Attack. When you deal Sneak Attack damage, you can add one of the following Cunning Strike effects. Each effect has a die cost, which is the number of Sneak Attack damage dice you must forgo to add the effect. You remove the die before rolling, and the effect occurs immediately after the attack's damage is dealt. For example, if you add the Poison effect, remove 1d6 from the Sneak Attack's damage before rolling.</p><p>If a Cunning Strike effect requires a saving throw, the DC equals 8 plus your Dexterity modifier and Proficiency Bonus.</p><p><strong>Poison (Cost: 1d6).</strong> You add a toxin to your strike, forcing the target to make a Constitution saving throw. On a failed save, the target has the &amp;Reference[Poisoned] condition for 1 minute. At the end of each of its turns, the Poisoned target repeats the save, ending the effect on itself on a success.</p><p>To use this effect, you must have a Poisoner's Kit on your person.</p><p><strong>Trip (Cost: 1d6).</strong> If the target is Large or smaller, it must succeed on a Dexterity saving throw or have the &amp;Reference[Prone] condition.</p><p><strong>Withdraw (Cost: 1d6).</strong> Immediately after the attack, you move up to half your Speed without provoking Opportunity Attacks.</p><section class=\"secret\" id=\"secret-kCs7nMVrTvJRlkCy\"><p><strong>Foundry Note</strong></p><p>After using Cunning Strike effects use the <strong>Cunning Sneak Attack</strong> activity on this feature. It will prompt you to select how many dice you expended on effects and deduct them from your Sneak Attack roll automatically.</p><p>You can select the damage type in the damage roll dialog.</p><p>The <strong>Poison</strong> activity includes an Active Effect that applies the Poisoned condition.</p><p>The <strong>Trip</strong> activity includes an Active Effect that applies the Prone condition or you can use the inline condition above.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Cunning Sneak Attack: acid/bludgeoning/cold/fire/force/lightning/necrotic/piercing/poison/psychic/radiant/slashing/thunder</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01rxegb10010utpv",
+        "name": "Dagger",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>20 ft</td></tr><tr><th>Poids</th><td>1 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt, thr</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01dd9xqc0035ft46",
+        "name": "Dwarven Resilience",
+        "description": "<p>You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will automatically be granted Resistance to Poison damage but not Advantage on saving throws to avoid/end the Poisoned condition.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00kawp4401vpr1c6",
+        "name": "Dwarven Toughness",
+        "description": "<p>Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level.</p><section class=\"secret\" id=\"secret-FK9DFLudP5EzEss9\"><p><strong>Foundry Note</strong></p><p>The Hit Point maximum increase is handled automatically each level.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00lebrry008vxziw",
+        "name": "Evasion",
+        "description": "<p>You can nimbly dodge out of the way of certain dangers. When you're subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail. You can't use this feature if you have the Incapacitated condition.</p><section class=\"secret\" id=\"secret-mJSoikZHwVq6UUDf\"><p><strong>Foundry Note</strong></p><p>With your token selected you can either right click on the damage roll's chat card and select <span class=\"reference\"><em class=\"fas fa-user-shield\"> </em>Apply Half Damage</span> or click the \"1/2\" button and then the <span class=\"reference\"><em class=\"fa-solid fa-reply-all\"> </em>Apply</span> button.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00wvonz400naengu",
+        "name": "Expertise",
+        "description": "<p>You gain Expertise in two of your skill proficiencies of your choice. Sleight of Hand and Stealth are recommended if you have proficiency in them.</p><p>At Rogue level 6, you gain Expertise in two more of your skill proficiencies of your choice.</p><section id=\"secret-d8cc1fheUe7P6H44\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You will be prompted for your expertise choices as you level up.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pe42n900oujjff",
+        "name": "Fast Hands",
+        "description": "<p>As a Bonus Action, you can do one of the following.</p><p><strong>Sleight of Hand.</strong> Make a Dexterity (Sleight of Hand) check to pick a lock or disarm a trap with Thieves' Tools or to pick a pocket.</p><p><strong>Use an Object.</strong> Take the Utilize action, or take the Magic action to use a magic item that requires that action.</p><section id=\"secret-jnQLm5F5Pq3fBPRp\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>The <strong>Sleight of Hand</strong> and <strong>Thieves' Tools</strong> activities include the relevant checks.</p><p>The <strong>Use an Object</strong> activity can be used for tracking Bonus Action use.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00qd460j003asz9l",
+        "name": "Fireball",
+        "description": "<p>A bright streak flashes from you to a point you choose within range and then blossoms with a low roar into a fiery explosion. Each creature in a 20-foot-radius Sphere centered on that point makes a Dexterity saving throw, taking 8d6 Fire damage on a failed save or half as much damage on a successful one.</p><p>Flammable objects in the area that aren't being worn or carried start burning.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The damage increases by 1d6 for each spell slot level above 3.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>3</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>150 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>Activite: fire</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01yk7z7f00u28qt5",
+        "name": "Freedom of Movement",
+        "description": "<p>You touch a willing creature. For the duration, the target's movement is unaffected by &amp;Reference[DifficultTerrain], and spells and other magical effects can neither reduce the target's Speed nor cause the target to have the &amp;Reference[Paralyzed apply=false] or &amp;Reference[Restrained apply=false] conditions. The target also has a Swim Speed equal to its Speed.</p><p>In addition, the target can spend 5 feet of movement to automatically escape from nonmagical restraints, such as manacles or a creature imposing the &amp;Reference[Grappled apply=false] condition on it.</p><p><strong>Using a Higher-Level Spell Slot.</strong> You can target one additional creature for each spell slot level above 4.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>4</td></tr><tr><th>Ecole</th><td>abj</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>touch</td></tr><tr><th>Duree</th><td>1 hour</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "017p3ibm01loogm8",
+        "name": "Grease",
+        "description": "<p>Nonflammable grease covers the ground in a 10-foot square centered on a point within range and turns it into &amp;Reference[difficultterrain] for the duration.</p><p>When the grease appears, each creature standing in its area must succeed on a Dexterity saving throw or have the &amp;Reference[prone] condition. A creature that enters the area or ends its turn there must also succeed on that save or fall Prone.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>con</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>60 ft</td></tr><tr><th>Duree</th><td>1 minute</td></tr><tr><th>Proprietes</th><td>vocal, somatic, material</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01up9b2f00w4ergp",
+        "name": "Improved Cunning Strike",
+        "description": "<p>You can use up to two Cunning Strike effects when you deal Sneak Attack damage, paying the die cost for each effect.</p><section class=\"secret\" id=\"secret-8yelsP7k8fXkEA5W\"><p><strong>Foundry Note</strong></p><p>After using Cunning Strike effects use the Cunning Sneak Attack activity. It will prompt you to select how many dice you expended on effects and deduct them from your Sneak Attack roll automatically.</p><p>You can control the damage type in the damage roll dialog box.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01cny7u8018zozn2",
+        "name": "Magic Missile",
+        "description": "<p>You create three glowing darts of magical force. Each dart strikes a creature of your choice that you can see within range. A dart deals 1d4 + 1 Force damage to its target. The darts all strike simultaneously, and you can direct them to hit one creature or several.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The spell creates one more dart for each spell slot level above 1.</p><p>Level  darts</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>spell</td></tr><tr><th>Niveau</th><td>1</td></tr><tr><th>Ecole</th><td>evo</td></tr><tr><th>Activation</th><td>action</td></tr><tr><th>Portee</th><td>120 ft</td></tr><tr><th>Duree</th><td>inst</td></tr><tr><th>Degats</th><td>: force</td></tr><tr><th>Proprietes</th><td>vocal, somatic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "013tagy601cepdos",
+        "name": "Reliable Talent",
+        "description": "<p>Whenever you make an ability check that uses one of your skill or tool proficiencies, you can treat a d20 roll of 9 or lower as a 10.</p><section class=\"secret\" id=\"secret-FOATC0HOce35kD20\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which automates the minimum roll of 10 on your skill and tool proficiencies.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00jzctq101jjapw3",
+        "name": "Second-Story Work",
+        "description": "<p>You've trained to get into especially hard-to-reach places, granting you these benefits.</p><p><strong>Climber.</strong> You gain a Climb Speed equal to your Speed.</p><p><strong>Jumper.</strong> You can determine your &amp;Reference[Jumping]{jump} distance using your Dexterity rather than your Strength.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "009prziz01jo8ei1",
+        "name": "Shortbow",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>80 ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>amm, two</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "01d45gt600xlhd84",
+        "name": "Shortsword",
+        "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>null ft</td></tr><tr><th>Poids</th><td>2 lb</td></tr><tr><th>Proprietes</th><td>fin, lgt</td></tr></table>",
+        "value": 65
+      },
+      {
+        "id": "005rlp5z01al2qbh",
+        "name": "Skilled",
+        "description": "<p>You gain proficiency in any combination of three skills or tools of your choice.</p><p><strong>Repeatable.</strong> You can take this feat more than once.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00la6v1501npv9br",
+        "name": "Sneak Attack",
+        "description": "<p>You know how to strike subtly and exploit a foe's distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack roll if you have Advantage on the roll and the attack uses a Finesse or a Ranged weapon. The extra damage's type is the same as the weapon's type.</p><p>You don't need Advantage on the attack roll if at least one of your allies is within 5 feet of the target, the ally doesn't have the Incapacitated condition, and you don't have Disadvantage on the attack roll.</p><p>The extra damage increases as you gain Rogue levels, as shown in the Sneak Attack column of the Rogue Features table.</p><p><strong>Current Sneak Attack Damage:</strong> </p><section class=\"secret\" id=\"secret-ulLpai4CguAExpmN\"><p><strong>Foundry Note</strong></p><p>Your sneak attack damage will automatically scale as you level up. You can select the damage type in the damage roll's dialog box.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>: acid/bludgeoning/cold/fire/force/lightning/necrotic/piercing/poison/psychic/radiant/slashing/thunder</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00b6x2oz01rbasgh",
+        "name": "Steady Aim",
+        "description": "<p>As a Bonus Action, you give yourself Advantage on your next attack roll on the current turn. You can use this feature only if you haven't moved during this turn, and after you use it, your Speed is 0 until the end of the current turn.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01eq1mg300fysfzp",
+        "name": "Stonecunning",
+        "description": "<p>As a Bonus Action, you gain &amp;Reference[Tremorsense] with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked. You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p><section class=\"secret\" id=\"secret-7BtT80083mC3Eavg\"><p><strong>Foundry Note</strong></p><p>This feature includes the limited uses and an Active Effect that grants you the 60 feet of Tremorsense. It does not automatically update your Token's vision settings.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00drrtxq01mt4fgs",
+        "name": "Supreme Sneak",
+        "description": "<p>You gain the following Cunning Strike option.</p><p><strong>Stealth Attack (Cost: 1d6).</strong> If you have the &amp;Reference[Hide] action's Invisible condition, this attack doesn't end that condition on you if you end the turn behind &amp;Reference[Three-Quarters Cover] or &amp;Reference[Total Cover].</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01cfldgx00gc58bn",
+        "name": "Thieves' Cant",
+        "description": "<p>You picked up various languages in the communities where you plied your roguish talents. You know Thieves' Cant and one other language of your choice, which you choose from the language tables in Character Creation.</p><section class=\"secret\" id=\"secret-xG1Y223QZRsrOTCZ\"><p><strong>Foundry Note</strong></p><p>Thieves' Cant will be added to your sheet automatically and you will be prompted to choose the additional language.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "013hadw7013t8eo9",
+        "name": "Uncanny Dodge",
+        "description": "<p>When an attacker that you can see hits you with an attack roll, you can take a Reaction to halve the attack's damage against you (round down).</p><section class=\"secret\" id=\"secret-fLqTNntX7T0swRsu\"><p><strong>Foundry Note</strong></p><p>With your token selected you can either right click on the damage roll's chat card and select <span class=\"reference\"><em class=\"fas fa-user-shield\"> </em>Apply Half Damage</span> or click the \"1/2\" button and then the <span class=\"reference\"><em class=\"fa-solid fa-reply-all\"> </em>Apply</span> button.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01akohq001076mpm",
+        "name": "Weapon Mastery",
+        "description": "<p>Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Daggers and Shortbows.</p><p>Whenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Scimitars and Shortswords.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "character",
+      "dnd5eActorFamily": "Personnages",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!001hwkjv01pmtvb1"
+}

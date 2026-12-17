@@ -1,0 +1,46 @@
+{
+  "name": "Carpet of Flying",
+  "type": "equipment",
+  "_id": "01axnm9500aci3if",
+  "img": "icons/commodities/cloth/cloth-bolt-embroidered-pink.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 5400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgCarpetOfFlyin",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<div><p><em>Wondrous Item, Very Rare</em></p></div><p>You can make this carpet hover and fly by taking a Magic action and using the carpet's command word. It moves according to your directions if you are within 30 feet of it.</p><p>Four sizes of <em>Carpet of Flying</em> exist. The GM chooses the size of a given carpet or determines it randomly by rolling on the following table. A carpet can carry up to twice the weight shown on the table, but its Fly Speed is halved if it carries more than its normal capacity.</p><p></p><section class=\"secret\" id=\"secret-T3avxyNy4el35GqZ\"><p><strong>Foundry Note</strong></p><p>The four provided summoning activities represent the possible sizes of the carpet. When the GM chooses a size, the three activities corresponding to the other sizes should be deleted.</p></section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>veryRare</td></tr><tr><th>Poids</th><td>5 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "40000 gp",
+    "prices": {
+      "gp": 40000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgCarpetOfFlyin</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>carpet-of-flying</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01axnm9500aci3if"
+}

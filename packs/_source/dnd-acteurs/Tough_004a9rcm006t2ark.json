@@ -1,0 +1,196 @@
+{
+  "name": "Tough",
+  "type": "npc",
+  "_id": "004a9rcm006t2ark",
+  "img": "systems/dnd5e/tokens/humanoid/Thug.webp",
+  "folder": "003afrdz01yr2j9p",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmTough000000000",
+      "sourceType": "npc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Tough",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "systems/dnd5e/tokens/humanoid/Thug.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "humanoid",
+    "origin": "Actors",
+    "description": "<h1>Toughs</h1><p></p><h2>Tough</h2><p></p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0.5</td></tr><tr><th>PV</th><td>32</td></tr><tr><th>Caracteristiques</th><td>Force: 15, Dexterite: 12, Constitution: 14, Intelligence: 10, Sagesse: 10, Charisme: 11</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Heavy Crossbow</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee 100 ft Poids 18 lb Proprietes amm, hvy, lod, two, gear</li><li><strong>Leather Armor</strong> (equipment): Donnees DnD converties Type DnD equipment Poids 10 lb Proprietes gear</li><li><strong>Mace</strong> (weapon):   Donnees DnD converties Type DnD weapon Portee null ft Poids 4 lb Proprietes gear</li><li><strong>Pack Tactics</strong> (feat): The monster has Advantage on an attack roll against a creature if at least one of the monster&#39;s allies is within 5 feet of the creature and the ally doesn&#39;t have the Incapacitated condition. Donnees DnD converties Type DnD feat Proprietes trait</li></ul>",
+    "history": "<h1>Toughs</h1><p></p><h2>Tough</h2><p></p>",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 11,
+        "max": 11
+      },
+      "armure": {
+        "value": 0
+      }
+    },
+    "aptitudeValues": {
+      "force": 45,
+      "dexterite": 36,
+      "endurance": 42,
+      "intelligence": 30,
+      "charisme": 33
+    },
+    "commonSkillValues": {
+      "courir-sauter": 40,
+      "discretion": 35,
+      "intimider": 30,
+      "mentir-convaincre": 30,
+      "perception": 30,
+      "psychologie": 30,
+      "reflexes": 35,
+      "soigner": 30,
+      "survie": 30,
+      "artisanat": 30,
+      "combat-rapproche": 50,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "00vxbvxz01wmgb0h",
+        "name": "Heavy Crossbow",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>100 ft</td></tr><tr><th>Poids</th><td>18 lb</td></tr><tr><th>Proprietes</th><td>amm, hvy, lod, two, gear</td></tr></table>",
+        "value": 45
+      },
+      {
+        "id": "00f996xt003ncbwz",
+        "name": "Mace",
+        "description": "<p> </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>4 lb</td></tr><tr><th>Proprietes</th><td>gear</td></tr></table>",
+        "value": 50
+      },
+      {
+        "id": "018ew2j801r6jyl6",
+        "name": "Pack Tactics",
+        "description": "<p>The monster has Advantage on an attack roll against a creature if at least one of the monster's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Humanoides",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!004a9rcm006t2ark"
+}

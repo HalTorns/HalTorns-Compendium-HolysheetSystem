@@ -1,0 +1,44 @@
+{
+  "name": "Split",
+  "type": "equipment",
+  "_id": "0159uorz0088elld",
+  "img": "icons/creatures/slimes/slime-movement-pseudopod-green.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures",
+      "sourceLabel": "Monster Features (SRD)",
+      "sourceId": "NzHwrEuKnKxZ4NTP",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<section class=\"secret\">\n<p>When a monster that is Medium or larger is subjected to lightning or <em>slashing damage</em>, it splits into two new monsters if it has at least 10 Hit Points. Each new monster has Hit Points equal to half the original monster's, rounded down. New monsters are one size smaller than the original pudding.</p>\n</section>\n<p>the monster splits into two new monsters. New monsters are one size smaller than the original monster.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features (SRD)</td></tr><tr><th>ID source</th><td>NzHwrEuKnKxZ4NTP</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>split</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!0159uorz0088elld"
+}

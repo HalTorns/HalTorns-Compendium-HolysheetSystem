@@ -1,0 +1,44 @@
+{
+  "name": "Deadly Leap",
+  "type": "equipment",
+  "_id": "00unmc9j00x25l6p",
+  "img": "icons/skills/movement/arrow-upward-blue.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 7400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmDeadlyLeap0000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The monster spends 5 feet of movement to jump to a space within 15 feet that contains one or more Large or smaller creatures.</p><p class=\"feature\"><em>Dexterity Saving Throw:</em> DC , each  in the monster's destination space.</p><p class=\"feature\"><em>Failure:</em>  damage, and the target has the &amp;Reference[Prone apply=false] condition.</p><p class=\"feature\"><em>Success:</em> Half damage, and the target is pushed 5 feet straight away from the monster.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: bludgeoning</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmDeadlyLeap0000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>deadly-leap</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00unmc9j00x25l6p"
+}

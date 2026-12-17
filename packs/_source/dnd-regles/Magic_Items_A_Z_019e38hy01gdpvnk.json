@@ -1,0 +1,1020 @@
+{
+  "name": "Magic Items A-Z",
+  "_id": "019e38hy01gdpvnk",
+  "img": null,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "rules",
+      "sourceLabel": "Rules (SRD)",
+      "sourceId": "sfJtvPjEs50Ruzi4",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "name": "A",
+      "type": "text",
+      "_id": "uDAwhaxTV9p57TWK",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Adamantine Armor</h3>\n<p> › Adamantine Breastplate</p>\n<p> › Adamantine Chain Mail</p>\n<p> › Adamantine Chain Shirt</p>\n<p> › Adamantine Half Plate Armor</p>\n<p> › Adamantine Plate Armor</p>\n<p> › Adamantine Ring Mail</p>\n<p> › Adamantine Scale Mail</p>\n<p> › Adamantine Splint Armor</p>\n<h3>Ammunition, +1, +2, or +3</h3>\n<p> › Arrow +1</p>\n<p> › Arrow +2</p>\n<p> › Arrow +3</p>\n<p> › Crossbow Bolt +1</p>\n<p> › Crossbow Bolt +2</p>\n<p> › Crossbow Bolt +3</p>\n<p> › Sling Bullet +1</p>\n<p> › Sling Bullet +2</p>\n<p> › Sling Bullet +3</p>\n<h3>Amulet of Health</h3>\n<h3>Amulet of Proof against Detection and Location</h3>\n<h3>Amulet of the Planes</h3>\n<h3>Animated Shield</h3>\n<h3>Apparatus of the Crab</h3>\n<h3>Armor, +1, +2, or +3</h3>\n<p> › Breastplate +1</p>\n<p> › Breastplate +2</p>\n<p> › Breastplate +3</p>\n<p> › Chain Mail +1</p>\n<p> › Chain Mail +2</p>\n<p> › Chain Mail +3</p>\n<p> › Chain Shirt +1</p>\n<p> › Chain Shirt +2</p>\n<p> › Chain Shirt +3</p>\n<p> › Half Plate Armor +1</p>\n<p> › Half Plate Armor +2</p>\n<p> › Half Plate Armor +3</p>\n<p> › Hide Armor +1</p>\n<p> › Hide Armor +2</p>\n<p> › Hide Armor +3</p>\n<p> › Leather Armor +1</p>\n<p> › Leather Armor +2</p>\n<p> › Leather Armor +3</p>\n<p> › Padded Armor +1</p>\n<p> › Padded Armor +2</p>\n<p> › Padded Armor +3</p>\n<p> › Plate Armor +1</p>\n<p> › Plate Armor +2</p>\n<p> › Plate Armor +3</p>\n<p> › Ring Mail +1</p>\n<p> › Ring Mail +2</p>\n<p> › Ring Mail +3</p>\n<p> › Scale Mail +1</p>\n<p> › Scale Mail +2</p>\n<p> › Scale Mail +3</p>\n<p> › Splint Armor +1</p>\n<p> › Splint Armor +2</p>\n<p> › Splint Armor +3</p>\n<p> › Studded Leather Armor +1</p>\n<p> › Studded Leather Armor +2</p>\n<p> › Studded Leather Armor +3</p>\n<h3>Armor of Invulnerability</h3>\n<h3>Armor of Resistance</h3>\n<p> › Breastplate Armor of Resistance</p>\n<p> › Chain Mail Armor of Resistance</p>\n<p> › Chain Shirt Armor of Resistance</p>\n<p> › Half Plate Armor of Resistance</p>\n<p> › Leather Armor of Resistance</p>\n<p> › Padded Armor of Resistance</p>\n<p> › Plate Armor of Resistance</p>\n<p> › Ring Mail Armor of Resistance</p>\n<p> › Scale Mail Armor of Resistance</p>\n<p> › Splint Armor of Resistance</p>\n<p> › Studded Leather Armor of Resistance</p>\n<h3>Armor of Vulnerability</h3>\n<h3>Arrow-Catching Shield</h3>\n<h3>Arrow of Slaying</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "uDAwhaxTV9p57TWK",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.uDAwhaxTV9p57TWK"
+    },
+    {
+      "name": "B",
+      "type": "text",
+      "_id": "TyVYTOPeXLHqvG0N",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Bag of Beans</h3>\n<h3>Bag of Devouring</h3>\n<h3>Bag of Holding</h3>\n<h3>Bag of Tricks (Grey)</h3>\n<h3>Bag of Tricks (Rust)</h3>\n<h3>Bag of Tricks (Tan)</h3>\n<h3>Bead of Force</h3>\n<h3>Belt of Dwarvenkind</h3>\n<h3>Belt of Giant Strength</h3>\n<p> › Belt of Cloud Giant Strength</p>\n<p> › Belt of Fire Giant Strength</p>\n<p> › Belt of Frost Giant Strength</p>\n<p> › Belt of Hill Giant Strength</p>\n<p> › Belt of Stone Giant Strength</p>\n<p> › Belt of Storm Giant Strength</p>\n<h3>Berserker Axe</h3>\n<p> › Berserker Battleaxe</p>\n<p> › Berserker Greataxe</p>\n<p> › Berserker Handaxe</p>\n<h3>Boots of Elvenkind</h3>\n<h3>Boots of Levitation</h3>\n<h3>Boots of Speed</h3>\n<h3>Boots of Striding and Springing</h3>\n<h3>Boots of the Winterlands</h3>\n<h3>Bowl of Commanding Water Elementals</h3>\n<h3>Bracers of Archery</h3>\n<h3>Bracers of Defense</h3>\n<h3>Brazier of Commanding Fire Elementals</h3>\n<h3>Brooch of Shielding</h3>\n<h3>Broom of Flying</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "TyVYTOPeXLHqvG0N",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.TyVYTOPeXLHqvG0N"
+    },
+    {
+      "name": "C",
+      "type": "text",
+      "_id": "woz7jrGWkpioqcvQ",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Candle of Invocation</h3>\n<h3>Cape of the Mountebank</h3>\n<h3>Carpet of Flying</h3>\n<h3>Censer of Controlling Air Elementals</h3>\n<h3>Chime of Opening</h3>\n<h3>Circlet of Blasting</h3>\n<h3>Cloak of Arachnida</h3>\n<h3>Cloak of Displacement</h3>\n<h3>Cloak of Elvenkind</h3>\n<h3>Cloak of Protection</h3>\n<h3>Cloak of the Bat</h3>\n<h3>Cloak of the Manta Ray</h3>\n<h3>Crystal Ball</h3>\n<h3>Cube of Force</h3>\n<h3>Cubic Gate</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "woz7jrGWkpioqcvQ",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.woz7jrGWkpioqcvQ"
+    },
+    {
+      "name": "D",
+      "type": "text",
+      "_id": "CabaZgw9cPlv5TOt",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Dagger of Venom</h3>\n<h3>Dancing Sword</h3>\n<p> › Dancing Greatsword</p>\n<p> › Dancing Longsword</p>\n<p> › Dancing Rapier</p>\n<p> › Dancing Scimitar</p>\n<p> › Dancing Shortsword</p>\n<p> › Decanter of Endless Water</p>\n<h3>Deck of Illusions</h3>\n<h3>Deck of Many Things</h3>\n<h3>Defender</h3>\n<p> › Defender Greatsword</p>\n<p> › Defender Longsword</p>\n<p> › Defender Rapier</p>\n<p> › Defender Scimitar</p>\n<p> › Defender Shortsword</p>\n<h3>Demon Armor</h3>\n<h3>Dimensional Shackles</h3>\n<h3>Dragon Scale Mail</h3>\n<h3>Dragon Slayer</h3>\n<p> › Dragon Slayer Greatsword</p>\n<p> › Dragon Slayer Longsword</p>\n<p> › Dragon Slayer Rapier</p>\n<p> › Dragon Slayer Scimitar</p>\n<p> › Dragon Slayer Shortsword</p>\n<h3>Dust of Disappearance</h3>\n<h3>Dust of Dryness</h3>\n<h3>Dust of Sneezing and Choking</h3>\n<h3>Dwarven Plate</h3>\n<h3>Dwarven Thrower</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "CabaZgw9cPlv5TOt",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.CabaZgw9cPlv5TOt"
+    },
+    {
+      "name": "E",
+      "type": "text",
+      "_id": "K2NysbFnuhTGlaHd",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Efficient Quiver</h3>\n<h3>Efreeti Bottle</h3>\n<h3>Elemental Gem</h3>\n<p> › Elemental Gem of Air</p>\n<p> › Elemental Gem of Earth</p>\n<p> › Elemental Gem of Fire</p>\n<p> › Elemental Gem of Water</p>\n<h3>Elven Chain</h3>\n<h3>Eversmoking Bottle</h3>\n<h3>Eyes of Charming</h3>\n<h3>Eyes of Minute Seeing</h3>\n<h3>Eyes of the Eagle</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "K2NysbFnuhTGlaHd",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.K2NysbFnuhTGlaHd"
+    },
+    {
+      "name": "F",
+      "type": "text",
+      "_id": "Vs6MP6JjihYfqSB8",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Feather Token</h3>\n<p> › Feather Token Anchor</p>\n<p> › Feather Token Bird</p>\n<p> › Feather Token Fan</p>\n<p> › Feather Token Swan Boat</p>\n<p> › Feather Token Tree</p>\n<p> › Feather Token Whip</p>\n<h3>Figurine of Wondrous Power</h3>\n<p> › Figurine of Wondrous Power Bronze Griffon</p>\n<p> › Figurine of Wondrous Power Ebony Fly</p>\n<p> › Figurine of Wondrous Power Golden Lions</p>\n<p> › Figurine of Wondrous Power Ivory Goat of Terror</p>\n<p> › Figurine of Wondrous Power Ivory Goat of Travail</p>\n<p> › Figurine of Wondrous Power Ivory Goat of Traveling</p>\n<p> › Figurine of Wondrous Power Marble Elephant</p>\n<p> › Figurine of Wondrous Power Onyx Dog</p>\n<p> › Figurine of Wondrous Power Serpentine Owl</p>\n<p> › Figurine of Wondrous Power Silver Raven</p>\n<h3>Flame Tongue</h3>\n<p> › Flame Tongue Greatsword</p>\n<p> › Flame Tongue Longsword</p>\n<p> › Flame Tongue Rapier</p>\n<p> › Flame Tongue Scimitar</p>\n<p> › Flame Tongue Shortsword</p>\n<h3>Folding Boat</h3>\n<h3>Frost Brand</h3>\n<h3>Frost Brand Greatsword</h3>\n<h3>Frost Brand Longsword</h3>\n<h3>Frost Brand Rapier</h3>\n<h3>Frost Brand Scimitar</h3>\n<h3>Frost Brand Shortsword</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "Vs6MP6JjihYfqSB8",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.Vs6MP6JjihYfqSB8"
+    },
+    {
+      "name": "G",
+      "type": "text",
+      "_id": "vfuGcEbTfLjmqkAM",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Gauntlets of Ogre Power</h3>\n<h3>Gem of Brightness</h3>\n<h3>Gem of Seeing</h3>\n<h3>Giant Slayer</h3>\n<p> › Giant Slayer Battleaxe</p>\n<p> › Giant Slayer Greataxe</p>\n<p> › Giant Slayer Greatsword</p>\n<p> › Giant Slayer Handaxe</p>\n<p> › Giant Slayer Longsword</p>\n<p> › Giant Slayer Rapier</p>\n<p> › Giant Slayer Scimitar</p>\n<p> › Giant Slayer Shortsword</p>\n<h3>Glamoured Studded Leather</h3>\n<h3>Gloves of Missile Snaring</h3>\n<h3>Gloves of Swimming and Climbing</h3>\n<h3>Goggles of Night</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "vfuGcEbTfLjmqkAM",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.vfuGcEbTfLjmqkAM"
+    },
+    {
+      "name": "H",
+      "type": "text",
+      "_id": "om6YcPnsMpvmSkQj",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Hammer of Thunderbolts</h3>\n<h3>Handy Haversack</h3>\n<h3>Hat of Disguise</h3>\n<h3>Headband of Intellect</h3>\n<h3>Helm of Brilliance</h3>\n<h3>Helm of Comprehending Languages</h3>\n<h3>Helm of Telepathy</h3>\n<h3>Helm of Teleportation</h3>\n<h3>Holy Avenger</h3>\n<p> › Holy Avenger Greatsword</p>\n<p> › Holy Avenger Longsword</p>\n<p> › Holy Avenger Rapier</p>\n<p> › Holy Avenger Scimitar</p>\n<p> › Holy Avenger Shortsword</p>\n<h3>Horn of Blasting</h3>\n<h3>Horn of Valhalla</h3>\n<p> › Brass Horn of Valhalla</p>\n<p> › Bronze Horn of Valhalla</p>\n<p> › Iron Horn of Valhalla</p>\n<p> › Silver Horn of Valhalla</p>\n<h3>Horseshoes of a Zephyr</h3>\n<h3>Horseshoes of Speed</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "om6YcPnsMpvmSkQj",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.om6YcPnsMpvmSkQj"
+    },
+    {
+      "name": "I",
+      "type": "text",
+      "_id": "gIhCLRlo8YAF3U86",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Immovable Rod</h3>\n<h3>Instant Fortress</h3>\n<h3>Ioun Stone</h3>\n<p> › Ioun Stone of Absorption</p>\n<p> › Ioun Stone of Agility</p>\n<p> › Ioun Stone of Awareness</p>\n<p> › Ioun Stone of Fortitude</p>\n<p> › Ioun Stone of Greater Absorption</p>\n<p> › Ioun Stone of Insight</p>\n<p> › Ioun Stone of Intellect</p>\n<p> › Ioun Stone of Leadership</p>\n<p> › Ioun Stone of Mastery</p>\n<p> › Ioun Stone of Protection</p>\n<p> › Ioun Stone of Regeneration</p>\n<p> › Ioun Stone of Reserve</p>\n<p> › Ioun Stone of Strength</p>\n<p> › Ioun Stone of Sustenance</p>\n<h3>Iron Bands of Binding</h3>\n<h3>Iron Flask</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "gIhCLRlo8YAF3U86",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.gIhCLRlo8YAF3U86"
+    },
+    {
+      "name": "J",
+      "type": "text",
+      "_id": "Tz7woWr1hx3Prerz",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Javelin of Lightning</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "Tz7woWr1hx3Prerz",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.Tz7woWr1hx3Prerz"
+    },
+    {
+      "name": "L",
+      "type": "text",
+      "_id": "lOVKZ7EtGyWimsYm",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Lantern of Revealing</h3>\n<h3>Luck Blade</h3>\n<p> › Luck Blade Greatsword</p>\n<p> › Luck Blade Longsword</p>\n<p> › Luck Blade Rapier</p>\n<p> › Luck Blade Scimitar</p>\n<p> › Luck Blade Shortsword</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "lOVKZ7EtGyWimsYm",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.lOVKZ7EtGyWimsYm"
+    },
+    {
+      "name": "M",
+      "type": "text",
+      "_id": "bvdDVfbOkOqgdmcj",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Mace of Disruption</h3>\n<h3>Mace of Smiting</h3>\n<h3>Mace of Terror</h3>\n<h3>Mantle of Spell Resistance</h3>\n<h3>Manual of Bodily Health</h3>\n<h3>Manual of Gainful Exercise</h3>\n<h3>Manual of Golems</h3>\n<h3>Manual of Quickness of Action</h3>\n<h3>Marvelous Pigments</h3>\n<h3>Medallion of Thoughts</h3>\n<h3>Mirror of Life Trapping</h3>\n<h3>Mithral Armor</h3>\n<p> › Mithral Breastplate</p>\n<p> › Mithral Chain Mail</p>\n<p> › Mithral Chain Shirt</p>\n<p> › Mithral Half Plate Armor</p>\n<p> › Mithral Plate Armor</p>\n<p> › Mithral Ring Mail</p>\n<p> › Mithral Scale Mail</p>\n<p> › Mithral Splint Armor</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "bvdDVfbOkOqgdmcj",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.bvdDVfbOkOqgdmcj"
+    },
+    {
+      "name": "N",
+      "type": "text",
+      "_id": "6WVjSqxczERrYQzb",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Necklace of Adaptation</h3>\n<h3>Necklace of Fireballs</h3>\n<h3>Necklace of Prayer Beads</h3>\n<h3>Nine Lives Stealer</h3>\n<p> › Nine Lives Stealer Greatsword</p>\n<p> › Nine Lives Stealer Longsword</p>\n<p> › Nine Lives Stealer Rapier</p>\n<p> › Nine Lives Stealer Scimitar</p>\n<p> › Nine Lives Stealer Shortsword</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "6WVjSqxczERrYQzb",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.6WVjSqxczERrYQzb"
+    },
+    {
+      "name": "O",
+      "type": "text",
+      "_id": "DT4Kz0sQrS0Fnb6A",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Oathbow</h3>\n<h3>Oil of Etherealness</h3>\n<h3>Oil of Sharpness</h3>\n<h3>Oil of Slipperiness</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "DT4Kz0sQrS0Fnb6A",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.DT4Kz0sQrS0Fnb6A"
+    },
+    {
+      "name": "P",
+      "type": "text",
+      "_id": "QqDSGiJgfNloLLka",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Pearl of Power</h3>\n<h3>Periapt of Health</h3>\n<h3>Periapt of Proof against Poison</h3>\n<h3>Periapt of Wound Closure</h3>\n<h3>Philter of Love</h3>\n<h3>Pipes of Haunting</h3>\n<h3>Pipes of the Sewers</h3>\n<h3>Plate Armor of Etherealness</h3>\n<h3>Portable Hole</h3>\n<h3>Potion of Animal Friendship</h3>\n<h3>Potion of Clairvoyance</h3>\n<h3>Potion of Climbing</h3>\n<h3>Potion of Diminution</h3>\n<h3>Potion of Flying</h3>\n<h3>Potion of Gaseous Form</h3>\n<h3>Potion of Giant Strength</h3>\n<p> › Potion of Cloud Giant Strength</p>\n<p> › Potion of Fire Giant Strength</p>\n<p> › Potion of Frost Giant Strength</p>\n<p> › Potion of Hill Giant Strength</p>\n<p> › Potion of Stone Giant Strength</p>\n<p> › Potion of Storm Giant Strength</p>\n<h3>Potion of Growth</h3>\n<h3>Potion of Healing</h3>\n<p> › Potion of Greater Healing</p>\n<p> › Potion of Superior Healing</p>\n<p> › Potion of Supreme Healing</p>\n<h3>Potion of Heroism</h3>\n<h3>Potion of Invisibility</h3>\n<h3>Potion of Mind Reading</h3>\n<h3>Potion of Poison</h3>\n<h3>Potion of Resistance</h3>\n<p> › Potion of Acid Resistance</p>\n<p> › Potion of Cold Resistance</p>\n<p> › Potion of Fire Resistance</p>\n<p> › Potion of Force Resistance</p>\n<p> › Potion of Lightning Resistance</p>\n<p> › Potion of Necrotic Resistance</p>\n<p> › Potion of Poison Resistance</p>\n<p> › Potion of Psychic Resistance</p>\n<p> › Potion of Radiant Resistance</p>\n<p> › Potion of Thunder Resistance</p>\n<h3>Potion of Speed</h3>\n<h3>Potion of Water Breathing</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "QqDSGiJgfNloLLka",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.QqDSGiJgfNloLLka"
+    },
+    {
+      "name": "R",
+      "type": "text",
+      "_id": "sg7JuiDwLrmK8Ddk",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Restorative Ointment</h3>\n<h3>Ring of Animal Influence</h3>\n<h3>Ring of Djinni Summoning</h3>\n<h3>Ring of Elemental Command</h3>\n<p> › Ring of Air Elemental Command</p>\n<p> › Ring of Earth Elemental Command</p>\n<p> › Ring of Fire Elemental Command</p>\n<p> › Ring of Water Elemental Command</p>\n<h3>Ring of Evasion</h3>\n<h3>Ring of Feather Falling</h3>\n<h3>Ring of Free Action</h3>\n<h3>Ring of Invisibility</h3>\n<h3>Ring of Jumping</h3>\n<h3>Ring of Mind Shielding</h3>\n<h3>Ring of Protection</h3>\n<h3>Ring of Regeneration</h3>\n<h3>Ring of Resistance</h3>\n<p> › Ring of Acid Resistance</p>\n<p> › Ring of Cold Resistance</p>\n<p> › Ring of Fire Resistance</p>\n<p> › Ring of Force Resistance</p>\n<p> › Ring of Lightning Resistance</p>\n<p> › Ring of Necrotic Resistance</p>\n<p> › Ring of Poison Resistance</p>\n<p> › Ring of Psychic Resistance</p>\n<p> › Ring of Radiant Resistance</p>\n<p> › Ring of Thunder Resistance</p>\n<h3>Ring of Shooting Stars</h3>\n<h3>Ring of Spell Storing</h3>\n<h3>Ring of Spell Turning</h3>\n<h3>Ring of Swimming</h3>\n<h3>Ring of Telekinesis</h3>\n<h3>Ring of the Ram</h3>\n<h3>Ring of Three Wishes</h3>\n<h3>Ring of Warmth</h3>\n<h3>Ring of Water Walking</h3>\n<h3>Ring of X-ray Vision</h3>\n<h3>Robe of Eyes</h3>\n<h3>Robe of Scintillating Colors</h3>\n<h3>Robe of Stars</h3>\n<h3>Robe of the Archmagi</h3>\n<h3>Robe of Useful Items</h3>\n<h3>Rod of Absorption</h3>\n<h3>Rod of Alertness</h3>\n<h3>Rod of Lordly Might</h3>\n<h3>Rod of Rulership</h3>\n<h3>Rod of Security</h3>\n<h3>Rope of Climbing</h3>\n<h3>Rope of Entanglement</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "sg7JuiDwLrmK8Ddk",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.sg7JuiDwLrmK8Ddk"
+    },
+    {
+      "name": "S",
+      "type": "text",
+      "_id": "fvyKl5hb2nLEvpA8",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Scarab of Protection</h3>\n<h3>Scimitar of Speed</h3>\n<h3>Shield, +1, +2, or +3</h3>\n<p> › Shield +1</p>\n<p> › Shield +2</p>\n<p> › Shield +3</p>\n<h3>Shield of Missile Attraction</h3>\n<h3>Slippers of Spider Climbing</h3>\n<h3>Sovereign Glue</h3>\n<h3>Spell Scroll</h3>\n<p> › Spell Scroll Cantrip Level</p>\n<p> › Spell Scroll 1st Level</p>\n<p> › Spell Scroll 2nd Level</p>\n<p> › Spell Scroll 3rd Level</p>\n<p> › Spell Scroll 4th Level</p>\n<p> › Spell Scroll 5th Level</p>\n<p> › Spell Scroll 6th Level</p>\n<p> › Spell Scroll 7th Level</p>\n<p> › Spell Scroll 8th Level</p>\n<p> › Spell Scroll 9th Level</p>\n<h3>Spellguard Shield</h3>\n<h3>Sphere of Annihilation</h3>\n<h3>Staff of Charming</h3>\n<h3>Staff of Fire</h3>\n<h3>Staff of Frost</h3>\n<h3>Staff of Healing</h3>\n<h3>Staff of Power</h3>\n<h3>Staff of Striking</h3>\n<h3>Staff of Swarming Insects</h3>\n<h3>Staff of the Magi</h3>\n<h3>Staff of the Python</h3>\n<h3>Staff of the Woodlands</h3>\n<h3>Staff of Thunder and Lightning</h3>\n<h3>Staff of Withering</h3>\n<h3>Stone of Controlling Earth Elementals</h3>\n<h3>Stone of Good Luck (Luckstone)</h3>\n<h3>Sun Blade</h3>\n<h3>Sword of Life Stealing</h3>\n<p> › Greatsword of Life Stealing</p>\n<p> › Longsword of Life Stealing</p>\n<p> › Rapier of Life Stealing</p>\n<p> › Scimitar of Life Stealing</p>\n<p> › Shortsword of Life Stealing</p>\n<h3>Sword of Sharpness</h3>\n<p> › Greatsword of Sharpness</p>\n<p> › Longsword of Sharpness</p>\n<p> › Scimitar of Sharpness</p>\n<h3>Sword of Wounding</h3>\n<p> › Greatsword of Wounding</p>\n<p> › Longsword of Wounding</p>\n<p> › Rapier of Wounding</p>\n<p> › Scimitar of Wounding</p>\n<p> › Shortsword of Wounding</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "fvyKl5hb2nLEvpA8",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.fvyKl5hb2nLEvpA8"
+    },
+    {
+      "name": "T",
+      "type": "text",
+      "_id": "EfSG7uc39rBeq4TK",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Talisman of Pure Good</h3>\n<h3>Talisman of the Sphere</h3>\n<h3>Talisman of Ultimate Evil</h3>\n<h3>Tome of Clear Thought</h3>\n<h3>Tome of Leadership and Influence</h3>\n<h3>Tome of Understanding</h3>\n<h3>Trident of Fish Command</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "EfSG7uc39rBeq4TK",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.EfSG7uc39rBeq4TK"
+    },
+    {
+      "name": "U",
+      "type": "text",
+      "_id": "06nEp8Zg7Stzugpy",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Universal Solvent</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "06nEp8Zg7Stzugpy",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.06nEp8Zg7Stzugpy"
+    },
+    {
+      "name": "V",
+      "type": "text",
+      "_id": "rACi0b6BleZOqpCl",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Vicious Weapon</h3>\n<p> › Vicious Battleaxe</p>\n<p> › Vicious Blowgun</p>\n<p> › Vicious Club</p>\n<p> › Vicious Dagger</p>\n<p> › Vicious Dart</p>\n<p> › Vicious Flail</p>\n<p> › Vicious Glaive</p>\n<p> › Vicious Greataxe</p>\n<p> › Vicious Greatclub</p>\n<p> › Vicious Greatsword</p>\n<p> › Vicious Halberd</p>\n<p> › Vicious Hand Crossbow</p>\n<p> › Vicious Handaxe</p>\n<p> › Vicious Heavy Crossbow</p>\n<p> › Vicious Javelin</p>\n<p> › Vicious Lance</p>\n<p> › Vicious Light Crossbow</p>\n<p> › Vicious Light Hammer</p>\n<p> › Vicious Longbow</p>\n<p> › Vicious Mace</p>\n<p> › Vicious Maul</p>\n<p> › Vicious Morningstar</p>\n<p> › Vicious Pike</p>\n<p> › Vicious Quarterstaff</p>\n<p> › Vicious Rapier</p>\n<p> › Vicious Scimitar</p>\n<p> › Vicious Shortbow</p>\n<p> › Vicious Sickle</p>\n<p> › Vicious Sling</p>\n<p> › Vicious Spear</p>\n<p> › Vicious Trident</p>\n<p> › Vicious War Pick</p>\n<p> › Vicious Warhammer</p>\n<p> › Vicious Whip</p>\n<h3>Vorpal Sword</h3>\n<p> › Vorpal Greatsword</p>\n<p> › Vorpal Longsword</p>\n<p> › Vorpal Scimitar</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "rACi0b6BleZOqpCl",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.rACi0b6BleZOqpCl"
+    },
+    {
+      "name": "W",
+      "type": "text",
+      "_id": "c5Xm2a3tPNyF1TGU",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Wand of Binding</h3>\n<h3>Wand of Enemy Detection</h3>\n<h3>Wand of Fear</h3>\n<h3>Wand of Fireballs</h3>\n<h3>Wand of Lightning Bolts</h3>\n<h3>Wand of Magic Detection</h3>\n<h3>Wand of Magic Missiles</h3>\n<h3>Wand of Paralysis</h3>\n<h3>Wand of Polymorph</h3>\n<h3>Wand of Secrets</h3>\n<h3>Wand of the War Mage, +1, +2, or +3</h3>\n<p> › Wand of the War Mage +1</p>\n<p> › Wand of the War Mage +2</p>\n<p> › Wand of the War Mage +3</p>\n<h3>Wand of Web</h3>\n<h3>Wand of Wonder</h3>\n<h3>Weapon, +1, +2, or +3</h3>\n<p> › Battleaxe +1</p>\n<p> › Battleaxe +2</p>\n<p> › Battleaxe +3</p>\n<p> › Blowgun +1</p>\n<p> › Blowgun +2</p>\n<p> › Blowgun +3</p>\n<p> › Club +1</p>\n<p> › Club +2</p>\n<p> › Club +3</p>\n<p> › Dagger +1</p>\n<p> › Dagger +2</p>\n<p> › Dagger +3</p>\n<p> › Dart +1</p>\n<p> › Dart +2</p>\n<p> › Dart +3</p>\n<p> › Flail +1</p>\n<p> › Flail +2</p>\n<p> › Flail +3</p>\n<p> › Glaive +1</p>\n<p> › Glaive +2</p>\n<p> › Glaive +3</p>\n<p> › Greataxe +1</p>\n<p> › Greataxe +2</p>\n<p> › Greataxe +3</p>\n<p> › Greatclub +1</p>\n<p> › Greatclub +2</p>\n<p> › Greatclub +3</p>\n<p> › Greatsword +1</p>\n<p> › Greatsword +2</p>\n<p> › Greatsword +3</p>\n<p> › Halberd +1</p>\n<p> › Halberd +2</p>\n<p> › Halberd +3</p>\n<p> › Hand Crossbow +1</p>\n<p> › Hand Crossbow +2</p>\n<p> › Hand Crossbow +3</p>\n<p> › Handaxe +1</p>\n<p> › Handaxe +2</p>\n<p> › Handaxe +3</p>\n<p> › Heavy Crossbow +1</p>\n<p> › Heavy Crossbow +2</p>\n<p> › Heavy Crossbow +3</p>\n<p> › Javelin +1</p>\n<p> › Javelin +2</p>\n<p> › Javelin +3</p>\n<p> › Lance +1</p>\n<p> › Lance +2</p>\n<p> › Lance +3</p>\n<p> › Light Crossbow +1</p>\n<p> › Light Crossbow +2</p>\n<p> › Light Crossbow +3</p>\n<p> › Light Hammer +1</p>\n<p> › Light Hammer +2</p>\n<p> › Light Hammer +3</p>\n<p> › Longbow +1</p>\n<p> › Longbow +2</p>\n<p> › Longbow +3</p>\n<p> › Longsword +1</p>\n<p> › Longsword +2</p>\n<p> › Longsword +3</p>\n<p> › Mace +1</p>\n<p> › Mace +2</p>\n<p> › Mace +3</p>\n<p> › Maul +1</p>\n<p> › Maul +2</p>\n<p> › Maul +3</p>\n<p> › Morningstar +1</p>\n<p> › Morningstar +2</p>\n<p> › Morningstar +3</p>\n<p> › Net +1</p>\n<p> › Net +2</p>\n<p> › Net +3</p>\n<p> › Quarterstaff +1</p>\n<p> › Quarterstaff +2</p>\n<p> › Quarterstaff +3</p>\n<p> › Rapier +1</p>\n<p> › Rapier +2</p>\n<p> › Rapier +3</p>\n<p> › Scimitar +1</p>\n<p> › Scimitar +2</p>\n<p> › Scimitar +3</p>\n<p> › Shortbow +1</p>\n<p> › Shortbow +2</p>\n<p> › Shortbow +3</p>\n<p> › Shortsword +1</p>\n<p> › Shortsword +2</p>\n<p> › Shortsword +3</p>\n<p> › Sickle +1</p>\n<p> › Sickle +2</p>\n<p> › Sickle +3</p>\n<p> › Sling +1</p>\n<p> › Sling +2</p>\n<p> › Sling +3</p>\n<p> › Spear +1</p>\n<p> › Spear +2</p>\n<p> › Spear +3</p>\n<p> › Trident +1</p>\n<p> › Trident +2</p>\n<p> › Trident +3</p>\n<p> › War Pick +1</p>\n<p> › War Pick +2</p>\n<p> › War Pick +3</p>\n<p> › Warhammer +1</p>\n<p> › Warhammer +2</p>\n<p> › Warhammer +3</p>\n<p> › Whip +1</p>\n<p> › Whip +2</p>\n<p> › Whip +3</p>\n<h3>Well of Many Worlds</h3>\n<h3>Wind Fan</h3>\n<h3>Winged Boots</h3>\n<h3>Wings of Flying</h3>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "c5Xm2a3tPNyF1TGU",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!019e38hy01gdpvnk.c5Xm2a3tPNyF1TGU"
+    }
+  ],
+  "_key": "!journal!019e38hy01gdpvnk"
+}

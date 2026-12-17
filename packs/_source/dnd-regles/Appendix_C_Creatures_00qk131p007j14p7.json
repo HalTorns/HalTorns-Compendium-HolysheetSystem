@@ -1,0 +1,125 @@
+{
+  "name": "Appendix C: Creatures",
+  "_id": "00qk131p007j14p7",
+  "img": null,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "rules",
+      "sourceLabel": "Rules (SRD)",
+      "sourceId": "H4rlIErtw6z98jYJ",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "pages": [
+    {
+      "name": "Miscellaneous Creatures",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>This appendix contains statistics for various animals, vermin, and other critters. The stat blocks are organized alphabetically by creature name.</p>\n<h2>A</h2>\n<p>Ape</p>\n<p>Awakened Shrub</p>\n<p>Awakened Tree</p>\n<p>Axe Beak</p>\n<h2>B</h2>\n<p>Baboon</p>\n<p>Badger</p>\n<p>Bat</p>\n<p>Black Bear</p>\n<p>Blink Dog</p>\n<p>Blood Hawk</p>\n<p>Boar</p>\n<p>Brown Bear</p>\n<h2>C</h2>\n<p>Camel</p>\n<p>Cat</p>\n<p>Constrictor Snake</p>\n<p>Crab</p>\n<p>Crocodile</p>\n<h2>D</h2>\n<p>Death Dog</p>\n<p>Deer</p>\n<p>Dire Wolf</p>\n<p>Draft Horse</p>\n<h2>E</h2>\n<p>Eagle</p>\n<p>Elephant</p>\n<p>Elk</p>\n<h2>F</h2>\n<p>Flying Snake</p>\n<p>Frog</p>\n<h2>G</h2>\n<p>Giant Ape</p>\n<p>Giant Badger</p>\n<p>Giant Bat</p>\n<p>Giant Boar</p>\n<p>Giant Centipede</p>\n<p>Giant Constrictor Snake</p>\n<p>Giant Crab</p>\n<p>Giant Crocodile</p>\n<p>Giant Eagle</p>\n<p>Giant Elk</p>\n<p>Giant Fire Beetle</p>\n<p>Giant Frog</p>\n<p>Giant Goat</p>\n<p>Giant Hyena</p>\n<p>Giant Lizard</p>\n<p>Giant Octopus</p>\n<p>Giant Owl</p>\n<p>Giant Poisonous Snake</p>\n<p>Giant Rat</p>\n<p>Giant Rat (Diseased)</p>\n<p>Giant Scorpion</p>\n<p>Giant Sea Horse</p>\n<p>Giant Shark</p>\n<p>Giant Spider</p>\n<p>Giant Toad</p>\n<p>Giant Vulture</p>\n<p>Giant Wasp</p>\n<p>Giant Weasel</p>\n<p>Giant Wolf Spider</p>\n<p>Goat</p>\n<h2>H</h2>\n<p>Hawk</p>\n<p>Hunter Shark</p>\n<p>Hyena</p>\n<h2>J</h2>\n<p>Jackal</p>\n<h2>K</h2>\n<p>Killer Whale</p>\n<h2>L</h2>\n<p>Lion</p>\n<p>Lizard</p>\n<h2>M</h2>\n<p>Mammoth</p>\n<p>Mastiff</p>\n<p>Mule</p>\n<h2>O</h2>\n<p>Octopus</p>\n<p>Owl</p>\n<h2>P</h2>\n<p>Panther</p>\n<p>Phase Spider</p>\n<p>Poisonous Snake</p>\n<p>Polar Bear</p>\n<p>Pony</p>\n<h2>Q</h2>\n<p>Quipper</p>\n<h2>R</h2>\n<p>Rat</p>\n<p>Raven</p>\n<p>Reef Shark</p>\n<p>Rhinoceros</p>\n<p>Riding Horse</p>\n<h2>S</h2>\n<p>Saber-Toothed Tiger</p>\n<p>Scorpion</p>\n<p>Sea Hag</p>\n<p>Spider</p>\n<p>Swarm of Bats</p>\n<p>Swarm of Beetles</p>\n<p>Swarm of Centipedes</p>\n<p>Swarm of Insects</p>\n<p>Swarm of Poisonous Snakes</p>\n<p>Swarm of Quippers</p>\n<p>Swarm of Rats</p>\n<p>Swarm of Ravens</p>\n<p>Swarm of Spiders</p>\n<p>Swarm of Wasps</p>\n<h2>T</h2>\n<p>Tiger</p>\n<h2>V</h2>\n<p>Vulture</p>\n<h2>W</h2>\n<p>Warhorse</p>\n<p>Weasel</p>\n<p>Winter Wolf</p>\n<p>Wolf</p>\n<p>Worg</p>"
+      },
+      "_id": "JoLjmTDfWLAqNK7F",
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "JoLjmTDfWLAqNK7F",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!00qk131p007j14p7.JoLjmTDfWLAqNK7F"
+    },
+    {
+      "name": "Nonplayer Characters",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>This appendix contains statistics for various humanoid nonplayer characters (NPCs) that adventurers might encounter during a campaign, including lowly commoners and mighty archmages. These stat blocks can be used to represent both human and nonhuman NPCs.</p>\n<h2>Customizing NPCs</h2>\n<p>There are many easy ways to customize the NPCs in this appendix for your home campaign.</p>\n<p><strong>Racial Traits. </strong>You can add racial traits to an NPC. For example, a halfling druid might have a speed of 25 feet and the Lucky trait. Adding racial traits to an NPC doesn’t alter its challenge rating. For more on racial traits, see the Player’s Handbook.</p>\n<p><strong>Spell Swaps. </strong>One way to customize an NPC spellcaster is to replace one or more of its spells. You can substitute any spell on the NPC’s spell list with a different spell of the same level from the same spell list. Swapping spells in this manner doesn’t alter an NPC’s challenge rating.</p>\n<p><strong>Armor and Weapon Swaps.</strong> You can upgrade or downgrade an NPC’s armor, or add or switch weapons. Adjustments to Armor Class and damage can change an NPC’s challenge rating.</p>\n<p><strong>Magic Items.</strong> The more powerful an NPC, the more likely it has one or more magic items in its possession. An archmage, for example, might have a magic staff or wand, as well as one or more potions and scrolls. Giving an NPC a potent damage-dealing magic item could alter its challenge rating.</p>\n<h2>A</h2>\n<p>Acolyte</p>\n<p>Archmage</p>\n<p>Assassin</p>\n<h2>B</h2>\n<p>Bandit</p>\n<p>Bandit Captain</p>\n<p>Berserker</p>\n<h2>C</h2>\n<p>Commoner</p>\n<p>Cultist</p>\n<p>Cult Fanatic</p>\n<h2>D</h2>\n<p>Druid</p>\n<h2>G</h2>\n<p>Gladiator</p>\n<p>Guard</p>\n<h2>K</h2>\n<p>Knight</p>\n<h2>M</h2>\n<p>Mage</p>\n<h2>N</h2>\n<p>Noble</p>\n<h2>P</h2>\n<p>Priest</p>\n<h2>S</h2>\n<p>Scout</p>\n<p>Spy</p>\n<h2>T</h2>\n<p>Thug</p>\n<p>Tribal Warrior</p>\n<h2>V</h2>\n<p>Veteran</p>"
+      },
+      "_id": "pxfO7ZR2AJhqaktD",
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "rules",
+          "sourceLabel": "Rules (SRD)",
+          "sourceId": "pxfO7ZR2AJhqaktD",
+          "sourceType": "text"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null,
+      "_key": "!journal.pages!00qk131p007j14p7.pxfO7ZR2AJhqaktD"
+    }
+  ],
+  "_key": "!journal!00qk131p007j14p7"
+}

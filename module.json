@@ -1,0 +1,132 @@
+{
+  "id": "haltorns-compendium-holysheetsystem",
+  "type": "module",
+  "title": "HalTorns - Compendium HolySheet System",
+  "description": "Compendiums prêts à l'emploi pour le système HolySheet : le contenu D&D SRD (créatures, objets, sorts, capacités, règles, tables) converti au D100, avec tokens aléatoires TooManyTokens.",
+  "version": "0.2.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "authors": [
+    {
+      "name": "HalTorns"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "holysheet",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.3.0"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "too-many-tokens-dnd",
+        "type": "module",
+        "manifest": "https://raw.githubusercontent.com/IsThisMyRealName/too-many-tokens-dnd/main/module.json",
+        "reason": "Tokens aléatoires illustrés pour les créatures D&D (images référencées, non incluses)."
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "dnd-acteurs",
+      "label": "D&D SRD - Créatures et PNJ",
+      "path": "packs/dnd-acteurs",
+      "type": "Actor",
+      "system": "holysheet",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "dnd-objets",
+      "label": "D&D SRD - Objets",
+      "path": "packs/dnd-objets",
+      "type": "Item",
+      "system": "holysheet",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "dnd-sorts",
+      "label": "D&D SRD - Sorts",
+      "path": "packs/dnd-sorts",
+      "type": "Item",
+      "system": "holysheet",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "dnd-capacites",
+      "label": "D&D SRD - Capacités et origines",
+      "path": "packs/dnd-capacites",
+      "type": "Item",
+      "system": "holysheet",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "dnd-regles",
+      "label": "D&D SRD - Règles",
+      "path": "packs/dnd-regles",
+      "type": "JournalEntry",
+      "system": "holysheet",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "dnd-tables",
+      "label": "D&D SRD - Tables",
+      "path": "packs/dnd-tables",
+      "type": "RollTable",
+      "system": "holysheet",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "HolySheet - D&D SRD",
+      "sorting": "m",
+      "color": "#7a5a2b",
+      "packs": [
+        "dnd-acteurs",
+        "dnd-objets",
+        "dnd-sorts",
+        "dnd-capacites",
+        "dnd-regles",
+        "dnd-tables"
+      ]
+    }
+  ],
+  "media": [],
+  "url": "https://github.com/HalTorns/HalTorns-Compendium-HolysheetSystem",
+  "manifest": "https://github.com/HalTorns/HalTorns-Compendium-HolysheetSystem/releases/latest/download/module.json",
+  "download": "https://github.com/HalTorns/HalTorns-Compendium-HolysheetSystem/releases/latest/download/haltorns-compendium-holysheetsystem.zip",
+  "readme": "https://github.com/HalTorns/HalTorns-Compendium-HolysheetSystem/blob/main/README.md",
+  "changelog": "https://github.com/HalTorns/HalTorns-Compendium-HolysheetSystem/releases",
+  "bugs": "https://github.com/HalTorns/HalTorns-Compendium-HolysheetSystem/issues",
+  "license": "https://github.com/HalTorns/HalTorns-Compendium-HolysheetSystem/blob/main/LICENSE"
+}

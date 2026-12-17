@@ -1,0 +1,211 @@
+{
+  "name": "Swarm of Spiders",
+  "type": "npc",
+  "_id": "00tmvzel01igyfaj",
+  "img": "systems/dnd5e/tokens/beast/SwarmSpiders.webp",
+  "folder": "003plx2101vbww9n",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsters",
+      "sourceLabel": "Monsters (SRD)",
+      "sourceId": "4udpeEneFSZK9NTB",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Swarm of Spiders",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": true,
+    "alpha": 1,
+    "light": {
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Swarm of Spiders/*.webp",
+      "tint": "#ffffff",
+      "scaleX": 1,
+      "scaleY": 1,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 10,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+  },
+  "system": {
+    "archetype": "beast",
+    "origin": "Monsters (SRD)",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>0.5</td></tr><tr><th>CA</th><td>12</td></tr><tr><th>PV</th><td>22</td></tr><tr><th>Mouvement</th><td>climb 20, walk 20</td></tr><tr><th>Caracteristiques</th><td>Force: 3, Dexterite: 13, Constitution: 10, Intelligence: 1, Sagesse: 7, Charisme: 1</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Bites</strong> (weapon): Melee Weapon Attack: , 0 ft., one target in the swarm&#39;s space. Hit:  damage, or  damage if the swarm has half of its hit points or fewer. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb Proprietes fin</li><li><strong>Spider Climb</strong> (feat): The swarm can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check. Donnees DnD converties Type DnD feat</li><li><strong>Swarm</strong> (feat): The swarm can occupy another creature&#39;s space and vice versa, and the swarm can move through any opening large enough for a Tiny insect. The swarm can&#39;t regain hit points or gain temporary hit points . Donnees DnD converties Type DnD feat</li><li><strong>Web Sense</strong> (feat): While in contact with a web, the swarm knows the exact location of any other creature in contact with the same web. Donnees DnD converties Type DnD feat</li><li><strong>Web Walker</strong> (feat): The swarm ignores movement restrictions caused by webbing. Donnees DnD converties Type DnD feat</li></ul>",
+    "history": "",
+    "level": 1,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 7,
+        "max": 7
+      },
+      "armure": {
+        "value": 1
+      }
+    },
+    "aptitudeValues": {
+      "force": 9,
+      "dexterite": 39,
+      "endurance": 30,
+      "intelligence": 21,
+      "charisme": 5
+    },
+    "commonSkillValues": {
+      "courir-sauter": 10,
+      "discretion": 35,
+      "intimider": 5,
+      "mentir-convaincre": 5,
+      "perception": 20,
+      "psychologie": 20,
+      "reflexes": 35,
+      "soigner": 20,
+      "survie": 20,
+      "artisanat": 5,
+      "combat-rapproche": 45,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "00zg7axc01ptfwfq",
+        "name": "Bites",
+        "description": "<p>Melee Weapon Attack: , 0 ft., one target in the swarm's space. Hit:  damage, or  damage if the swarm has half of its hit points or fewer.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>fin</td></tr></table>",
+        "value": 45
+      },
+      {
+        "id": "002rkd3s01mpeyee",
+        "name": "Spider Climb",
+        "description": "<p>The swarm can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "013dkxwf012x8zzh",
+        "name": "Swarm",
+        "description": "<p>The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny insect. The swarm can't regain<strong> hit points</strong> or gain temporary<strong> hit points</strong>.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0113ktvw00wvzrzy",
+        "name": "Web Sense",
+        "description": "<p>While in contact with a web, the swarm knows the exact location of any other creature in contact with the same web.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01w108sd01evqa3f",
+        "name": "Web Walker",
+        "description": "<p>The swarm ignores movement restrictions caused by webbing.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Animaux",
+      "dnd5eSourcePack": "monsters",
+      "dnd5eSourceLabel": "Monsters (SRD)"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!00tmvzel01igyfaj"
+}

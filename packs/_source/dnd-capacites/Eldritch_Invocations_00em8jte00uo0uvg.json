@@ -1,0 +1,44 @@
+{
+  "name": "Eldritch Invocations",
+  "type": "equipment",
+  "_id": "00em8jte00uo0uvg",
+  "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+  "folder": "ecQoXsf2o3gyrDO1",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "classfeatures",
+      "sourceLabel": "Class & Subclass Features (SRD)",
+      "sourceId": "8MlxM2nEfE3Q0EVk",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p>In your study of occult lore, you have unearthed eldritch invocations, fragments of forbidden knowledge that imbue you with an abiding magical ability.</p>\n<p>At 2nd level, you gain two eldritch invocations of your choice. When you gain certain warlock levels, you gain additional invocations of your choice, as shown in the Invocations Known column in the class table.</p>\n<p>Additionally, when you gain a level in this class, you can choose one of the invocations you know and replace it with another invocation that you could learn at that level.</p>\n<h5>Eldritch Invocations</h5>\n<p>If an eldritch invocation has prerequisites, you must meet them to learn it. You can learn the invocation at the same time that you meet its prerequisites. A level prerequisite refers to your level in this class.</p>\n<table><caption>Eldritch Invocations</caption>\n<thead>\n<tr>\n<td colspan=\"2\">Prerequisites</td>\n<td rowspan=\"2\">Invocation</td>\n</tr>\n<tr>\n<td>Class Level</td>\n<td>Other</td>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td rowspan=\"16\">2nd</td>\n<td>Eldritch Blast</td>\n<td>Agonizing Blast</td>\n</tr>\n<tr>\n<td> </td>\n<td>Armor of Shadows</td>\n</tr>\n<tr>\n<td> </td>\n<td>Beast Speech</td>\n</tr>\n<tr>\n<td> </td>\n<td>Beguiling Influence</td>\n</tr>\n<tr>\n<td>Pact of the Tome</td>\n<td>Book of Ancient Secrets</td>\n</tr>\n<tr>\n<td> </td>\n<td>Devil's Sight</td>\n</tr>\n<tr>\n<td> </td>\n<td>Eldritch Sight</td>\n</tr>\n<tr>\n<td>Eldritch Blast</td>\n<td>Eldritch Spear</td>\n</tr>\n<tr>\n<td> </td>\n<td>Eyes of the Rune Keeper</td>\n</tr>\n<tr>\n<td> </td>\n<td>Fiendish Vigor</td>\n</tr>\n<tr>\n<td> </td>\n<td>Gaze of Two Minds</td>\n</tr>\n<tr>\n<td> </td>\n<td>Mask of Many Faces</td>\n</tr>\n<tr>\n<td> </td>\n<td>Misty Visions</td>\n</tr>\n<tr>\n<td>Eldritch Blast</td>\n<td>Repelling Blast</td>\n</tr>\n<tr>\n<td> </td>\n<td>Thief of Five Fates</td>\n</tr>\n<tr>\n<td>Pact of the Chain</td>\n<td>Voice of the Chain Master</td>\n</tr>\n<tr>\n<td rowspan=\"4\">5th</td>\n<td> </td>\n<td>Mire the Mind</td>\n</tr>\n<tr>\n<td> </td>\n<td>One With Shadows</td>\n</tr>\n<tr>\n<td> </td>\n<td>Sign of Ill Omen</td>\n</tr>\n<tr>\n<td>Pact of the Blade</td>\n<td>Thirsting Blade</td>\n</tr>\n<tr>\n<td rowspan=\"3\">7th</td>\n<td> </td>\n<td>Bewitching Whispers</td>\n</tr>\n<tr>\n<td> </td>\n<td>Dreadful Word</td>\n</tr>\n<tr>\n<td> </td>\n<td>Sculptor of Flesh</td>\n</tr>\n<tr>\n<td rowspan=\"4\">9th</td>\n<td> </td>\n<td>Ascendant Step</td>\n</tr>\n<tr>\n<td> </td>\n<td>Minions of Chaos</td>\n</tr>\n<tr>\n<td> </td>\n<td>Otherwordly Leap</td>\n</tr>\n<tr>\n<td> </td>\n<td>Whispers of the Grave</td>\n</tr>\n<tr>\n<td>12th</td>\n<td>Pact of the Blade</td>\n<td>Life Drinker</td>\n</tr>\n<tr>\n<td rowspan=\"4\">15th</td>\n<td>Pact of the Chain</td>\n<td>Chains of Carceri</td>\n</tr>\n<tr>\n<td> </td>\n<td>Master of Myriad Forms</td>\n</tr>\n<tr>\n<td> </td>\n<td>Visions of Distant Realms</td>\n</tr>\n<tr>\n<td> </td>\n<td>Witch Sight</td>\n</tr>\n</tbody>\n</table>\n<section class=\"secret foundry-note\">\n<p><strong>Foundry Note</strong></p>\n<p>You can drag your choices onto your character sheet and it will automatically update.</p>\n</section>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Class &amp; Subclass Features (SRD)</td></tr><tr><th>ID source</th><td>8MlxM2nEfE3Q0EVk</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>eldritch-invocations</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!00em8jte00uo0uvg"
+}

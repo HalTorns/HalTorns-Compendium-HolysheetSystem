@@ -1,0 +1,44 @@
+{
+  "name": "Swallow",
+  "type": "equipment",
+  "_id": "01ladun500zr4lsz",
+  "img": "icons/creatures/abilities/mouth-teeth-rows-needles-purple.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 21500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmSwallow0000000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\"><em>Dexterity Saving Throw:</em> DC ,  by the monster (the monster can have only one creature swallowed at a time).</p><p class=\"feature\"><em>Failure:</em> The monster swallows the target, which is no longer Grappled. While swallowed, a creature has the &amp;Reference[Blinded apply=false] and &amp;Reference[Restrained apply=false] conditions, has &amp;Reference[Total Cover] against attacks and other effects outside the monster, and takes  damage at the start of each of the monster's turns.</p><p class=\"feature\">If the monster takes 30 damage or more on a single turn from the swallowed creature, the monster must succeed on a  at the end of that turn or regurgitate the creature, which falls in a space within   of the monster and has the &amp;Reference[Prone apply=false] condition. If the monster dies, a swallowed creature is no longer Restrained and can escape from the corpse by using 15 feet of movement, exiting Prone.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Damage: Swallowed: acid</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmSwallow0000000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>swallow</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01ladun500zr4lsz"
+}

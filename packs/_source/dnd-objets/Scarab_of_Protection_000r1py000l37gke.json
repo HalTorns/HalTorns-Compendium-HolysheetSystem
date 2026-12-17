@@ -1,0 +1,46 @@
+{
+  "name": "Scarab of Protection",
+  "type": "equipment",
+  "_id": "000r1py000l37gke",
+  "img": "icons/environment/creatures/bug-larva-orange.webp",
+  "folder": "Ih7yfJs1ON43xKmT",
+  "sort": 33400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "equipment24",
+      "sourceLabel": "Equipment",
+      "sourceId": "dmgScarabOfProte",
+      "sourceType": "equipment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Equipement DnD",
+    "description": "<p><em>Wondrous Item, Legendary (Requires Attunement)</em></p><p>This beetle-shaped medallion provides three benefits while it is on your person.</p><p><em><strong>Defense.</strong></em> You gain a +1 bonus to Armor Class.</p><p><em><strong>Preservation.</strong></em> The scarab has 12 charges. If you fail a saving throw against a Necromancy spell or a harmful effect originating from an Undead, you can take a Reaction to expend 1 charge and turn the failed save into a successful one. The scarab crumbles into powder and is destroyed when its last charge is expended.</p><p><em><strong>Spell Resistance.</strong></em> You have Advantage on saving throws against spells.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>equipment</td></tr><tr><th>Rareté</th><td>legendary</td></tr><tr><th>Poids</th><td>0 lb</td></tr><tr><th>Proprietes</th><td>mgc</td></tr></table>",
+    "quantity": 1,
+    "price": "200000 gp",
+    "prices": {
+      "gp": 200000
+    },
+    "equipable": true,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Equipment</td></tr><tr><th>ID source</th><td>dmgScarabOfProte</td></tr><tr><th>Type source</th><td>equipment</td></tr><tr><th>Identifiant DnD</th><td>scarab-of-protection</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!000r1py000l37gke"
+}

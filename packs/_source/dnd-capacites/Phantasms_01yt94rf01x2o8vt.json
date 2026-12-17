@@ -1,0 +1,44 @@
+{
+  "name": "Phantasms",
+  "type": "equipment",
+  "_id": "01yt94rf01x2o8vt",
+  "img": "icons/magic/defensive/illusion-evasion-echo-purple.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 15400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmPhantasms00000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\">The monster casts the <em>Mirror Image</em> spell, requiring no spell components and using Wisdom as the spellcasting ability. The spell ends early if the monster starts or ends its turn in Bright Light.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmPhantasms00000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>phantasms</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01yt94rf01x2o8vt"
+}

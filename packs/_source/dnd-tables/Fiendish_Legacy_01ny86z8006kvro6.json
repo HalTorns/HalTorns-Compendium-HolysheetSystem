@@ -1,0 +1,142 @@
+{
+  "name": "Fiendish Legacy",
+  "_id": "01ny86z8006kvro6",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": null,
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "tables24",
+      "sourceLabel": "Roll Tables",
+      "sourceId": "phbFiendishLegac",
+      "sourceType": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "description": "<p>You are the recipient of a legacy that grants you supernatural abilities.</p>",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/species/tiefling-abyssal.webp",
+      "_id": "BDTDezjTIxlDKI0W",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "BDTDezjTIxlDKI0W",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Tiefling, Abyssal",
+      "documentUuid": "Compendium.dnd5e.origins24.Item.phbspAbyssalTief",
+      "description": "",
+      "_key": "!tables.results!01ny86z8006kvro6.BDTDezjTIxlDKI0W"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/species/tiefling-chthonic.webp",
+      "_id": "az5LLssMmXKwVuVN",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "az5LLssMmXKwVuVN",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Tiefling, Chthonic",
+      "documentUuid": "Compendium.dnd5e.origins24.Item.phbspChthonicTie",
+      "description": "",
+      "_key": "!tables.results!01ny86z8006kvro6.az5LLssMmXKwVuVN"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "systems/dnd5e/icons/species/tiefling-infernal.webp",
+      "_id": "rgmgNUmrPVv1e7Dz",
+      "flags": {
+        "holysheetDndCompendiums": {
+          "sourceSystem": "dnd5e",
+          "sourcePack": "tables24",
+          "sourceLabel": "Roll Tables",
+          "sourceId": "rgmgNUmrPVv1e7Dz",
+          "sourceType": "document"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "holysheet",
+        "systemVersion": "0.1.0",
+        "createdTime": 1781524486638,
+        "modifiedTime": 1781524486638,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Tiefling, Infernal",
+      "documentUuid": "Compendium.dnd5e.origins24.Item.phbspInfernalTie",
+      "description": "",
+      "_key": "!tables.results!01ny86z8006kvro6.rgmgNUmrPVv1e7Dz"
+    }
+  ],
+  "formula": "1d3",
+  "replacement": true,
+  "displayRoll": true,
+  "_key": "!tables!01ny86z8006kvro6"
+}

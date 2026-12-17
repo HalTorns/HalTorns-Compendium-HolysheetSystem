@@ -1,0 +1,44 @@
+{
+  "name": "Holy Burst",
+  "type": "equipment",
+  "_id": "01tmva4o00s3ehi2",
+  "img": "icons/magic/holy/projectiles-blades-salvo-yellow.webp",
+  "folder": "BcbfnoGMbJmTPSIA",
+  "sort": 11700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "monsterfeatures24",
+      "sourceLabel": "Monster Features",
+      "sourceId": "mmHolyBurst00000",
+      "sourceType": "feat"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "category": "Capacite DnD",
+    "description": "<p class=\"feature\"><em>Dexterity Saving Throw:</em> DC , each  in a -foot-radius Sphere centered on a point the monster can see within  feet. <em>Failure:</em>  damage. <em>Success:</em> Half damage.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Save: radiant</td></tr></table>",
+    "quantity": 1,
+    "price": "",
+    "prices": {},
+    "equipable": false,
+    "equipped": false,
+    "armorValue": 0,
+    "notes": "<h2>Source</h2><table><tr><th>Pack source</th><td>Monster Features</td></tr><tr><th>ID source</th><td>mmHolyBurst00000</td></tr><tr><th>Type source</th><td>feat</td></tr><tr><th>Identifiant DnD</th><td>holy-burst</td></tr></table>"
+  },
+  "effects": [],
+  "_key": "!items!01tmva4o00s3ehi2"
+}

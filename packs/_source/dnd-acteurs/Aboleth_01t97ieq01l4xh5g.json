@@ -1,0 +1,247 @@
+{
+  "name": "Aboleth",
+  "type": "npc",
+  "_id": "01t97ieq01l4xh5g",
+  "img": "systems/dnd5e/tokens/thumbs/aberration/Aboleth.webp",
+  "folder": "00e586gs00z2t9sq",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "holysheetDndCompendiums": {
+      "sourceSystem": "dnd5e",
+      "sourcePack": "actors24",
+      "sourceLabel": "Actors",
+      "sourceId": "mmAboleth0000000",
+      "sourceType": "npc"
+    },
+    "haltorns-compendium-holysheetsystem": {
+      "tokenSource": "too-many-tokens-dnd"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "holysheet",
+    "systemVersion": "0.1.0",
+    "createdTime": 1781524486638,
+    "modifiedTime": 1781524486638,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "prototypeToken": {
+    "name": "Aboleth",
+    "displayName": 20,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Aboleth/*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 2,
+      "scaleY": 2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 2,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": true,
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+  },
+  "system": {
+    "archetype": "aberration",
+    "origin": "Actors",
+    "description": "<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>npc</td></tr><tr><th>CR / Niveau</th><td>10</td></tr><tr><th>CA</th><td>17</td></tr><tr><th>PV</th><td>150</td></tr><tr><th>Caracteristiques</th><td>Force: 21, Dexterite: 9, Constitution: 15, Intelligence: 18, Sagesse: 15, Charisme: 18</td></tr><tr><th>Competences</th><td>Histoire: 2, Perception: 2</td></tr></table>\n<h2>Capacites et equipement DnD</h2><ul><li><strong>Amphibious</strong> (feat): The monster can breathe air and water. Donnees DnD converties Type DnD feat</li><li><strong>Consume Memories</strong> (feat): Intelligence Saving Throw: DC ,  within  feet.  by the monster. Failure:  damage. Su</li><li><strong>Dominate Mind</strong> (feat): Wisdom Saving Throw: DC , one  the monster can see within  feet. Failure: The target has the &amp;amp;Reference[Charmed apply=false] condition until the la créature</li><li><strong>Eldritch Restoration</strong> (feat): If destroyed, the monster gains a new body in 5d10 days, reviving with all its Hit Points in the Far Realm or another location chosen by the DM. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Lash</strong> (feat): The monster makes one Tentacle attack. Donnees DnD converties Type DnD feat</li><li><strong>Legendary Resistance</strong> (feat): If the monster fails a saving throw, it can choose to succeed instead. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Mucus Cloud</strong> (feat): While underwater, the monster is surrounded by mucus. Constitution Saving Throw: DC 14, each  in a - Emanation originating from the la créature</li><li><strong>Multiattack</strong> (feat): The monster makes two  attacks and uses either  or  if available. Donnees DnD converties Type DnD feat</li><li><strong>Probing Telepathy</strong> (feat): If a creature the monster can see communicates telepathically with the monster, the monster learns the creature&#39;s greatest desires. Donnees DnD converties Type DnD feat Proprietes trait</li><li><strong>Psychic Drain</strong> (feat): If the monster has at least one creature Charmed or Grappled, it uses  and regains  Donnees DnD converties Type DnD feat</li><li><strong>Tentacle</strong> (weapon):   If the target is a Large or smaller creature, it has the &amp;amp;Reference[Grappled apply=false] condition (escape DC ) from one of four tentacles. Donnees DnD converties Type DnD weapon Portee null ft Poids 0 lb</li></ul>",
+    "history": "",
+    "level": 10,
+    "portrait": {
+      "x": 50,
+      "y": 35,
+      "scale": 1
+    },
+    "resources": {
+      "pv": {
+        "value": 50,
+        "max": 50
+      },
+      "armure": {
+        "value": 3
+      }
+    },
+    "aptitudeValues": {
+      "force": 63,
+      "dexterite": 27,
+      "endurance": 45,
+      "intelligence": 54,
+      "charisme": 54
+    },
+    "commonSkillValues": {
+      "courir-sauter": 55,
+      "discretion": 25,
+      "intimider": 50,
+      "mentir-convaincre": 50,
+      "perception": 80,
+      "psychologie": 40,
+      "reflexes": 25,
+      "soigner": 40,
+      "survie": 40,
+      "artisanat": 50,
+      "combat-rapproche": 75,
+      "combat-distance": 45
+    },
+    "specialSkills": [
+      {
+        "id": "01i5a6kf009ld1b1",
+        "name": "Amphibious",
+        "description": "<p>The monster can breathe air and water.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "0012c4ts00fz26gm",
+        "name": "Consume Memories",
+        "description": "<p class=\"feature\"><em>Intelligence Saving Throw:</em> DC ,  within  feet.  by the monster.</p><p><em>Failure:</em>  damage.</p><p><em>Success:</em>  damage.</p><p><em>Failure or Success:</em> The monster gains the target's memories if the target is a Humanoid and is reduced to 0 Hit Points by this action.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Intelligence Saving Throw: psychic</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01fn759d0006txuj",
+        "name": "Dominate Mind",
+        "description": "<p><em>Wisdom Saving Throw:</em> DC , one  the monster can see within  feet.</p><p><em>Failure:</em> The target has the &amp;Reference[Charmed apply=false] condition until the monster dies or is on a different plane of existence from the target. While Charmed, the target acts as an ally to the monster and is under its control while within  feet of it. In addition, the monster and the target can communicate telepathically with each other over any distance.</p><p>The target repeats the save whenever it takes damage as well as after every 24 hours it spends at least 1 mile away from the monster, ending the effect on itself on a success.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00h4ijqk00rm2iou",
+        "name": "Eldritch Restoration",
+        "description": "<p class=\"feature\">If destroyed, the monster gains a new body in 5d10 days, reviving with all its Hit Points in the Far Realm or another location chosen by the DM.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00stszl101kifk47",
+        "name": "Lash",
+        "description": "<p class=\"feature\">The monster makes one Tentacle attack.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "016vui4b00xjhnfp",
+        "name": "Legendary Resistance",
+        "description": "<p>If the monster fails a saving throw, it can choose to succeed instead.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00imq1ue014oghmw",
+        "name": "Mucus Cloud",
+        "description": "<p class=\"feature\">While underwater, the monster is surrounded by mucus.</p><p class=\"feature\"><em>Constitution Saving Throw:</em> DC 14, each  in a - Emanation originating from the monster at the end of the monster's turn.</p><p><em>Failure:</em> The target is cursed. Until the curse ends, the target's skin becomes slimy, the target can breathe air and water, and it can't regain Hit Points unless it is underwater.</p><p class=\"feature\">While the cursed creature is outside a body of water, the creature takes  damage at the end of every 10 minutes unless moisture is applied to its skin before those minutes have passed.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Degats</th><td>Damage: Outside Water: acid</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01pm8yll00xtcvoz",
+        "name": "Multiattack",
+        "description": "<p>The monster makes two  attacks and uses either  or  if available.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "011tgstc00dse96e",
+        "name": "Probing Telepathy",
+        "description": "<p class=\"feature\">If a creature the monster can see communicates telepathically with the monster, the monster learns the creature's greatest desires.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr><tr><th>Proprietes</th><td>trait</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "01fkclxu00kxyjcg",
+        "name": "Psychic Drain",
+        "description": "<p class=\"feature\">If the monster has at least one creature Charmed or Grappled, it uses  and regains </p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>feat</td></tr></table>",
+        "value": 30
+      },
+      {
+        "id": "00c3m30g019f0zma",
+        "name": "Tentacle",
+        "description": "<p>  If the target is a Large or smaller creature, it has the &amp;Reference[Grappled apply=false] condition (escape DC ) from one of four tentacles.</p>\n<h2>Donnees DnD converties</h2><table><tr><th>Type DnD</th><td>weapon</td></tr><tr><th>Portee</th><td>-</td></tr><tr><th>Poids</th><td>0 lb</td></tr></table>",
+        "value": 75
+      }
+    ],
+    "currencies": {},
+    "customStates": {
+      "dnd5eType": "npc",
+      "dnd5eActorFamily": "Aberrations",
+      "dnd5eSourcePack": "actors24",
+      "dnd5eSourceLabel": "Actors"
+    },
+    "rollModifiers": {}
+  },
+  "items": [],
+  "effects": [],
+  "_key": "!actors!01t97ieq01l4xh5g"
+}
