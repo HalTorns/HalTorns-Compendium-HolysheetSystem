@@ -40,7 +40,7 @@
     "width": 3,
     "height": 3,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Ankylosaurus/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Ankylosaurus/*.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

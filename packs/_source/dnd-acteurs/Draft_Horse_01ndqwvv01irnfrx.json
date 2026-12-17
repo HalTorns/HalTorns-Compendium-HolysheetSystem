@@ -76,7 +76,7 @@
     "flags": {},
     "randomImg": true,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Draft Horse/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Draft Horse/*.webp",
       "tint": "#ffffff",
       "scaleX": 2,
       "scaleY": 2,

@@ -40,7 +40,7 @@
     "width": 2,
     "height": 2,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Saber-Toothed Tiger/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Saber-Toothed Tiger/*.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

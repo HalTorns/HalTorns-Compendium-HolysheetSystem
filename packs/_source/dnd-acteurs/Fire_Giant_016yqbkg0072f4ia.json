@@ -40,7 +40,7 @@
     "width": 3,
     "height": 3,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Fire Giant/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Fire Giant/*.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

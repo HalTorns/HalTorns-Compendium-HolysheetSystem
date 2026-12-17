@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Giant Rat/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Giant Rat/*.webp",
       "tint": "#ffffff",
       "scaleX": 0.9,
       "scaleY": 0.9,

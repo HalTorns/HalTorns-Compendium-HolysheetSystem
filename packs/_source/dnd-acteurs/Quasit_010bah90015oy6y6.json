@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Quasit/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Quasit/*.webp",
       "tint": "#ffffff",
       "scaleX": 2,
       "scaleY": 2,

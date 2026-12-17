@@ -40,7 +40,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Giant Wolf Spider/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Giant Wolf Spider/*.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

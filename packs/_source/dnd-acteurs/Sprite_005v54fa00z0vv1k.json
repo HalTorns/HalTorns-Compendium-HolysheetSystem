@@ -40,7 +40,7 @@
     "width": 0.5,
     "height": 0.5,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Sprite/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Sprite/*.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

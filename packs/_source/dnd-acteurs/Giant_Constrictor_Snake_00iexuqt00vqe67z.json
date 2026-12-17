@@ -40,7 +40,7 @@
     "width": 3,
     "height": 3,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Giant Constrictor Snake/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Giant Constrictor Snake/*.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Tribal Warrior/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Tribal Warrior/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

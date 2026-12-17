@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Poisonous Snake/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Poisonous Snake/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

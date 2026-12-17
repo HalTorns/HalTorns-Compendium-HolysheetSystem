@@ -147,9 +147,10 @@ def embed_keys_item(pc, parent, item):
         e["_key"] = f"!{pc}.items.effects!{parent['_id']}.{item['_id']}.{e['_id']}"
 
 # ---- D&D : acteurs
-# Tokens aléatoires du module gratuit TooManyTokens - DnD (MIT), référencés et non copiés :
-# chaque pose de la créature tire une variante dans le dossier du monstre.
-TMT_ROOT = "modules/too-many-tokens-dnd/"
+# Tokens aléatoires issus de TooManyTokens - DnD (MIT), copiés dans ce module (dossier tokens/,
+# aucune dépendance à TooManyTokens) : chaque pose de la créature tire une variante du monstre.
+TMT_ROOT = f"modules/{MODULE_ID}/tokens/"
+TMT_USED = set()
 _tmt_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "too-many-tokens-folders.json")
 TMT = {f.lower().replace("-", " "): f for f in json.load(open(_tmt_path, encoding="utf-8"))}
 
@@ -160,6 +161,7 @@ def apply_tmt(v):
     tok = v.setdefault("prototypeToken", {})
     tok.setdefault("texture", {})["src"] = f"{TMT_ROOT}{folder_name}/*.webp"
     tok["randomImg"] = True
+    TMT_USED.add(folder_name)
     v.setdefault("flags", {}).setdefault(MODULE_ID, {})["tokenSource"] = "too-many-tokens-dnd"
     return v
 
@@ -225,3 +227,7 @@ for pack, docs in packs.items():
         fn = f"{prefix}{slug(v.get('name', 'doc'))}_{v['_id']}.json"
         json.dump(v, open(os.path.join(d, fn), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(pack, collections.Counter(v["_key"].split("!")[1] for v in docs))
+
+# Liste des dossiers de tokens réellement utilisés : lue par tools/fetch-tokens.mjs.
+json.dump(sorted(TMT_USED), open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tokens-used.json"), "w", encoding="utf-8"), indent=0)
+print("Dossiers de tokens utilisés :", len(TMT_USED))

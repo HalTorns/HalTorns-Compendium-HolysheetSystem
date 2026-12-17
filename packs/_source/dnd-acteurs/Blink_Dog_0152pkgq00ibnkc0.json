@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Blink Dog/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Blink Dog/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Magmin/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Magmin/*.webp",
       "tint": "#ffffff",
       "scaleX": 0.8,
       "scaleY": 0.8,

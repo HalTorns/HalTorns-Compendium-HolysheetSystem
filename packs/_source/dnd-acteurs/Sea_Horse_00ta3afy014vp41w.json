@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Sea Horse/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Sea Horse/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

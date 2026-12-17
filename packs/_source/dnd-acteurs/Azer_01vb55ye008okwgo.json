@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Azer/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Azer/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

@@ -76,7 +76,7 @@
     "flags": {},
     "randomImg": true,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Acolyte/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Acolyte/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

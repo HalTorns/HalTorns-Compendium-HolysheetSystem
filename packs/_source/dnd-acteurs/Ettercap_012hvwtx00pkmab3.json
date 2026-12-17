@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Ettercap/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Ettercap/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

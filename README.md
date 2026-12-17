@@ -19,13 +19,13 @@ Dans Foundry : *Modules complémentaires > Installer un module*, puis coller l'U
 https://github.com/HalTorns/HalTorns-Compendium-HolysheetSystem/releases/latest/download/module.json
 ```
 
-Illustrations (non incluses, référencées) :
+Illustrations :
 
+- **Tokens** (inclus, environ 500 Mo) : plus de 13 000 variantes pour 277 créatures,
+  tirées au hasard à chaque pose. Images issues de
+  [TooManyTokens - DnD](https://github.com/IsThisMyRealName/too-many-tokens-dnd) de
+  Jonathan Held, sous licence MIT (voir `LICENSE-TooManyTokens`). Aucun module tiers requis.
 - **Portraits** : système **dnd5e** (à installer, inutile de l'activer dans le monde).
-- **Tokens** : module gratuit [TooManyTokens - DnD](https://github.com/IsThisMyRealName/too-many-tokens-dnd)
-  (MIT). 513 créatures tirent une variante au hasard à chaque pose. Foundry v14 le masque
-  dans la liste (validé v11) : l'installer avec l'URL de manifeste
-  `https://raw.githubusercontent.com/IsThisMyRealName/too-many-tokens-dnd/main/module.json`.
 
 ## Règles de conversion D&D → HolySheet
 
@@ -42,6 +42,7 @@ Les documents sont versionnés en JSON dans `packs/_source/`.
 
 ```bash
 npm install
+npm run tokens    # récupère les tokens utilisés (TooManyTokens, commit figé)
 npm run build     # compile packs/_source -> packs/<pack> (LevelDB)
 npm run package   # build + dist/<id>.zip + dist/module.json
 ```

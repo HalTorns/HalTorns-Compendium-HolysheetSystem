@@ -76,7 +76,7 @@
     "flags": {},
     "randomImg": true,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Sprite/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Sprite/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

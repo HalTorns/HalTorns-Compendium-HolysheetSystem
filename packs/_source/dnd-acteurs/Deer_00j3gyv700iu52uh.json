@@ -40,7 +40,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Deer/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Deer/*.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -76,7 +76,7 @@
     "flags": {},
     "randomImg": true,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Riding Horse/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Riding Horse/*.webp",
       "tint": "#ffffff",
       "scaleX": 2,
       "scaleY": 2,

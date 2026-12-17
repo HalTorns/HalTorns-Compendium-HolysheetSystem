@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Animated Armor/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Animated Armor/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Swarm of Ravens/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Swarm of Ravens/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

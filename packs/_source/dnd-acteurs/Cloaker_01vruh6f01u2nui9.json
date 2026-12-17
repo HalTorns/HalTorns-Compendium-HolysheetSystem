@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Cloaker/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Cloaker/*.webp",
       "tint": "#ffffff",
       "scaleX": 1.5,
       "scaleY": 1.5,

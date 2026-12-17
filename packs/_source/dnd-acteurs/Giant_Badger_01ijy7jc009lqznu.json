@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Giant Badger/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Giant Badger/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

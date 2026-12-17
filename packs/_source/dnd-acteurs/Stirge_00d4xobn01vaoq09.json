@@ -40,7 +40,7 @@
     "width": 0.5,
     "height": 0.5,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Stirge/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Stirge/*.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

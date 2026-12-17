@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Vulture/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Vulture/*.webp",
       "tint": "#ffffff",
       "scaleX": 1.8,
       "scaleY": 1.8,

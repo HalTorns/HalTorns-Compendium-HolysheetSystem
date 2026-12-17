@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Cat/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Cat/*.webp",
       "tint": "#ffffff",
       "scaleX": 0.7,
       "scaleY": 0.7,

@@ -40,7 +40,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Hobgoblin Captain/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Hobgoblin Captain/*.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

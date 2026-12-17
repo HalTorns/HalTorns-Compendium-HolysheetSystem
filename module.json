@@ -2,8 +2,8 @@
   "id": "haltorns-compendium-holysheetsystem",
   "type": "module",
   "title": "HalTorns - Compendium HolySheet System",
-  "description": "Compendiums prêts à l'emploi pour le système HolySheet : le contenu D&D SRD (créatures, objets, sorts, capacités, règles, tables) converti au D100, avec tokens aléatoires TooManyTokens.",
-  "version": "0.2.0",
+  "description": "Compendiums prêts à l'emploi pour le système HolySheet : le contenu D&D SRD (créatures, objets, sorts, capacités, règles, tables) converti au D100, avec tokens illustrés aléatoires.",
+  "version": "0.3.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
@@ -21,14 +21,6 @@
         "compatibility": {
           "minimum": "0.3.0"
         }
-      }
-    ],
-    "recommends": [
-      {
-        "id": "too-many-tokens-dnd",
-        "type": "module",
-        "manifest": "https://raw.githubusercontent.com/IsThisMyRealName/too-many-tokens-dnd/main/module.json",
-        "reason": "Tokens aléatoires illustrés pour les créatures D&D (images référencées, non incluses)."
       }
     ]
   },

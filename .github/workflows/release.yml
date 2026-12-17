@@ -16,6 +16,7 @@ jobs:
         with:
           node-version: 22
       - run: npm install
+      - run: npm run tokens
       - run: npm run package
       - name: Joindre le zip et le manifeste à la release
         env:

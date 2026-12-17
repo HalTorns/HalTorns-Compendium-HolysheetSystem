@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Steam Mephit/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Steam Mephit/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

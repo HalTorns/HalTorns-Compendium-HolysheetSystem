@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Magma Mephit/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Magma Mephit/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

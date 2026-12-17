@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Young Blue Dragon/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Young Blue Dragon/*.webp",
       "tint": "#ffffff",
       "scaleX": 2,
       "scaleY": 2,

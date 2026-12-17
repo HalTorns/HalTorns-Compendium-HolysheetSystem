@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Cult Fanatic/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Cult Fanatic/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

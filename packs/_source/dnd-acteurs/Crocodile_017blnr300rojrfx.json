@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Crocodile/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Crocodile/*.webp",
       "tint": "#ffffff",
       "scaleX": 1.2,
       "scaleY": 1.2,

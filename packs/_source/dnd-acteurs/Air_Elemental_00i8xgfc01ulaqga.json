@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Air Elemental/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Air Elemental/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

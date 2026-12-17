@@ -76,7 +76,7 @@
     "flags": {},
     "randomImg": true,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Axe Beak/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Axe Beak/*.webp",
       "tint": "#ffffff",
       "scaleX": 1.5,
       "scaleY": 1.5,

@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Bandit/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Bandit/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

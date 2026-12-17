@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Hill Giant/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Hill Giant/*.webp",
       "tint": "#ffffff",
       "scaleX": 1.66,
       "scaleY": 1.66,

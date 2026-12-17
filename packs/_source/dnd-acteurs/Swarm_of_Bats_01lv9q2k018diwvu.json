@@ -40,7 +40,7 @@
     "width": 2,
     "height": 2,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Swarm of Bats/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Swarm of Bats/*.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

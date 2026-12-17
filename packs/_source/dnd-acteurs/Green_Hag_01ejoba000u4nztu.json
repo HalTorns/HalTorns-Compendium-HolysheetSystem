@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Green Hag/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Green Hag/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

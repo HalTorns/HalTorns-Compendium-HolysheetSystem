@@ -76,7 +76,7 @@
     "flags": {},
     "randomImg": true,
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Giant Wolf Spider/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Giant Wolf Spider/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

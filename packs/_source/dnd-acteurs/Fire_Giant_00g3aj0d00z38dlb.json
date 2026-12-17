@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Fire Giant/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Fire Giant/*.webp",
       "tint": "#ffffff",
       "scaleX": 1.6,
       "scaleY": 1.6,

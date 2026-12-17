@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Giant Shark/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Giant Shark/*.webp",
       "tint": "#ffffff",
       "scaleX": 1.3,
       "scaleY": 1.3,

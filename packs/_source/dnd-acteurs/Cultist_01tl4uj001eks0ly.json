@@ -76,7 +76,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/too-many-tokens-dnd/Cultist/*.webp",
+      "src": "modules/haltorns-compendium-holysheetsystem/tokens/Cultist/*.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,
